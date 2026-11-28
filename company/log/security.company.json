@@ -418,5 +418,19 @@
     "action": "Secret scan of tracked files: no keys, tokens or private keys found",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-28T21:12:20.351Z",
+    "agent": "security",
+    "action": "Started: Secret scan",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-28T21:12:24.231Z",
+    "agent": "security",
+    "action": "Secret scan clean: no keys or tokens in the repo",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
