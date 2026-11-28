@@ -404,5 +404,19 @@
     "action": "Secret scan 17:13 UTC: 0 hits for live keys, GitHub tokens, AWS keys or private keys across tracked files",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-28T20:12:55.094Z",
+    "agent": "security",
+    "action": "Started: Scan the repo for secrets",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-28T20:13:27.812Z",
+    "agent": "security",
+    "action": "Secret scan of tracked files: no keys, tokens or private keys found",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

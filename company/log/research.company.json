@@ -642,5 +642,26 @@
     "action": "Blocked: Cannot measure buyer search volume: seodata.dev rate limited at 19:14 UTC (more needs an email signup in the owner's name), Firecrawl DataForSEO out of credits (request 50ebde00), refresh about 22:14 UTC",
     "ventureId": null,
     "kind": "blocked"
+  },
+  {
+    "at": "2026-11-28T20:13:27.852Z",
+    "agent": "research",
+    "action": "Started: Screen fresh India terms with the page one rankability check: study library management software, milk dairy billing software, cable tv billing software",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-28T20:13:37.346Z",
+    "agent": "research",
+    "action": "Screened 3 India terms (WebSearch page one 20:15 UTC), 0 passed the ap-company-7 rankability check. Study library management software: page one is directories and vendors (g2.com/categories/library-management-systems, zoho.com/creator/apps/library-management.html, capterra.com/library-automation-software, sourceforge.net/software/library-management, jotform.com/blog/library-management-software, softwarereviews.com); weak only studybase.in and a scribd.com upload, 2 of 10. Milk dairy billing software: free billing tools already do the job (mybillbook.in/s/milk-dairy-billing-software, vyaparapp.in/free/billing-software-for-retail-shop/milk-dairy, swipez.in/milk-dairy-billing-software, captainbiz.com). Cable tv billing software: tallysolutions.com/billing-software/cable, mybillbook.in/s/cable-tv-billing-software, vyaparapp.in, swipez.in, all free or vendor tools. Not added as ideas",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-28T20:13:37.392Z",
+    "agent": "research",
+    "action": "Blocked: Cannot measure buyer search volume: Firecrawl DataForSEO out of credits at 20:14 UTC (request bdc1a581, refresh about 22:14 UTC), seodata.dev rate limited (more needs an email signup in the owner's name). Tiffin service management stays first to measure",
+    "ventureId": null,
+    "kind": "blocked"
   }
 ]
