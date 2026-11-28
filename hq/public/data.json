@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-28T21:14:13.952Z",
+  "builtAt": "2026-11-28T21:14:26.205Z",
   "report": {
     "date": "2026-11-28",
     "text": "# Morning report, 2026-11-28\n\nBuilt from the company's books at 07:45 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day: lights on, Research blocked on search volume credits until about 22:14 UTC, 0 open ideas, 0 pods, Rs 0 revenue; agents idle; Arya: Pods stay empty: 0 open ideas and none can be screened until search volume tools return at about 22:14 UTC; no new decision needed,...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 01:59 (success), no platform alerts, no owner-chat issue, no comments on decided issues 16, 18...\n- Strategy and Data: Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO search volume refused before running, daily allowance refreshes in about 20 hours,...; Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO via Alexandria refused before running, allowance refreshes about 22:14 UTC); no other...; Meera (blocked): Blocked: Firecrawl still out of credits (allowance resets 2026-11-28 22:14 UTC), so DataForSEO via Alexandria cannot run; no Google Ads...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan clean: no keys or tokens in tracked files; Neel: No live products to check; watchdog confirms HQ 200, data 200, CI success; Neel: Lights on: 0 live products to check; HQ data current; watchdog ran 00:59 UTC (success)\n- Growth, Sales and Support: Priya: No live venture and no open owner-chat issue, so no messages to handle\n- Finance, Legal and People: Nikhil: Revenue Rs 0 confirmed (ledger empty); no live product, no spend; Nikhil: Books: revenue Rs 0, costs Rs 0 (company/ledger.json empty); no rate recorded, no live product needs one; Nikhil: Revenue confirmed Rs 0 (no live product, ledger unchanged)\n- Venture leads: Kabeer on rfi-log: rfi-log validated: 5 new sourced signals (2 GC forum asks, r/ConstructionManagers thread, Knowify USD 99 a month, Payhip USD 19 kit);...; Anika on tc-desk: Blocked: needs reviewers: research, sizing, ceo; Anika on tc-desk: Validated with 8 sourced signals: paid tools from USD 69 to 99 a month with capped free tiers, TCs paid USD 300 to 750 a file, Fiverr TC...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 28 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Change Order Form: killed, Consignor Ledger: killed, RFI Log: killed, Closing Desk: killed, Work Order Maker: killed.\n\n## Decisions the agents made\n- Staff only ideas whose page one our own pages can beat: Add a page one rankability check to the screen before staffing, so pods go only to ideas whose buyer terms are held by forums, PDFs, thin templates or small....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1591,9 +1591,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Keep pods empty: 0 ideas pass config.ideaScreen (tiffin dropped on 0 measured searches, lorry receipt maker fails the Rs 500 a month paid price); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
-      "since": "2026-11-28T21:14:11.489Z",
+      "since": "2026-11-28T21:14:22.976Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1611,15 +1611,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 21:12 UTC: health ok, no platform-alert issue, watchdog ran 21:01 UTC, npm run check passes (44 tests). 0 live products, 0 active ventures (31 killed). Research tries to measure tiffin service management volume and screens fresh terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22",
-      "since": "2026-11-28T21:12:20.302Z",
+      "task": "Close the cycle: agents idle, npm run check passes",
+      "since": "2026-11-28T21:14:23.737Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T21:12:20.302Z",
-        "action": "Standup 21:12 UTC: health ok, no platform-alert issue, watchdog ran 21:01 UTC, npm run check passes (44 tests). 0 live products, 0 active ventures (31 killed). Research tries to measure tiffin service management volume and screens fresh terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22"
+        "at": "2026-11-28T21:14:23.737Z",
+        "action": "Close the cycle: agents idle, npm run check passes"
       },
-      "actions": 143
+      "actions": 144
     },
     {
       "id": "research",
@@ -1629,9 +1629,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 2 India ideas (seodata.dev IN 21:13 UTC, WebSearch page one 21:15 UTC), 0 passed config.ideaScreen. Tiffin service management software: 0 a month, tiffin management software 0 a month, mess management software 0 a month (api.seodata.dev/v1/keyword?q=tiffin+service+management+software&country=in), so it fails the 1,000 searches screen and is dropped. Lorry receipt / bilty maker: lorry receipt 33,100 and lorry receipt copy 1,300 a month (api.seodata.dev/v1/keyword?q=lorry+receipt+format&country=in), page one for lorry receipt format is weak (template.net, 5 signnow.com template pages, certtest.bart.gov spam, zoho.com generic receipt generator, mooninvoice.com, apps.apple.com/in/app/onlinelr/id1549819077), so it clears the ap-company-7 check on WebSearch; but it fails the Rs 500 paid price: GS Bilty Rs 2,999 a year (freedom251.com/apps/gs-bilty), TruckBilty Rs 2,360 a year (techjockey.com/detail/truckbilty); only Packers Bilty lists Rs 800 Silver on an aggregator page that also says 3 months (techjockey.com/detail/packers-bilty), not its own price page. Not added as an idea. Firecrawl DataForSEO still out of credits (request 0b2d5b1d, refresh about 22:14 UTC)",
-      "since": "2026-11-28T21:14:11.396Z",
+      "since": "2026-11-28T21:14:23.084Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1650,7 +1650,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "0 live ventures, no counts to read",
-      "since": "2026-11-28T20:13:49.315Z",
+      "since": "2026-11-28T21:14:23.137Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1669,7 +1669,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-11-28T20:13:49.362Z",
+      "since": "2026-11-28T21:14:23.179Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1688,7 +1688,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-11-28T20:13:49.409Z",
+      "since": "2026-11-28T21:14:23.223Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1707,7 +1707,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-11-28T20:13:49.458Z",
+      "since": "2026-11-28T21:14:23.262Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,7 +1726,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
-      "since": "2026-11-28T20:13:49.502Z",
+      "since": "2026-11-28T21:14:23.304Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1745,7 +1745,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Seatwise live regression after Growth change: all product checks pass, 0 errors from our code, still 3 Cloudflare-injected console errors per page; waiting on ap-4",
-      "since": "2026-11-28T20:13:49.543Z",
+      "since": "2026-11-28T21:14:23.346Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,7 +1764,7 @@
       "charter": "agents/devops.md",
       "state": "idle",
       "task": "Lights on: 0 live products to check, health.json ok since 09:00 UTC",
-      "since": "2026-11-28T20:13:49.586Z",
+      "since": "2026-11-28T21:14:23.390Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1781,9 +1781,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan clean: no keys or tokens in the repo",
-      "since": "2026-11-28T21:12:24.231Z",
+      "since": "2026-11-28T21:14:23.439Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1802,7 +1802,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-28T20:13:49.671Z",
+      "since": "2026-11-28T21:14:23.485Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1821,7 +1821,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then",
-      "since": "2026-11-28T20:13:49.712Z",
+      "since": "2026-11-28T21:14:23.528Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1840,7 +1840,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-28T20:13:49.761Z",
+      "since": "2026-11-28T21:14:23.569Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1859,7 +1859,7 @@
       "charter": "agents/finance.md",
       "state": "idle",
       "task": "No revenue to record: 0 live products, ledger unchanged at Rs 0",
-      "since": "2026-11-28T20:13:49.808Z",
+      "since": "2026-11-28T21:14:23.611Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,7 +1878,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Flagged: HVAC Manual J (ACCA standard, permit-ready claims would be a legal promise), PF ECR file (statutory filing), meesho label crop (leans on a marketplace brand). Others clear",
-      "since": "2026-11-28T20:13:49.863Z",
+      "since": "2026-11-28T21:14:23.653Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,7 +1897,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: the idea screen from ap-company-1 passed 0 of 25 niches in 2 cycles, and 4 of 7 venture leads stalled at validated because a lead session cannot launch the research, sizing and ceo subagents. Filed ap-company-2 and ap-company-3",
-      "since": "2026-11-28T20:13:49.908Z",
+      "since": "2026-11-28T21:14:23.694Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2963,6 +2963,13 @@
   },
   "log": [
     {
+      "at": "2026-11-28T21:14:23.737Z",
+      "agent": "ops",
+      "action": "Close the cycle: agents idle, npm run check passes",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-28T21:14:11.489Z",
       "agent": "ceo",
       "action": "Keep pods empty: 0 ideas pass config.ideaScreen (tiffin dropped on 0 measured searches, lorry receipt maker fails the Rs 500 a month paid price); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
@@ -3514,14 +3521,7 @@
       "action": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-28T13:12:54.919Z",
-      "agent": "devops",
-      "action": "Step 1: no live ventures to check; health.json ok since 09:00 UTC",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 736
+  "logTotal": 737
 }
