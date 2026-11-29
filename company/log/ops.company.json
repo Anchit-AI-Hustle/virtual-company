@@ -1041,5 +1041,19 @@
     "action": "Close the cycle: agents idle, npm run check passes",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T00:12:40.211Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T00:12:40.255Z",
+    "agent": "ops",
+    "action": "Standup 00:13 UTC: health ok, no platform-alert issue, watchdog ran 00:02 UTC, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

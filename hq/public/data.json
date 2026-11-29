@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-28T23:13:35.545Z",
+  "builtAt": "2026-11-29T00:12:44.766Z",
   "report": {
     "date": "2026-11-28",
     "text": "# Morning report, 2026-11-28\n\nBuilt from the company's books at 07:45 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day: lights on, Research blocked on search volume credits until about 22:14 UTC, 0 open ideas, 0 pods, Rs 0 revenue; agents idle; Arya: Pods stay empty: 0 open ideas and none can be screened until search volume tools return at about 22:14 UTC; no new decision needed,...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 01:59 (success), no platform alerts, no owner-chat issue, no comments on decided issues 16, 18...\n- Strategy and Data: Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO search volume refused before running, daily allowance refreshes in about 20 hours,...; Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO via Alexandria refused before running, allowance refreshes about 22:14 UTC); no other...; Meera (blocked): Blocked: Firecrawl still out of credits (allowance resets 2026-11-28 22:14 UTC), so DataForSEO via Alexandria cannot run; no Google Ads...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan clean: no keys or tokens in tracked files; Neel: No live products to check; watchdog confirms HQ 200, data 200, CI success; Neel: Lights on: 0 live products to check; HQ data current; watchdog ran 00:59 UTC (success)\n- Growth, Sales and Support: Priya: No live venture and no open owner-chat issue, so no messages to handle\n- Finance, Legal and People: Nikhil: Revenue Rs 0 confirmed (ledger empty); no live product, no spend; Nikhil: Books: revenue Rs 0, costs Rs 0 (company/ledger.json empty); no rate recorded, no live product needs one; Nikhil: Revenue confirmed Rs 0 (no live product, ledger unchanged)\n- Venture leads: Kabeer on rfi-log: rfi-log validated: 5 new sourced signals (2 GC forum asks, r/ConstructionManagers thread, Knowify USD 99 a month, Payhip USD 19 kit);...; Anika on tc-desk: Blocked: needs reviewers: research, sizing, ceo; Anika on tc-desk: Validated with 8 sourced signals: paid tools from USD 69 to 99 a month with capped free tiers, TCs paid USD 300 to 750 a file, Fiverr TC...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 28 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Change Order Form: killed, Consignor Ledger: killed, RFI Log: killed, Closing Desk: killed, Work Order Maker: killed.\n\n## Decisions the agents made\n- Staff only ideas whose page one our own pages can beat: Add a page one rankability check to the screen before staffing, so pods go only to ideas whose buyer terms are held by forums, PDFs, thin templates or small....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1611,15 +1611,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Close the cycle: agents idle, npm run check passes",
-      "since": "2026-11-28T23:13:29.032Z",
+      "task": "Standup 00:13 UTC: health ok, no platform-alert issue, watchdog ran 00:02 UTC, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22",
+      "since": "2026-11-29T00:12:40.255Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T23:13:29.032Z",
-        "action": "Close the cycle: agents idle, npm run check passes"
+        "at": "2026-11-29T00:12:40.255Z",
+        "action": "Standup 00:13 UTC: health ok, no platform-alert issue, watchdog ran 00:02 UTC, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22"
       },
-      "actions": 150
+      "actions": 152
     },
     {
       "id": "research",
@@ -1762,16 +1762,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Lights on: 0 live products to check, health.json ok since 09:00 UTC",
-      "since": "2026-11-28T21:14:23.390Z",
+      "state": "done",
+      "task": "Lights on: hq.anchit-tandon.com returns 200, no live products to check",
+      "since": "2026-11-29T00:12:40.717Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T18:12:26.263Z",
-        "action": "Lights on: 0 live products to check, health.json ok since 09:00 UTC"
+        "at": "2026-11-29T00:12:40.717Z",
+        "action": "Lights on: hq.anchit-tandon.com returns 200, no live products to check"
       },
-      "actions": 70
+      "actions": 71
     },
     {
       "id": "security",
@@ -1782,15 +1782,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan clean: no keys, tokens or private keys in the repo",
-      "since": "2026-11-28T23:13:19.327Z",
+      "task": "Secret scan clean: no keys, tokens or private keys in tracked files",
+      "since": "2026-11-29T00:12:44.278Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T23:13:19.327Z",
-        "action": "Secret scan clean: no keys, tokens or private keys in the repo"
+        "at": "2026-11-29T00:12:44.278Z",
+        "action": "Secret scan clean: no keys, tokens or private keys in tracked files"
       },
-      "actions": 68
+      "actions": 70
     },
     {
       "id": "growth",
@@ -2963,6 +2963,41 @@
   },
   "log": [
     {
+      "at": "2026-11-29T00:12:44.278Z",
+      "agent": "security",
+      "action": "Secret scan clean: no keys, tokens or private keys in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T00:12:40.772Z",
+      "agent": "security",
+      "action": "Started: Secret scan",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T00:12:40.717Z",
+      "agent": "devops",
+      "action": "Lights on: hq.anchit-tandon.com returns 200, no live products to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T00:12:40.255Z",
+      "agent": "ops",
+      "action": "Standup 00:13 UTC: health ok, no platform-alert issue, watchdog ran 00:02 UTC, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T00:12:40.211Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-28T23:13:29.032Z",
       "agent": "ops",
       "action": "Close the cycle: agents idle, npm run check passes",
@@ -3486,42 +3521,7 @@
       "action": "No live products and no open owner-chat issue: no growth work this cycle",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-28T15:14:48.880Z",
-      "agent": "ceo",
-      "action": "No pod staffed: 0 of 13 newly screened ideas pass config.ideaScreen; pods stay empty until Research has a sourced pass; ap-company-6 (issue 21) still the open ask to the owner, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T15:14:48.847Z",
-      "agent": "research",
-      "action": "Blocked: Cannot finish the batch: seodata.dev rate limited at 15:14 UTC and Firecrawl out of credits until about 22:14 UTC; no other sourced search volume tool usable without the owner's accounts",
-      "ventureId": null,
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-11-28T15:14:48.812Z",
-      "agent": "research",
-      "action": "Screened 13 ideas (seodata.dev US and WebSearch standard, 28 Nov 15:15 UTC), 0 passed. Under 1,000 buyer searches: airbnb welcome book template 480 and airbnb guidebook 390 (Hostfully, Touch Stay), rental inspection checklist 880, move in inspection checklist 590 (move in checklist 1,900 is tenant intent), commission tracker 480, volunteer schedule template 170, property inspection report template 70. Free tool on page one does the job: open house sign in sheet 5,400 (free digital sign in at jotform.com/table-templates/open-house-sign-in-sheet and commoninja.com/free-tools/business/open-house-sign-in-sheet). Vendors hold page one: board meeting minutes template 2,400 (nasdaq.com, slack.com, diligent.com, clickup.com, fellow.app). Free tool plus buyer does not pay: wedding timeline template 3,600 (theknot.com/wedding-timeline free tool, honeybook.com). Not measured, seodata.dev rate limited after 9 lookups: run of show template, call sheet template, punch list template, preventive maintenance checklist, banquet event order",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T15:14:48.772Z",
-      "agent": "research",
-      "action": "Started: Screen a new batch of ideas: searches on seodata.dev, page one on WebSearch",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-28T15:12:27.199Z",
-      "agent": "finance",
-      "action": "No revenue to record: 0 live products, ledger unchanged at Rs 0",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 754
+  "logTotal": 759
 }
