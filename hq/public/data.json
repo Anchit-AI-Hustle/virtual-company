@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T03:12:10.383Z",
+  "builtAt": "2026-11-29T03:13:48.071Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1591,16 +1591,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and sublimation tools under 100 searches a month); no owner comment on issues 16, 18, 21, 22, so no decision is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "since": "2026-11-29T02:14:26.058Z",
+      "state": "done",
+      "task": "Kept all 3 pods empty: no idea cleared config.ideaScreen and the ap-company-7 page one check this cycle, so staffing one would break the gate",
+      "since": "2026-11-29T03:13:45.673Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T02:14:14.007Z",
-        "action": "Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and sublimation tools under 100 searches a month); no owner comment on issues 16, 18, 21, 22, so no decision is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed"
+        "at": "2026-11-29T03:13:45.673Z",
+        "action": "Kept all 3 pods empty: no idea cleared config.ideaScreen and the ap-company-7 page one check this cycle, so staffing one would break the gate"
       },
-      "actions": 133
+      "actions": 134
     },
     {
       "id": "ops",
@@ -1629,16 +1629,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India: solar quotation format 260, in word 210, solar quotation software 0 a month (api.seodata.dev/v1/keyword?q=solar+quotation+format&country=in); quotation for solar system 480 is homeowners asking for prices, not installers, and OpenSolar gives installers design and proposals free (opensolar.com/free), so it fails volume and the free gap. Septic service software US: 40 plus septic company software 90 (api.seodata.dev/v1/keyword?q=septic+service+software&country=us). Chimney sweep software US: 40 (api.seodata.dev/v1/keyword?q=chimney+sweep+software&country=us). Sublimation pricing calculator US: 30 (api.seodata.dev/v1/keyword?q=sublimation+pricing+calculator&country=us). All under 1,000 buyer searches",
-      "since": "2026-11-29T02:14:26.201Z",
+      "state": "done",
+      "task": "Screened 5 India ideas (seodata.dev IN 03:13 UTC, page one on WebSearch and Firecrawl search India 03:14 UTC), 0 passed config.ideaScreen. Cheque printing software: 3,600 a month plus cheque print software 1,600 (api.seodata.dev/v1/keyword?q=cheque+printing+software&country=in), people pay (ChequeMan Rs 5,500 one time, ChequeGuru Rs 1,000, techjockey.com/category/cheque-printing-software), but free browser tools that do the job end to end hold page one: freechequeprint.in at 1 or 2 (bulk Excel, CTS-2010, no install) and zubizi.com/tools/cheque-print-system at 6 (no signup), so it fails the free gap and ap-company-7. Gate pass format: 4,400 a month and page one is weak (scribd, slideshare, pinterest, PDFs), but it is template intent already met free by entry2exit.com/tools/gate-pass-form-template-generator at 6 and jotform.com/form-templates/gate-pass-form at 10; the paid job (gate pass management system) has only 260 a month (api.seodata.dev/v1/keyword?q=gate+pass+management+system&country=in), under 1,000. Hotel billing software: 720 a month, under 1,000. Stock register format: 3,600 a month but low value template intent with free inventory tools (no paid job found under Rs 500 test). Duty roster format: 1,600 a month, overlaps the killed rota-sheet. Nothing added",
+      "since": "2026-11-29T03:13:45.624Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T02:14:13.908Z",
-        "action": "Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India: solar quotation format 260, in word 210, solar quotation software 0 a month (api.seodata.dev/v1/keyword?q=solar+quotation+format&country=in); quotation for solar system 480 is homeowners asking for prices, not installers, and OpenSolar gives installers design and proposals free (opensolar.com/free), so it fails volume and the free gap. Septic service software US: 40 plus septic company software 90 (api.seodata.dev/v1/keyword?q=septic+service+software&country=us). Chimney sweep software US: 40 (api.seodata.dev/v1/keyword?q=chimney+sweep+software&country=us). Sublimation pricing calculator US: 30 (api.seodata.dev/v1/keyword?q=sublimation+pricing+calculator&country=us). All under 1,000 buyer searches"
+        "at": "2026-11-29T03:13:45.624Z",
+        "action": "Screened 5 India ideas (seodata.dev IN 03:13 UTC, page one on WebSearch and Firecrawl search India 03:14 UTC), 0 passed config.ideaScreen. Cheque printing software: 3,600 a month plus cheque print software 1,600 (api.seodata.dev/v1/keyword?q=cheque+printing+software&country=in), people pay (ChequeMan Rs 5,500 one time, ChequeGuru Rs 1,000, techjockey.com/category/cheque-printing-software), but free browser tools that do the job end to end hold page one: freechequeprint.in at 1 or 2 (bulk Excel, CTS-2010, no install) and zubizi.com/tools/cheque-print-system at 6 (no signup), so it fails the free gap and ap-company-7. Gate pass format: 4,400 a month and page one is weak (scribd, slideshare, pinterest, PDFs), but it is template intent already met free by entry2exit.com/tools/gate-pass-form-template-generator at 6 and jotform.com/form-templates/gate-pass-form at 10; the paid job (gate pass management system) has only 260 a month (api.seodata.dev/v1/keyword?q=gate+pass+management+system&country=in), under 1,000. Hotel billing software: 720 a month, under 1,000. Stock register format: 3,600 a month but low value template intent with free inventory tools (no paid job found under Rs 500 test). Duty roster format: 1,600 a month, overlaps the killed rota-sheet. Nothing added"
       },
-      "actions": 144
+      "actions": 146
     },
     {
       "id": "data",
@@ -1781,16 +1781,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits",
-      "since": "2026-11-29T02:14:26.242Z",
+      "state": "done",
+      "task": "Secret scan of the repo: no keys, tokens or private keys found",
+      "since": "2026-11-29T03:13:45.541Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T02:14:13.845Z",
-        "action": "Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits"
+        "at": "2026-11-29T03:13:45.541Z",
+        "action": "Secret scan of the repo: no keys, tokens or private keys found"
       },
-      "actions": 74
+      "actions": 75
     },
     {
       "id": "growth",
@@ -2963,6 +2963,34 @@
   },
   "log": [
     {
+      "at": "2026-11-29T03:13:45.673Z",
+      "agent": "ceo",
+      "action": "Kept all 3 pods empty: no idea cleared config.ideaScreen and the ap-company-7 page one check this cycle, so staffing one would break the gate",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T03:13:45.624Z",
+      "agent": "research",
+      "action": "Screened 5 India ideas (seodata.dev IN 03:13 UTC, page one on WebSearch and Firecrawl search India 03:14 UTC), 0 passed config.ideaScreen. Cheque printing software: 3,600 a month plus cheque print software 1,600 (api.seodata.dev/v1/keyword?q=cheque+printing+software&country=in), people pay (ChequeMan Rs 5,500 one time, ChequeGuru Rs 1,000, techjockey.com/category/cheque-printing-software), but free browser tools that do the job end to end hold page one: freechequeprint.in at 1 or 2 (bulk Excel, CTS-2010, no install) and zubizi.com/tools/cheque-print-system at 6 (no signup), so it fails the free gap and ap-company-7. Gate pass format: 4,400 a month and page one is weak (scribd, slideshare, pinterest, PDFs), but it is template intent already met free by entry2exit.com/tools/gate-pass-form-template-generator at 6 and jotform.com/form-templates/gate-pass-form at 10; the paid job (gate pass management system) has only 260 a month (api.seodata.dev/v1/keyword?q=gate+pass+management+system&country=in), under 1,000. Hotel billing software: 720 a month, under 1,000. Stock register format: 3,600 a month but low value template intent with free inventory tools (no paid job found under Rs 500 test). Duty roster format: 1,600 a month, overlaps the killed rota-sheet. Nothing added",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T03:13:45.581Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh India batch: cheque printing, gate pass, hotel billing, stock register, duty roster",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T03:13:45.541Z",
+      "agent": "security",
+      "action": "Secret scan of the repo: no keys, tokens or private keys found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T03:12:09.930Z",
       "agent": "ops",
       "action": "Standup 03:12 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 03:02 UTC, npm run check green (44 tests). No venture open, all 31 killed. Research screens a fresh batch, CEO decides pods, ap-company-6 (issue 21) still waits on the owner with no comment",
@@ -3493,35 +3521,7 @@
       "action": "Blocked: Cannot measure new buyer terms: seodata.dev rate limited at 18:15 UTC (more needs an email signup in the owner's name), Firecrawl out of credits until about 22:14 UTC",
       "ventureId": null,
       "kind": "blocked"
-    },
-    {
-      "at": "2026-11-28T18:13:14.846Z",
-      "agent": "research",
-      "action": "Screened 3 ideas (seodata.dev US cached 18:15 UTC, WebSearch page one 18:16 UTC), 0 passed. QR code menu: qr code menu 1,000 and qr code menus 1,600 a month (api.seodata.dev/v1/keyword?q=qr+code+menu&country=us), but page one is vendors with free menu QR makers: adobe.com/express, wix.com/tools/qr-code-generator, touchbistro.com, musthavemenus.com, qr.io/types/menu, uniqode.com, qrcode-tiger.com, jotform.com, qr-code-generator.com; weak only a slideshare.net upload, 1 of 10. Packing list template 3,600 a month (seodata.dev) is mostly travel packing, no paid buyer job. Salary slip format not measured (seodata.dev rate limited). Not added as ideas",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T18:13:14.804Z",
-      "agent": "research",
-      "action": "Started: Screen fresh terms: QR code menu (US), packing list template (US), salary slip format (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-28T18:12:26.263Z",
-      "agent": "devops",
-      "action": "Lights on: 0 live products to check, health.json ok since 09:00 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T18:12:26.212Z",
-      "agent": "ops",
-      "action": "Standup 18:13 UTC: npm run check 44 of 44 pass, health ok, 0 platform alerts, watchdog ran 18:01 UTC, no owner comments on decided issues 16, 18, 22 or needs-owner 21, 0 active ventures and 0 live products; Research screens fresh terms for the empty pipeline",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 784
+  "logTotal": 788
 }

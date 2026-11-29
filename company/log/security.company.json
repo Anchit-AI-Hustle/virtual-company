@@ -502,5 +502,12 @@
     "action": "Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T03:13:45.541Z",
+    "agent": "security",
+    "action": "Secret scan of the repo: no keys, tokens or private keys found",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
