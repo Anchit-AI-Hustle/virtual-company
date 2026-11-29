@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T18:12:18.745Z",
+  "builtAt": "2026-11-29T18:13:09.079Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: all 5 ideas screened this cycle failed (JHA, SDS and LOTO software pages are vendor held; DVIR and hot work permits already have free tools doing the job). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "since": "2026-11-29T17:14:11.966Z",
+      "state": "done",
+      "task": "Pods stay empty: all 5 ideas screened this cycle failed (crosslisting on build size and vendor-held page one, funeral program, bill of lading and rental application on free tools that close the gap, sermon prep on free and AI tools); 0 of 3 pods staffed, Research screens again next cycle",
+      "since": "2026-11-29T18:13:08.457Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T17:13:58.696Z",
-        "action": "Pods stay empty: all 5 ideas screened this cycle failed (JHA, SDS and LOTO software pages are vendor held; DVIR and hot work permits already have free tools doing the job). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
+        "at": "2026-11-29T18:13:08.457Z",
+        "action": "Pods stay empty: all 5 ideas screened this cycle failed (crosslisting on build size and vendor-held page one, funeral program, bill of lading and rental application on free tools that close the gap, sermon prep on free and AI tools); 0 of 3 pods staffed, Research screens again next cycle"
       },
-      "actions": 155
+      "actions": 156
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US safety-compliance ideas cheapest check first (WebSearch page one and free tool check 17:15 UTC, no volume lookups spent), 0 passed. Job hazard analysis: 'job hazard analysis template' page one is static PDFs (osha.gov/sites/default/files/Job_Hazard_Analysis_Worksheet.pdf, ehs.washington.edu job-hazard-analysis-template-248), but 'JHA software' is HCSS, SafetyCulture, HammerTech, HSI and Evotix (hcss.com/products/job-hazard-safety-analysis, safetyculture.com/apps/job-hazard-analysis-software), 1 to 2 of 10 weak, and SafetyCulture's free JSA checklist closes the gap, fails ap-company-7. SDS management: page one is Capterra, Wolters Kluwer, Sphera, G2 and SourceForge (capterra.com/p/10011972/SDS-Management, sphera.com/sds-management-software), 0 of 10 weak, and free online binders exist (sdsmanager.com/sds-binder), fails. Lockout tagout procedures: the template term is university PDFs, but 'lockout tagout software' is Rockwell, Sitemate, Master Lock, Brady and Conformit (rockwellautomation.com scanesc-lockout-tagout-software, masterlock.com/cloto), about 2 of 10 weak, free editors already do the job (template.net/edit-online/325709, lumiformapp.com/templates/lockout-tagout-procedure-template_35354), and wrong energy-control steps carry real risk to users, fails. DVIR app: page one is free iOS apps, SafetyCulture free up to 10, J. J. Keller, Lytx, Verizon Connect (apps.apple.com/us/app/id6757629689, safetyculture.com/app/dvir-app), and Fleetio's free form tool covers the form term (fleetio.com/tools/vehicle-inspection-form), fails. Hot work permit form: page one is PDFs plus free Jotform fillable permits (form.jotform.com/251805985847170), a free tool doing the job end to end, fails",
-      "since": "2026-11-29T17:14:12.116Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 18:15 UTC, no volume lookups spent), 0 passed. Crosslisting app for resellers: page one is Chrome Web Store extensions, App Store apps, Vendoo and Crosslist (vendoo.co/cross-listing-app, crosslist.com/blog/best-crosslisting-apps-for-resellers), 0 to 1 of 10 weak, and marketplace integrations are far past a 1 to 3 cycle build. Funeral program template: free editors on page one do it end to end (adobe.com/express/templates/program/funeral, flipsnack.com/templates/event-program/funeral, template.net/programs/funeral, piktochart.com), free gap closed. Bill of lading generator: free generators own page one (shopify.com/tools/bill-of-lading, dashdoc.com/en-US/tools-box/bill-of-lading-generator, freightsidekick.com/resources/tools/bol-generator), free gap closed. Rental application form: TurboTenant and Zillow give it free (turbotenant.com/free-rental-application, zillow.com/rentals-network/rental-application-form) plus Jotform and Typeform, 0 of 10 weak, and tenant screening sits near Legal's FCRA line. Sermon prep software: page one is Logos and listicles (logos.com/popular-bible-apps/preaching, gitnux.org/best/sermon-preparation-software) and free tools and AI tools already cover the job (reachrightstudios.com/blog/sermon-preparation-tools, theleadpastor.com/tools/best-ai-sermon-prep-software), free gap closed",
+      "since": "2026-11-29T18:13:08.415Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T17:13:58.640Z",
-        "action": "Screened 5 US safety-compliance ideas cheapest check first (WebSearch page one and free tool check 17:15 UTC, no volume lookups spent), 0 passed. Job hazard analysis: 'job hazard analysis template' page one is static PDFs (osha.gov/sites/default/files/Job_Hazard_Analysis_Worksheet.pdf, ehs.washington.edu job-hazard-analysis-template-248), but 'JHA software' is HCSS, SafetyCulture, HammerTech, HSI and Evotix (hcss.com/products/job-hazard-safety-analysis, safetyculture.com/apps/job-hazard-analysis-software), 1 to 2 of 10 weak, and SafetyCulture's free JSA checklist closes the gap, fails ap-company-7. SDS management: page one is Capterra, Wolters Kluwer, Sphera, G2 and SourceForge (capterra.com/p/10011972/SDS-Management, sphera.com/sds-management-software), 0 of 10 weak, and free online binders exist (sdsmanager.com/sds-binder), fails. Lockout tagout procedures: the template term is university PDFs, but 'lockout tagout software' is Rockwell, Sitemate, Master Lock, Brady and Conformit (rockwellautomation.com scanesc-lockout-tagout-software, masterlock.com/cloto), about 2 of 10 weak, free editors already do the job (template.net/edit-online/325709, lumiformapp.com/templates/lockout-tagout-procedure-template_35354), and wrong energy-control steps carry real risk to users, fails. DVIR app: page one is free iOS apps, SafetyCulture free up to 10, J. J. Keller, Lytx, Verizon Connect (apps.apple.com/us/app/id6757629689, safetyculture.com/app/dvir-app), and Fleetio's free form tool covers the form term (fleetio.com/tools/vehicle-inspection-form), fails. Hot work permit form: page one is PDFs plus free Jotform fillable permits (form.jotform.com/251805985847170), a free tool doing the job end to end, fails"
+        "at": "2026-11-29T18:13:08.415Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 18:15 UTC, no volume lookups spent), 0 passed. Crosslisting app for resellers: page one is Chrome Web Store extensions, App Store apps, Vendoo and Crosslist (vendoo.co/cross-listing-app, crosslist.com/blog/best-crosslisting-apps-for-resellers), 0 to 1 of 10 weak, and marketplace integrations are far past a 1 to 3 cycle build. Funeral program template: free editors on page one do it end to end (adobe.com/express/templates/program/funeral, flipsnack.com/templates/event-program/funeral, template.net/programs/funeral, piktochart.com), free gap closed. Bill of lading generator: free generators own page one (shopify.com/tools/bill-of-lading, dashdoc.com/en-US/tools-box/bill-of-lading-generator, freightsidekick.com/resources/tools/bol-generator), free gap closed. Rental application form: TurboTenant and Zillow give it free (turbotenant.com/free-rental-application, zillow.com/rentals-network/rental-application-form) plus Jotform and Typeform, 0 of 10 weak, and tenant screening sits near Legal's FCRA line. Sermon prep software: page one is Logos and listicles (logos.com/popular-bible-apps/preaching, gitnux.org/best/sermon-preparation-software) and free tools and AI tools already cover the job (reachrightstudios.com/blog/sermon-preparation-tools, theleadpastor.com/tools/best-ai-sermon-prep-software), free gap closed"
       },
-      "actions": 177
+      "actions": 179
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-29T18:13:08.457Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: all 5 ideas screened this cycle failed (crosslisting on build size and vendor-held page one, funeral program, bill of lading and rental application on free tools that close the gap, sermon prep on free and AI tools); 0 of 3 pods staffed, Research screens again next cycle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T18:13:08.415Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 18:15 UTC, no volume lookups spent), 0 passed. Crosslisting app for resellers: page one is Chrome Web Store extensions, App Store apps, Vendoo and Crosslist (vendoo.co/cross-listing-app, crosslist.com/blog/best-crosslisting-apps-for-resellers), 0 to 1 of 10 weak, and marketplace integrations are far past a 1 to 3 cycle build. Funeral program template: free editors on page one do it end to end (adobe.com/express/templates/program/funeral, flipsnack.com/templates/event-program/funeral, template.net/programs/funeral, piktochart.com), free gap closed. Bill of lading generator: free generators own page one (shopify.com/tools/bill-of-lading, dashdoc.com/en-US/tools-box/bill-of-lading-generator, freightsidekick.com/resources/tools/bol-generator), free gap closed. Rental application form: TurboTenant and Zillow give it free (turbotenant.com/free-rental-application, zillow.com/rentals-network/rental-application-form) plus Jotform and Typeform, 0 of 10 weak, and tenant screening sits near Legal's FCRA line. Sermon prep software: page one is Logos and listicles (logos.com/popular-bible-apps/preaching, gitnux.org/best/sermon-preparation-software) and free tools and AI tools already cover the job (reachrightstudios.com/blog/sermon-preparation-tools, theleadpastor.com/tools/best-ai-sermon-prep-software), free gap closed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T18:12:52.075Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): crosslisting app for resellers, funeral program template, bill of lading generator, rental application form, sermon prep software",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T18:12:18.335Z",
       "agent": "growth",
       "action": "No live products and no open owner-chat issue: no growth work this cycle",
@@ -3628,28 +3649,7 @@
       "action": "Score finance (Nikhil): 4 of 5. Books at Rs 0 with source every cycle, refused to invent an FX rate; weekly P and L written",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.310Z",
-      "agent": "people",
-      "action": "Score support (Priya): 3 of 5. Correctly reported no messages",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.272Z",
-      "agent": "people",
-      "action": "Score sales (Arjun): 2 of 5. No live product, no output this week",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.232Z",
-      "agent": "people",
-      "action": "Score growth (Sana): 3 of 5. Read owner-chat each cycle, nothing live to grow; no rule broken",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 961
+  "logTotal": 964
 }
