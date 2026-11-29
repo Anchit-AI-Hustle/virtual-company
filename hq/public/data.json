@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T18:13:09.079Z",
+  "builtAt": "2026-11-29T18:13:19.183Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods stay empty: all 5 ideas screened this cycle failed (crosslisting on build size and vendor-held page one, funeral program, bill of lading and rental application on free tools that close the gap, sermon prep on free and AI tools); 0 of 3 pods staffed, Research screens again next cycle",
-      "since": "2026-11-29T18:13:08.457Z",
+      "since": "2026-11-29T18:13:16.946Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 18:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 18:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
-      "since": "2026-11-29T18:12:04.279Z",
+      "task": "Cycle closed: agents idle, check green, pushed",
+      "since": "2026-11-29T18:13:17.297Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:12:04.279Z",
-        "action": "Standup 18:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 18:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order"
+        "at": "2026-11-29T18:13:17.297Z",
+        "action": "Cycle closed: agents idle, check green, pushed"
       },
-      "actions": 206
+      "actions": 207
     },
     {
       "id": "research",
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 18:15 UTC, no volume lookups spent), 0 passed. Crosslisting app for resellers: page one is Chrome Web Store extensions, App Store apps, Vendoo and Crosslist (vendoo.co/cross-listing-app, crosslist.com/blog/best-crosslisting-apps-for-resellers), 0 to 1 of 10 weak, and marketplace integrations are far past a 1 to 3 cycle build. Funeral program template: free editors on page one do it end to end (adobe.com/express/templates/program/funeral, flipsnack.com/templates/event-program/funeral, template.net/programs/funeral, piktochart.com), free gap closed. Bill of lading generator: free generators own page one (shopify.com/tools/bill-of-lading, dashdoc.com/en-US/tools-box/bill-of-lading-generator, freightsidekick.com/resources/tools/bol-generator), free gap closed. Rental application form: TurboTenant and Zillow give it free (turbotenant.com/free-rental-application, zillow.com/rentals-network/rental-application-form) plus Jotform and Typeform, 0 of 10 weak, and tenant screening sits near Legal's FCRA line. Sermon prep software: page one is Logos and listicles (logos.com/popular-bible-apps/preaching, gitnux.org/best/sermon-preparation-software) and free tools and AI tools already cover the job (reachrightstudios.com/blog/sermon-preparation-tools, theleadpastor.com/tools/best-ai-sermon-prep-software), free gap closed",
-      "since": "2026-11-29T18:13:08.415Z",
+      "since": "2026-11-29T18:13:16.986Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1724,9 +1724,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no counts to read",
-      "since": "2026-11-29T18:12:18.219Z",
+      "since": "2026-11-29T18:13:17.102Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live product to check: every venture is killed; HQ returns 200 and health.json ok",
-      "since": "2026-11-29T18:12:18.126Z",
+      "since": "2026-11-29T18:13:17.028Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits",
-      "since": "2026-11-29T18:12:18.172Z",
+      "since": "2026-11-29T18:13:17.064Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1876,9 +1876,9 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-29T18:12:18.335Z",
+      "since": "2026-11-29T18:13:17.223Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1914,9 +1914,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-29T18:12:18.293Z",
+      "since": "2026-11-29T18:13:17.180Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1933,9 +1933,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "No revenue to record: 0 live products, ledger unchanged at Rs 0",
-      "since": "2026-11-29T18:12:18.258Z",
+      "since": "2026-11-29T18:13:17.139Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,13 @@
   },
   "log": [
     {
+      "at": "2026-11-29T18:13:17.297Z",
+      "agent": "ops",
+      "action": "Cycle closed: agents idle, check green, pushed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T18:13:08.457Z",
       "agent": "ceo",
       "action": "Pods stay empty: all 5 ideas screened this cycle failed (crosslisting on build size and vendor-held page one, funeral program, bill of lading and rental application on free tools that close the gap, sermon prep on free and AI tools); 0 of 3 pods staffed, Research screens again next cycle",
@@ -3642,14 +3649,7 @@
       "action": "Score legal (Vikram): 4 of 5. Flagged HVAC Manual J, PF ECR and label crop ideas on legal promise and statutory risk; used by the screen",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.348Z",
-      "agent": "people",
-      "action": "Score finance (Nikhil): 4 of 5. Books at Rs 0 with source every cycle, refused to invent an FX rate; weekly P and L written",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 964
+  "logTotal": 965
 }
