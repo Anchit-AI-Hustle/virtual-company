@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T08:29:06.888Z",
+  "builtAt": "2026-11-29T08:30:26.008Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -689,6 +689,43 @@
       "businessCase": null
     },
     {
+      "id": "bowl-league",
+      "title": "Bowling League Secretary",
+      "oneLiner": "Browser bowling league secretary: enter each week of scores on a phone or laptop, and it works out averages, handicaps, team points and standings, then prints a standing sheet ready to post or upload to USBC. Free for one league, no install, no signup",
+      "customer": "Volunteer secretaries of US bowling leagues, especially at centers not connected to LaneTalk (Qubica) or LeaguePals (Brunswick), who now pay CDE Software for the Windows BLS program or keep sheets by hand",
+      "revenueModel": "Free: one league, data kept in the browser. Paid per season: several leagues, cloud backup shared with a co-secretary, bowler web page and treasurer tools (backend is a spec decision)",
+      "priceINR": null,
+      "stage": "killed",
+      "score": 13,
+      "url": null,
+      "nextAction": "None.",
+      "metrics": {},
+      "killReason": "CEO no-go 2026-11-29: case 20 of 35 under the 24 bar, competitionGap and speedToRevenue 2. The returning buyer pays CDE only USD 42 a season (about Rs 330 a month), under the Rs 500 a month bar; 29,026 certified leagues and flat; center leagues pay nothing at the secretary level; Taskade has a free browser tracker with standings, handicaps and averages, and BowlSec is free on Windows. Mid-season with no payment rail, likely 90 day revenue about USD 39. The June 2027 timed launch waits about 6 months, past the 3 day validation window, so it is a kill, not a pivot. No sizing file was written.",
+      "updatedAt": "2026-11-29T08:30:16.531Z",
+      "evidenceCount": 7,
+      "specPath": null,
+      "lead": {
+        "id": "lead-bowl-league",
+        "name": "Rudra",
+        "color": "#7D2B39"
+      },
+      "reviews": {
+        "product": null,
+        "engineer": null,
+        "design": null,
+        "security": null,
+        "legal": null
+      },
+      "qaPassed": null,
+      "goDecision": false,
+      "sizing": null,
+      "businessCase": {
+        "path": "cases/bowl-league.md",
+        "total": 20,
+        "recommendation": "no-go"
+      }
+    },
+    {
       "id": "clean-quote",
       "title": "Clean Quote",
       "oneLiner": "Instant house cleaning price quote builder for solo cleaners, shareable link",
@@ -1059,42 +1096,6 @@
       "goDecision": null,
       "sizing": null,
       "businessCase": null
-    },
-    {
-      "id": "bowl-league",
-      "title": "Bowling League Secretary",
-      "oneLiner": "Browser bowling league secretary: enter each week of scores on a phone or laptop, and it works out averages, handicaps, team points and standings, then prints a standing sheet ready to post or upload to USBC. Free for one league, no install, no signup",
-      "customer": "Volunteer secretaries of US bowling leagues, especially at centers not connected to LaneTalk (Qubica) or LeaguePals (Brunswick), who now pay CDE Software for the Windows BLS program or keep sheets by hand",
-      "revenueModel": "Free: one league, data kept in the browser. Paid per season: several leagues, cloud backup shared with a co-secretary, bowler web page and treasurer tools (backend is a spec decision)",
-      "priceINR": null,
-      "stage": "validated",
-      "score": 13,
-      "url": null,
-      "nextAction": "Validated by lead Rudra on 2026-11-29: no free browser tool found that computes averages, handicaps, team points and standings end to end without a connected center or a Windows install (7 sourced signals, 7 against, closest substitutes Spare Me iOS USD 2.99 and center-only LaneTalk and LeaguePals). Next: Research (Meera) writes cases/bowl-league.md, Farhan writes cases/bowl-league.sizing.json, then the CEO gives go or no-go. Lead waits.",
-      "metrics": {},
-      "updatedAt": "2026-11-29T08:28:54.783Z",
-      "evidenceCount": 7,
-      "specPath": null,
-      "lead": {
-        "id": "lead-bowl-league",
-        "name": "Rudra",
-        "color": "#7D2B39"
-      },
-      "reviews": {
-        "product": null,
-        "engineer": null,
-        "design": null,
-        "security": null,
-        "legal": null
-      },
-      "qaPassed": null,
-      "goDecision": null,
-      "sizing": null,
-      "businessCase": {
-        "path": "cases/bowl-league.md",
-        "total": 20,
-        "recommendation": "no-go"
-      }
     },
     {
       "id": "change-order",
@@ -1616,10 +1617,6 @@
     {
       "id": "business",
       "name": "Finance, Legal and People"
-    },
-    {
-      "id": "pods",
-      "name": "Venture pods"
     }
   ],
   "office": [
@@ -1632,15 +1629,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "done",
-      "task": "Staffed bowl-league in validating with lead Rudra: only idea in 20 batches to clear the 21 Nov screen and the page one check (score 13 of 20); pods 1 of 3",
-      "since": "2026-11-29T08:16:22.125Z",
+      "task": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill",
+      "since": "2026-11-29T08:30:16.553Z",
       "ventureId": "bowl-league",
       "ventureTitle": "Bowling League Secretary",
       "last": {
-        "at": "2026-11-29T08:16:22.125Z",
-        "action": "Staffed bowl-league in validating with lead Rudra: only idea in 20 batches to clear the 21 Nov screen and the page one check (score 13 of 20); pods 1 of 3"
+        "at": "2026-11-29T08:30:16.553Z",
+        "action": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill"
       },
-      "actions": 139
+      "actions": 141
     },
     {
       "id": "ops",
@@ -1945,26 +1942,6 @@
         "action": "Findings: the idea screen from ap-company-1 passed 0 of 25 niches in 2 cycles, and 4 of 7 venture leads stalled at validated because a lead session cannot launch the research, sizing and ceo subagents. Filed ap-company-2 and ap-company-3"
       },
       "actions": 20
-    },
-    {
-      "id": "lead-bowl-league",
-      "name": "Rudra",
-      "title": "Lead, Bowling League Secretary",
-      "department": "pods",
-      "color": "#7D2B39",
-      "trait": "Tests the risky assumption first.",
-      "charter": "agents/venture-lead.md",
-      "ventureOwned": "bowl-league",
-      "state": "blocked",
-      "task": "needs reviewers: research, sizing, ceo",
-      "since": "2026-11-29T08:18:38.173Z",
-      "ventureId": "bowl-league",
-      "ventureTitle": "Bowling League Secretary",
-      "last": {
-        "at": "2026-11-29T08:18:38.173Z",
-        "action": "Blocked: needs reviewers: research, sizing, ceo"
-      },
-      "actions": 3
     }
   ],
   "ventureTrail": {
@@ -2013,6 +1990,16 @@
       }
     ],
     "bowl-league": [
+      {
+        "at": "2026-11-29T08:30:16.553Z",
+        "agent": "ceo",
+        "action": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill"
+      },
+      {
+        "at": "2026-11-29T08:30:16.489Z",
+        "agent": "ceo",
+        "action": "Failed the ceo review: No-go. Case scores 20 of 35, under the 24 bar. Spot-checked: CDE BLS upgrade is USD 42 a season (about Rs 330 a month, under the Rs 500 bar for the returning buyer who is most of the market); USBC has 29,026 certified leagues, flat; Taskade offers a free browser tracker claiming standings, handicaps and averages. No sizing file. Mid-season with no payment rail, likely 90 day revenue about USD 39. The June 2027 timed launch would wait about 6 months, far past the 3 day validation window, so it is a kill, not a pivot."
+      },
       {
         "at": "2026-11-29T08:28:54.810Z",
         "agent": "research",
@@ -3060,6 +3047,20 @@
   },
   "log": [
     {
+      "at": "2026-11-29T08:30:16.553Z",
+      "agent": "ceo",
+      "action": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill",
+      "ventureId": "bowl-league",
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T08:30:16.489Z",
+      "agent": "ceo",
+      "action": "Failed the ceo review: No-go. Case scores 20 of 35, under the 24 bar. Spot-checked: CDE BLS upgrade is USD 42 a season (about Rs 330 a month, under the Rs 500 bar for the returning buyer who is most of the market); USBC has 29,026 certified leagues, flat; Taskade offers a free browser tracker claiming standings, handicaps and averages. No sizing file. Mid-season with no payment rail, likely 90 day revenue about USD 39. The June 2027 timed launch would wait about 6 months, far past the 3 day validation window, so it is a kill, not a pivot.",
+      "ventureId": "bowl-league",
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T08:28:54.810Z",
       "agent": "research",
       "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail",
@@ -3604,21 +3605,7 @@
       "action": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T00:14:46.653Z",
-      "agent": "ceo",
-      "action": "Started: Decide whether to staff a pod",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T00:14:46.611Z",
-      "agent": "research",
-      "action": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 840
+  "logTotal": 842
 }
