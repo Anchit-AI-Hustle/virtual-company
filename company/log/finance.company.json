@@ -264,5 +264,19 @@
     "action": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:18.387Z",
+    "agent": "finance",
+    "action": "Started: Weekly profit and loss for the week to 29 Nov 2026",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T11:45:18.433Z",
+    "agent": "finance",
+    "action": "Weekly P and L, week to 29 Nov 2026, sorted by revenue: all 32 ventures tie at Rs 0 (USD 0; last recorded rate 94.2754 from 14 Nov, xflowpay; no dated rate found today, so kept). Ledger has 0 confirmed payments and 0 approved costs: revenue Rs 0, costs Rs 0, profit Rs 0 this week and to date. Revenue per cycle of work Rs 0. Flag: 9 ventures took pod or research time this week (bowl-league, change-order, consign-ledger, osha-log, rfi-log, tc-desk, tech-pack, temp-log, work-order) and none reached live",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

@@ -1,0 +1,44 @@
+{
+  "id": "ap-company-8",
+  "ventureId": null,
+  "type": "account",
+  "title": "Screen ideas cheapest check first: page one before search volume",
+  "ask": "Change the order of Research's idea screen: run the free page one check (WebSearch) and the free tool check first, then the paid price check, and spend Firecrawl or seodata.dev volume lookups only on ideas that pass those. Before screening, skip any term already logged as failed in company/log/research.company.json",
+  "why": "In the week to 29 Nov Research screened about 50 ideas and 0 passed; most failed on page one or a free tool, checks that cost nothing. Volume lookups ran first, so Firecrawl and seodata.dev credits ran out and Research logged 18 blocked cycles (company/log/research.company.json) waiting on credits for ideas the free check would have killed.",
+  "costINR": 0,
+  "status": "decided",
+  "createdAt": "2026-11-29T17:30:00.000Z",
+  "options": [
+    {
+      "option": "Do nothing for now: keep the current screen order",
+      "realism": 5,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "18 blocked research cycles this week on exhausted lookup credits (company/log/research.company.json). No honest profit number: this path screened about 50 ideas and passed 0."
+    },
+    {
+      "option": "Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already logged as failed",
+      "realism": 5,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "Uses tools Research already has (WebSearch for page one, as ap-company-7 already requires as the second source). Rs 0, one charter edit, reversible by reverting it. It does not lower any gate: every idea still clears config.ideaScreen and ap-company-7 in full. No honest profit number: it raises how many ideas get a full screen per day, not proven revenue."
+    },
+    {
+      "option": "Lower config.ideaScreen.minSearchesMonthly so more ideas pass",
+      "realism": 1,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "The 1,000 searches and Rs 500 a month bars are the owner's direction in CLAUDE.md (21 Nov 2026); only he can change them."
+    }
+  ],
+  "decision": {
+    "choice": "Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already logged as failed",
+    "reason": "Same zero cost and reversibility as doing nothing, keeps every gate intact, and removes the single cause of this week's 18 blocked research cycles, so more ideas get a complete screen per day.",
+    "decidedAt": "2026-11-29T17:30:00.000Z",
+    "decidedBy": "ceo"
+  },
+  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/24"
+}

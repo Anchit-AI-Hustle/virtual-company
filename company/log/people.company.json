@@ -138,5 +138,138 @@
     "action": "Findings: the idea screen from ap-company-1 passed 0 of 25 niches in 2 cycles, and 4 of 7 venture leads stalled at validated because a lead session cannot launch the research, sizing and ceo subagents. Filed ap-company-2 and ap-company-3",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:47.734Z",
+    "agent": "people",
+    "action": "Started: Weekly scoring of all 17 agents, week to 29 Nov 2026",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T11:45:47.781Z",
+    "agent": "people",
+    "action": "Score ceo (Arya): 3 of 5. Applied kill rules and go or no-go on 9 cases without sentiment and decided ap-company-7 at the desk; but 0 ventures live for a second week, and 60+ hourly lines repeat that pods stay empty",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:47.822Z",
+    "agent": "people",
+    "action": "Score ops (Kabir): 4 of 5. Opened and closed every cycle, check green and pushed each time; output used. Standups carry no new information when nothing is staffed",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:47.861Z",
+    "agent": "people",
+    "action": "Score research (Meera): 3 of 5. Wrote 9 sceptical cases and screened about 50 ideas with sources, all used; but blocked 18 times because volume lookups ran first and burned Firecrawl and seodata.dev credits before the free page one check",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:47.899Z",
+    "agent": "people",
+    "action": "Score data (Anaya): 3 of 5. Correctly reported no live counts; nothing to measure",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:47.947Z",
+    "agent": "people",
+    "action": "Score sizing (Farhan): 2 of 5. No sizing written this week: every case failed before sizing. Not at fault, but no output",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:47.999Z",
+    "agent": "people",
+    "action": "Score product (Rohan): 2 of 5. No spec reached review this week. Idle by pipeline, not by fault",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.037Z",
+    "agent": "people",
+    "action": "Score design (Zoya): 2 of 5. No build to review this week",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.074Z",
+    "agent": "people",
+    "action": "Score engineer (Dev): 2 of 5. No build to review this week",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.111Z",
+    "agent": "people",
+    "action": "Score qa (Ishaan): 2 of 5. Nothing reached qa this week",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.152Z",
+    "agent": "people",
+    "action": "Score devops (Neel): 4 of 5. Health ok all week, watchdog confirmed, no broken URL; 35 checks with nothing live",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.194Z",
+    "agent": "people",
+    "action": "Score security (Tara): 4 of 5. Secret scan every cycle, 0 hits; no rule broken",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.232Z",
+    "agent": "people",
+    "action": "Score growth (Sana): 3 of 5. Read owner-chat each cycle, nothing live to grow; no rule broken",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.272Z",
+    "agent": "people",
+    "action": "Score sales (Arjun): 2 of 5. No live product, no output this week",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.310Z",
+    "agent": "people",
+    "action": "Score support (Priya): 3 of 5. Correctly reported no messages",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.348Z",
+    "agent": "people",
+    "action": "Score finance (Nikhil): 4 of 5. Books at Rs 0 with source every cycle, refused to invent an FX rate; weekly P and L written",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.385Z",
+    "agent": "people",
+    "action": "Score legal (Vikram): 4 of 5. Flagged HVAC Manual J, PF ECR and label crop ideas on legal promise and statutory risk; used by the screen",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.425Z",
+    "agent": "people",
+    "action": "Score people (Kavya): 2 of 5. Missed the weekly scoring on 22 Nov; first full scoring since 15 Nov is this one",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:45:48.468Z",
+    "agent": "people",
+    "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

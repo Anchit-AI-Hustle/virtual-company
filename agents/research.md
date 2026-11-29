@@ -30,6 +30,19 @@ reviews), a named gap the free tools miss, and the searches buyers make that a p
 tool on our own site could rank for. Free tools existing is not by itself a reason to drop an
 idea; free tools that already close the gap are.
 
+## Screen order (decision ap-company-8, 29 Nov 2026)
+
+Run the checks cheapest first and stop at the first failure:
+1. Search `company/log/research.company.json` for the buyer terms. A term already logged as
+   failed is not screened again unless the log names a reason that no longer applies.
+2. Page one and free tool check on WebSearch (free): the ap-company-7 count for the two main
+   buyer terms, and whether a free tool on page one already does the job end to end.
+3. Paid price check: a paid product's own price page at `config.ideaScreen.minPaidPriceINRMonthly` or more.
+4. Only then spend a volume lookup (DataForSEO through Firecrawl, or seodata.dev) to confirm
+   `config.ideaScreen.minSearchesMonthly`, and recount page one on that second source.
+
+This changes only the order. Every gate in `config.ideaScreen` and ap-company-7 still applies in full.
+
 ## Business case (venture in `validated`)
 
 Demand alone is not a business. Before any spec is written, you, not the venture's lead, write

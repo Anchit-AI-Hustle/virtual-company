@@ -1272,5 +1272,26 @@
     "action": "Close the cycle: agents idle, npm run check passes",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:44:52.146Z",
+    "agent": "ops",
+    "action": "Started: Weekly review: open the office, read the brain and health",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T11:45:18.346Z",
+    "agent": "ops",
+    "action": "Office open: not paused, npm run check green (44 tests), health ok, no platform-alert or owner-chat issue, no owner comment on issues 16, 18, 21, 22",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:46:28.138Z",
+    "agent": "ops",
+    "action": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

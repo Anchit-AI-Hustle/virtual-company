@@ -873,5 +873,12 @@
     "action": "Screened 5 US ideas (seodata.dev US 11:15 UTC, WebSearch page one 11:16 UTC), 0 passed config.ideaScreen. Mileage log: 2,400 a month (api.seodata.dev/v1/keyword?q=mileage+log&country=us) and page one is mostly PDFs and template pages (tax.ny.gov/pdf/fin-ed/mileage-log.pdf, nyc.gov Printable-Mileage-Tracker.pdf, jotform.com/table-templates/standalone/mileage-log), but the free gap is closed: Jotform's free mileage log table and dozens of free tier IRS mileage apps (apps.apple.com/us/app/everlance-mileage-tracker-log/id985378916, apps.apple.com/app/mileage-tracker-by-driversnote/id924418916). Volunteer hour tracking: about 1,070 a month (tracking volunteer hours 590 plus volunteer hour tracking 480, api.seodata.dev/v1/keyword?q=volunteer+hour+tracking&country=us), but Track It Forward logs hours for free (trackitforward.com) and page one is VolunteerHub, Galaxy Digital, Capterra, ClickUp and FreshBooks. Silent auction software: 1,000 a month (api.seodata.dev/v1/keyword?q=silent+auction+software&country=us), not taken further: free auction platforms already serve it. Dog grooming software: 590 plus pet grooming software 480 (api.seodata.dev/v1/keyword?q=dog+grooming+software&country=us), page one is DaySmart, MoeGo, Gingr, G2, Capterra, Software Advice and SourceForge, 0 of 10 weak, fails ap-company-7. Etsy inventory management: 90 a month, under 1,000 even with variants (110, 110, 50). No idea added to the brain.",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T11:46:19.822Z",
+    "agent": "research",
+    "action": "Adopted the ap-company-8 screen order in agents/research.md: free page one and free tool check first, volume lookups only for survivors",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

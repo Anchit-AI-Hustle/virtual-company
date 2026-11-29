@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T11:14:37.567Z",
+  "builtAt": "2026-11-29T11:46:30.502Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -80,6 +80,45 @@
     "monthlyCapINR": 0
   },
   "decisions": [
+    {
+      "id": "ap-company-8",
+      "title": "Screen ideas cheapest check first: page one before search volume",
+      "status": "decided",
+      "why": "In the week to 29 Nov Research screened about 50 ideas and 0 passed; most failed on page one or a free tool, checks that cost nothing. Volume lookups ran first, so Firecrawl and seodata.dev credits ran out and Research logged 18 blocked cycles (company/log/research.company.json) waiting on credits for ideas the free check would have killed.",
+      "options": [
+        {
+          "option": "Do nothing for now: keep the current screen order",
+          "realism": 5,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "18 blocked research cycles this week on exhausted lookup credits (company/log/research.company.json). No honest profit number: this path screened about 50 ideas and passed 0."
+        },
+        {
+          "option": "Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already logged as failed",
+          "realism": 5,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "Uses tools Research already has (WebSearch for page one, as ap-company-7 already requires as the second source). Rs 0, one charter edit, reversible by reverting it. It does not lower any gate: every idea still clears config.ideaScreen and ap-company-7 in full. No honest profit number: it raises how many ideas get a full screen per day, not proven revenue."
+        },
+        {
+          "option": "Lower config.ideaScreen.minSearchesMonthly so more ideas pass",
+          "realism": 1,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "The 1,000 searches and Rs 500 a month bars are the owner's direction in CLAUDE.md (21 Nov 2026); only he can change them."
+        }
+      ],
+      "decision": {
+        "choice": "Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already logged as failed",
+        "reason": "Same zero cost and reversibility as doing nothing, keeps every gate intact, and removes the single cause of this week's 18 blocked research cycles, so more ideas get a complete screen per day.",
+        "decidedAt": "2026-11-29T17:30:00.000Z",
+        "decidedBy": "ceo"
+      },
+      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/24"
+    },
     {
       "id": "ap-company-7",
       "title": "Staff only ideas whose page one our own pages can beat",
@@ -1629,15 +1668,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "Kept all 3 pods empty: none of the 5 ideas screened this cycle (mileage log, volunteer hours, silent auction, dog grooming, Etsy inventory) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "since": "2026-11-29T11:14:34.486Z",
+      "task": "Decided: Screen ideas cheapest check first: page one before search volume: reorder the screen, adopted into agents/research.md (ap-company-8, issue 24)",
+      "since": "2026-11-29T11:46:19.871Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:14:21.686Z",
-        "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle (mileage log, volunteer hours, silent auction, dog grooming, Etsy inventory) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed"
+        "at": "2026-11-29T11:46:19.768Z",
+        "action": "Decided: Screen ideas cheapest check first: page one before search volume: reorder the screen, adopted into agents/research.md (ap-company-8, issue 24)"
       },
-      "actions": 144
+      "actions": 149
     },
     {
       "id": "ops",
@@ -1647,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Close the cycle: agents idle, npm run check passes",
-      "since": "2026-11-29T11:14:35.579Z",
+      "state": "idle",
+      "task": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green",
+      "since": "2026-11-29T11:46:28.176Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:14:35.579Z",
-        "action": "Close the cycle: agents idle, npm run check passes"
+        "at": "2026-11-29T11:46:28.138Z",
+        "action": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green"
       },
-      "actions": 183
+      "actions": 186
     },
     {
       "id": "research",
@@ -1667,15 +1706,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "idle",
-      "task": "Screened 5 US ideas (seodata.dev US 11:15 UTC, WebSearch page one 11:16 UTC), 0 passed config.ideaScreen. Mileage log: 2,400 a month (api.seodata.dev/v1/keyword?q=mileage+log&country=us) and page one is mostly PDFs and template pages (tax.ny.gov/pdf/fin-ed/mileage-log.pdf, nyc.gov Printable-Mileage-Tracker.pdf, jotform.com/table-templates/standalone/mileage-log), but the free gap is closed: Jotform's free mileage log table and dozens of free tier IRS mileage apps (apps.apple.com/us/app/everlance-mileage-tracker-log/id985378916, apps.apple.com/app/mileage-tracker-by-driversnote/id924418916). Volunteer hour tracking: about 1,070 a month (tracking volunteer hours 590 plus volunteer hour tracking 480, api.seodata.dev/v1/keyword?q=volunteer+hour+tracking&country=us), but Track It Forward logs hours for free (trackitforward.com) and page one is VolunteerHub, Galaxy Digital, Capterra, ClickUp and FreshBooks. Silent auction software: 1,000 a month (api.seodata.dev/v1/keyword?q=silent+auction+software&country=us), not taken further: free auction platforms already serve it. Dog grooming software: 590 plus pet grooming software 480 (api.seodata.dev/v1/keyword?q=dog+grooming+software&country=us), page one is DaySmart, MoeGo, Gingr, G2, Capterra, Software Advice and SourceForge, 0 of 10 weak, fails ap-company-7. Etsy inventory management: 90 a month, under 1,000 even with variants (110, 110, 50). No idea added to the brain.",
-      "since": "2026-11-29T11:14:35.443Z",
+      "task": "Adopted the ap-company-8 screen order in agents/research.md: free page one and free tool check first, volume lookups only for survivors",
+      "since": "2026-11-29T11:46:19.976Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:14:21.650Z",
-        "action": "Screened 5 US ideas (seodata.dev US 11:15 UTC, WebSearch page one 11:16 UTC), 0 passed config.ideaScreen. Mileage log: 2,400 a month (api.seodata.dev/v1/keyword?q=mileage+log&country=us) and page one is mostly PDFs and template pages (tax.ny.gov/pdf/fin-ed/mileage-log.pdf, nyc.gov Printable-Mileage-Tracker.pdf, jotform.com/table-templates/standalone/mileage-log), but the free gap is closed: Jotform's free mileage log table and dozens of free tier IRS mileage apps (apps.apple.com/us/app/everlance-mileage-tracker-log/id985378916, apps.apple.com/app/mileage-tracker-by-driversnote/id924418916). Volunteer hour tracking: about 1,070 a month (tracking volunteer hours 590 plus volunteer hour tracking 480, api.seodata.dev/v1/keyword?q=volunteer+hour+tracking&country=us), but Track It Forward logs hours for free (trackitforward.com) and page one is VolunteerHub, Galaxy Digital, Capterra, ClickUp and FreshBooks. Silent auction software: 1,000 a month (api.seodata.dev/v1/keyword?q=silent+auction+software&country=us), not taken further: free auction platforms already serve it. Dog grooming software: 590 plus pet grooming software 480 (api.seodata.dev/v1/keyword?q=dog+grooming+software&country=us), page one is DaySmart, MoeGo, Gingr, G2, Capterra, Software Advice and SourceForge, 0 of 10 weak, fails ap-company-7. Etsy inventory management: 90 a month, under 1,000 even with variants (110, 110, 50). No idea added to the brain."
+        "at": "2026-11-29T11:46:19.822Z",
+        "action": "Adopted the ap-company-8 screen order in agents/research.md: free page one and free tool check first, volume lookups only for survivors"
       },
-      "actions": 164
+      "actions": 165
     },
     {
       "id": "data",
@@ -1687,7 +1726,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "0 live ventures, no counts to read",
-      "since": "2026-11-29T09:14:55.710Z",
+      "since": "2026-11-29T11:46:20.013Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1706,7 +1745,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-11-29T09:14:55.798Z",
+      "since": "2026-11-29T11:46:20.052Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1725,7 +1764,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-11-29T09:14:55.885Z",
+      "since": "2026-11-29T11:46:20.091Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1744,7 +1783,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-11-29T09:14:55.955Z",
+      "since": "2026-11-29T11:46:20.130Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1763,7 +1802,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
-      "since": "2026-11-29T09:14:56.021Z",
+      "since": "2026-11-29T11:46:20.171Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1782,7 +1821,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Seatwise live regression after Growth change: all product checks pass, 0 errors from our code, still 3 Cloudflare-injected console errors per page; waiting on ap-4",
-      "since": "2026-11-29T09:14:56.090Z",
+      "since": "2026-11-29T11:46:20.211Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1801,7 +1840,7 @@
       "charter": "agents/devops.md",
       "state": "idle",
       "task": "No live product to check: every venture is killed; HQ health ok per health.json",
-      "since": "2026-11-29T09:14:56.158Z",
+      "since": "2026-11-29T11:46:20.268Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1820,7 +1859,7 @@
       "charter": "agents/security.md",
       "state": "idle",
       "task": "Secret scan: no key patterns (ghp_, sk_, AKIA, private keys, xox, vercel_) in tracked files",
-      "since": "2026-11-29T10:14:45.736Z",
+      "since": "2026-11-29T11:46:20.318Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1839,7 +1878,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-29T09:14:56.307Z",
+      "since": "2026-11-29T11:46:20.368Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1858,7 +1897,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then",
-      "since": "2026-11-29T09:14:56.376Z",
+      "since": "2026-11-29T11:46:20.415Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1877,7 +1916,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-29T09:14:56.452Z",
+      "since": "2026-11-29T11:46:20.469Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1895,15 +1934,15 @@
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
       "state": "idle",
-      "task": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
-      "since": "2026-11-29T09:14:56.528Z",
+      "task": "Weekly P and L, week to 29 Nov 2026, sorted by revenue: all 32 ventures tie at Rs 0 (USD 0; last recorded rate 94.2754 from 14 Nov, xflowpay; no dated rate found today, so kept). Ledger has 0 confirmed payments and 0 approved costs: revenue Rs 0, costs Rs 0, profit Rs 0 this week and to date. Revenue per cycle of work Rs 0. Flag: 9 ventures took pod or research time this week (bowl-league, change-order, consign-ledger, osha-log, rfi-log, tc-desk, tech-pack, temp-log, work-order) and none reached live",
+      "since": "2026-11-29T11:46:20.523Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T08:12:56.074Z",
-        "action": "No live ventures, confirmed revenue still Rs 0 in ledger.json"
+        "at": "2026-11-29T11:45:18.433Z",
+        "action": "Weekly P and L, week to 29 Nov 2026, sorted by revenue: all 32 ventures tie at Rs 0 (USD 0; last recorded rate 94.2754 from 14 Nov, xflowpay; no dated rate found today, so kept). Ledger has 0 confirmed payments and 0 approved costs: revenue Rs 0, costs Rs 0, profit Rs 0 this week and to date. Revenue per cycle of work Rs 0. Flag: 9 ventures took pod or research time this week (bowl-league, change-order, consign-ledger, osha-log, rfi-log, tc-desk, tech-pack, temp-log, work-order) and none reached live"
       },
-      "actions": 38
+      "actions": 40
     },
     {
       "id": "legal",
@@ -1915,7 +1954,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Category screen for bowl-league: clear. League record keeping, no gambling (brackets and sidepots out of scope), no USBC or vendor names as our brand",
-      "since": "2026-11-29T09:14:56.597Z",
+      "since": "2026-11-29T11:46:20.575Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1933,15 +1972,15 @@
       "trait": "Reviews every agent's work and fixes the process.",
       "charter": "agents/people.md",
       "state": "idle",
-      "task": "Findings: the idea screen from ap-company-1 passed 0 of 25 niches in 2 cycles, and 4 of 7 venture leads stalled at validated because a lead session cannot launch the research, sizing and ceo subagents. Filed ap-company-2 and ap-company-3",
-      "since": "2026-11-29T09:14:56.663Z",
+      "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
+      "since": "2026-11-29T11:46:20.624Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-15T11:50:48.209Z",
-        "action": "Findings: the idea screen from ap-company-1 passed 0 of 25 niches in 2 cycles, and 4 of 7 venture leads stalled at validated because a lead session cannot launch the research, sizing and ceo subagents. Filed ap-company-2 and ap-company-3"
+        "at": "2026-11-29T11:45:48.468Z",
+        "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8"
       },
-      "actions": 20
+      "actions": 39
     }
   ],
   "ventureTrail": {
@@ -3052,6 +3091,216 @@
   },
   "log": [
     {
+      "at": "2026-11-29T11:46:28.138Z",
+      "agent": "ops",
+      "action": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:46:19.822Z",
+      "agent": "research",
+      "action": "Adopted the ap-company-8 screen order in agents/research.md: free page one and free tool check first, volume lookups only for survivors",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:46:19.768Z",
+      "agent": "ceo",
+      "action": "Decided: Screen ideas cheapest check first: page one before search volume: reorder the screen, adopted into agents/research.md (ap-company-8, issue 24)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:46:19.717Z",
+      "agent": "ceo",
+      "action": "Company review: the screen step produced nothing (0 of about 50 passed) and the business case gate stays too tight for a new subdomain with no measured traffic; ap-company-6 (issue 21) is still the owner's call and remains the top ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:46:19.666Z",
+      "agent": "ceo",
+      "action": "Idea list: 0 open ideas to rescore. Learned this week: 9 of 9 cases failed on distribution or competitionGap 2 because vendors hold page one; next batch leans on terms where page one is forums, PDFs and templates, per ap-company-7",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:46:19.611Z",
+      "agent": "ceo",
+      "action": "Kill rules: 0 ventures open (32 of 32 killed), none in validating or live, so nothing to kill and nothing at a survival number to scale. Killed pages cost nothing and none is served (seatwise paused under ap-seatwise-3)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.468Z",
+      "agent": "people",
+      "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.425Z",
+      "agent": "people",
+      "action": "Score people (Kavya): 2 of 5. Missed the weekly scoring on 22 Nov; first full scoring since 15 Nov is this one",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.385Z",
+      "agent": "people",
+      "action": "Score legal (Vikram): 4 of 5. Flagged HVAC Manual J, PF ECR and label crop ideas on legal promise and statutory risk; used by the screen",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.348Z",
+      "agent": "people",
+      "action": "Score finance (Nikhil): 4 of 5. Books at Rs 0 with source every cycle, refused to invent an FX rate; weekly P and L written",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.310Z",
+      "agent": "people",
+      "action": "Score support (Priya): 3 of 5. Correctly reported no messages",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.272Z",
+      "agent": "people",
+      "action": "Score sales (Arjun): 2 of 5. No live product, no output this week",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.232Z",
+      "agent": "people",
+      "action": "Score growth (Sana): 3 of 5. Read owner-chat each cycle, nothing live to grow; no rule broken",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.194Z",
+      "agent": "people",
+      "action": "Score security (Tara): 4 of 5. Secret scan every cycle, 0 hits; no rule broken",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.152Z",
+      "agent": "people",
+      "action": "Score devops (Neel): 4 of 5. Health ok all week, watchdog confirmed, no broken URL; 35 checks with nothing live",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.111Z",
+      "agent": "people",
+      "action": "Score qa (Ishaan): 2 of 5. Nothing reached qa this week",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.074Z",
+      "agent": "people",
+      "action": "Score engineer (Dev): 2 of 5. No build to review this week",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:48.037Z",
+      "agent": "people",
+      "action": "Score design (Zoya): 2 of 5. No build to review this week",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.999Z",
+      "agent": "people",
+      "action": "Score product (Rohan): 2 of 5. No spec reached review this week. Idle by pipeline, not by fault",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.947Z",
+      "agent": "people",
+      "action": "Score sizing (Farhan): 2 of 5. No sizing written this week: every case failed before sizing. Not at fault, but no output",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.899Z",
+      "agent": "people",
+      "action": "Score data (Anaya): 3 of 5. Correctly reported no live counts; nothing to measure",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.861Z",
+      "agent": "people",
+      "action": "Score research (Meera): 3 of 5. Wrote 9 sceptical cases and screened about 50 ideas with sources, all used; but blocked 18 times because volume lookups ran first and burned Firecrawl and seodata.dev credits before the free page one check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.822Z",
+      "agent": "people",
+      "action": "Score ops (Kabir): 4 of 5. Opened and closed every cycle, check green and pushed each time; output used. Standups carry no new information when nothing is staffed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.781Z",
+      "agent": "people",
+      "action": "Score ceo (Arya): 3 of 5. Applied kill rules and go or no-go on 9 cases without sentiment and decided ap-company-7 at the desk; but 0 ventures live for a second week, and 60+ hourly lines repeat that pods stay empty",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:47.734Z",
+      "agent": "people",
+      "action": "Started: Weekly scoring of all 17 agents, week to 29 Nov 2026",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T11:45:18.481Z",
+      "agent": "ceo",
+      "action": "Started: Weekly review: kill rules and idea list",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T11:45:18.433Z",
+      "agent": "finance",
+      "action": "Weekly P and L, week to 29 Nov 2026, sorted by revenue: all 32 ventures tie at Rs 0 (USD 0; last recorded rate 94.2754 from 14 Nov, xflowpay; no dated rate found today, so kept). Ledger has 0 confirmed payments and 0 approved costs: revenue Rs 0, costs Rs 0, profit Rs 0 this week and to date. Revenue per cycle of work Rs 0. Flag: 9 ventures took pod or research time this week (bowl-league, change-order, consign-ledger, osha-log, rfi-log, tc-desk, tech-pack, temp-log, work-order) and none reached live",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:45:18.387Z",
+      "agent": "finance",
+      "action": "Started: Weekly profit and loss for the week to 29 Nov 2026",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T11:45:18.346Z",
+      "agent": "ops",
+      "action": "Office open: not paused, npm run check green (44 tests), health ok, no platform-alert or owner-chat issue, no owner comment on issues 16, 18, 21, 22",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T11:44:52.146Z",
+      "agent": "ops",
+      "action": "Started: Weekly review: open the office, read the brain and health",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T11:14:35.579Z",
       "agent": "ops",
       "action": "Close the cycle: agents idle, npm run check passes",
@@ -3400,217 +3649,7 @@
       "action": "Close the cycle: agents idle, npm run check passes",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T06:13:58.015Z",
-      "agent": "ceo",
-      "action": "Kept all 3 pods empty: neither idea screened this cycle (notary journal, pilot logbook) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T06:13:57.982Z",
-      "agent": "research",
-      "action": "Screened 2 US ideas (seodata.dev US, page one on WebSearch 06:15 UTC; Firecrawl out of credits until 22:14 UTC), 0 passed config.ideaScreen. Notary journal: 2,400 a month plus notary logs 320 (api.seodata.dev/v1/keyword?q=notary+journal&country=us) and people pay (Jurat Notary eJournal 19 USD a month, intercom.help/jurat-inc/en/articles/8905329-plans-pricing; NotaryAct 4.99 USD a month, apps.apple.com/us/app/notaryact-electronic-journal/id577611054), but page one for notary journal and notary log book is state PDFs and bookstore listings for paper journals, so searchers mostly want a printed book, electronic notary journal has only 210 a month, AAN already gives members a free e-journal (notarypublicstamps.com/articles/free-notary-e-journal-for-aan-members), and the records hold signers' ID details under state rules (Arizona traditional notaries must keep paper, nationalnotary.org/notary-bulletin/blog/2014/10/what-every-notary-needs-to-know-about-journals), which fails intent, free gap and legal risk. Pilot logbook: 2,900 a month plus flight logbook 2,900 (api.seodata.dev/v1/keyword?q=pilot+logbook&country=us), but page one holds Wikipedia, ForeFlight (foreflight.com/logbook), Safelog and the free Logbook.aero app (apps.apple.com/us/app/id879530289), so it fails the free gap and ap-company-7. Nothing added",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T06:13:57.947Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch: notary journal, pilot logbook",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T06:13:57.912Z",
-      "agent": "security",
-      "action": "Secret scan of the repo (live keys, GitHub tokens, AWS keys, private keys, Slack tokens): none found",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T06:13:41.252Z",
-      "agent": "devops",
-      "action": "No live product URLs to check (all ventures killed); health.json ok since 28 Nov 09:00 UTC, watchdog success at 06:02 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T06:13:41.205Z",
-      "agent": "ops",
-      "action": "Standup 06:12 UTC: health ok, watchdog ran 06:02 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22; all 31 ventures killed, 3 pods empty, no live URLs to check; research screens a fresh batch, CEO staffs only what passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T06:12:25.647Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T05:13:04.154Z",
-      "agent": "ceo",
-      "action": "Kept all 3 pods empty: none of the 3 ideas screened this cycle (question papers, timetables, Excel to Tally) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T05:13:04.119Z",
-      "agent": "research",
-      "action": "Screened 3 India ideas (seodata.dev IN 05:12 UTC, page one on WebSearch and Firecrawl search India 05:13 UTC), 0 passed config.ideaScreen. Question paper generator: 2,900 a month plus exam paper generator 1,600 (api.seodata.dev/v1/keyword?q=question+paper+generator&country=in) and schools pay (capterra.in/software/1240827/Papersetter, myclassadmin.com/signin/productPaperSetter), but page one is crowded with dedicated generators that sell a 5 lakh question bank or AI writing, which we cannot match at Rs 0 without copying textbook content, and paperly.letsmakeit.in at 10 already gives a free branded paper maker, so it fails the free gap and build realism. Timetable maker: 6,600 a month but timetable generator only 390, and page one is Adobe Express, Canva, Kittl and CapCut free makers (WebSearch), so it fails ap-company-7. Excel to Tally import: 3,600 a month (api.seodata.dev/v1/keyword?q=excel+to+tally&country=in), but page one is Tally's own help pages for the free Excel import built into TallyPrime 4 (help.tallysolutions.com/import-data/import-data-using-any-excel-file/), so the free gap is closed by Tally itself. Firecrawl credits ran out at 05:13 UTC (reset 22:14 UTC), WebSearch only after that. Nothing added",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T05:13:04.082Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch: question paper generator, timetable maker, Excel to Tally import (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T05:13:04.049Z",
-      "agent": "finance",
-      "action": "Revenue still Rs 0: no venture is live, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T05:13:04.017Z",
-      "agent": "security",
-      "action": "Secret scan 05:13 UTC: no keys, tokens or private keys in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T05:12:56.090Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T05:12:56.046Z",
-      "agent": "devops",
-      "action": "No live product to check: every venture is killed; health.json ok since 28 Nov 09:00 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T05:12:56.001Z",
-      "agent": "ops",
-      "action": "Standup 05:12 UTC: health ok, watchdog ran 05:02 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22 since 27 Nov; all 31 ventures killed, 3 pods empty; research screens a fresh batch, CEO staffs only what passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T05:12:10.162Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T04:13:21.109Z",
-      "agent": "ops",
-      "action": "Close the cycle: agents idle, npm run check passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:13:16.601Z",
-      "agent": "finance",
-      "action": "No revenue to record: 0 live products, ledger unchanged at Rs 0",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:13:16.561Z",
-      "agent": "security",
-      "action": "Secret scan of tracked files (live keys, GitHub, AWS, Slack tokens, private keys): 0 hits",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:13:12.324Z",
-      "agent": "ceo",
-      "action": "Kept all 3 pods empty: neither idea screened this cycle (bank statement conversion, stock registers) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:13:12.283Z",
-      "agent": "research",
-      "action": "Screened 2 India ideas (seodata.dev IN 04:12 UTC, page one on Firecrawl search India and WebSearch 04:14 UTC), 0 passed config.ideaScreen. Bank statement PDF to Excel: bank statement converter 18,100 a month and bank statement pdf to excel 4,400 (api.seodata.dev/v1/keyword?q=bank+statement+converter&country=in), people pay (Capterra India lists Bank2XL and BankstmtConverter, capterra.in/software/1100892/Bank2XL), but page one is free tools that do the job end to end, several India specific: open.money/tools/bank-statement-converter at 7 (SBI, HDFC, ICICI, runs in the browser), taxfetchindia.com/tools/bank-pdf-to-excel at 8 (100% free), excelify.in at 10, plus nanonets.com and bankstatementconverters.ai free tiers, so it fails the free gap and ap-company-7. Stock register: stock register format 3,600 a month is template intent met free by projectmanager.com/templates/stock-register-format, clickup.com, smartsheet.com, xero.com and template.net; the paid term stock register software has 0 searches and stock management software 1,000 with competition 0.81 (api.seodata.dev/v1/keyword?q=stock+management+software&country=in), where earlier batches found Vyapar, Tally and Zoho on page one. Nothing added",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:12:50.118Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch: bank statement PDF to Excel (India), stock register (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T04:12:40.781Z",
-      "agent": "devops",
-      "action": "Lights on: health.json ok, watchdog runs succeeding every 15 minutes, 0 live products to check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:12:40.727Z",
-      "agent": "ops",
-      "action": "Standup 04:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 04:02 UTC, CI green, npm run check green. No venture open, all 31 killed. Research screens bank statement conversion and stock registers, CEO decides pods, ap-company-6 (issue 21) still waits on the owner with no comment",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T04:12:40.664Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T03:13:58.553Z",
-      "agent": "ops",
-      "action": "Close the cycle: agents idle, npm run check passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T03:13:45.673Z",
-      "agent": "ceo",
-      "action": "Kept all 3 pods empty: no idea cleared config.ideaScreen and the ap-company-7 page one check this cycle, so staffing one would break the gate",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T03:13:45.624Z",
-      "agent": "research",
-      "action": "Screened 5 India ideas (seodata.dev IN 03:13 UTC, page one on WebSearch and Firecrawl search India 03:14 UTC), 0 passed config.ideaScreen. Cheque printing software: 3,600 a month plus cheque print software 1,600 (api.seodata.dev/v1/keyword?q=cheque+printing+software&country=in), people pay (ChequeMan Rs 5,500 one time, ChequeGuru Rs 1,000, techjockey.com/category/cheque-printing-software), but free browser tools that do the job end to end hold page one: freechequeprint.in at 1 or 2 (bulk Excel, CTS-2010, no install) and zubizi.com/tools/cheque-print-system at 6 (no signup), so it fails the free gap and ap-company-7. Gate pass format: 4,400 a month and page one is weak (scribd, slideshare, pinterest, PDFs), but it is template intent already met free by entry2exit.com/tools/gate-pass-form-template-generator at 6 and jotform.com/form-templates/gate-pass-form at 10; the paid job (gate pass management system) has only 260 a month (api.seodata.dev/v1/keyword?q=gate+pass+management+system&country=in), under 1,000. Hotel billing software: 720 a month, under 1,000. Stock register format: 3,600 a month but it is template intent; paid price and page one not checked this cycle, left for a later batch. Duty roster format: 1,600 a month, overlaps the killed rota-sheet. Nothing added",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T03:13:45.581Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh India batch: cheque printing, gate pass, hotel billing, stock register, duty roster",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T03:13:45.541Z",
-      "agent": "security",
-      "action": "Secret scan of the repo: no keys, tokens or private keys found",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 864
+  "logTotal": 894
 }
