@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T16:13:07.223Z",
+  "builtAt": "2026-11-29T16:14:06.480Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner",
-      "since": "2026-11-29T15:13:20.808Z",
+      "state": "done",
+      "task": "Pods stay empty: all 4 ideas screened this cycle failed the page one check (punch cards, DJ booking, car wash and barber booking all vendor or directory held). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "since": "2026-11-29T16:14:04.240Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T15:13:10.012Z",
-        "action": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner"
+        "at": "2026-11-29T16:14:04.240Z",
+        "action": "Pods stay empty: all 4 ideas screened this cycle failed the page one check (punch cards, DJ booking, car wash and barber booking all vendor or directory held). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
       },
-      "actions": 153
+      "actions": 154
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer",
-      "since": "2026-11-29T15:13:20.849Z",
+      "state": "done",
+      "task": "Screened 4 US ideas cheapest check first (WebSearch page one and free tool check 16:16 UTC, no volume lookups spent), 0 passed. Digital punch card app: page one is App Store listings (apps.apple.com/us/app/digipunchcard/id1210848618), Stamp Me (stampme.com), Capterra and G2 Punchly pages (capterra.com/p/10037054/Punchly) and vendor blogs (loop.fans, buildfire.com), 0 to 2 of 10 weak. DJ booking software: page one is HoneyBook, Check Cherry, Picktime, DJ Intelligence, Anolla, SourceForge and G2 (honeybook.com/dj-booking-software, checkcherry.com/dj-booking-software), 0 of 10 weak. Car wash software: page one is SourceForge, Slashdot, Capterra, DRB Washify, FlexWash, EasyWeek and listicles (sourceforge.net/software/car-wash-management, capterra.com/p/10031374/FlexWash), 0 of 10 weak. Barber shop booking software: page one is Zoho Bookings, Wix, Booker, Acuity, Zenoti, SimplyBook and Booksy, several with free plans (zoho.com/bookings/industries/barber-booking-app.html, biz.booksy.com/en-us/who-loves-us/barber), 0 of 10 weak and free tools close the gap. All fail the ap-company-7 page one check",
+      "since": "2026-11-29T16:14:04.204Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T15:13:09.969Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer"
+        "at": "2026-11-29T16:14:04.204Z",
+        "action": "Screened 4 US ideas cheapest check first (WebSearch page one and free tool check 16:16 UTC, no volume lookups spent), 0 passed. Digital punch card app: page one is App Store listings (apps.apple.com/us/app/digipunchcard/id1210848618), Stamp Me (stampme.com), Capterra and G2 Punchly pages (capterra.com/p/10037054/Punchly) and vendor blogs (loop.fans, buildfire.com), 0 to 2 of 10 weak. DJ booking software: page one is HoneyBook, Check Cherry, Picktime, DJ Intelligence, Anolla, SourceForge and G2 (honeybook.com/dj-booking-software, checkcherry.com/dj-booking-software), 0 of 10 weak. Car wash software: page one is SourceForge, Slashdot, Capterra, DRB Washify, FlexWash, EasyWeek and listicles (sourceforge.net/software/car-wash-management, capterra.com/p/10031374/FlexWash), 0 of 10 weak. Barber shop booking software: page one is Zoho Bookings, Wix, Booker, Acuity, Zenoti, SimplyBook and Booksy, several with free plans (zoho.com/bookings/industries/barber-booking-app.html, biz.booksy.com/en-us/who-loves-us/barber), 0 of 10 weak and free tools close the gap. All fail the ap-company-7 page one check"
       },
-      "actions": 173
+      "actions": 175
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-29T16:14:04.240Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: all 4 ideas screened this cycle failed the page one check (punch cards, DJ booking, car wash and barber booking all vendor or directory held). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T16:14:04.204Z",
+      "agent": "research",
+      "action": "Screened 4 US ideas cheapest check first (WebSearch page one and free tool check 16:16 UTC, no volume lookups spent), 0 passed. Digital punch card app: page one is App Store listings (apps.apple.com/us/app/digipunchcard/id1210848618), Stamp Me (stampme.com), Capterra and G2 Punchly pages (capterra.com/p/10037054/Punchly) and vendor blogs (loop.fans, buildfire.com), 0 to 2 of 10 weak. DJ booking software: page one is HoneyBook, Check Cherry, Picktime, DJ Intelligence, Anolla, SourceForge and G2 (honeybook.com/dj-booking-software, checkcherry.com/dj-booking-software), 0 of 10 weak. Car wash software: page one is SourceForge, Slashdot, Capterra, DRB Washify, FlexWash, EasyWeek and listicles (sourceforge.net/software/car-wash-management, capterra.com/p/10031374/FlexWash), 0 of 10 weak. Barber shop booking software: page one is Zoho Bookings, Wix, Booker, Acuity, Zenoti, SimplyBook and Booksy, several with free plans (zoho.com/bookings/industries/barber-booking-app.html, biz.booksy.com/en-us/who-loves-us/barber), 0 of 10 weak and free tools close the gap. All fail the ap-company-7 page one check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T16:13:41.975Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): digital loyalty punch cards, DJ booking software, car wash software, recipe nutrition label maker",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T16:13:06.777Z",
       "agent": "growth",
       "action": "No live products and no open owner-chat issue: no growth work this cycle",
@@ -3628,28 +3649,7 @@
       "action": "Started: Weekly profit and loss for the week to 29 Nov 2026",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-29T11:45:18.346Z",
-      "agent": "ops",
-      "action": "Office open: not paused, npm run check green (44 tests), health ok, no platform-alert or owner-chat issue, no owner comment on issues 16, 18, 21, 22",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:44:52.146Z",
-      "agent": "ops",
-      "action": "Started: Weekly review: open the office, read the brain and health",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T11:14:35.579Z",
-      "agent": "ops",
-      "action": "Close the cycle: agents idle, npm run check passes",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 943
+  "logTotal": 946
 }
