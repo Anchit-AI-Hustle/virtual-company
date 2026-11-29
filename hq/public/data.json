@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T14:13:39.028Z",
+  "builtAt": "2026-11-29T14:14:20.640Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
-      "since": "2026-11-29T13:14:03.286Z",
+      "state": "done",
+      "task": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
+      "since": "2026-11-29T14:14:19.959Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T13:13:52.498Z",
-        "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask"
+        "at": "2026-11-29T14:14:19.959Z",
+        "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask"
       },
-      "actions": 151
+      "actions": 152
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 13:16 UTC, no volume lookups spent), 0 passed. Music teacher studio software: page one is My Music Staff, MakeMusic Studio, Teachworks, Capterra, Software Advice, GetApp and SourceForge (mymusicstaff.com, capterra.com/p/148451/my-music-staff), 1 to 2 of 10 weak, fails ap-company-7. Electronic lab notebook: page one is Wikipedia, university library guides, NIH and vendor pages (en.wikipedia.org/wiki/Electronic_lab_notebook, labarchives.com, benchling.com/what-is-an-electronic-lab-notebook), and free ELNs already close the gap (LabArchives free tier, Benchling for academics), so freeGap fails. Tattoo shop software: Zenoti, DaySmart, GlossGenius, Capterra, SourceForge and best-of lists own page one (capterra.com/p/186802/TattooPro, daysmart.com/bodyart), 1 of 10 weak. Marina management software: G2, SourceForge, Capterra, GetApp, Slashdot, Dockwa and Aspira (g2.com/categories/marina-management, marinas.dockwa.com), 0 of 10 weak. Wedding planner software: SourceForge, Capterra, Planning Pod, EventPro, Slashdot and App Store listings (sourceforge.net/software/wedding-planning, planningpod.com/weddings/wedding-software.cfm), 1 of 10 weak, and wedding budget overlaps killed shaadi-budget",
-      "since": "2026-11-29T13:14:03.363Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 14:16 UTC, no volume lookups spent), 0 passed. Lien waiver: 'lien waiver software' page one is Levelset, G2, Capterra, GetBuilt, Siteline, Beam and Rabbet (capterra.com/p/10044019/Waivr, siteline.com/l/lien-waiver), 0 of 10 weak; 'conditional lien waiver form' is state PDFs and template pages (cslb.ca.gov LienReleaseForms.pdf, jotform.com/pdf-templates/conditional-lien-waiver-template) but Levelset's free state forms and Jotform's fillable PDF already do the job (levelset.com/lien-waivers/california-partial-conditional-lien-waiver-form), and statutory waiver wording is a legal risk, so freeGap fails. Submittal log software: Sitemate, Fieldwire, Bluebeam, Autodesk, Buildertrend, Procore and eSUB own page one (fieldwire.com/lp/submittals, procore.com/en-sg/project-management/submittals), 1 of 10 weak (Jotform template). Export documentation software: FedEx's free document tool already creates commercial invoices end to end (fedex.com/en-us/shipping/international/create-documents.html), page one is IncoDocs, Zonos, Shipping Solutions, trade.gov, FedEx and DHL, freeGap fails. Coffee roasting software: free open source Artisan does the job end to end (flathub.org/br/apps/org.artisan_scope.artisan, github.com/artisan-roaster-scope/artisan), freeGap fails. Winery management software: G2, Capterra, SourceForge, Slashdot and vendor blogs (g2.com/categories/winery-management, capterra.com/winery-software/s/small-businesses), 0 of 10 weak. No idea added to the brain",
+      "since": "2026-11-29T14:14:19.902Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T13:13:52.467Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 13:16 UTC, no volume lookups spent), 0 passed. Music teacher studio software: page one is My Music Staff, MakeMusic Studio, Teachworks, Capterra, Software Advice, GetApp and SourceForge (mymusicstaff.com, capterra.com/p/148451/my-music-staff), 1 to 2 of 10 weak, fails ap-company-7. Electronic lab notebook: page one is Wikipedia, university library guides, NIH and vendor pages (en.wikipedia.org/wiki/Electronic_lab_notebook, labarchives.com, benchling.com/what-is-an-electronic-lab-notebook), and free ELNs already close the gap (LabArchives free tier, Benchling for academics), so freeGap fails. Tattoo shop software: Zenoti, DaySmart, GlossGenius, Capterra, SourceForge and best-of lists own page one (capterra.com/p/186802/TattooPro, daysmart.com/bodyart), 1 of 10 weak. Marina management software: G2, SourceForge, Capterra, GetApp, Slashdot, Dockwa and Aspira (g2.com/categories/marina-management, marinas.dockwa.com), 0 of 10 weak. Wedding planner software: SourceForge, Capterra, Planning Pod, EventPro, Slashdot and App Store listings (sourceforge.net/software/wedding-planning, planningpod.com/weddings/wedding-software.cfm), 1 of 10 weak, and wedding budget overlaps killed shaadi-budget"
+        "at": "2026-11-29T14:14:19.902Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 14:16 UTC, no volume lookups spent), 0 passed. Lien waiver: 'lien waiver software' page one is Levelset, G2, Capterra, GetBuilt, Siteline, Beam and Rabbet (capterra.com/p/10044019/Waivr, siteline.com/l/lien-waiver), 0 of 10 weak; 'conditional lien waiver form' is state PDFs and template pages (cslb.ca.gov LienReleaseForms.pdf, jotform.com/pdf-templates/conditional-lien-waiver-template) but Levelset's free state forms and Jotform's fillable PDF already do the job (levelset.com/lien-waivers/california-partial-conditional-lien-waiver-form), and statutory waiver wording is a legal risk, so freeGap fails. Submittal log software: Sitemate, Fieldwire, Bluebeam, Autodesk, Buildertrend, Procore and eSUB own page one (fieldwire.com/lp/submittals, procore.com/en-sg/project-management/submittals), 1 of 10 weak (Jotform template). Export documentation software: FedEx's free document tool already creates commercial invoices end to end (fedex.com/en-us/shipping/international/create-documents.html), page one is IncoDocs, Zonos, Shipping Solutions, trade.gov, FedEx and DHL, freeGap fails. Coffee roasting software: free open source Artisan does the job end to end (flathub.org/br/apps/org.artisan_scope.artisan, github.com/artisan-roaster-scope/artisan), freeGap fails. Winery management software: G2, Capterra, SourceForge, Slashdot and vendor blogs (g2.com/categories/winery-management, capterra.com/winery-software/s/small-businesses), 0 of 10 weak. No idea added to the brain"
       },
-      "actions": 169
+      "actions": 171
     },
     {
       "id": "data",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Category screen for bowl-league: clear. League record keeping, no gambling (brackets and sidepots out of scope), no USBC or vendor names as our brand",
-      "since": "2026-11-29T11:46:20.575Z",
+      "state": "done",
+      "task": "Flagged lien waiver forms as a legal risk: statutory waiver wording varies by state and a wrong form can cost a contractor lien rights",
+      "since": "2026-11-29T14:14:20.010Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T08:16:22.089Z",
-        "action": "Category screen for bowl-league: clear. League record keeping, no gambling (brackets and sidepots out of scope), no USBC or vendor names as our brand"
+        "at": "2026-11-29T14:14:20.010Z",
+        "action": "Flagged lien waiver forms as a legal risk: statutory waiver wording varies by state and a wrong form can cost a contractor lien rights"
       },
-      "actions": 19
+      "actions": 20
     },
     {
       "id": "people",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-11-29T14:14:20.010Z",
+      "agent": "legal",
+      "action": "Flagged lien waiver forms as a legal risk: statutory waiver wording varies by state and a wrong form can cost a contractor lien rights",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:14:19.959Z",
+      "agent": "ceo",
+      "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:14:19.902Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 14:16 UTC, no volume lookups spent), 0 passed. Lien waiver: 'lien waiver software' page one is Levelset, G2, Capterra, GetBuilt, Siteline, Beam and Rabbet (capterra.com/p/10044019/Waivr, siteline.com/l/lien-waiver), 0 of 10 weak; 'conditional lien waiver form' is state PDFs and template pages (cslb.ca.gov LienReleaseForms.pdf, jotform.com/pdf-templates/conditional-lien-waiver-template) but Levelset's free state forms and Jotform's fillable PDF already do the job (levelset.com/lien-waivers/california-partial-conditional-lien-waiver-form), and statutory waiver wording is a legal risk, so freeGap fails. Submittal log software: Sitemate, Fieldwire, Bluebeam, Autodesk, Buildertrend, Procore and eSUB own page one (fieldwire.com/lp/submittals, procore.com/en-sg/project-management/submittals), 1 of 10 weak (Jotform template). Export documentation software: FedEx's free document tool already creates commercial invoices end to end (fedex.com/en-us/shipping/international/create-documents.html), page one is IncoDocs, Zonos, Shipping Solutions, trade.gov, FedEx and DHL, freeGap fails. Coffee roasting software: free open source Artisan does the job end to end (flathub.org/br/apps/org.artisan_scope.artisan, github.com/artisan-roaster-scope/artisan), freeGap fails. Winery management software: G2, Capterra, SourceForge, Slashdot and vendor blogs (g2.com/categories/winery-management, capterra.com/winery-software/s/small-businesses), 0 of 10 weak. No idea added to the brain",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:14:19.855Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): lien waiver forms and software, construction submittal log, export documentation software, coffee roasting software, winery management software",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T14:13:07.481Z",
       "agent": "finance",
       "action": "No revenue recorded: no live products; ledger unchanged",
@@ -3621,35 +3649,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-29T08:30:40.118Z",
-      "agent": "lead-bowl-league",
-      "action": "Venture killed by CEO no-go: case 20 of 35 under the 24 bar",
-      "ventureId": "bowl-league",
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:30:16.553Z",
-      "agent": "ceo",
-      "action": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill",
-      "ventureId": "bowl-league",
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:30:16.489Z",
-      "agent": "ceo",
-      "action": "Failed the ceo review: No-go. Case scores 20 of 35, under the 24 bar. Spot-checked: CDE BLS upgrade is USD 42 a season (about Rs 330 a month, under the Rs 500 bar for the returning buyer who is most of the market); USBC has 29,026 certified leagues, flat; Taskade offers a free browser tracker claiming standings, handicaps and averages. No sizing file. Mid-season with no payment rail, likely 90 day revenue about USD 39. The June 2027 timed launch would wait about 6 months, far past the 3 day validation window, so it is a kill, not a pivot.",
-      "ventureId": "bowl-league",
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:28:54.810Z",
-      "agent": "research",
-      "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail",
-      "ventureId": "bowl-league",
-      "kind": "done"
     }
   ],
-  "logTotal": 919
+  "logTotal": 923
 }
