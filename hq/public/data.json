@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T15:12:47.659Z",
+  "builtAt": "2026-11-29T15:13:12.090Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
-      "since": "2026-11-29T14:14:30.438Z",
+      "state": "done",
+      "task": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner",
+      "since": "2026-11-29T15:13:10.012Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T14:14:19.959Z",
-        "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask"
+        "at": "2026-11-29T15:13:10.012Z",
+        "action": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner"
       },
-      "actions": 152
+      "actions": 153
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 14:16 UTC, no volume lookups spent), 0 passed. Lien waiver: 'lien waiver software' page one is Levelset, G2, Capterra, GetBuilt, Siteline, Beam and Rabbet (capterra.com/p/10044019/Waivr, siteline.com/l/lien-waiver), 0 of 10 weak; 'conditional lien waiver form' is state PDFs and template pages (cslb.ca.gov LienReleaseForms.pdf, jotform.com/pdf-templates/conditional-lien-waiver-template) but Levelset's free state forms and Jotform's fillable PDF already do the job (levelset.com/lien-waivers/california-partial-conditional-lien-waiver-form), and statutory waiver wording is a legal risk, so freeGap fails. Submittal log software: Sitemate, Fieldwire, Bluebeam, Autodesk, Buildertrend, Procore and eSUB own page one (fieldwire.com/lp/submittals, procore.com/en-sg/project-management/submittals), 1 of 10 weak (Jotform template). Export documentation software: FedEx's free document tool already creates commercial invoices end to end (fedex.com/en-us/shipping/international/create-documents.html), page one is IncoDocs, Zonos, Shipping Solutions, trade.gov, FedEx and DHL, freeGap fails. Coffee roasting software: free open source Artisan does the job end to end (flathub.org/br/apps/org.artisan_scope.artisan, github.com/artisan-roaster-scope/artisan), freeGap fails. Winery management software: G2, Capterra, SourceForge, Slashdot and vendor blogs (g2.com/categories/winery-management, capterra.com/winery-software/s/small-businesses), 0 of 10 weak. No idea added to the brain",
-      "since": "2026-11-29T14:14:30.537Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer",
+      "since": "2026-11-29T15:13:09.969Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T14:14:19.902Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 14:16 UTC, no volume lookups spent), 0 passed. Lien waiver: 'lien waiver software' page one is Levelset, G2, Capterra, GetBuilt, Siteline, Beam and Rabbet (capterra.com/p/10044019/Waivr, siteline.com/l/lien-waiver), 0 of 10 weak; 'conditional lien waiver form' is state PDFs and template pages (cslb.ca.gov LienReleaseForms.pdf, jotform.com/pdf-templates/conditional-lien-waiver-template) but Levelset's free state forms and Jotform's fillable PDF already do the job (levelset.com/lien-waivers/california-partial-conditional-lien-waiver-form), and statutory waiver wording is a legal risk, so freeGap fails. Submittal log software: Sitemate, Fieldwire, Bluebeam, Autodesk, Buildertrend, Procore and eSUB own page one (fieldwire.com/lp/submittals, procore.com/en-sg/project-management/submittals), 1 of 10 weak (Jotform template). Export documentation software: FedEx's free document tool already creates commercial invoices end to end (fedex.com/en-us/shipping/international/create-documents.html), page one is IncoDocs, Zonos, Shipping Solutions, trade.gov, FedEx and DHL, freeGap fails. Coffee roasting software: free open source Artisan does the job end to end (flathub.org/br/apps/org.artisan_scope.artisan, github.com/artisan-roaster-scope/artisan), freeGap fails. Winery management software: G2, Capterra, SourceForge, Slashdot and vendor blogs (g2.com/categories/winery-management, capterra.com/winery-software/s/small-businesses), 0 of 10 weak. No idea added to the brain"
+        "at": "2026-11-29T15:13:09.969Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer"
       },
-      "actions": 171
+      "actions": 173
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-29T15:13:10.012Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T15:13:09.969Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T15:12:58.870Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): cap table template, band management and setlist software, laundromat software, escape room booking software, sublease agreement and roommate expense splitting",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T15:12:47.074Z",
       "agent": "security",
       "action": "Secret scan 15:13 UTC: no key patterns in tracked files beyond earlier log text",
@@ -3628,28 +3649,7 @@
       "action": "Started: Screen a fresh US batch: open house sign in sheets, shot lists, run of show, print shop pricing, tool and calibration tracking, painting estimates, tutoring software",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-29T10:12:37.999Z",
-      "agent": "security",
-      "action": "Secret scan: no key patterns (ghp_, sk_, AKIA, private keys, xox, vercel_) in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T10:12:34.209Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T10:12:34.169Z",
-      "agent": "ops",
-      "action": "Standup 10:13 UTC: health ok, watchdog ran 10:03 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22; all 32 ventures killed, 3 pods empty, no live product URLs; Research screens a fresh batch, CEO staffs only what passes",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 931
+  "logTotal": 934
 }
