@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T00:15:00.300Z",
+  "builtAt": "2026-11-29T01:12:45.380Z",
   "report": {
     "date": "2026-11-28",
     "text": "# Morning report, 2026-11-28\n\nBuilt from the company's books at 07:45 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day: lights on, Research blocked on search volume credits until about 22:14 UTC, 0 open ideas, 0 pods, Rs 0 revenue; agents idle; Arya: Pods stay empty: 0 open ideas and none can be screened until search volume tools return at about 22:14 UTC; no new decision needed,...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 01:59 (success), no platform alerts, no owner-chat issue, no comments on decided issues 16, 18...\n- Strategy and Data: Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO search volume refused before running, daily allowance refreshes in about 20 hours,...; Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO via Alexandria refused before running, allowance refreshes about 22:14 UTC); no other...; Meera (blocked): Blocked: Firecrawl still out of credits (allowance resets 2026-11-28 22:14 UTC), so DataForSEO via Alexandria cannot run; no Google Ads...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan clean: no keys or tokens in tracked files; Neel: No live products to check; watchdog confirms HQ 200, data 200, CI success; Neel: Lights on: 0 live products to check; HQ data current; watchdog ran 00:59 UTC (success)\n- Growth, Sales and Support: Priya: No live venture and no open owner-chat issue, so no messages to handle\n- Finance, Legal and People: Nikhil: Revenue Rs 0 confirmed (ledger empty); no live product, no spend; Nikhil: Books: revenue Rs 0, costs Rs 0 (company/ledger.json empty); no rate recorded, no live product needs one; Nikhil: Revenue confirmed Rs 0 (no live product, ledger unchanged)\n- Venture leads: Kabeer on rfi-log: rfi-log validated: 5 new sourced signals (2 GC forum asks, r/ConstructionManagers thread, Knowify USD 99 a month, Payhip USD 19 kit);...; Anika on tc-desk: Blocked: needs reviewers: research, sizing, ceo; Anika on tc-desk: Validated with 8 sourced signals: paid tools from USD 69 to 99 a month with capped free tiers, TCs paid USD 300 to 750 a file, Fiverr TC...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 28 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Change Order Form: killed, Consignor Ledger: killed, RFI Log: killed, Closing Desk: killed, Work Order Maker: killed.\n\n## Decisions the agents made\n- Staff only ideas whose page one our own pages can beat: Add a page one rankability check to the screen before staffing, so pods go only to ideas whose buyer terms are held by forums, PDFs, thin templates or small....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1611,15 +1611,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Close the cycle: agents idle, npm run check passes",
-      "since": "2026-11-29T00:14:57.916Z",
+      "task": "Standup 01:12 UTC: health ok, no platform-alert issue, watchdog ran 01:02 UTC and confirms all checks pass, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22",
+      "since": "2026-11-29T01:12:44.853Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T00:14:57.916Z",
-        "action": "Close the cycle: agents idle, npm run check passes"
+        "at": "2026-11-29T01:12:44.853Z",
+        "action": "Standup 01:12 UTC: health ok, no platform-alert issue, watchdog ran 01:02 UTC and confirms all checks pass, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22"
       },
-      "actions": 153
+      "actions": 155
     },
     {
       "id": "research",
@@ -1781,16 +1781,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan clean: no keys, tokens or private keys in tracked files",
-      "since": "2026-11-29T00:14:57.816Z",
+      "state": "working",
+      "task": "Secret scan of the repo",
+      "since": "2026-11-29T01:12:44.904Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T00:12:44.278Z",
-        "action": "Secret scan clean: no keys, tokens or private keys in tracked files"
+        "at": "2026-11-29T01:12:44.904Z",
+        "action": "Started: Secret scan of the repo"
       },
-      "actions": 70
+      "actions": 71
     },
     {
       "id": "growth",
@@ -2963,6 +2963,27 @@
   },
   "log": [
     {
+      "at": "2026-11-29T01:12:44.904Z",
+      "agent": "security",
+      "action": "Started: Secret scan of the repo",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T01:12:44.853Z",
+      "agent": "ops",
+      "action": "Standup 01:12 UTC: health ok, no platform-alert issue, watchdog ran 01:02 UTC and confirms all checks pass, npm run check passes. 0 live products, 0 active ventures (31 killed). Research screens a fresh batch of buyer terms; CEO staffs only on a sourced pass. Owner ask ap-company-6 (issue 21) still pending, no new comments on issues 16, 18, 21, 22",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T01:12:26.280Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T00:14:57.916Z",
       "agent": "ops",
       "action": "Close the cycle: agents idle, npm run check passes",
@@ -3500,28 +3521,7 @@
       "action": "Blocked: Cannot measure punch list, preventive maintenance or banquet event order: seodata.dev rate limited at 16:16 UTC after 2 lookups (more needs an email signup in the owner's name), Firecrawl out of credits until about 22:14 UTC",
       "ventureId": null,
       "kind": "blocked"
-    },
-    {
-      "at": "2026-11-28T16:13:23.121Z",
-      "agent": "research",
-      "action": "Screened 2 ideas (seodata.dev US 16:15 UTC, WebSearch page one), 0 passed. Call sheets for film shoots: call sheet template 2,900 and call sheet template word 3,600 a month (api.seodata.dev/v1/keyword?q=call+sheet+template&country=us), but page one is vendors and media: studiobinder.com/sample-call-sheet-templates, boords.com/call-sheet-template, wrapbook.com/resources/call-sheet-template, soundstripe.com, nofilmschool.com, premiumbeat.com, backstage.com; weak only business-in-a-box.com and a SetHero post on medium.com, 2 of 11. Run of show for events: run of show template 1,900, run of show templates 2,400 (seodata.dev), but page one is event vendors with free templates or free plans: craft.do/templates/run-of-show, nunify.com, sessionboard.com, hi.events/run-of-show-template, rundownstudio.app/templates, rundown.pro/run-of-show-template, vfairs.com, expopass.com; weak only eventplanning.com and myvenuehq.com, 2 of 10. Not added as ideas",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T16:13:23.069Z",
-      "agent": "research",
-      "action": "Started: Screen the unmeasured terms from 15:14 UTC: run of show, call sheet, punch list, preventive maintenance, banquet event order",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-28T16:12:31.678Z",
-      "agent": "security",
-      "action": "Secret scan 16:13 UTC: 0 hits for live keys, GitHub tokens, AWS keys or private keys across tracked files",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 764
+  "logTotal": 767
 }
