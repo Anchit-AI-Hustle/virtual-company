@@ -575,19 +575,19 @@
         var act = el('p', 'actions');
         var guide = el('ol', 'howto'); guide.hidden = true;
         var n = Number((u.match(/\/issues\/(\d+)/) || [])[1]);
-        // Answer straight from HQ: HQ files it on GitHub from the owner's own account, after
-        // checking his HQ passcode (kept only on this device). Falls back to GitHub if HQ cannot.
+        // Answer straight from HQ with one tap. No passcode unless the owner turns one on in Vercel
+        // (OWNER_PASSCODE); then HQ asks once and keeps it on this device. Falls back to GitHub.
+        function askPasscode(word, btn) {
+          var f = el('li'); var lab = el('label', null, 'Your HQ passcode (asked once on this device)');
+          var inp = el('input'); inp.type = 'password'; inp.inputMode = 'numeric'; inp.autocomplete = 'current-password'; inp.className = 'pass';
+          var ok = el('button', 'btn', word === 'approve' ? 'Approve now' : 'Say no now'); ok.type = 'button';
+          ok.addEventListener('click', function () { try { localStorage.setItem('hq-owner-passcode', inp.value); } catch (e) { /* private mode */ } send(word, inp.value, btn); });
+          lab.appendChild(inp); f.appendChild(lab); f.appendChild(ok); guide.appendChild(f); inp.focus();
+        }
         function answer(word, btn) {
           return function () {
             var pass = null; try { pass = localStorage.getItem('hq-owner-passcode'); } catch (e) { pass = null; }
             guide.textContent = ''; guide.hidden = false;
-            if (!pass) {
-              var f = el('li'); var lab = el('label', null, 'Your HQ passcode (asked once on this device)');
-              var inp = el('input'); inp.type = 'password'; inp.autocomplete = 'current-password'; inp.className = 'pass';
-              var ok = el('button', 'btn', word === 'approve' ? 'Approve now' : 'Say no now'); ok.type = 'button';
-              ok.addEventListener('click', function () { try { localStorage.setItem('hq-owner-passcode', inp.value); } catch (e) { /* private mode */ } send(word, inp.value, btn); });
-              lab.appendChild(inp); f.appendChild(lab); f.appendChild(ok); guide.appendChild(f); inp.focus(); return;
-            }
             send(word, pass, btn);
           };
         }
@@ -598,7 +598,8 @@
             .then(function (res) {
               guide.textContent = ''; btn.disabled = false;
               if (res.status === 200) { guide.appendChild(el('li', 'done', (word === 'approve' ? 'Approved' : 'Answered no') + '. It reaches the agents within 15 minutes, and they act on it in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.')); return; }
-              if (res.status === 401) { try { localStorage.removeItem('hq-owner-passcode'); } catch (e) { /* private mode */ } guide.appendChild(el('li', null, 'That passcode is not right. Press the button again to retry.')); return; }
+              if (res.status === 401) { var had = !!pass; try { localStorage.removeItem('hq-owner-passcode'); } catch (e) { /* private mode */ } if (had) guide.appendChild(el('li', null, 'That passcode is not right. Try again.')); askPasscode(word, btn); return; }
+              if (res.status === 409) { guide.appendChild(el('li', 'done', 'Already answered. This list updates after the next work session.')); return; }
               var l = el('li'); l.appendChild(document.createTextNode('HQ could not send it (' + (res.j.error || res.status) + '). ')); var a = el('a', null, 'Answer on GitHub instead'); a.href = u + '#new_comment_field'; a.target = '_blank'; a.rel = 'noopener'; l.appendChild(a); guide.appendChild(l);
             })
             .catch(function () { btn.disabled = false; guide.textContent = ''; guide.appendChild(el('li', null, 'No connection. Try again in a moment.')); });

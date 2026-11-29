@@ -583,17 +583,23 @@ test('morning report: built only from the books, once a day after 07:45 India ti
   assert.deepStrictEqual(rules(dir).filter((x) => x === 'outbox'), [], 'the queued WhatsApp report is valid');
 });
 
-test('answer from HQ: only with the right passcode, only on decision issues', async () => {
-  const { passcodeOk, validRequest } = await import('../hq/api/decide.mjs');
-  assert.ok(passcodeOk('long-secret-1', 'long-secret-1'));
-  assert.ok(!passcodeOk('long-secret-2', 'long-secret-1'));
-  assert.ok(!passcodeOk('short', 'short'), 'passcodes under 8 characters never work');
-  assert.ok(!passcodeOk('anything-long', ''), 'no passcode set means nobody can answer');
+test('answer from HQ: one tap, only for a decision that is pending now; passcode only if turned on', async () => {
+  const { passcodeOk, validRequest, pendingIssues, POST } = await import('../hq/api/decide.mjs');
+  assert.ok(passcodeOk('2803x', '2803x'));
+  assert.ok(!passcodeOk('2804x', '2803x'));
+  assert.ok(!passcodeOk('123', '123'), 'a passcode needs at least 4 characters');
   assert.ok(!passcodeOk(null, 'long-secret-1'));
   assert.strictEqual(validRequest({ issue: 13, answer: 'approve' }), null);
   assert.ok(validRequest({ issue: 13, answer: 'delete-everything' }));
   assert.ok(validRequest({ issue: '13', answer: 'approve' }));
   assert.ok(validRequest({ issue: 13, answer: 'reject', note: 'x'.repeat(1001) }));
+  const data = { approvals: [{ status: 'pending', issueUrl: 'https://github.com/x/y/issues/21' }, { status: 'decided', issueUrl: 'https://github.com/x/y/issues/14' }] };
+  assert.deepStrictEqual(await pendingIssues(async () => ({ ok: true, json: async () => data })), [21]);
+  // No Blob token: refuses rather than pretending to save.
+  const saved = process.env.BLOB_READ_WRITE_TOKEN; delete process.env.BLOB_READ_WRITE_TOKEN;
+  const r = await POST(new Request('https://hq/api/decide', { method: 'POST', body: JSON.stringify({ issue: 21, answer: 'approve' }) }));
+  assert.strictEqual(r.status, 503);
+  if (saved) process.env.BLOB_READ_WRITE_TOKEN = saved;
 });
 
 test('collect-answers files each HQ answer and WhatsApp message once', async () => {

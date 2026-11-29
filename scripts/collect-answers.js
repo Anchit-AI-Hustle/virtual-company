@@ -28,7 +28,7 @@ async function collect(root, { fetchImpl = fetch, github, base }) {
     if (!rec || rec.issue !== n || !['approve', 'reject'].includes(rec.answer)) continue;
     const comments = await github.comments(n);
     if (comments.some((c) => (c.body || '').includes(MARK + rec.id))) continue;
-    await github.comment(n, `${rec.answer}${rec.note ? ': ' + rec.note : ''}\n\nFrom Anchit on HQ, passcode checked, at ${rec.at}. ${MARK}${rec.id}`);
+    await github.comment(n, `${rec.answer}${rec.note ? ': ' + rec.note : ''}\n\nFrom Anchit on HQ, at ${rec.at}. ${MARK}${rec.id}`);
     if (rec.answer === 'reject') await github.reopen(n);
     out.answers++;
   }

@@ -103,8 +103,8 @@ analysing how realistic and profitable each one is. Never leave a decision waiti
 6. The owner also answers on WhatsApp. A comment starting "From Anchit on WhatsApp" on the open
    `owner-chat` issue, filed by the HQ bridge after checking Meta's signature and his number,
    is his own word: an approve, a reject or an instruction counts exactly as on GitHub. So is a
-   comment that ends "From Anchit on HQ, passcode checked", filed by the watchdog from HQ's
-   Approve and Say no buttons.
+   comment marked "From Anchit on HQ", filed by the watchdog (github-actions) from HQ's
+   Approve and Say no buttons, which only accept answers to decisions pending at the time.
 
 ## Output
 
