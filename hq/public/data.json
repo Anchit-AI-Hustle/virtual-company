@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T11:46:30.502Z",
+  "builtAt": "2026-11-29T12:13:06.261Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -114,7 +114,7 @@
       "decision": {
         "choice": "Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already logged as failed",
         "reason": "Same zero cost and reversibility as doing nothing, keeps every gate intact, and removes the single cause of this week's 18 blocked research cycles, so more ideas get a complete screen per day.",
-        "decidedAt": "2026-11-29T17:30:00.000Z",
+        "decidedAt": "2026-11-29T11:46:11.000Z",
         "decidedBy": "ceo"
       },
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/24"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green",
-      "since": "2026-11-29T11:46:28.176Z",
+      "state": "done",
+      "task": "Standup 12:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 12:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or on needs-owner 21. Ops fixed ap-company-8 times that were stamped 17:30 UTC, in the future, to the real 11:46 UTC",
+      "since": "2026-11-29T12:13:03.999Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:46:28.138Z",
-        "action": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green"
+        "at": "2026-11-29T12:13:03.999Z",
+        "action": "Standup 12:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 12:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or on needs-owner 21. Ops fixed ap-company-8 times that were stamped 17:30 UTC, in the future, to the real 11:46 UTC"
       },
-      "actions": 186
+      "actions": 188
     },
     {
       "id": "research",
@@ -1724,16 +1724,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "0 live ventures, no counts to read",
-      "since": "2026-11-29T11:46:20.013Z",
+      "state": "done",
+      "task": "No live venture, no counts to check",
+      "since": "2026-11-29T12:13:04.134Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T17:13:10.971Z",
-        "action": "0 live ventures, no counts to read"
+        "at": "2026-11-29T12:13:04.134Z",
+        "action": "No live venture, no counts to check"
       },
-      "actions": 18
+      "actions": 19
     },
     {
       "id": "sizing",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "No live product to check: every venture is killed; HQ health ok per health.json",
-      "since": "2026-11-29T11:46:20.268Z",
+      "state": "done",
+      "task": "HQ 200, data 200, CI success, 0 live products to check; watchdog.js all checks passed",
+      "since": "2026-11-29T12:13:04.041Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T08:12:55.985Z",
-        "action": "No live product to check: every venture is killed; HQ health ok per health.json"
+        "at": "2026-11-29T12:13:04.041Z",
+        "action": "HQ 200, data 200, CI success, 0 live products to check; watchdog.js all checks passed"
       },
-      "actions": 78
+      "actions": 79
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan: no key patterns (ghp_, sk_, AKIA, private keys, xox, vercel_) in tracked files",
-      "since": "2026-11-29T11:46:20.318Z",
+      "state": "done",
+      "task": "Secret scan of the repo: no keys or tokens found",
+      "since": "2026-11-29T12:13:04.089Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T10:12:37.999Z",
-        "action": "Secret scan: no key patterns (ghp_, sk_, AKIA, private keys, xox, vercel_) in tracked files"
+        "at": "2026-11-29T12:13:04.089Z",
+        "action": "Secret scan of the repo: no keys or tokens found"
       },
-      "actions": 84
+      "actions": 85
     },
     {
       "id": "growth",
@@ -1914,16 +1914,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-29T11:46:20.469Z",
+      "state": "done",
+      "task": "No live venture, no messages",
+      "since": "2026-11-29T12:13:04.207Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T08:12:56.111Z",
-        "action": "No live venture, no customer messages to handle"
+        "at": "2026-11-29T12:13:04.207Z",
+        "action": "No live venture, no messages"
       },
-      "actions": 21
+      "actions": 22
     },
     {
       "id": "finance",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Weekly P and L, week to 29 Nov 2026, sorted by revenue: all 32 ventures tie at Rs 0 (USD 0; last recorded rate 94.2754 from 14 Nov, xflowpay; no dated rate found today, so kept). Ledger has 0 confirmed payments and 0 approved costs: revenue Rs 0, costs Rs 0, profit Rs 0 this week and to date. Revenue per cycle of work Rs 0. Flag: 9 ventures took pod or research time this week (bowl-league, change-order, consign-ledger, osha-log, rfi-log, tc-desk, tech-pack, temp-log, work-order) and none reached live",
-      "since": "2026-11-29T11:46:20.523Z",
+      "state": "done",
+      "task": "Confirmed revenue Rs 0 (no live product, ledger unchanged)",
+      "since": "2026-11-29T12:13:04.171Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:45:18.433Z",
-        "action": "Weekly P and L, week to 29 Nov 2026, sorted by revenue: all 32 ventures tie at Rs 0 (USD 0; last recorded rate 94.2754 from 14 Nov, xflowpay; no dated rate found today, so kept). Ledger has 0 confirmed payments and 0 approved costs: revenue Rs 0, costs Rs 0, profit Rs 0 this week and to date. Revenue per cycle of work Rs 0. Flag: 9 ventures took pod or research time this week (bowl-league, change-order, consign-ledger, osha-log, rfi-log, tc-desk, tech-pack, temp-log, work-order) and none reached live"
+        "at": "2026-11-29T12:13:04.171Z",
+        "action": "Confirmed revenue Rs 0 (no live product, ledger unchanged)"
       },
-      "actions": 40
+      "actions": 41
     },
     {
       "id": "legal",
@@ -3091,6 +3091,55 @@
   },
   "log": [
     {
+      "at": "2026-11-29T12:13:04.207Z",
+      "agent": "support",
+      "action": "No live venture, no messages",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:13:04.171Z",
+      "agent": "finance",
+      "action": "Confirmed revenue Rs 0 (no live product, ledger unchanged)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:13:04.134Z",
+      "agent": "data",
+      "action": "No live venture, no counts to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:13:04.089Z",
+      "agent": "security",
+      "action": "Secret scan of the repo: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:13:04.041Z",
+      "agent": "devops",
+      "action": "HQ 200, data 200, CI success, 0 live products to check; watchdog.js all checks passed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:13:03.999Z",
+      "agent": "ops",
+      "action": "Standup 12:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 12:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or on needs-owner 21. Ops fixed ap-company-8 times that were stamped 17:30 UTC, in the future, to the real 11:46 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:12:31.300Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T11:46:28.138Z",
       "agent": "ops",
       "action": "Weekly review closed: P and L Rs 0, no kills or scaling possible, ap-company-8 decided, agents idle, check green",
@@ -3600,56 +3649,7 @@
       "action": "Screened 4 US ideas (seodata.dev US 07:14 UTC, page one on WebSearch 07:15 UTC), 0 passed config.ideaScreen. HVAC load calculation: hvac load calculation 3,600 a month, hvac load calculator 2,900, manual j calculation 2,900 (api.seodata.dev/v1/keyword?q=hvac+load+calculator&country=us), but page one is ACCA (acca.org/Manual-J), DOE and NREL PDFs, trade guides (hvacrschool.com/manual-j-load-calculations) and an existing free calculator (simeononsecurity.github.io/Manual-J-Load-Calculator), and permit grade Manual J reports carry a code compliance promise, so it fails the free gap, ap-company-7 and legal risk. Tattoo consent form: 1,900 a month plus tattoo waiver form 480 (api.seodata.dev/v1/keyword?q=tattoo+consent+form&country=us), but page one is state and county health PDFs (health.mn.gov/facilities/providers/bodyart/docs/consentformtp.pdf) and free form builder templates (zoho.com/forms/templates/consent-forms/tattoo-consent-form.html, typeform.com/templates/tattoo-consent-form-template, form.jotform.com/231912275303045), and the form collects health disclosures, so it fails the free gap, ap-company-7 and the least data rule. Food truck POS: 1,900 a month for pos system for food trucks but CPC 63 USD shows card processors own it and payments are regulated, fails. Music lesson scheduling software: 70 a month, fails volume. Nothing added",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T07:13:04.984Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch: HVAC load calculation, tattoo consent forms, food truck POS, music lesson scheduling",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T07:12:24.584Z",
-      "agent": "ops",
-      "action": "Standup 07:12 UTC: health ok, watchdog ran 07:03 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22; all 31 ventures killed, 3 pods empty, no live URLs to check; research screens a fresh batch, CEO staffs only what passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T07:12:24.541Z",
-      "agent": "security",
-      "action": "Secret scan of the repo: no keys or tokens found",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T07:12:24.504Z",
-      "agent": "devops",
-      "action": "Health ok: watchdog ran 07:03 UTC and all checks passed (HQ 200, data 200, CI success), no platform-alert issue open, no live products to check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T07:12:09.776Z",
-      "agent": "devops",
-      "action": "Started: Platform health check",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T07:12:09.739Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T06:14:10.765Z",
-      "agent": "ops",
-      "action": "Close the cycle: agents idle, npm run check passes",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 894
+  "logTotal": 901
 }

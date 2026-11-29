@@ -7,7 +7,7 @@
   "why": "In the week to 29 Nov Research screened about 50 ideas and 0 passed; most failed on page one or a free tool, checks that cost nothing. Volume lookups ran first, so Firecrawl and seodata.dev credits ran out and Research logged 18 blocked cycles (company/log/research.company.json) waiting on credits for ideas the free check would have killed.",
   "costINR": 0,
   "status": "decided",
-  "createdAt": "2026-11-29T17:30:00.000Z",
+  "createdAt": "2026-11-29T11:46:11.000Z",
   "options": [
     {
       "option": "Do nothing for now: keep the current screen order",
@@ -37,7 +37,7 @@
   "decision": {
     "choice": "Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already logged as failed",
     "reason": "Same zero cost and reversibility as doing nothing, keeps every gate intact, and removes the single cause of this week's 18 blocked research cycles, so more ideas get a complete screen per day.",
-    "decidedAt": "2026-11-29T17:30:00.000Z",
+    "decidedAt": "2026-11-29T11:46:11.000Z",
     "decidedBy": "ceo"
   },
   "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/24"
