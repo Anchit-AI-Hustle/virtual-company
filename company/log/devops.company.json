@@ -460,5 +460,12 @@
     "action": "Lights on: health.json ok, watchdog runs succeeding every 15 minutes, 0 live products to check",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T05:12:56.046Z",
+    "agent": "devops",
+    "action": "No live product to check: every venture is killed; health.json ok since 28 Nov 09:00 UTC",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
