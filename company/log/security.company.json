@@ -481,5 +481,12 @@
     "action": "Started: Secret scan of the repo",
     "ventureId": null,
     "kind": "start"
+  },
+  {
+    "at": "2026-11-29T01:14:25.289Z",
+    "agent": "security",
+    "action": "Secret scan clean: no API keys, tokens or private keys in the repo",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

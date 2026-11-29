@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T01:12:45.380Z",
+  "builtAt": "2026-11-29T01:14:27.568Z",
   "report": {
     "date": "2026-11-28",
     "text": "# Morning report, 2026-11-28\n\nBuilt from the company's books at 07:45 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day: lights on, Research blocked on search volume credits until about 22:14 UTC, 0 open ideas, 0 pods, Rs 0 revenue; agents idle; Arya: Pods stay empty: 0 open ideas and none can be screened until search volume tools return at about 22:14 UTC; no new decision needed,...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 01:59 (success), no platform alerts, no owner-chat issue, no comments on decided issues 16, 18...\n- Strategy and Data: Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO search volume refused before running, daily allowance refreshes in about 20 hours,...; Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO via Alexandria refused before running, allowance refreshes about 22:14 UTC); no other...; Meera (blocked): Blocked: Firecrawl still out of credits (allowance resets 2026-11-28 22:14 UTC), so DataForSEO via Alexandria cannot run; no Google Ads...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan clean: no keys or tokens in tracked files; Neel: No live products to check; watchdog confirms HQ 200, data 200, CI success; Neel: Lights on: 0 live products to check; HQ data current; watchdog ran 00:59 UTC (success)\n- Growth, Sales and Support: Priya: No live venture and no open owner-chat issue, so no messages to handle\n- Finance, Legal and People: Nikhil: Revenue Rs 0 confirmed (ledger empty); no live product, no spend; Nikhil: Books: revenue Rs 0, costs Rs 0 (company/ledger.json empty); no rate recorded, no live product needs one; Nikhil: Revenue confirmed Rs 0 (no live product, ledger unchanged)\n- Venture leads: Kabeer on rfi-log: rfi-log validated: 5 new sourced signals (2 GC forum asks, r/ConstructionManagers thread, Knowify USD 99 a month, Payhip USD 19 kit);...; Anika on tc-desk: Blocked: needs reviewers: research, sizing, ceo; Anika on tc-desk: Validated with 8 sourced signals: paid tools from USD 69 to 99 a month with capped free tiers, TCs paid USD 300 to 750 a file, Fiverr TC...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 28 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Change Order Form: killed, Consignor Ledger: killed, RFI Log: killed, Closing Desk: killed, Work Order Maker: killed.\n\n## Decisions the agents made\n- Staff only ideas whose page one our own pages can beat: Add a page one rankability check to the screen before staffing, so pods go only to ideas whose buyer terms are held by forums, PDFs, thin templates or small....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1591,16 +1591,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
-      "since": "2026-11-29T00:14:57.774Z",
+      "state": "done",
+      "task": "Pods stay empty: all 6 ideas screened this cycle failed (offer letters, jewellery and pharmacy billing on page one held by Indeed, Zoho, Tally, Vyapar and free tiers; RA bill under 1,000 buyer searches; letterheads on free makers); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
+      "since": "2026-11-29T01:14:25.457Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T00:14:46.694Z",
-        "action": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed"
+        "at": "2026-11-29T01:14:25.457Z",
+        "action": "Pods stay empty: all 6 ideas screened this cycle failed (offer letters, jewellery and pharmacy billing on page one held by Indeed, Zoho, Tally, Vyapar and free tiers; RA bill under 1,000 buyer searches; letterheads on free makers); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed"
       },
-      "actions": 129
+      "actions": 131
     },
     {
       "id": "ops",
@@ -1629,16 +1629,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)",
-      "since": "2026-11-29T00:14:57.732Z",
+      "state": "done",
+      "task": "Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0 passed. Offer letter generator: offer letter format 33,100 a month, but page one is in.indeed.com, resources.workable.com, zoho.com/in/payroll, greythr.com, keka.com, naukri.com, and free generators exist (zoho.com/recruit/free-offer-letter.html, hrone.cloud/tools/employment-contract-letter-generator), so it fails ap-company-7 and the free gap. Jewellery billing software: 720 plus jewellery software 1,900 a month, page one is tallysolutions.com/billing-software/jewellery, vyaparapp.in/pos-software/jewellery, mybillbook.in, gimbooks.com, getswipe.in, margcompusoft.com, busy.in, a free tier on vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop; fails page one. Pharmacy billing software: 1,000 plus pharmacy software 1,900 a month, page one is vyaparapp.in/free/billing-software-for-retail-shop/chemist-store, tallysolutions.com, Marg, busy.in/accounting-software/pharmacy, indiamart vendors; fails page one and free gap. Civil contractor RA bill and measurement book: ra bill format 260 and measurement book format 320 a month, the rest is meaning and full form lookups; under 1,000 buyer searches. Rate analysis: 1,900 a month but informational and PDF lookups (rate analysis of civil works pdf 320), no paid price page found; not added. Letterhead maker: 4,400 a month, free online makers dominate (create letterhead online 2,900); fails free gap",
+      "since": "2026-11-29T01:14:25.379Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T00:14:46.611Z",
-        "action": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)"
+        "at": "2026-11-29T01:14:25.379Z",
+        "action": "Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0 passed. Offer letter generator: offer letter format 33,100 a month, but page one is in.indeed.com, resources.workable.com, zoho.com/in/payroll, greythr.com, keka.com, naukri.com, and free generators exist (zoho.com/recruit/free-offer-letter.html, hrone.cloud/tools/employment-contract-letter-generator), so it fails ap-company-7 and the free gap. Jewellery billing software: 720 plus jewellery software 1,900 a month, page one is tallysolutions.com/billing-software/jewellery, vyaparapp.in/pos-software/jewellery, mybillbook.in, gimbooks.com, getswipe.in, margcompusoft.com, busy.in, a free tier on vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop; fails page one. Pharmacy billing software: 1,000 plus pharmacy software 1,900 a month, page one is vyaparapp.in/free/billing-software-for-retail-shop/chemist-store, tallysolutions.com, Marg, busy.in/accounting-software/pharmacy, indiamart vendors; fails page one and free gap. Civil contractor RA bill and measurement book: ra bill format 260 and measurement book format 320 a month, the rest is meaning and full form lookups; under 1,000 buyer searches. Rate analysis: 1,900 a month but informational and PDF lookups (rate analysis of civil works pdf 320), no paid price page found; not added. Letterhead maker: 4,400 a month, free online makers dominate (create letterhead online 2,900); fails free gap"
       },
-      "actions": 140
+      "actions": 142
     },
     {
       "id": "data",
@@ -1781,16 +1781,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "working",
-      "task": "Secret scan of the repo",
-      "since": "2026-11-29T01:12:44.904Z",
+      "state": "done",
+      "task": "Secret scan clean: no API keys, tokens or private keys in the repo",
+      "since": "2026-11-29T01:14:25.289Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T01:12:44.904Z",
-        "action": "Started: Secret scan of the repo"
+        "at": "2026-11-29T01:14:25.289Z",
+        "action": "Secret scan clean: no API keys, tokens or private keys in the repo"
       },
-      "actions": 71
+      "actions": 72
     },
     {
       "id": "growth",
@@ -2963,6 +2963,41 @@
   },
   "log": [
     {
+      "at": "2026-11-29T01:14:25.457Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: all 6 ideas screened this cycle failed (offer letters, jewellery and pharmacy billing on page one held by Indeed, Zoho, Tally, Vyapar and free tiers; RA bill under 1,000 buyer searches; letterheads on free makers); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T01:14:25.424Z",
+      "agent": "ceo",
+      "action": "Started: Decide whether to staff a pod",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T01:14:25.379Z",
+      "agent": "research",
+      "action": "Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0 passed. Offer letter generator: offer letter format 33,100 a month, but page one is in.indeed.com, resources.workable.com, zoho.com/in/payroll, greythr.com, keka.com, naukri.com, and free generators exist (zoho.com/recruit/free-offer-letter.html, hrone.cloud/tools/employment-contract-letter-generator), so it fails ap-company-7 and the free gap. Jewellery billing software: 720 plus jewellery software 1,900 a month, page one is tallysolutions.com/billing-software/jewellery, vyaparapp.in/pos-software/jewellery, mybillbook.in, gimbooks.com, getswipe.in, margcompusoft.com, busy.in, a free tier on vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop; fails page one. Pharmacy billing software: 1,000 plus pharmacy software 1,900 a month, page one is vyaparapp.in/free/billing-software-for-retail-shop/chemist-store, tallysolutions.com, Marg, busy.in/accounting-software/pharmacy, indiamart vendors; fails page one and free gap. Civil contractor RA bill and measurement book: ra bill format 260 and measurement book format 320 a month, the rest is meaning and full form lookups; under 1,000 buyer searches. Rate analysis: 1,900 a month but informational and PDF lookups (rate analysis of civil works pdf 320), no paid price page found; not added. Letterhead maker: 4,400 a month, free online makers dominate (create letterhead online 2,900); fails free gap",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T01:14:25.332Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh India batch: offer letters, jewellery billing, pharmacy billing, civil contractor billing, letterheads",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T01:14:25.289Z",
+      "agent": "security",
+      "action": "Secret scan clean: no API keys, tokens or private keys in the repo",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T01:12:44.904Z",
       "agent": "security",
       "action": "Started: Secret scan of the repo",
@@ -3486,42 +3521,7 @@
       "action": "Lights on: HQ returns 200, 0 live products to check; health.json ok since 09:00 UTC, watchdog.js all checks passed, no platform-alert issues",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-28T17:13:10.776Z",
-      "agent": "ops",
-      "action": "Standup 17:13 UTC: npm run check 44 of 44 pass, health ok, 0 platform alerts, watchdog ran 17:01 UTC, no owner comments on decided issues 16, 18, 22 or needs-owner 21, 0 active ventures and 0 live products; Research retries the 3 unmeasured terms",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T17:12:39.881Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-28T16:13:34.240Z",
-      "agent": "ops",
-      "action": "Closed the cycle: agents idle except research (blocked on search volume tools until about 22:14 UTC)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T16:13:23.200Z",
-      "agent": "ceo",
-      "action": "No pod staffed: 0 open ideas, 0 of 2 newly screened ideas pass config.ideaScreen (page one held by vendors); pods stay empty until Research has a sourced pass; ap-company-6 (issue 21) still the open ask to the owner, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T16:13:23.160Z",
-      "agent": "research",
-      "action": "Blocked: Cannot measure punch list, preventive maintenance or banquet event order: seodata.dev rate limited at 16:16 UTC after 2 lookups (more needs an email signup in the owner's name), Firecrawl out of credits until about 22:14 UTC",
-      "ventureId": null,
-      "kind": "blocked"
     }
   ],
-  "logTotal": 767
+  "logTotal": 772
 }
