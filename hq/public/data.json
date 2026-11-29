@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T07:12:25.025Z",
+  "builtAt": "2026-11-29T07:13:05.439Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1591,16 +1591,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept all 3 pods empty: neither idea screened this cycle (notary journal, pilot logbook) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "since": "2026-11-29T06:14:09.817Z",
+      "state": "done",
+      "task": "Kept all 3 pods empty: none of the 4 ideas screened this cycle (HVAC load calculation, tattoo consent forms, food truck POS, music lesson scheduling) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
+      "since": "2026-11-29T07:13:05.047Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T06:13:58.015Z",
-        "action": "Kept all 3 pods empty: neither idea screened this cycle (notary journal, pilot logbook) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed"
+        "at": "2026-11-29T07:13:05.047Z",
+        "action": "Kept all 3 pods empty: none of the 4 ideas screened this cycle (HVAC load calculation, tattoo consent forms, food truck POS, music lesson scheduling) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed"
       },
-      "actions": 137
+      "actions": 138
     },
     {
       "id": "ops",
@@ -1629,16 +1629,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 2 US ideas (seodata.dev US, page one on WebSearch 06:15 UTC; Firecrawl out of credits until 22:14 UTC), 0 passed config.ideaScreen. Notary journal: 2,400 a month plus notary logs 320 (api.seodata.dev/v1/keyword?q=notary+journal&country=us) and people pay (Jurat Notary eJournal 19 USD a month, intercom.help/jurat-inc/en/articles/8905329-plans-pricing; NotaryAct 4.99 USD a month, apps.apple.com/us/app/notaryact-electronic-journal/id577611054), but page one for notary journal and notary log book is state PDFs and bookstore listings for paper journals, so searchers mostly want a printed book, electronic notary journal has only 210 a month, AAN already gives members a free e-journal (notarypublicstamps.com/articles/free-notary-e-journal-for-aan-members), and the records hold signers' ID details under state rules (Arizona traditional notaries must keep paper, nationalnotary.org/notary-bulletin/blog/2014/10/what-every-notary-needs-to-know-about-journals), which fails intent, free gap and legal risk. Pilot logbook: 2,900 a month plus flight logbook 2,900 (api.seodata.dev/v1/keyword?q=pilot+logbook&country=us), but page one holds Wikipedia, ForeFlight (foreflight.com/logbook), Safelog and the free Logbook.aero app (apps.apple.com/us/app/id879530289), so it fails the free gap and ap-company-7. Nothing added",
-      "since": "2026-11-29T06:14:09.939Z",
+      "state": "done",
+      "task": "Screened 4 US ideas (seodata.dev US 07:14 UTC, page one on WebSearch 07:15 UTC), 0 passed config.ideaScreen. HVAC load calculation: hvac load calculation 3,600 a month, hvac load calculator 2,900, manual j calculation 2,900 (api.seodata.dev/v1/keyword?q=hvac+load+calculator&country=us), but page one is ACCA (acca.org/Manual-J), DOE and NREL PDFs, trade guides (hvacrschool.com/manual-j-load-calculations) and an existing free calculator (simeononsecurity.github.io/Manual-J-Load-Calculator), and permit grade Manual J reports carry a code compliance promise, so it fails the free gap, ap-company-7 and legal risk. Tattoo consent form: 1,900 a month plus tattoo waiver form 480 (api.seodata.dev/v1/keyword?q=tattoo+consent+form&country=us), but page one is state and county health PDFs (health.mn.gov/facilities/providers/bodyart/docs/consentformtp.pdf) and free form builder templates (zoho.com/forms/templates/consent-forms/tattoo-consent-form.html, typeform.com/templates/tattoo-consent-form-template, form.jotform.com/231912275303045), and the form collects health disclosures, so it fails the free gap, ap-company-7 and the least data rule. Food truck POS: 1,900 a month for pos system for food trucks but CPC 63 USD shows card processors own it and payments are regulated, fails. Music lesson scheduling software: 70 a month, fails volume. Nothing added",
+      "since": "2026-11-29T07:13:05.015Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T06:13:57.982Z",
-        "action": "Screened 2 US ideas (seodata.dev US, page one on WebSearch 06:15 UTC; Firecrawl out of credits until 22:14 UTC), 0 passed config.ideaScreen. Notary journal: 2,400 a month plus notary logs 320 (api.seodata.dev/v1/keyword?q=notary+journal&country=us) and people pay (Jurat Notary eJournal 19 USD a month, intercom.help/jurat-inc/en/articles/8905329-plans-pricing; NotaryAct 4.99 USD a month, apps.apple.com/us/app/notaryact-electronic-journal/id577611054), but page one for notary journal and notary log book is state PDFs and bookstore listings for paper journals, so searchers mostly want a printed book, electronic notary journal has only 210 a month, AAN already gives members a free e-journal (notarypublicstamps.com/articles/free-notary-e-journal-for-aan-members), and the records hold signers' ID details under state rules (Arizona traditional notaries must keep paper, nationalnotary.org/notary-bulletin/blog/2014/10/what-every-notary-needs-to-know-about-journals), which fails intent, free gap and legal risk. Pilot logbook: 2,900 a month plus flight logbook 2,900 (api.seodata.dev/v1/keyword?q=pilot+logbook&country=us), but page one holds Wikipedia, ForeFlight (foreflight.com/logbook), Safelog and the free Logbook.aero app (apps.apple.com/us/app/id879530289), so it fails the free gap and ap-company-7. Nothing added"
+        "at": "2026-11-29T07:13:05.015Z",
+        "action": "Screened 4 US ideas (seodata.dev US 07:14 UTC, page one on WebSearch 07:15 UTC), 0 passed config.ideaScreen. HVAC load calculation: hvac load calculation 3,600 a month, hvac load calculator 2,900, manual j calculation 2,900 (api.seodata.dev/v1/keyword?q=hvac+load+calculator&country=us), but page one is ACCA (acca.org/Manual-J), DOE and NREL PDFs, trade guides (hvacrschool.com/manual-j-load-calculations) and an existing free calculator (simeononsecurity.github.io/Manual-J-Load-Calculator), and permit grade Manual J reports carry a code compliance promise, so it fails the free gap, ap-company-7 and legal risk. Tattoo consent form: 1,900 a month plus tattoo waiver form 480 (api.seodata.dev/v1/keyword?q=tattoo+consent+form&country=us), but page one is state and county health PDFs (health.mn.gov/facilities/providers/bodyart/docs/consentformtp.pdf) and free form builder templates (zoho.com/forms/templates/consent-forms/tattoo-consent-form.html, typeform.com/templates/tattoo-consent-form-template, form.jotform.com/231912275303045), and the form collects health disclosures, so it fails the free gap, ap-company-7 and the least data rule. Food truck POS: 1,900 a month for pos system for food trucks but CPC 63 USD shows card processors own it and payments are regulated, fails. Music lesson scheduling software: 70 a month, fails volume. Nothing added"
       },
-      "actions": 152
+      "actions": 154
     },
     {
       "id": "data",
@@ -2963,6 +2963,27 @@
   },
   "log": [
     {
+      "at": "2026-11-29T07:13:05.047Z",
+      "agent": "ceo",
+      "action": "Kept all 3 pods empty: none of the 4 ideas screened this cycle (HVAC load calculation, tattoo consent forms, food truck POS, music lesson scheduling) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T07:13:05.015Z",
+      "agent": "research",
+      "action": "Screened 4 US ideas (seodata.dev US 07:14 UTC, page one on WebSearch 07:15 UTC), 0 passed config.ideaScreen. HVAC load calculation: hvac load calculation 3,600 a month, hvac load calculator 2,900, manual j calculation 2,900 (api.seodata.dev/v1/keyword?q=hvac+load+calculator&country=us), but page one is ACCA (acca.org/Manual-J), DOE and NREL PDFs, trade guides (hvacrschool.com/manual-j-load-calculations) and an existing free calculator (simeononsecurity.github.io/Manual-J-Load-Calculator), and permit grade Manual J reports carry a code compliance promise, so it fails the free gap, ap-company-7 and legal risk. Tattoo consent form: 1,900 a month plus tattoo waiver form 480 (api.seodata.dev/v1/keyword?q=tattoo+consent+form&country=us), but page one is state and county health PDFs (health.mn.gov/facilities/providers/bodyart/docs/consentformtp.pdf) and free form builder templates (zoho.com/forms/templates/consent-forms/tattoo-consent-form.html, typeform.com/templates/tattoo-consent-form-template, form.jotform.com/231912275303045), and the form collects health disclosures, so it fails the free gap, ap-company-7 and the least data rule. Food truck POS: 1,900 a month for pos system for food trucks but CPC 63 USD shows card processors own it and payments are regulated, fails. Music lesson scheduling software: 70 a month, fails volume. Nothing added",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T07:13:04.984Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch: HVAC load calculation, tattoo consent forms, food truck POS, music lesson scheduling",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T07:12:24.584Z",
       "agent": "ops",
       "action": "Standup 07:12 UTC: health ok, watchdog ran 07:03 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22; all 31 ventures killed, 3 pods empty, no live URLs to check; research screens a fresh batch, CEO staffs only what passes",
@@ -3500,28 +3521,7 @@
       "action": "Pods stay empty: no idea passed config.ideaScreen and the ap-company-7 page one check this cycle; staffing only on a sourced pass",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-28T22:16:16.430Z",
-      "agent": "research",
-      "action": "Screened 5 India ideas (DataForSEO Google Ads India via Firecrawl Alexandria, request 2ca43dfb, 28 Nov 22:14 UTC; page one on Firecrawl India and WebSearch), 0 passed. Bar bending schedule: 4,400 a month, paid RGS Rebar Rs 6,600 a month (viskartech.com/global/products/rgsrebar/purchase), Rs 1,000 a month listing (indiamart.com/proddetail/software-for-bar-bending-schedule-bbs-2854592891530.html), page one mostly scribd, slideshare, pinterest, youtube and blogs, but the free IS 2502 BBS tool with Excel and PDF export ranks 9 in India (infralens.in/tools/bbs), so a free tool on page one does the job. Interior design quotation format: 1,900 a month, free online maker at 1 (refrens.com/interior-quotation-format) plus interiorcalculator.com free BOQ. Job card format: 4,400 a month, free makers on page one (rebota.in/formats/job-card-format, template.net/job-card). Question paper generator: 1,900 a month, page one is vendors plus a free maker (paperly.letsmakeit.in). Bank statement converter: 33,100 a month but free converters (aiaccountant.com/resources/bank-statement-converter, taxfetchindia.com/tools/bank-pdf-to-excel) and overlaps killed csv-qbo. Measured but not yet page one checked: visitor management system 4,400, delivery challan format 8,100, proforma invoice format 9,900, purchase order format 12,100",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T22:16:16.335Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh India batch: 97 buyer terms measured on DataForSEO, page one on Firecrawl India and WebSearch",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-28T22:12:20.723Z",
-      "agent": "security",
-      "action": "Secret scan clean: no keys, tokens or private keys in tracked files",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 820
+  "logTotal": 823
 }
