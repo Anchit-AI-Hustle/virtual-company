@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T18:13:27.453Z",
+  "builtAt": "2026-11-29T19:13:12.974Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Cycle closed: agents idle, check green, pushed",
-      "since": "2026-11-29T18:13:22.427Z",
+      "state": "done",
+      "task": "Standup 19:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 19:11 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
+      "since": "2026-11-29T19:13:12.401Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:13:17.297Z",
-        "action": "Cycle closed: agents idle, check green, pushed"
+        "at": "2026-11-29T19:13:12.401Z",
+        "action": "Standup 19:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 19:11 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order"
       },
-      "actions": 207
+      "actions": 209
     },
     {
       "id": "research",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "No live product to check: every venture is killed; HQ returns 200 and health.json ok",
-      "since": "2026-11-29T18:13:17.028Z",
+      "state": "done",
+      "task": "No live product to check: all 32 ventures killed, nothing served on a venture subdomain",
+      "since": "2026-11-29T19:13:12.446Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:12:18.126Z",
-        "action": "No live product to check: every venture is killed; HQ returns 200 and health.json ok"
+        "at": "2026-11-29T19:13:12.446Z",
+        "action": "No live product to check: all 32 ventures killed, nothing served on a venture subdomain"
       },
-      "actions": 84
+      "actions": 85
     },
     {
       "id": "security",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "No revenue to record: 0 live products, ledger unchanged at Rs 0",
-      "since": "2026-11-29T18:13:17.139Z",
+      "state": "done",
+      "task": "Revenue so far Rs 0 (company/ledger.json); no live product, nothing to record",
+      "since": "2026-11-29T19:13:12.480Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:12:18.258Z",
-        "action": "No revenue to record: 0 live products, ledger unchanged at Rs 0"
+        "at": "2026-11-29T19:13:12.480Z",
+        "action": "Revenue so far Rs 0 (company/ledger.json); no live product, nothing to record"
       },
-      "actions": 45
+      "actions": 46
     },
     {
       "id": "legal",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-11-29T19:13:12.480Z",
+      "agent": "finance",
+      "action": "Revenue so far Rs 0 (company/ledger.json); no live product, nothing to record",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T19:13:12.446Z",
+      "agent": "devops",
+      "action": "No live product to check: all 32 ventures killed, nothing served on a venture subdomain",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T19:13:12.401Z",
+      "agent": "ops",
+      "action": "Standup 19:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 19:11 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T19:13:04.540Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T18:13:17.297Z",
       "agent": "ops",
       "action": "Cycle closed: agents idle, check green, pushed",
@@ -3621,35 +3649,7 @@
       "action": "Idea list: 0 open ideas to rescore. Learned this week: 9 of 9 cases failed on distribution or competitionGap 2 because vendors hold page one; next batch leans on terms where page one is forums, PDFs and templates, per ap-company-7",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:46:19.611Z",
-      "agent": "ceo",
-      "action": "Kill rules: 0 ventures open (32 of 32 killed), none in validating or live, so nothing to kill and nothing at a survival number to scale. Killed pages cost nothing and none is served (seatwise paused under ap-seatwise-3)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.468Z",
-      "agent": "people",
-      "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.425Z",
-      "agent": "people",
-      "action": "Score people (Kavya): 2 of 5. Missed the weekly scoring on 22 Nov; first full scoring since 15 Nov is this one",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T11:45:48.385Z",
-      "agent": "people",
-      "action": "Score legal (Vikram): 4 of 5. Flagged HVAC Manual J, PF ECR and label crop ideas on legal promise and statutory risk; used by the screen",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 965
+  "logTotal": 969
 }
