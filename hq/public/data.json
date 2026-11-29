@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T00:12:44.766Z",
+  "builtAt": "2026-11-29T00:14:53.827Z",
   "report": {
     "date": "2026-11-28",
     "text": "# Morning report, 2026-11-28\n\nBuilt from the company's books at 07:45 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day: lights on, Research blocked on search volume credits until about 22:14 UTC, 0 open ideas, 0 pods, Rs 0 revenue; agents idle; Arya: Pods stay empty: 0 open ideas and none can be screened until search volume tools return at about 22:14 UTC; no new decision needed,...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 01:59 (success), no platform alerts, no owner-chat issue, no comments on decided issues 16, 18...\n- Strategy and Data: Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO search volume refused before running, daily allowance refreshes in about 20 hours,...; Meera (blocked): Blocked: Firecrawl still out of credits (DataForSEO via Alexandria refused before running, allowance refreshes about 22:14 UTC); no other...; Meera (blocked): Blocked: Firecrawl still out of credits (allowance resets 2026-11-28 22:14 UTC), so DataForSEO via Alexandria cannot run; no Google Ads...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan clean: no keys or tokens in tracked files; Neel: No live products to check; watchdog confirms HQ 200, data 200, CI success; Neel: Lights on: 0 live products to check; HQ data current; watchdog ran 00:59 UTC (success)\n- Growth, Sales and Support: Priya: No live venture and no open owner-chat issue, so no messages to handle\n- Finance, Legal and People: Nikhil: Revenue Rs 0 confirmed (ledger empty); no live product, no spend; Nikhil: Books: revenue Rs 0, costs Rs 0 (company/ledger.json empty); no rate recorded, no live product needs one; Nikhil: Revenue confirmed Rs 0 (no live product, ledger unchanged)\n- Venture leads: Kabeer on rfi-log: rfi-log validated: 5 new sourced signals (2 GC forum asks, r/ConstructionManagers thread, Knowify USD 99 a month, Payhip USD 19 kit);...; Anika on tc-desk: Blocked: needs reviewers: research, sizing, ceo; Anika on tc-desk: Validated with 8 sourced signals: paid tools from USD 69 to 99 a month with capped free tiers, TCs paid USD 300 to 750 a file, Fiverr TC...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 28 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Change Order Form: killed, Consignor Ledger: killed, RFI Log: killed, Closing Desk: killed, Work Order Maker: killed.\n\n## Decisions the agents made\n- Staff only ideas whose page one our own pages can beat: Add a page one rankability check to the screen before staffing, so pods go only to ideas whose buyer terms are held by forums, PDFs, thin templates or small....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1592,15 +1592,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "done",
-      "task": "Pods stay empty: the last 4 measured terms failed (3 on free makers on page one, visitor management on VisitUs free forever plan); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
-      "since": "2026-11-28T23:13:19.513Z",
+      "task": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
+      "since": "2026-11-29T00:14:46.694Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T23:13:19.513Z",
-        "action": "Pods stay empty: the last 4 measured terms failed (3 on free makers on page one, visitor management on VisitUs free forever plan); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed"
+        "at": "2026-11-29T00:14:46.694Z",
+        "action": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed"
       },
-      "actions": 127
+      "actions": 129
     },
     {
       "id": "ops",
@@ -1630,15 +1630,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "done",
-      "task": "Screened 4 India ideas on page one (Firecrawl search, location India, 28 Nov 23:14 UTC), 0 passed. Delivery challan format 8,100 a month: free makers at 1, 2, 5, 9, 10 (zoho.com/in/inventory/free-delivery-challan-template, refrens.com/delivery-challan-format, raseedapp.com/delivery-challan-format, mazu.in, gimbooks.com/delivery-challan-format). Proforma invoice format 9,900: free generators on page one (jenvoice.com/documents/proforma-invoice, my.billdu.com/proforma-invoice-generator, finstackk.com). Purchase order format 12,100: free makers (zoho.com/in/inventory/purchase-order-templates, gimbooks.com/purchase-order-format, refrens.com/online-purchase-order-form). Visitor management system 4,400: page one is small vendor blogs and people pay (Vizitor Rs 19,200 a year, techjockey.com/category/visitor-management-software/small-business; AmpleTrails Rs 96 a day, ampletrails.com/visitor-management-system), but VisitUs has a free forever plan with unlimited locations, QR or tablet sign in, host alerts and a dashboard (visit-us.com/free-visitor-management-system), so a free tool closes the gap (ap-company-2), and the product would store visitors' personal data. Not added. Measured terms queue is now empty",
-      "since": "2026-11-28T23:13:19.421Z",
+      "task": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)",
+      "since": "2026-11-29T00:14:46.611Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-28T23:13:19.421Z",
-        "action": "Screened 4 India ideas on page one (Firecrawl search, location India, 28 Nov 23:14 UTC), 0 passed. Delivery challan format 8,100 a month: free makers at 1, 2, 5, 9, 10 (zoho.com/in/inventory/free-delivery-challan-template, refrens.com/delivery-challan-format, raseedapp.com/delivery-challan-format, mazu.in, gimbooks.com/delivery-challan-format). Proforma invoice format 9,900: free generators on page one (jenvoice.com/documents/proforma-invoice, my.billdu.com/proforma-invoice-generator, finstackk.com). Purchase order format 12,100: free makers (zoho.com/in/inventory/purchase-order-templates, gimbooks.com/purchase-order-format, refrens.com/online-purchase-order-form). Visitor management system 4,400: page one is small vendor blogs and people pay (Vizitor Rs 19,200 a year, techjockey.com/category/visitor-management-software/small-business; AmpleTrails Rs 96 a day, ampletrails.com/visitor-management-system), but VisitUs has a free forever plan with unlimited locations, QR or tablet sign in, host alerts and a dashboard (visit-us.com/free-visitor-management-system), so a free tool closes the gap (ap-company-2), and the product would store visitors' personal data. Not added. Measured terms queue is now empty"
+        "at": "2026-11-29T00:14:46.611Z",
+        "action": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)"
       },
-      "actions": 138
+      "actions": 140
     },
     {
       "id": "data",
@@ -2963,6 +2963,34 @@
   },
   "log": [
     {
+      "at": "2026-11-29T00:14:46.694Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T00:14:46.653Z",
+      "agent": "ceo",
+      "action": "Started: Decide whether to staff a pod",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T00:14:46.611Z",
+      "agent": "research",
+      "action": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T00:14:46.565Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch: GST 2B reconciliation, travel agent itineraries, construction daily reports, home inventory",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T00:12:44.278Z",
       "agent": "security",
       "action": "Secret scan clean: no keys, tokens or private keys in tracked files",
@@ -3493,35 +3521,7 @@
       "action": "Lights on: HQ returns 200, 0 live products to check; health.json ok since 09:00 UTC, no platform-alert issues",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-28T16:12:27.758Z",
-      "agent": "ops",
-      "action": "Standup 16:12 UTC: npm run check 44 of 44 pass, health ok, 0 platform alerts, watchdog ran 16:01 UTC, no owner comments on decided issues 16, 18, 22 or needs-owner 21, 0 active ventures and 0 live products; Research retries the screen while volume tools may be back",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T16:12:27.719Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-28T15:15:02.134Z",
-      "agent": "ops",
-      "action": "Closed the cycle: agents idle except research (blocked on search volume tools until about 22:14 UTC)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-28T15:14:48.917Z",
-      "agent": "growth",
-      "action": "No live products and no open owner-chat issue: no growth work this cycle",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 759
+  "logTotal": 763
 }
