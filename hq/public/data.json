@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T13:12:57.980Z",
+  "builtAt": "2026-11-29T13:13:54.623Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
+      "state": "done",
       "task": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
-      "since": "2026-11-29T12:14:25.229Z",
+      "since": "2026-11-29T13:13:52.498Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T12:14:25.118Z",
+        "at": "2026-11-29T13:13:52.498Z",
         "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask"
       },
-      "actions": 150
+      "actions": 151
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 12:15 UTC, no volume lookups spent), 0 passed. Film budget template: page one is Airtable, Smartsheet, Jotform, StudioBinder, No Film School, Wrapbook and ClickUp free templates (airtable.com/templates/film-budget/expfmP8OvjlCPWgw8, studiobinder.com/blog/free-film-budget-template), 2 of 10 weak, fails ap-company-7. Sports card inventory app: Jotform app template and a dozen free iOS trackers (apps.apple.com/us/app/binder-sports-card-tracker/id6742280637, apps.apple.com/app/id1506273391), free gap closed. Vending route software: SourceForge, GetApp, G2, Cantaloupe and VendSoft own page one (sourceforge.net/software/product/VendSoft, cantaloupe.com/software-seed-cashless-plus), 2 of 10 weak. Pest control software: Capterra, G2, SafetyCulture, Jobber, WorkWave and Housecall Pro (capterra.com/pest-control-software/s/web-based, workwave.com/pest-control-software), 0 weak. Photography pricing calculator: free calculators already do the job on page one (imagen-ai.com/tools/photography-pricing-calculator, fotostudio.io/en/photography-price-calculator, napcp.com/pricing-calculator). Also checked the log first: reseller inventory, crosslisting, estate sale and line sheet already failed on volume",
-      "since": "2026-11-29T12:14:25.196Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 13:16 UTC, no volume lookups spent), 0 passed. Music teacher studio software: page one is My Music Staff, MakeMusic Studio, Teachworks, Capterra, Software Advice, GetApp and SourceForge (mymusicstaff.com, capterra.com/p/148451/my-music-staff), 1 to 2 of 10 weak, fails ap-company-7. Electronic lab notebook: page one is Wikipedia, university library guides, NIH and vendor pages (en.wikipedia.org/wiki/Electronic_lab_notebook, labarchives.com, benchling.com/what-is-an-electronic-lab-notebook), and free ELNs already close the gap (LabArchives free tier, Benchling for academics), so freeGap fails. Tattoo shop software: Zenoti, DaySmart, GlossGenius, Capterra, SourceForge and best-of lists own page one (capterra.com/p/186802/TattooPro, daysmart.com/bodyart), 1 of 10 weak. Marina management software: G2, SourceForge, Capterra, GetApp, Slashdot, Dockwa and Aspira (g2.com/categories/marina-management, marinas.dockwa.com), 0 of 10 weak. Wedding planner software: SourceForge, Capterra, Planning Pod, EventPro, Slashdot and App Store listings (sourceforge.net/software/wedding-planning, planningpod.com/weddings/wedding-software.cfm), 1 of 10 weak, and wedding budget overlaps killed shaadi-budget",
+      "since": "2026-11-29T13:13:52.467Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T12:14:25.081Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 12:15 UTC, no volume lookups spent), 0 passed. Film budget template: page one is Airtable, Smartsheet, Jotform, StudioBinder, No Film School, Wrapbook and ClickUp free templates (airtable.com/templates/film-budget/expfmP8OvjlCPWgw8, studiobinder.com/blog/free-film-budget-template), 2 of 10 weak, fails ap-company-7. Sports card inventory app: Jotform app template and a dozen free iOS trackers (apps.apple.com/us/app/binder-sports-card-tracker/id6742280637, apps.apple.com/app/id1506273391), free gap closed. Vending route software: SourceForge, GetApp, G2, Cantaloupe and VendSoft own page one (sourceforge.net/software/product/VendSoft, cantaloupe.com/software-seed-cashless-plus), 2 of 10 weak. Pest control software: Capterra, G2, SafetyCulture, Jobber, WorkWave and Housecall Pro (capterra.com/pest-control-software/s/web-based, workwave.com/pest-control-software), 0 weak. Photography pricing calculator: free calculators already do the job on page one (imagen-ai.com/tools/photography-pricing-calculator, fotostudio.io/en/photography-price-calculator, napcp.com/pricing-calculator). Also checked the log first: reseller inventory, crosslisting, estate sale and line sheet already failed on volume"
+        "at": "2026-11-29T13:13:52.467Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 13:16 UTC, no volume lookups spent), 0 passed. Music teacher studio software: page one is My Music Staff, MakeMusic Studio, Teachworks, Capterra, Software Advice, GetApp and SourceForge (mymusicstaff.com, capterra.com/p/148451/my-music-staff), 1 to 2 of 10 weak, fails ap-company-7. Electronic lab notebook: page one is Wikipedia, university library guides, NIH and vendor pages (en.wikipedia.org/wiki/Electronic_lab_notebook, labarchives.com, benchling.com/what-is-an-electronic-lab-notebook), and free ELNs already close the gap (LabArchives free tier, Benchling for academics), so freeGap fails. Tattoo shop software: Zenoti, DaySmart, GlossGenius, Capterra, SourceForge and best-of lists own page one (capterra.com/p/186802/TattooPro, daysmart.com/bodyart), 1 of 10 weak. Marina management software: G2, SourceForge, Capterra, GetApp, Slashdot, Dockwa and Aspira (g2.com/categories/marina-management, marinas.dockwa.com), 0 of 10 weak. Wedding planner software: SourceForge, Capterra, Planning Pod, EventPro, Slashdot and App Store listings (sourceforge.net/software/wedding-planning, planningpod.com/weddings/wedding-software.cfm), 1 of 10 weak, and wedding budget overlaps killed shaadi-budget"
       },
-      "actions": 167
+      "actions": 169
     },
     {
       "id": "data",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "working",
-      "task": "Secret scan",
-      "since": "2026-11-29T13:12:57.441Z",
+      "state": "done",
+      "task": "Secret scan 13:14 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text",
+      "since": "2026-11-29T13:13:28.194Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T13:12:57.441Z",
-        "action": "Started: Secret scan"
+        "at": "2026-11-29T13:13:28.194Z",
+        "action": "Secret scan 13:14 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text"
       },
-      "actions": 86
+      "actions": 87
     },
     {
       "id": "growth",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-11-29T13:13:52.498Z",
+      "agent": "ceo",
+      "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T13:13:52.467Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 13:16 UTC, no volume lookups spent), 0 passed. Music teacher studio software: page one is My Music Staff, MakeMusic Studio, Teachworks, Capterra, Software Advice, GetApp and SourceForge (mymusicstaff.com, capterra.com/p/148451/my-music-staff), 1 to 2 of 10 weak, fails ap-company-7. Electronic lab notebook: page one is Wikipedia, university library guides, NIH and vendor pages (en.wikipedia.org/wiki/Electronic_lab_notebook, labarchives.com, benchling.com/what-is-an-electronic-lab-notebook), and free ELNs already close the gap (LabArchives free tier, Benchling for academics), so freeGap fails. Tattoo shop software: Zenoti, DaySmart, GlossGenius, Capterra, SourceForge and best-of lists own page one (capterra.com/p/186802/TattooPro, daysmart.com/bodyart), 1 of 10 weak. Marina management software: G2, SourceForge, Capterra, GetApp, Slashdot, Dockwa and Aspira (g2.com/categories/marina-management, marinas.dockwa.com), 0 of 10 weak. Wedding planner software: SourceForge, Capterra, Planning Pod, EventPro, Slashdot and App Store listings (sourceforge.net/software/wedding-planning, planningpod.com/weddings/wedding-software.cfm), 1 of 10 weak, and wedding budget overlaps killed shaadi-budget",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T13:13:41.516Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): music teacher studio software, electronic lab notebook, tattoo shop software, marina management software, wedding planner software",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T13:13:28.194Z",
+      "agent": "security",
+      "action": "Secret scan 13:14 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T13:12:57.441Z",
       "agent": "security",
       "action": "Started: Secret scan",
@@ -3621,35 +3649,7 @@
       "action": "Screened 13 ideas (seodata.dev US and IN 08:15 to 08:20 UTC, WebSearch page one 08:21 UTC), 1 passed config.ideaScreen. Passed: bowling league secretary software (bowling league software 1,600 a month, secretary software 720, api.seodata.dev/v1/keyword?q=bowling+league+software&country=us; BLS-2026 USD 155 a season, shop.cdesoftware.com/bls-2026-standard; page one 4 to 5 of 10 weak; free tools tied to Qubica or Brunswick centers or Windows). Failed: bill of lading form 4,400 a month but Jotform, FedEx and ArcBest give free BOL forms on page one; 7 India trade billing terms 0 to 210 a month; pool league 1,000 but digitalpool and free apps; pickleball 320, swim meet management 480, darts and cornhole 0, chess 70",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:16:22.014Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch: bill of lading forms, India trade billing (tent house, banquet hall, printing press, sweet shop, brick kiln), US league software (bowling, pool, darts, pickleball, swim meets, chess)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T08:12:56.148Z",
-      "agent": "growth",
-      "action": "No live products and no open owner-chat issue: no growth work this cycle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:12:56.111Z",
-      "agent": "support",
-      "action": "No live venture, no customer messages to handle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:12:56.074Z",
-      "agent": "finance",
-      "action": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 908
+  "logTotal": 912
 }
