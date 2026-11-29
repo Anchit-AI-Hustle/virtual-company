@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T13:14:05.632Z",
+  "builtAt": "2026-11-29T14:13:16.789Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Cycle closed: agents idle, check green, pushed",
-      "since": "2026-11-29T13:14:03.440Z",
+      "task": "Standup 14:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 14:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or needs-owner 21. No live products, all 32 ventures killed, pods empty: Research screens a fresh batch",
+      "since": "2026-11-29T14:13:01.574Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T13:14:03.440Z",
-        "action": "Cycle closed: agents idle, check green, pushed"
+        "at": "2026-11-29T14:13:01.574Z",
+        "action": "Standup 14:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 14:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or needs-owner 21. No live products, all 32 ventures killed, pods empty: Research screens a fresh batch"
       },
-      "actions": 192
+      "actions": 194
     },
     {
       "id": "research",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "HQ 200, data 200, CI success, 0 live products to check; watchdog.js all checks passed",
-      "since": "2026-11-29T12:14:25.269Z",
+      "state": "done",
+      "task": "HQ returns 200; no live products to check",
+      "since": "2026-11-29T14:13:07.373Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T12:13:04.041Z",
-        "action": "HQ 200, data 200, CI success, 0 live products to check; watchdog.js all checks passed"
+        "at": "2026-11-29T14:13:07.373Z",
+        "action": "HQ returns 200; no live products to check"
       },
-      "actions": 79
+      "actions": 81
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 13:14 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text",
-      "since": "2026-11-29T13:14:03.405Z",
+      "state": "done",
+      "task": "Secret scan 14:13 UTC: no key patterns in tracked files",
+      "since": "2026-11-29T14:13:07.428Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T13:13:28.194Z",
-        "action": "Secret scan 13:14 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text"
+        "at": "2026-11-29T14:13:07.428Z",
+        "action": "Secret scan 14:13 UTC: no key patterns in tracked files"
       },
-      "actions": 87
+      "actions": 88
     },
     {
       "id": "growth",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Confirmed revenue Rs 0 (no live product, ledger unchanged)",
-      "since": "2026-11-29T12:14:25.382Z",
+      "state": "done",
+      "task": "No revenue recorded: no live products; ledger unchanged",
+      "since": "2026-11-29T14:13:07.481Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T12:13:04.171Z",
-        "action": "Confirmed revenue Rs 0 (no live product, ledger unchanged)"
+        "at": "2026-11-29T14:13:07.481Z",
+        "action": "No revenue recorded: no live products; ledger unchanged"
       },
-      "actions": 41
+      "actions": 42
     },
     {
       "id": "legal",
@@ -3091,6 +3091,48 @@
   },
   "log": [
     {
+      "at": "2026-11-29T14:13:07.481Z",
+      "agent": "finance",
+      "action": "No revenue recorded: no live products; ledger unchanged",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:13:07.428Z",
+      "agent": "security",
+      "action": "Secret scan 14:13 UTC: no key patterns in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:13:07.373Z",
+      "agent": "devops",
+      "action": "HQ returns 200; no live products to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:13:01.625Z",
+      "agent": "devops",
+      "action": "Started: Check HQ and live URLs",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-29T14:13:01.574Z",
+      "agent": "ops",
+      "action": "Standup 14:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 14:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or needs-owner 21. No live products, all 32 ventures killed, pods empty: Research screens a fresh batch",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T14:13:01.526Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T13:14:03.440Z",
       "agent": "ops",
       "action": "Cycle closed: agents idle, check green, pushed",
@@ -3607,49 +3649,7 @@
       "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail",
       "ventureId": "bowl-league",
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:19:32.065Z",
-      "agent": "research",
-      "action": "Started: Writing business case for bowl-league",
-      "ventureId": "bowl-league",
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T08:18:38.173Z",
-      "agent": "lead-bowl-league",
-      "action": "Blocked: needs reviewers: research, sizing, ceo",
-      "ventureId": "bowl-league",
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-11-29T08:18:38.139Z",
-      "agent": "lead-bowl-league",
-      "action": "Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals, 7 against recorded",
-      "ventureId": "bowl-league",
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:16:45.479Z",
-      "agent": "lead-bowl-league",
-      "action": "Started: Testing risky assumption: no free browser tool does averages, handicaps, team points and standings end to end",
-      "ventureId": "bowl-league",
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T08:16:22.125Z",
-      "agent": "ceo",
-      "action": "Staffed bowl-league in validating with lead Rudra: only idea in 20 batches to clear the 21 Nov screen and the page one check (score 13 of 20); pods 1 of 3",
-      "ventureId": "bowl-league",
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T08:16:22.089Z",
-      "agent": "legal",
-      "action": "Category screen for bowl-league: clear. League record keeping, no gambling (brackets and sidepots out of scope), no USBC or vendor names as our brand",
-      "ventureId": "bowl-league",
-      "kind": "done"
     }
   ],
-  "logTotal": 913
+  "logTotal": 919
 }
