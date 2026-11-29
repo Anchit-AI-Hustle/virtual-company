@@ -1,0 +1,96 @@
+{
+  "id": "bowl-league",
+  "title": "Bowling League Secretary",
+  "oneLiner": "Browser bowling league secretary: enter each week of scores on a phone or laptop, and it works out averages, handicaps, team points and standings, then prints a standing sheet ready to post or upload to USBC. Free for one league, no install, no signup",
+  "customer": "Volunteer secretaries of US bowling leagues, especially at centers not connected to LaneTalk (Qubica) or LeaguePals (Brunswick), who now pay CDE Software for the Windows BLS program or keep sheets by hand",
+  "revenueModel": "Free: one league, data kept in the browser. Paid per season: several leagues, cloud backup shared with a co-secretary, bowler web page and treasurer tools (backend is a spec decision)",
+  "score": {
+    "demand": 4,
+    "speedToRevenue": 3,
+    "buildEffort": 3,
+    "distribution": 3,
+    "total": 13
+  },
+  "screen": {
+    "paidPrice": {
+      "product": "CDE Software BLS-2026 Standard, Full Version USD 155 for the Fall 2025 to Summer 2026 season (Professional USD 225), about Rs 14,613 per season at 94.2754 INR per USD, or about Rs 1,218 a month over 12 months. LaneTalk League Manager is USD 500 a year per center (lanetalk.com/leaguemanagerfaq)",
+      "inrMonthly": 1218,
+      "source": "https://shop.cdesoftware.com/bls-2026-standard"
+    },
+    "searches": {
+      "terms": {
+        "bowling league software": 1600,
+        "bowling league secretary software": 720,
+        "bowling league management software": 320
+      },
+      "monthly": 2640,
+      "source": "https://api.seodata.dev/v1/keyword?q=bowling+league+software&country=us",
+      "note": "seodata.dev US, read 2026-11-29 08:20 UTC. The three terms are distinct phrasings of one need; bowling league software alone clears 1,000."
+    },
+    "freeGap": "Free options are tied to the center or to Windows: LaneTalk League Manager needs a Qubica Conqueror X center and costs the center USD 500 a year (lanetalk.com/leaguemanagerfaq); LeaguePals is Brunswick center software (brunswickbowling.com league-pals) and its app rates 2.2 from 44 ratings (apps.apple.com/us/app/id1171510944); the free League Secretary app only displays data uploaded with paid BLS and says it does not manage leagues (apps.apple.com/us/app/id1607685170); BowlSec is a Windows app with an adware licence (apps.microsoft.com/detail/9wzdncrdf51q). USBC accepts a manual PDF standing sheet from any software (lss.bowl.com/leagueStandingSheets/instructions.jsp). No free browser tool found that computes averages, handicaps and standings without a connected center or an install.",
+    "serp": {
+      "terms": [
+        "bowling league software",
+        "bowling league secretary software"
+      ],
+      "weakResults": 4,
+      "ofTop": 10,
+      "notes": "bowling league software, WebSearch 2026-11-29: top 10 r2sports, lanetalk twice, LeaguePals app, gitnux listicle twice, richard-price squarespace small site, a umb.edu spam page, squarespace again, Spare Me app; weak 5 (two gitnux thin lists, two squarespace pages, the spam page). bowling league secretary software: Microsoft Store BowlSec, League Secretary app, leaguesecretary.com, a 1989 COMPUTE magazine archive, lanetalk, cdesoftware, lss.bowl.com, a textfiles archive, gitnux, wifitalents; weak 4 (magazine archive, textfiles archive, gitnux and wifitalents thin lists). Weaker count 4. No free tool on page one does the job end to end without a connected center or Windows install. Second source Firecrawl not used: out of credits until about 22:14 UTC, so both counts are WebSearch.",
+      "source": "WebSearch standard, 2026-11-29"
+    }
+  },
+  "legal": "Legal (Vikram) screen: clear. Sports league record keeping, no gambling: brackets, sidepots and prize pots are out of scope. Do not use USBC, BLS, LaneTalk or Brunswick names as our brand; describe compatibility only in plain words, and do not claim USBC certification or approval",
+  "evidence": [
+    {
+      "claim": "CDE Software sells BLS-2026 Standard bowling league secretary software for USD 155 for the season (Professional USD 225), with USD 42 upgrades from the prior season, so secretaries pay again each season.",
+      "url": "https://shop.cdesoftware.com/bls-2026-standard",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "LaneTalk League Manager charges USD 500 a year per center and works only with centers connected to its live scoring, currently Qubica Conqueror X version 14 and later.",
+      "url": "https://lanetalk.com/leaguemanagerfaq/",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "The free League Secretary app (Nabso) has 2.7K ratings averaging 4.8 but only displays standings uploaded with CDE BLS software and states it does not manage or score leagues, showing many bowlers rely on paid BLS.",
+      "url": "https://apps.apple.com/us/app/league-secretary/id1607685170",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "US monthly searches (seodata.dev, read 2026-11-29): bowling league software 1,600, bowling league secretary software 720, bowling league management software 320.",
+      "url": "https://api.seodata.dev/v1/keyword?q=bowling+league+software&country=us",
+      "foundAt": "2026-11-29"
+    }
+  ],
+  "evidenceAgainst": [
+    {
+      "claim": "LeaguePals, a free cloud league app, stores scores and calculates standings, but it is sold to centers by Brunswick and its iPad app rates 2.2 from 44 ratings.",
+      "url": "https://apps.apple.com/us/app/leaguepals/id1171510944",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "BowlSec on the Microsoft Store offers most league secretary features with a free adware licence and a paid full licence; Windows only.",
+      "url": "https://apps.microsoft.com/detail/9wzdncrdf51q?hl=en-US",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "The golf-league venture died because a free tool (Squabbit) already did the job; mahj-league and rally-rounds died on willingness to pay. Bowling differs because secretaries already pay BLS every season, but the lead must confirm no free web tool does handicaps and standings end to end.",
+      "url": "https://shop.cdesoftware.com/bls-2026-professional",
+      "foundAt": "2026-11-29"
+    }
+  ],
+  "nextAction": "Lead Rudra validates: confirm no free browser tool computes USBC style averages, handicaps and standings, find more paying-secretary evidence (forums, reviews of BLS and BowlSec), then hand to Research for the business case and Farhan for sizing.",
+  "lead": {
+    "name": "Rudra",
+    "color": "#7D2B39",
+    "trait": "Tests the risky assumption first."
+  },
+  "stage": "validating",
+  "stageSince": "2026-11-29T08:16:14.002Z",
+  "createdAt": "2026-11-29T08:16:14.002Z",
+  "updatedAt": "2026-11-29T08:16:14.002Z",
+  "priceINR": null,
+  "specPath": null,
+  "url": null,
+  "metrics": {}
+}
