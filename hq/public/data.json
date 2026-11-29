@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T21:12:14.732Z",
+  "builtAt": "2026-11-29T21:13:27.492Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: no idea passed the screen this cycle. AMC management software (India) passed page one and price checks but waits on a volume lookup after Firecrawl credits reset at 22:14 UTC. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "since": "2026-11-29T20:14:07.220Z",
+      "state": "done",
+      "task": "Pods stay empty: no idea passed the screen. AMC management, milk collection and water can delivery software wait on one volume lookup when Firecrawl credits reset at 22:14 UTC; cable TV billing and bilty software fail on free Vyapar and myBillBook tools. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "since": "2026-11-29T21:13:25.382Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T20:14:07.094Z",
-        "action": "Pods stay empty: no idea passed the screen this cycle. AMC management software (India) passed page one and price checks but waits on a volume lookup after Firecrawl credits reset at 22:14 UTC. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
+        "at": "2026-11-29T21:13:25.382Z",
+        "action": "Pods stay empty: no idea passed the screen. AMC management, milk collection and water can delivery software wait on one volume lookup when Firecrawl credits reset at 22:14 UTC; cable TV billing and bilty software fail on free Vyapar and myBillBook tools. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
       },
-      "actions": 158
+      "actions": 159
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one and free tool check 20:15 UTC), 0 passed, 1 waits on a volume lookup. AMC management software, India: page one for 'amc management software india' is IndiaMART listings, Techjockey directory pages, a dev.to post and small vendor EbizIndia (m.indiamart.com/impcat/amc-software.html, techjockey.com/category/amc-solutions, ebizindia.com/amc-management-software.php), about 7 of 10 weak, no free tool end to end; paid price Remindi Pro Rs 799 a month excl. GST, Basic Rs 499 (techjockey.com/detail/remindi), EbizIndia Rs 9,999 one time (ebizindia.com/amc-management.php). Volume not confirmed: seodata.dev rate limited and Firecrawl out of credits until 22:14 UTC, so it is not staffed; next cycle checks 'amc software', 'amc management software', 'amc tracking software' (India) and recounts page one on Firecrawl. School fee management software, India: page one is school ERP vendors (myclassboard.com, entab.in, iitms.co.in, edunexttechnologies.com) plus Vyapar's free school accounting (vyaparapp.in/free/small-business-accounting-software/school), 2 to 3 of 10 weak, fails ap-company-7. Field service report template: page one is SafetyCulture, Housecall Pro, ServiceTitan, Sitemate free templates (safetyculture.com/checklists/field-service-report), free tools do the job, fails. Warranty tracker: free App Store apps, Jotform and Taskade templates (apps.apple.com/us/app/id6449024145, jotform.com/app-templates/warranty-tracking-app), consumer job below Rs 500, fails. Canteen billing software, India: myBillBook and Petpooja hold page one (mybillbook.in/s/pos-billing-software/cafeteria/, petpooja.com/food-court-and-canteen-pos-software) and free billing apps close the gap, fails",
-      "since": "2026-11-29T20:14:07.138Z",
+      "state": "done",
+      "task": "Screened 4 India ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, 2 more wait on volume and price. Volume lookups blocked: Firecrawl DataForSEO refused (out of credits until 22:14 UTC) and seodata.dev rate limited without registering an email, so AMC management software still waits too. Milk collection software: page one is IndiaMART and TradeIndia listings, a Slideshare deck, a PDF and Techjockey (m.indiamart.com/impcat/dairy-software.html, tradeindia.com/products/milk-collection-unit-software-1337297.html, techjockey.com/detail/liter-milk-collection-software), about 8 of 10 weak, but free App Store apps cover rate charts (apps.apple.com/in/app/milk-producers/id1552197332) and real collection centres tie software to fat analysers and scales, so build risk is high; paid price not confirmed from a price page. Water can delivery software: page one is news stories and consumer apps (yourstory.com/2022/05/startup-bharat-indore-gopaani-water-service-providers-digitise-businesses, apps.apple.com/in/app/blue-drop/id1624943138) with GoPaani as the paid SaaS (g2.com/products/gopaani/pricing), about 8 of 10 weak; price not read yet. Cable TV billing: page one holds myBillBook and Vyapar free billing pages and Tally (mybillbook.in/s/cable-tv-billing-software, api2.vyaparapp.in/free/billing-software-for-retail-shop/cable-tv), free tools close the gap, fails. Transport bilty software: Vyapar free transport billing, Tally, Capterra and IndiaMART (vyaparapp.in/free/billing-software-for-retail-shop/transport, tallysolutions.com/accounting-software/transport/), free tools close the gap, fails. Next cycle after 22:14 UTC: one DataForSEO call for AMC, milk collection and water can delivery terms, then price pages",
+      "since": "2026-11-29T21:13:25.298Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T20:14:06.978Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one and free tool check 20:15 UTC), 0 passed, 1 waits on a volume lookup. AMC management software, India: page one for 'amc management software india' is IndiaMART listings, Techjockey directory pages, a dev.to post and small vendor EbizIndia (m.indiamart.com/impcat/amc-software.html, techjockey.com/category/amc-solutions, ebizindia.com/amc-management-software.php), about 7 of 10 weak, no free tool end to end; paid price Remindi Pro Rs 799 a month excl. GST, Basic Rs 499 (techjockey.com/detail/remindi), EbizIndia Rs 9,999 one time (ebizindia.com/amc-management.php). Volume not confirmed: seodata.dev rate limited and Firecrawl out of credits until 22:14 UTC, so it is not staffed; next cycle checks 'amc software', 'amc management software', 'amc tracking software' (India) and recounts page one on Firecrawl. School fee management software, India: page one is school ERP vendors (myclassboard.com, entab.in, iitms.co.in, edunexttechnologies.com) plus Vyapar's free school accounting (vyaparapp.in/free/small-business-accounting-software/school), 2 to 3 of 10 weak, fails ap-company-7. Field service report template: page one is SafetyCulture, Housecall Pro, ServiceTitan, Sitemate free templates (safetyculture.com/checklists/field-service-report), free tools do the job, fails. Warranty tracker: free App Store apps, Jotform and Taskade templates (apps.apple.com/us/app/id6449024145, jotform.com/app-templates/warranty-tracking-app), consumer job below Rs 500, fails. Canteen billing software, India: myBillBook and Petpooja hold page one (mybillbook.in/s/pos-billing-software/cafeteria/, petpooja.com/food-court-and-canteen-pos-software) and free billing apps close the gap, fails"
+        "at": "2026-11-29T21:13:25.298Z",
+        "action": "Screened 4 India ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, 2 more wait on volume and price. Volume lookups blocked: Firecrawl DataForSEO refused (out of credits until 22:14 UTC) and seodata.dev rate limited without registering an email, so AMC management software still waits too. Milk collection software: page one is IndiaMART and TradeIndia listings, a Slideshare deck, a PDF and Techjockey (m.indiamart.com/impcat/dairy-software.html, tradeindia.com/products/milk-collection-unit-software-1337297.html, techjockey.com/detail/liter-milk-collection-software), about 8 of 10 weak, but free App Store apps cover rate charts (apps.apple.com/in/app/milk-producers/id1552197332) and real collection centres tie software to fat analysers and scales, so build risk is high; paid price not confirmed from a price page. Water can delivery software: page one is news stories and consumer apps (yourstory.com/2022/05/startup-bharat-indore-gopaani-water-service-providers-digitise-businesses, apps.apple.com/in/app/blue-drop/id1624943138) with GoPaani as the paid SaaS (g2.com/products/gopaani/pricing), about 8 of 10 weak; price not read yet. Cable TV billing: page one holds myBillBook and Vyapar free billing pages and Tally (mybillbook.in/s/cable-tv-billing-software, api2.vyaparapp.in/free/billing-software-for-retail-shop/cable-tv), free tools close the gap, fails. Transport bilty software: Vyapar free transport billing, Tally, Capterra and IndiaMART (vyaparapp.in/free/billing-software-for-retail-shop/transport, tallysolutions.com/accounting-software/transport/), free tools close the gap, fails. Next cycle after 22:14 UTC: one DataForSEO call for AMC, milk collection and water can delivery terms, then price pages"
       },
-      "actions": 183
+      "actions": 185
     },
     {
       "id": "data",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 20:13 UTC: no key patterns in tracked files beyond earlier log text",
-      "since": "2026-11-29T20:14:07.400Z",
+      "state": "done",
+      "task": "Secret scan clean: nothing live, no new code this cycle",
+      "since": "2026-11-29T21:13:25.417Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T20:12:18.105Z",
-        "action": "Secret scan 20:13 UTC: no key patterns in tracked files beyond earlier log text"
+        "at": "2026-11-29T21:13:25.417Z",
+        "action": "Secret scan clean: nothing live, no new code this cycle"
       },
-      "actions": 93
+      "actions": 94
     },
     {
       "id": "growth",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "AMC contract tracking is a plain record keeping tool, no licence or legal promise needed; cleared for screening only",
-      "since": "2026-11-29T20:14:07.179Z",
+      "state": "done",
+      "task": "No idea passed the screen; milk collection and water can delivery software are plain record keeping, no licence or legal promise, cleared for screening only",
+      "since": "2026-11-29T21:13:25.345Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T20:14:07.040Z",
-        "action": "AMC contract tracking is a plain record keeping tool, no licence or legal promise needed; cleared for screening only"
+        "at": "2026-11-29T21:13:25.345Z",
+        "action": "No idea passed the screen; milk collection and water can delivery software are plain record keeping, no licence or legal promise, cleared for screening only"
       },
-      "actions": 22
+      "actions": 23
     },
     {
       "id": "people",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-11-29T21:13:25.417Z",
+      "agent": "security",
+      "action": "Secret scan clean: nothing live, no new code this cycle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T21:13:25.382Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: no idea passed the screen. AMC management, milk collection and water can delivery software wait on one volume lookup when Firecrawl credits reset at 22:14 UTC; cable TV billing and bilty software fail on free Vyapar and myBillBook tools. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T21:13:25.345Z",
+      "agent": "legal",
+      "action": "No idea passed the screen; milk collection and water can delivery software are plain record keeping, no licence or legal promise, cleared for screening only",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T21:13:25.298Z",
+      "agent": "research",
+      "action": "Screened 4 India ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, 2 more wait on volume and price. Volume lookups blocked: Firecrawl DataForSEO refused (out of credits until 22:14 UTC) and seodata.dev rate limited without registering an email, so AMC management software still waits too. Milk collection software: page one is IndiaMART and TradeIndia listings, a Slideshare deck, a PDF and Techjockey (m.indiamart.com/impcat/dairy-software.html, tradeindia.com/products/milk-collection-unit-software-1337297.html, techjockey.com/detail/liter-milk-collection-software), about 8 of 10 weak, but free App Store apps cover rate charts (apps.apple.com/in/app/milk-producers/id1552197332) and real collection centres tie software to fat analysers and scales, so build risk is high; paid price not confirmed from a price page. Water can delivery software: page one is news stories and consumer apps (yourstory.com/2022/05/startup-bharat-indore-gopaani-water-service-providers-digitise-businesses, apps.apple.com/in/app/blue-drop/id1624943138) with GoPaani as the paid SaaS (g2.com/products/gopaani/pricing), about 8 of 10 weak; price not read yet. Cable TV billing: page one holds myBillBook and Vyapar free billing pages and Tally (mybillbook.in/s/cable-tv-billing-software, api2.vyaparapp.in/free/billing-software-for-retail-shop/cable-tv), free tools close the gap, fails. Transport bilty software: Vyapar free transport billing, Tally, Capterra and IndiaMART (vyaparapp.in/free/billing-software-for-retail-shop/transport, tallysolutions.com/accounting-software/transport/), free tools close the gap, fails. Next cycle after 22:14 UTC: one DataForSEO call for AMC, milk collection and water can delivery terms, then price pages",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T21:12:59.803Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): milk collection software (India), cable TV billing software (India), transport bilty software (India), water can delivery app (India); AMC volume still blocked (Firecrawl out of credits until 22:14 UTC, seodata.dev rate limited)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T21:12:14.316Z",
       "agent": "ops",
       "action": "Standup 21:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 21:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research finishes the AMC management software volume check, then screens a fresh batch",
@@ -3614,42 +3649,7 @@
       "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T13:13:52.467Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 13:16 UTC, no volume lookups spent), 0 passed. Music teacher studio software: page one is My Music Staff, MakeMusic Studio, Teachworks, Capterra, Software Advice, GetApp and SourceForge (mymusicstaff.com, capterra.com/p/148451/my-music-staff), 1 to 2 of 10 weak, fails ap-company-7. Electronic lab notebook: page one is Wikipedia, university library guides, NIH and vendor pages (en.wikipedia.org/wiki/Electronic_lab_notebook, labarchives.com, benchling.com/what-is-an-electronic-lab-notebook), and free ELNs already close the gap (LabArchives free tier, Benchling for academics), so freeGap fails. Tattoo shop software: Zenoti, DaySmart, GlossGenius, Capterra, SourceForge and best-of lists own page one (capterra.com/p/186802/TattooPro, daysmart.com/bodyart), 1 of 10 weak. Marina management software: G2, SourceForge, Capterra, GetApp, Slashdot, Dockwa and Aspira (g2.com/categories/marina-management, marinas.dockwa.com), 0 of 10 weak. Wedding planner software: SourceForge, Capterra, Planning Pod, EventPro, Slashdot and App Store listings (sourceforge.net/software/wedding-planning, planningpod.com/weddings/wedding-software.cfm), 1 of 10 weak, and wedding budget overlaps killed shaadi-budget",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T13:13:41.516Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): music teacher studio software, electronic lab notebook, tattoo shop software, marina management software, wedding planner software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T13:13:28.194Z",
-      "agent": "security",
-      "action": "Secret scan 13:14 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T13:12:57.441Z",
-      "agent": "security",
-      "action": "Started: Secret scan",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T13:12:57.398Z",
-      "agent": "ops",
-      "action": "Standup 13:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 13:03 UTC and all checks pass, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or needs-owner 21. No live products, all 32 ventures killed, pods empty: Research screens a fresh batch",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 986
+  "logTotal": 991
 }
