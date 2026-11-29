@@ -1370,5 +1370,12 @@
     "action": "Standup 15:12 UTC: health ok, no platform-alert or owner-chat issue, no reject comments on decided issues 24 and 22, watchdog ran 15:03 UTC, npm run check green (44 tests). All 31 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T15:13:21.112Z",
+    "agent": "ops",
+    "action": "Close the cycle: agents idle, npm run check passes",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

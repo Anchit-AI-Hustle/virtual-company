@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T15:13:12.090Z",
+  "builtAt": "2026-11-29T15:13:23.013Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner",
-      "since": "2026-11-29T15:13:10.012Z",
+      "since": "2026-11-29T15:13:20.808Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 15:12 UTC: health ok, no platform-alert or owner-chat issue, no reject comments on decided issues 24 and 22, watchdog ran 15:03 UTC, npm run check green (44 tests). All 31 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
-      "since": "2026-11-29T15:12:42.596Z",
+      "task": "Close the cycle: agents idle, npm run check passes",
+      "since": "2026-11-29T15:13:21.112Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T15:12:42.596Z",
-        "action": "Standup 15:12 UTC: health ok, no platform-alert or owner-chat issue, no reject comments on decided issues 24 and 22, watchdog ran 15:03 UTC, npm run check green (44 tests). All 31 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order"
+        "at": "2026-11-29T15:13:21.112Z",
+        "action": "Close the cycle: agents idle, npm run check passes"
       },
-      "actions": 197
+      "actions": 198
     },
     {
       "id": "research",
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer",
-      "since": "2026-11-29T15:13:09.969Z",
+      "since": "2026-11-29T15:13:20.849Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live product to check: every venture is killed; HQ health ok per health.json",
-      "since": "2026-11-29T15:12:42.637Z",
+      "since": "2026-11-29T15:13:20.893Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 15:13 UTC: no key patterns in tracked files beyond earlier log text",
-      "since": "2026-11-29T15:12:47.074Z",
+      "since": "2026-11-29T15:13:20.948Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1876,9 +1876,9 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-29T15:12:42.760Z",
+      "since": "2026-11-29T15:13:21.073Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1914,9 +1914,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-29T15:12:42.715Z",
+      "since": "2026-11-29T15:13:21.037Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1933,9 +1933,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
-      "since": "2026-11-29T15:12:42.678Z",
+      "since": "2026-11-29T15:13:21.001Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,13 @@
   },
   "log": [
     {
+      "at": "2026-11-29T15:13:21.112Z",
+      "agent": "ops",
+      "action": "Close the cycle: agents idle, npm run check passes",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T15:13:10.012Z",
       "agent": "ceo",
       "action": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner",
@@ -3642,14 +3649,7 @@
       "action": "Screened 10 US ideas (seodata.dev US 10:20 UTC, WebSearch page one 10:22 UTC; Firecrawl out of credits until 22:14 UTC), 0 passed config.ideaScreen. Open house sign in sheet: 5,400 to 6,600 a month (api.seodata.dev/v1/keyword?q=open+house+sign+in+sheet&country=us), but page one is Jotform table templates, HousingWire, The Close, Follow Up Boss, RentSpree and a free sign in tool (commoninja.com/free-tools/business/open-house-sign-in-sheet), so the free gap is closed and 2 of 10 are weak. Shot list template: 3,600 plus word 4,400 (api.seodata.dev/v1/keyword?q=shot+list+template&country=us), page one is StudioBinder, Boords, Vimeo, Wrapbook, MasterClass and Milanote (studiobinder.com/blog/shot-list-template), 1 of 10 weak, fails ap-company-7. Run of show template: 1,900 a month plus 2,400 for templates (api.seodata.dev/v1/keyword?q=run+of+show+template&country=us), but page one is event vendors and dedicated free rundown tools (rundownstudio.app/templates, rundown.pro/run-of-show-template, hi.events/run-of-show-template), 3 of 10 weak, and the standard WebSearch page one was off topic so the count is not confirmed on a second source. Under 1,000 buyer searches: painting estimate calculator 880 (painting cost calculator 3,600 is homeowner intent), tool tracking software 390, embroidery pricing calculator 320, moving inventory list 260, tutoring software 210, screen printing pricing calculator 90, calibration tracking software 70. Nothing added",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T10:14:45.558Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch: open house sign in sheets, shot lists, run of show, print shop pricing, tool and calibration tracking, painting estimates, tutoring software",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 934
+  "logTotal": 935
 }
