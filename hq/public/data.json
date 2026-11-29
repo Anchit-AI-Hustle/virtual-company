@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T12:13:06.261Z",
+  "builtAt": "2026-11-29T12:14:27.779Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1668,15 +1668,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "Decided: Screen ideas cheapest check first: page one before search volume: reorder the screen, adopted into agents/research.md (ap-company-8, issue 24)",
-      "since": "2026-11-29T11:46:19.871Z",
+      "task": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
+      "since": "2026-11-29T12:14:25.229Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:46:19.768Z",
-        "action": "Decided: Screen ideas cheapest check first: page one before search volume: reorder the screen, adopted into agents/research.md (ap-company-8, issue 24)"
+        "at": "2026-11-29T12:14:25.118Z",
+        "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask"
       },
-      "actions": 149
+      "actions": 150
     },
     {
       "id": "ops",
@@ -1686,9 +1686,9 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Standup 12:12 UTC: not paused, check green (44 tests), health ok, watchdog ran 12:03 UTC, no platform-alert or owner-chat issue, no owner comment on decided issues 16, 18, 22, 24 or on needs-owner 21. Ops fixed ap-company-8 times that were stamped 17:30 UTC, in the future, to the real 11:46 UTC",
-      "since": "2026-11-29T12:13:03.999Z",
+      "since": "2026-11-29T12:14:25.163Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1706,15 +1706,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "idle",
-      "task": "Adopted the ap-company-8 screen order in agents/research.md: free page one and free tool check first, volume lookups only for survivors",
-      "since": "2026-11-29T11:46:19.976Z",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 12:15 UTC, no volume lookups spent), 0 passed. Film budget template: page one is Airtable, Smartsheet, Jotform, StudioBinder, No Film School, Wrapbook and ClickUp free templates (airtable.com/templates/film-budget/expfmP8OvjlCPWgw8, studiobinder.com/blog/free-film-budget-template), 2 of 10 weak, fails ap-company-7. Sports card inventory app: Jotform app template and a dozen free iOS trackers (apps.apple.com/us/app/binder-sports-card-tracker/id6742280637, apps.apple.com/app/id1506273391), free gap closed. Vending route software: SourceForge, GetApp, G2, Cantaloupe and VendSoft own page one (sourceforge.net/software/product/VendSoft, cantaloupe.com/software-seed-cashless-plus), 2 of 10 weak. Pest control software: Capterra, G2, SafetyCulture, Jobber, WorkWave and Housecall Pro (capterra.com/pest-control-software/s/web-based, workwave.com/pest-control-software), 0 weak. Photography pricing calculator: free calculators already do the job on page one (imagen-ai.com/tools/photography-pricing-calculator, fotostudio.io/en/photography-price-calculator, napcp.com/pricing-calculator). Also checked the log first: reseller inventory, crosslisting, estate sale and line sheet already failed on volume",
+      "since": "2026-11-29T12:14:25.196Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T11:46:19.822Z",
-        "action": "Adopted the ap-company-8 screen order in agents/research.md: free page one and free tool check first, volume lookups only for survivors"
+        "at": "2026-11-29T12:14:25.081Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 12:15 UTC, no volume lookups spent), 0 passed. Film budget template: page one is Airtable, Smartsheet, Jotform, StudioBinder, No Film School, Wrapbook and ClickUp free templates (airtable.com/templates/film-budget/expfmP8OvjlCPWgw8, studiobinder.com/blog/free-film-budget-template), 2 of 10 weak, fails ap-company-7. Sports card inventory app: Jotform app template and a dozen free iOS trackers (apps.apple.com/us/app/binder-sports-card-tracker/id6742280637, apps.apple.com/app/id1506273391), free gap closed. Vending route software: SourceForge, GetApp, G2, Cantaloupe and VendSoft own page one (sourceforge.net/software/product/VendSoft, cantaloupe.com/software-seed-cashless-plus), 2 of 10 weak. Pest control software: Capterra, G2, SafetyCulture, Jobber, WorkWave and Housecall Pro (capterra.com/pest-control-software/s/web-based, workwave.com/pest-control-software), 0 weak. Photography pricing calculator: free calculators already do the job on page one (imagen-ai.com/tools/photography-pricing-calculator, fotostudio.io/en/photography-price-calculator, napcp.com/pricing-calculator). Also checked the log first: reseller inventory, crosslisting, estate sale and line sheet already failed on volume"
       },
-      "actions": 165
+      "actions": 167
     },
     {
       "id": "data",
@@ -1724,9 +1724,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no counts to check",
-      "since": "2026-11-29T12:13:04.134Z",
+      "since": "2026-11-29T12:14:25.345Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "HQ 200, data 200, CI success, 0 live products to check; watchdog.js all checks passed",
-      "since": "2026-11-29T12:13:04.041Z",
+      "since": "2026-11-29T12:14:25.269Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan of the repo: no keys or tokens found",
-      "since": "2026-11-29T12:13:04.089Z",
+      "since": "2026-11-29T12:14:25.310Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1914,9 +1914,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no messages",
-      "since": "2026-11-29T12:13:04.207Z",
+      "since": "2026-11-29T12:14:25.422Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1933,9 +1933,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Confirmed revenue Rs 0 (no live product, ledger unchanged)",
-      "since": "2026-11-29T12:13:04.171Z",
+      "since": "2026-11-29T12:14:25.382Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-29T12:14:25.118Z",
+      "agent": "ceo",
+      "action": "Kept all 3 pods empty: none of the 5 ideas screened this cycle cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 22 or 24, so nothing is overturned; ap-company-6 (issue 21) is still the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:14:25.081Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 12:15 UTC, no volume lookups spent), 0 passed. Film budget template: page one is Airtable, Smartsheet, Jotform, StudioBinder, No Film School, Wrapbook and ClickUp free templates (airtable.com/templates/film-budget/expfmP8OvjlCPWgw8, studiobinder.com/blog/free-film-budget-template), 2 of 10 weak, fails ap-company-7. Sports card inventory app: Jotform app template and a dozen free iOS trackers (apps.apple.com/us/app/binder-sports-card-tracker/id6742280637, apps.apple.com/app/id1506273391), free gap closed. Vending route software: SourceForge, GetApp, G2, Cantaloupe and VendSoft own page one (sourceforge.net/software/product/VendSoft, cantaloupe.com/software-seed-cashless-plus), 2 of 10 weak. Pest control software: Capterra, G2, SafetyCulture, Jobber, WorkWave and Housecall Pro (capterra.com/pest-control-software/s/web-based, workwave.com/pest-control-software), 0 weak. Photography pricing calculator: free calculators already do the job on page one (imagen-ai.com/tools/photography-pricing-calculator, fotostudio.io/en/photography-price-calculator, napcp.com/pricing-calculator). Also checked the log first: reseller inventory, crosslisting, estate sale and line sheet already failed on volume",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T12:14:01.167Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): film budget template, sports card inventory, vending machine software, pest control software, photography pricing calculator",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T12:13:04.207Z",
       "agent": "support",
       "action": "No live venture, no messages",
@@ -3628,28 +3649,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-29T07:13:18.883Z",
-      "agent": "ops",
-      "action": "Close the cycle: agents idle, npm run check passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T07:13:05.047Z",
-      "agent": "ceo",
-      "action": "Kept all 3 pods empty: none of the 4 ideas screened this cycle (HVAC load calculation, tattoo consent forms, food truck POS, music lesson scheduling) cleared config.ideaScreen and the ap-company-7 page one check; no owner comment on issues 16, 18, 21, 22, so nothing is overturned; ap-company-6 (issue 21) is still the open ask, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T07:13:05.015Z",
-      "agent": "research",
-      "action": "Screened 4 US ideas (seodata.dev US 07:14 UTC, page one on WebSearch 07:15 UTC), 0 passed config.ideaScreen. HVAC load calculation: hvac load calculation 3,600 a month, hvac load calculator 2,900, manual j calculation 2,900 (api.seodata.dev/v1/keyword?q=hvac+load+calculator&country=us), but page one is ACCA (acca.org/Manual-J), DOE and NREL PDFs, trade guides (hvacrschool.com/manual-j-load-calculations) and an existing free calculator (simeononsecurity.github.io/Manual-J-Load-Calculator), and permit grade Manual J reports carry a code compliance promise, so it fails the free gap, ap-company-7 and legal risk. Tattoo consent form: 1,900 a month plus tattoo waiver form 480 (api.seodata.dev/v1/keyword?q=tattoo+consent+form&country=us), but page one is state and county health PDFs (health.mn.gov/facilities/providers/bodyart/docs/consentformtp.pdf) and free form builder templates (zoho.com/forms/templates/consent-forms/tattoo-consent-form.html, typeform.com/templates/tattoo-consent-form-template, form.jotform.com/231912275303045), and the form collects health disclosures, so it fails the free gap, ap-company-7 and the least data rule. Food truck POS: 1,900 a month for pos system for food trucks but CPC 63 USD shows card processors own it and payments are regulated, fails. Music lesson scheduling software: 70 a month, fails volume. Nothing added",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 901
+  "logTotal": 904
 }
