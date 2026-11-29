@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T08:30:26.008Z",
+  "builtAt": "2026-11-29T08:30:43.489Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1628,11 +1628,11 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill",
-      "since": "2026-11-29T08:30:16.553Z",
-      "ventureId": "bowl-league",
-      "ventureTitle": "Bowling League Secretary",
+      "since": "2026-11-29T08:30:40.191Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-11-29T08:30:16.553Z",
         "action": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill"
@@ -1647,9 +1647,9 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Standup 08:13 UTC: health ok, no platform-alert or owner-chat issue, no reject on decided issues, watchdog ran 08:03 UTC, npm run check green (44 tests). No venture open; Research screens a fresh batch",
-      "since": "2026-11-29T08:12:55.952Z",
+      "since": "2026-11-29T08:30:41.307Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1666,11 +1666,11 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail",
-      "since": "2026-11-29T08:28:54.810Z",
-      "ventureId": "bowl-league",
-      "ventureTitle": "Bowling League Secretary",
+      "since": "2026-11-29T08:30:41.450Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-11-29T08:28:54.810Z",
         "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail"
@@ -1687,7 +1687,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "0 live ventures, no counts to read",
-      "since": "2026-11-29T07:13:16.783Z",
+      "since": "2026-11-29T08:30:40.225Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1706,7 +1706,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-11-29T07:13:16.835Z",
+      "since": "2026-11-29T08:30:41.558Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1725,7 +1725,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-11-29T07:13:16.886Z",
+      "since": "2026-11-29T08:30:41.377Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1744,7 +1744,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-11-29T07:13:16.941Z",
+      "since": "2026-11-29T08:30:40.262Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1763,7 +1763,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
-      "since": "2026-11-29T07:13:16.999Z",
+      "since": "2026-11-29T08:30:40.329Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1782,7 +1782,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Seatwise live regression after Growth change: all product checks pass, 0 errors from our code, still 3 Cloudflare-injected console errors per page; waiting on ap-4",
-      "since": "2026-11-29T07:13:17.057Z",
+      "since": "2026-11-29T08:30:41.409Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1799,9 +1799,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live product to check: every venture is killed; HQ health ok per health.json",
-      "since": "2026-11-29T08:12:55.985Z",
+      "since": "2026-11-29T08:30:40.292Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1818,9 +1818,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan of tracked files (Stripe, GitHub, AWS, Slack keys, private keys): 0 hits",
-      "since": "2026-11-29T08:12:56.029Z",
+      "since": "2026-11-29T08:30:41.526Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1837,9 +1837,9 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-29T08:12:56.148Z",
+      "since": "2026-11-29T08:30:40.413Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1858,7 +1858,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then",
-      "since": "2026-11-29T07:13:17.275Z",
+      "since": "2026-11-29T08:30:41.490Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1875,9 +1875,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-29T08:12:56.111Z",
+      "since": "2026-11-29T08:30:41.594Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1894,9 +1894,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
-      "since": "2026-11-29T08:12:56.074Z",
+      "since": "2026-11-29T08:30:40.373Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1913,11 +1913,11 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "Category screen for bowl-league: clear. League record keeping, no gambling (brackets and sidepots out of scope), no USBC or vendor names as our brand",
-      "since": "2026-11-29T08:16:22.089Z",
-      "ventureId": "bowl-league",
-      "ventureTitle": "Bowling League Secretary",
+      "since": "2026-11-29T08:30:41.277Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-11-29T08:16:22.089Z",
         "action": "Category screen for bowl-league: clear. League record keeping, no gambling (brackets and sidepots out of scope), no USBC or vendor names as our brand"
@@ -1934,7 +1934,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: the idea screen from ap-company-1 passed 0 of 25 niches in 2 cycles, and 4 of 7 venture leads stalled at validated because a lead session cannot launch the research, sizing and ceo subagents. Filed ap-company-2 and ap-company-3",
-      "since": "2026-11-29T07:13:17.537Z",
+      "since": "2026-11-29T08:30:41.341Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1990,6 +1990,11 @@
       }
     ],
     "bowl-league": [
+      {
+        "at": "2026-11-29T08:30:40.118Z",
+        "agent": "lead-bowl-league",
+        "action": "Venture killed by CEO no-go: case 20 of 35 under the 24 bar"
+      },
       {
         "at": "2026-11-29T08:30:16.553Z",
         "agent": "ceo",
@@ -3047,6 +3052,13 @@
   },
   "log": [
     {
+      "at": "2026-11-29T08:30:40.118Z",
+      "agent": "lead-bowl-league",
+      "action": "Venture killed by CEO no-go: case 20 of 35 under the 24 bar",
+      "ventureId": "bowl-league",
+      "kind": "done"
+    },
+    {
       "at": "2026-11-29T08:30:16.553Z",
       "agent": "ceo",
       "action": "No-go and killed bowl-league: case 20 of 35 under the 24 bar; returning buyer pays USD 42 a season (about Rs 330 a month, under the Rs 500 bar); free Taskade tracker and BowlSec narrow the gap; mid-season, no payment rail; June 2027 relaunch is past the 3 day window so it is a kill",
@@ -3598,14 +3610,7 @@
       "action": "Close the cycle: agents idle, npm run check passes",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T00:14:46.694Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: all 4 ideas screened this cycle failed (3 under 1,000 buyer searches, home inventory on the free NAIC app); ap-company-6 (issue 21) still the open ask, no owner comment on issues 16, 18, 21, 22, no new decision needed",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 842
+  "logTotal": 843
 }
