@@ -1153,5 +1153,19 @@
     "action": "Standup 05:12 UTC: health ok, watchdog ran 05:02 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22 since 27 Nov; all 31 ventures killed, 3 pods empty; research screens a fresh batch, CEO staffs only what passes",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T06:12:25.647Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T06:13:41.205Z",
+    "agent": "ops",
+    "action": "Standup 06:12 UTC: health ok, watchdog ran 06:02 UTC, CI green, no platform-alert or owner-chat issue open, no owner comment on issues 16, 18, 21, 22; all 31 ventures killed, 3 pods empty, no live URLs to check; research screens a fresh batch, CEO staffs only what passes",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
