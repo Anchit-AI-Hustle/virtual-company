@@ -488,5 +488,12 @@
     "action": "Health ok: watchdog ran 07:03 UTC and all checks passed (HQ 200, data 200, CI success), no platform-alert issue open, no live products to check",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T08:12:55.985Z",
+    "agent": "devops",
+    "action": "No live product to check: every venture is killed; HQ health ok per health.json",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

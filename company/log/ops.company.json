@@ -1195,5 +1195,19 @@
     "action": "Close the cycle: agents idle, npm run check passes",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T08:12:55.915Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T08:12:55.952Z",
+    "agent": "ops",
+    "action": "Standup 08:13 UTC: health ok, no platform-alert or owner-chat issue, no reject on decided issues, watchdog ran 08:03 UTC, npm run check green (44 tests). No venture open; Research screens a fresh batch",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
