@@ -60,6 +60,21 @@
       "claim": "US monthly searches (seodata.dev, read 2026-11-29): bowling league software 1,600, bowling league secretary software 720, bowling league management software 320.",
       "url": "https://api.seodata.dev/v1/keyword?q=bowling+league+software&country=us",
       "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "A 2026 guide to league secretary programs finds BLS is Windows only, with no native Mac or iPad version and no browser version, and names no free browser tool that calculates averages, handicaps, team points or standings; LeagueSecretary.com only publishes standings that BLS uploads.",
+      "url": "https://www.bowlingaddicts.com/best-bowling-league-secretary-software/",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "CDE Software already sells BLS-2027 Standard for the Fall 2026 to Summer 2027 season at USD 155 full price, or USD 42 to upgrade from BLS-2026, on Windows only, so secretaries pay again every season.",
+      "url": "https://www.cdesoftware.com/products/league-software/bls-2026-standard-2/",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "PinPortal, a WordPress plugin that turns a league software export into a standings website for bowling centers, sells for USD 500 to 700 once or USD 10 to 15 a month, showing paid demand around league standings, while still needing separate league software to do the calculations.",
+      "url": "https://alternativeto.net/software/pinportal/about/",
+      "foundAt": "2026-11-29"
     }
   ],
   "evidenceAgainst": [
@@ -77,18 +92,38 @@
       "claim": "The golf-league venture died because a free tool (Squabbit) already did the job; mahj-league and rally-rounds died on willingness to pay. Bowling differs because secretaries already pay BLS every season, but the lead must confirm no free web tool does handicaps and standings end to end.",
       "url": "https://shop.cdesoftware.com/bls-2026-professional",
       "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "Spare Me!, a USD 2.99 iPhone, iPad and Apple silicon Mac app, includes a League Secretary feature for house leagues with a 7-point system, schedules, teams and standings sheets; it is paid, Apple only and not a browser tool, and its listing does not say it computes handicaps.",
+      "url": "https://apps.apple.com/us/app/spare-me/id1664303754",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "R2 Sports sells online bowling league software at USD 20 per league plus USD 5 per team, covering schedules, score updates and online results; its page does not mention averages, handicaps or team points.",
+      "url": "https://www.r2sports.com/cart/files/84/Bowling-League-Software.asp",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "Bowling Stats Pro on SourceForge is a free self-hosted PHP stats tracker, marked inactive since 23 Jul 2016, and does not mention handicaps or standings.",
+      "url": "https://sourceforge.net/projects/bspro/",
+      "foundAt": "2026-11-29"
+    },
+    {
+      "claim": "LaneTalk League Manager computes standings, averages and handicaps automatically but only for US centers on QubicaAMF Conqueror X, free for 3 months and then USD 500 a year, so it closes the gap only inside connected centers.",
+      "url": "https://lanetalk.com/?p=4603",
+      "foundAt": "2026-11-29"
     }
   ],
-  "nextAction": "Lead Rudra validates: confirm no free browser tool computes USBC style averages, handicaps and standings, find more paying-secretary evidence (forums, reviews of BLS and BowlSec), then hand to Research for the business case and Farhan for sizing.",
+  "nextAction": "Validated by lead Rudra on 2026-11-29: no free browser tool found that computes averages, handicaps, team points and standings end to end without a connected center or a Windows install (7 sourced signals, 7 against, closest substitutes Spare Me iOS USD 2.99 and center-only LaneTalk and LeaguePals). Next: Research (Meera) writes cases/bowl-league.md, Farhan writes cases/bowl-league.sizing.json, then the CEO gives go or no-go. Lead waits.",
   "lead": {
     "name": "Rudra",
     "color": "#7D2B39",
     "trait": "Tests the risky assumption first."
   },
-  "stage": "validating",
-  "stageSince": "2026-11-29T08:16:14.002Z",
+  "stage": "validated",
+  "stageSince": "2026-11-29T08:18:28.194Z",
   "createdAt": "2026-11-29T08:16:14.002Z",
-  "updatedAt": "2026-11-29T08:16:14.002Z",
+  "updatedAt": "2026-11-29T08:18:28.194Z",
   "priceINR": null,
   "specPath": null,
   "url": null,
