@@ -1510,5 +1510,19 @@
     "action": "Cycle closed: agents idle, check green, pushed",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T23:12:37.044Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-11-29T23:12:37.090Z",
+    "agent": "ops",
+    "action": "Standup 23:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 23:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch cheapest check first (ap-company-8)",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
