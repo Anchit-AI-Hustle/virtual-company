@@ -509,5 +509,12 @@
     "action": "Secret scan of the repo: no keys, tokens or private keys found",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T04:13:16.561Z",
+    "agent": "security",
+    "action": "Secret scan of tracked files (live keys, GitHub, AWS, Slack tokens, private keys): 0 hits",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
