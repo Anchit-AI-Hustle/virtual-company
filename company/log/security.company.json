@@ -551,5 +551,12 @@
     "action": "Secret scan of tracked files (Stripe, GitHub, AWS, Slack keys, private keys): 0 hits",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-29T09:12:19.891Z",
+    "agent": "security",
+    "action": "Secret scan: no key patterns (ghp_, sk_live, AKIA) in tracked files",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
