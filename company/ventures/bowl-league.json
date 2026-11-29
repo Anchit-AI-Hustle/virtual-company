@@ -123,9 +123,23 @@
   "stage": "validated",
   "stageSince": "2026-11-29T08:18:28.194Z",
   "createdAt": "2026-11-29T08:16:14.002Z",
-  "updatedAt": "2026-11-29T08:18:28.194Z",
+  "updatedAt": "2026-11-29T08:28:54.783Z",
   "priceINR": null,
   "specPath": null,
   "url": null,
-  "metrics": {}
+  "metrics": {},
+  "case": {
+    "path": "cases/bowl-league.md",
+    "scores": {
+      "pain": 3,
+      "willingnessToPay": 3,
+      "marketSize": 3,
+      "distribution": 3,
+      "competitionGap": 2,
+      "speedToRevenue": 2,
+      "recurringRevenue": 4
+    },
+    "total": 20,
+    "recommendation": "no-go"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T08:18:53.889Z",
+  "builtAt": "2026-11-29T08:29:06.888Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1072,7 +1072,7 @@
       "url": null,
       "nextAction": "Validated by lead Rudra on 2026-11-29: no free browser tool found that computes averages, handicaps, team points and standings end to end without a connected center or a Windows install (7 sourced signals, 7 against, closest substitutes Spare Me iOS USD 2.99 and center-only LaneTalk and LeaguePals). Next: Research (Meera) writes cases/bowl-league.md, Farhan writes cases/bowl-league.sizing.json, then the CEO gives go or no-go. Lead waits.",
       "metrics": {},
-      "updatedAt": "2026-11-29T08:18:28.194Z",
+      "updatedAt": "2026-11-29T08:28:54.783Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -1090,7 +1090,11 @@
       "qaPassed": null,
       "goDecision": null,
       "sizing": null,
-      "businessCase": null
+      "businessCase": {
+        "path": "cases/bowl-league.md",
+        "total": 20,
+        "recommendation": "no-go"
+      }
     },
     {
       "id": "change-order",
@@ -1666,15 +1670,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "done",
-      "task": "Screened 13 ideas (seodata.dev US and IN 08:15 to 08:20 UTC, WebSearch page one 08:21 UTC), 1 passed config.ideaScreen. Passed: bowling league secretary software (bowling league software 1,600 a month, secretary software 720, api.seodata.dev/v1/keyword?q=bowling+league+software&country=us; BLS-2026 USD 155 a season, shop.cdesoftware.com/bls-2026-standard; page one 4 to 5 of 10 weak; free tools tied to Qubica or Brunswick centers or Windows). Failed: bill of lading form 4,400 a month but Jotform, FedEx and ArcBest give free BOL forms on page one; 7 India trade billing terms 0 to 210 a month; pool league 1,000 but digitalpool and free apps; pickleball 320, swim meet management 480, darts and cornhole 0, chess 70",
-      "since": "2026-11-29T08:16:22.050Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail",
+      "since": "2026-11-29T08:28:54.810Z",
+      "ventureId": "bowl-league",
+      "ventureTitle": "Bowling League Secretary",
       "last": {
-        "at": "2026-11-29T08:16:22.050Z",
-        "action": "Screened 13 ideas (seodata.dev US and IN 08:15 to 08:20 UTC, WebSearch page one 08:21 UTC), 1 passed config.ideaScreen. Passed: bowling league secretary software (bowling league software 1,600 a month, secretary software 720, api.seodata.dev/v1/keyword?q=bowling+league+software&country=us; BLS-2026 USD 155 a season, shop.cdesoftware.com/bls-2026-standard; page one 4 to 5 of 10 weak; free tools tied to Qubica or Brunswick centers or Windows). Failed: bill of lading form 4,400 a month but Jotform, FedEx and ArcBest give free BOL forms on page one; 7 India trade billing terms 0 to 210 a month; pool league 1,000 but digitalpool and free apps; pickleball 320, swim meet management 480, darts and cornhole 0, chess 70"
+        "at": "2026-11-29T08:28:54.810Z",
+        "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail"
       },
-      "actions": 156
+      "actions": 158
     },
     {
       "id": "data",
@@ -2009,6 +2013,16 @@
       }
     ],
     "bowl-league": [
+      {
+        "at": "2026-11-29T08:28:54.810Z",
+        "agent": "research",
+        "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail"
+      },
+      {
+        "at": "2026-11-29T08:19:32.065Z",
+        "agent": "research",
+        "action": "Started: Writing business case for bowl-league"
+      },
       {
         "at": "2026-11-29T08:18:38.173Z",
         "agent": "lead-bowl-league",
@@ -3046,6 +3060,20 @@
   },
   "log": [
     {
+      "at": "2026-11-29T08:28:54.810Z",
+      "agent": "research",
+      "action": "Business case written: bowl-league scores 20 of 35, no-go; repeat BLS buyer pays only USD 42 a season, 29,026 certified leagues, free Taskade and BowlSec narrow the gap, mid-season with no payment rail",
+      "ventureId": "bowl-league",
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-29T08:19:32.065Z",
+      "agent": "research",
+      "action": "Started: Writing business case for bowl-league",
+      "ventureId": "bowl-league",
+      "kind": "start"
+    },
+    {
       "at": "2026-11-29T08:18:38.173Z",
       "agent": "lead-bowl-league",
       "action": "Blocked: needs reviewers: research, sizing, ceo",
@@ -3590,21 +3618,7 @@
       "action": "Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for accountants, India: gstr 2b reconciliation 480, gstr 2a reconciliation 210, gst reconciliation software 260 a month (api.seodata.dev/v1/keyword?q=gstr+2b+reconciliation&country=in), about 950 together, under 1,000. Travel agent itinerary and quotation, India: travel agency software 480, software for travel agents 390, tour package quotation format 0 (api.seodata.dev/v1/keyword?q=travel+agency+software&country=in); itinerary maker 1,300 is consumer trip planning that free planners already serve. Construction daily report, US: construction daily report template 720 and daily construction report 720 overlapping (api.seodata.dev/v1/keyword?q=construction+daily+report+template&country=us), under 1,000, and vendor free templates hold page one as with punch lists. Home inventory app, US: 1,300 a month (api.seodata.dev/v1/keyword?q=home+inventory+app&country=us) but the free NAIC home inventory app ranks on page one (content.naic.org/index.php/consumer/home-inventory), so a free tool closes the gap. Not added. Firecrawl DataForSEO out of credits (request 31f2384c, refresh in about 22 hours)",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T00:14:46.565Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch: GST 2B reconciliation, travel agent itineraries, construction daily reports, home inventory",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T00:12:44.278Z",
-      "agent": "security",
-      "action": "Secret scan clean: no keys, tokens or private keys in tracked files",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 838
+  "logTotal": 840
 }
