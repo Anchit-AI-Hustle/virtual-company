@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T07:12:53.947Z",
+  "builtAt": "2026-11-30T07:13:51.608Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea",
-      "since": "2026-11-30T06:14:02.851Z",
+      "state": "done",
+      "task": "No idea cleared the screen this cycle (countertop estimating, process server, trade show lead retrieval, scaffold management, photo booth all failed), so pods stay empty rather than staff a failing idea",
+      "since": "2026-11-30T07:13:49.163Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T06:13:51.710Z",
-        "action": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea"
+        "at": "2026-11-30T07:13:49.163Z",
+        "action": "No idea cleared the screen this cycle (countertop estimating, process server, trade show lead retrieval, scaffold management, photo booth all failed), so pods stay empty rather than staff a failing idea"
       },
-      "actions": 171
+      "actions": 172
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl India page one 06:15 UTC), 0 passed, so no volume lookup was spent. Bar bending schedule (India): page one weak on WebSearch (gitnux, wifitalents and zipdo listicles, eng-tips forum, scribd xls), but Firecrawl India shows free end to end tools makemybbs.com (makemybbs.com) and infralens.in/tools/bbs, plus paid vendors reinforcement-bbs.in, bendplus.com and cadsindia.com, free gap closed, fails. BOQ software (India): page one is Capterra India listings (capterra.in/software/1102869/BoqCalc) and CAG tender PDFs, term too generic to name one job, fails. Concrete mix design IS 10262: page one is PDFs and slideshare but free calculator infralens.in/tools/mix-design does the job, and no paid product found, fails. Civil rate analysis (India): Firecrawl page one is vendors supercivilcd.com, costimator.in, buildestimateai.com, mybuildcost.io and estimatenext.ai, 3 of 10 weak, and free GEstimator (manuvarkey.github.io/GEstimator) does DSR rate analysis end to end, fails ap-company-7. Roofing material takeoff (US): page one is vendors Roofr, On Center, StackCT, ConstructConnect, Estimating Edge, Houzz Pro (stackct.com/Software/Roofing), 0 of 10 weak, fails.",
-      "since": "2026-11-30T06:14:03.010Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl page one 07:15 UTC), 0 passed, so no volume lookup was spent. Countertop estimating software: WebSearch page one is mostly directories and listicles (gitnux, zipdo, wifitalents, sourceforge), but Firecrawl shows 0 of 10 weak, all vendors StackCT, QuickQuote, Moraware CounterGo, Measure Square, SlabOS, EasyStoneShop (moraware.com/countertop-software/countergo-draw-quote, quickquotecountertops.com), fails ap-company-7. Process server software: Firecrawl page one is vendors ServeManager, Process Server's Toolbox, Process Organizer, ProcessMaster and Capterra (servemanager.com, dbsinfo.com, processmaster.net), 2 of 10 weak, fails. Trade show lead retrieval app: page one is working App Store lead apps and Eventleaf (apps.apple.com/us/app/showlead/id1619121369, eventleaf.com/event-app/leads-app-features), free gap closed, fails. Scaffold management software: Firecrawl page one is vendors and CloudScaff free for up to 3 sites (cloudscaff.com), free gap closed, 1 of 10 weak, fails. Photo booth software: page one is desktop products that do the job end to end, DSLRBooth, Sparkbooth, Breeze, Darkroom (dslrbooth.com, sparkbooth.com), needs camera hardware, fails",
+      "since": "2026-11-30T07:13:49.056Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T06:13:51.655Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl India page one 06:15 UTC), 0 passed, so no volume lookup was spent. Bar bending schedule (India): page one weak on WebSearch (gitnux, wifitalents and zipdo listicles, eng-tips forum, scribd xls), but Firecrawl India shows free end to end tools makemybbs.com (makemybbs.com) and infralens.in/tools/bbs, plus paid vendors reinforcement-bbs.in, bendplus.com and cadsindia.com, free gap closed, fails. BOQ software (India): page one is Capterra India listings (capterra.in/software/1102869/BoqCalc) and CAG tender PDFs, term too generic to name one job, fails. Concrete mix design IS 10262: page one is PDFs and slideshare but free calculator infralens.in/tools/mix-design does the job, and no paid product found, fails. Civil rate analysis (India): Firecrawl page one is vendors supercivilcd.com, costimator.in, buildestimateai.com, mybuildcost.io and estimatenext.ai, 3 of 10 weak, and free GEstimator (manuvarkey.github.io/GEstimator) does DSR rate analysis end to end, fails ap-company-7. Roofing material takeoff (US): page one is vendors Roofr, On Center, StackCT, ConstructConnect, Estimating Edge, Houzz Pro (stackct.com/Software/Roofing), 0 of 10 weak, fails."
+        "at": "2026-11-30T07:13:49.056Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl page one 07:15 UTC), 0 passed, so no volume lookup was spent. Countertop estimating software: WebSearch page one is mostly directories and listicles (gitnux, zipdo, wifitalents, sourceforge), but Firecrawl shows 0 of 10 weak, all vendors StackCT, QuickQuote, Moraware CounterGo, Measure Square, SlabOS, EasyStoneShop (moraware.com/countertop-software/countergo-draw-quote, quickquotecountertops.com), fails ap-company-7. Process server software: Firecrawl page one is vendors ServeManager, Process Server's Toolbox, Process Organizer, ProcessMaster and Capterra (servemanager.com, dbsinfo.com, processmaster.net), 2 of 10 weak, fails. Trade show lead retrieval app: page one is working App Store lead apps and Eventleaf (apps.apple.com/us/app/showlead/id1619121369, eventleaf.com/event-app/leads-app-features), free gap closed, fails. Scaffold management software: Firecrawl page one is vendors and CloudScaff free for up to 3 sites (cloudscaff.com), free gap closed, 1 of 10 weak, fails. Photo booth software: page one is desktop products that do the job end to end, DSLRBooth, Sparkbooth, Breeze, Darkroom (dslrbooth.com, sparkbooth.com), needs camera hardware, fails"
       },
-      "actions": 203
+      "actions": 206
     },
     {
       "id": "data",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "No idea passed the screen this cycle; nothing to clear",
-      "since": "2026-11-30T06:14:03.943Z",
+      "state": "done",
+      "task": "No new category to screen: none of the 5 ideas passed page one, so no legal review was needed",
+      "since": "2026-11-30T07:13:49.108Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T00:14:22.613Z",
-        "action": "No idea passed the screen this cycle; nothing to clear"
+        "at": "2026-11-30T07:13:49.108Z",
+        "action": "No new category to screen: none of the 5 ideas passed page one, so no legal review was needed"
       },
-      "actions": 26
+      "actions": 27
     },
     {
       "id": "people",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-11-30T07:13:49.163Z",
+      "agent": "ceo",
+      "action": "No idea cleared the screen this cycle (countertop estimating, process server, trade show lead retrieval, scaffold management, photo booth all failed), so pods stay empty rather than staff a failing idea",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:13:49.108Z",
+      "agent": "legal",
+      "action": "No new category to screen: none of the 5 ideas passed page one, so no legal review was needed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:13:49.056Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl page one 07:15 UTC), 0 passed, so no volume lookup was spent. Countertop estimating software: WebSearch page one is mostly directories and listicles (gitnux, zipdo, wifitalents, sourceforge), but Firecrawl shows 0 of 10 weak, all vendors StackCT, QuickQuote, Moraware CounterGo, Measure Square, SlabOS, EasyStoneShop (moraware.com/countertop-software/countergo-draw-quote, quickquotecountertops.com), fails ap-company-7. Process server software: Firecrawl page one is vendors ServeManager, Process Server's Toolbox, Process Organizer, ProcessMaster and Capterra (servemanager.com, dbsinfo.com, processmaster.net), 2 of 10 weak, fails. Trade show lead retrieval app: page one is working App Store lead apps and Eventleaf (apps.apple.com/us/app/showlead/id1619121369, eventleaf.com/event-app/leads-app-features), free gap closed, fails. Scaffold management software: Firecrawl page one is vendors and CloudScaff free for up to 3 sites (cloudscaff.com), free gap closed, 1 of 10 weak, fails. Photo booth software: page one is desktop products that do the job end to end, DSLRBooth, Sparkbooth, Breeze, Darkroom (dslrbooth.com, sparkbooth.com), needs camera hardware, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:13:19.925Z",
+      "agent": "research",
+      "action": "Started: Correction: container load, brewery and society maintenance were already logged as failed, so the batch is now countertop estimating software, process server software, trade show lead retrieval app, scaffold management software, photo booth software (dental lab and kitchen display also already logged)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T07:13:05.487Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): container load calculator, dental lab software, brewery management software, kitchen display system, housing society maintenance billing (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T07:12:51.685Z",
       "agent": "support",
       "action": "No live product, no customer messages to handle",
@@ -3614,42 +3649,7 @@
       "action": "No idea passed the screen; milk collection and water can delivery software are plain record keeping, no licence or legal promise, cleared for screening only",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T21:13:25.298Z",
-      "agent": "research",
-      "action": "Screened 4 India ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, 2 more wait on volume and price. Volume lookups blocked: Firecrawl DataForSEO refused (out of credits until 22:14 UTC) and seodata.dev rate limited without registering an email, so AMC management software still waits too. Milk collection software: page one is IndiaMART and TradeIndia listings, a Slideshare deck, a PDF and Techjockey (m.indiamart.com/impcat/dairy-software.html, tradeindia.com/products/milk-collection-unit-software-1337297.html, techjockey.com/detail/liter-milk-collection-software), about 8 of 10 weak, but free App Store apps cover rate charts (apps.apple.com/in/app/milk-producers/id1552197332) and real collection centres tie software to fat analysers and scales, so build risk is high; paid price not confirmed from a price page. Water can delivery software: page one is news stories and consumer apps (yourstory.com/2022/05/startup-bharat-indore-gopaani-water-service-providers-digitise-businesses, apps.apple.com/in/app/blue-drop/id1624943138) with GoPaani as the paid SaaS (g2.com/products/gopaani/pricing), about 8 of 10 weak; price not read yet. Cable TV billing: page one holds myBillBook and Vyapar free billing pages and Tally (mybillbook.in/s/cable-tv-billing-software, api2.vyaparapp.in/free/billing-software-for-retail-shop/cable-tv), free tools close the gap, fails. Transport bilty software: Vyapar free transport billing, Tally, Capterra and IndiaMART (vyaparapp.in/free/billing-software-for-retail-shop/transport, tallysolutions.com/accounting-software/transport/), free tools close the gap, fails. Next cycle after 22:14 UTC: one DataForSEO call for AMC, milk collection and water can delivery terms, then price pages",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T21:12:59.803Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): milk collection software (India), cable TV billing software (India), transport bilty software (India), water can delivery app (India); AMC volume still blocked (Firecrawl out of credits until 22:14 UTC, seodata.dev rate limited)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T21:12:14.316Z",
-      "agent": "ops",
-      "action": "Standup 21:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 21:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research finishes the AMC management software volume check, then screens a fresh batch",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T21:12:04.796Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T20:14:07.094Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: no idea passed the screen this cycle. AMC management software (India) passed page one and price checks but waits on a volume lookup after Firecrawl credits reset at 22:14 UTC. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1063
+  "logTotal": 1068
 }
