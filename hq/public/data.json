@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T06:13:06.106Z",
+  "builtAt": "2026-11-30T06:13:52.337Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (interior design quotation, fire extinguisher inspection, hackathon judging, rental property inspection, garage billing); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue",
-      "since": "2026-11-30T05:14:08.486Z",
+      "state": "done",
+      "task": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea",
+      "since": "2026-11-30T06:13:51.710Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T05:13:55.544Z",
-        "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (interior design quotation, fire extinguisher inspection, hackathon judging, rental property inspection, garage billing); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue"
+        "at": "2026-11-30T06:13:51.710Z",
+        "action": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea"
       },
-      "actions": 170
+      "actions": 171
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "working",
-      "task": "Screen a fresh batch cheapest check first (ap-company-8): bar bending schedule (India), BOQ software (India), concrete mix design (India), civil rate analysis (India), roofing material takeoff (US)",
-      "since": "2026-11-30T06:12:37.491Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl India page one 06:15 UTC), 0 passed, so no volume lookup was spent. Bar bending schedule (India): page one weak on WebSearch (gitnux, wifitalents and zipdo listicles, eng-tips forum, scribd xls), but Firecrawl India shows free end to end tools makemybbs.com (makemybbs.com) and infralens.in/tools/bbs, plus paid vendors reinforcement-bbs.in, bendplus.com and cadsindia.com, free gap closed, fails. BOQ software (India): page one is Capterra India listings (capterra.in/software/1102869/BoqCalc) and CAG tender PDFs, term too generic to name one job, fails. Concrete mix design IS 10262: page one is PDFs and slideshare but free calculator infralens.in/tools/mix-design does the job, and no paid product found, fails. Civil rate analysis (India): Firecrawl page one is vendors supercivilcd.com, costimator.in, buildestimateai.com, mybuildcost.io and estimatenext.ai, 3 of 10 weak, and free GEstimator (manuvarkey.github.io/GEstimator) does DSR rate analysis end to end, fails ap-company-7. Roofing material takeoff (US): page one is vendors Roofr, On Center, StackCT, ConstructConnect, Estimating Edge, Houzz Pro (stackct.com/Software/Roofing), 0 of 10 weak, fails.",
+      "since": "2026-11-30T06:13:51.655Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T06:12:37.491Z",
-        "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): bar bending schedule (India), BOQ software (India), concrete mix design (India), civil rate analysis (India), roofing material takeoff (US)"
+        "at": "2026-11-30T06:13:51.655Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl India page one 06:15 UTC), 0 passed, so no volume lookup was spent. Bar bending schedule (India): page one weak on WebSearch (gitnux, wifitalents and zipdo listicles, eng-tips forum, scribd xls), but Firecrawl India shows free end to end tools makemybbs.com (makemybbs.com) and infralens.in/tools/bbs, plus paid vendors reinforcement-bbs.in, bendplus.com and cadsindia.com, free gap closed, fails. BOQ software (India): page one is Capterra India listings (capterra.in/software/1102869/BoqCalc) and CAG tender PDFs, term too generic to name one job, fails. Concrete mix design IS 10262: page one is PDFs and slideshare but free calculator infralens.in/tools/mix-design does the job, and no paid product found, fails. Civil rate analysis (India): Firecrawl page one is vendors supercivilcd.com, costimator.in, buildestimateai.com, mybuildcost.io and estimatenext.ai, 3 of 10 weak, and free GEstimator (manuvarkey.github.io/GEstimator) does DSR rate analysis end to end, fails ap-company-7. Roofing material takeoff (US): page one is vendors Roofr, On Center, StackCT, ConstructConnect, Estimating Edge, Houzz Pro (stackct.com/Software/Roofing), 0 of 10 weak, fails."
       },
-      "actions": 202
+      "actions": 203
     },
     {
       "id": "data",
@@ -3091,6 +3091,20 @@
   },
   "log": [
     {
+      "at": "2026-11-30T06:13:51.710Z",
+      "agent": "ceo",
+      "action": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T06:13:51.655Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl India page one 06:15 UTC), 0 passed, so no volume lookup was spent. Bar bending schedule (India): page one weak on WebSearch (gitnux, wifitalents and zipdo listicles, eng-tips forum, scribd xls), but Firecrawl India shows free end to end tools makemybbs.com (makemybbs.com) and infralens.in/tools/bbs, plus paid vendors reinforcement-bbs.in, bendplus.com and cadsindia.com, free gap closed, fails. BOQ software (India): page one is Capterra India listings (capterra.in/software/1102869/BoqCalc) and CAG tender PDFs, term too generic to name one job, fails. Concrete mix design IS 10262: page one is PDFs and slideshare but free calculator infralens.in/tools/mix-design does the job, and no paid product found, fails. Civil rate analysis (India): Firecrawl page one is vendors supercivilcd.com, costimator.in, buildestimateai.com, mybuildcost.io and estimatenext.ai, 3 of 10 weak, and free GEstimator (manuvarkey.github.io/GEstimator) does DSR rate analysis end to end, fails ap-company-7. Roofing material takeoff (US): page one is vendors Roofr, On Center, StackCT, ConstructConnect, Estimating Edge, Houzz Pro (stackct.com/Software/Roofing), 0 of 10 weak, fails.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-30T06:12:37.491Z",
       "agent": "research",
       "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): bar bending schedule (India), BOQ software (India), concrete mix design (India), civil rate analysis (India), roofing material takeoff (US)",
@@ -3635,21 +3649,7 @@
       "action": "No live products to check; health.json ok, no platform-alert issues",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:12:13.449Z",
-      "agent": "ops",
-      "action": "Standup 20:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 20:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:12:13.398Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1054
+  "logTotal": 1056
 }
