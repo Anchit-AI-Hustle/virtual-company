@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T05:13:12.340Z",
+  "builtAt": "2026-11-30T05:13:56.177Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (tree service, boat rental, temple management, beekeeping records, gym management); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue",
-      "since": "2026-11-30T04:13:18.688Z",
+      "state": "done",
+      "task": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (interior design quotation, fire extinguisher inspection, hackathon judging, rental property inspection, garage billing); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue",
+      "since": "2026-11-30T05:13:55.544Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T04:13:05.604Z",
-        "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (tree service, boat rental, temple management, beekeeping records, gym management); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue"
+        "at": "2026-11-30T05:13:55.544Z",
+        "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (interior design quotation, fire extinguisher inspection, hackathon judging, rental property inspection, garage billing); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue"
       },
-      "actions": 168
+      "actions": 170
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 04:20 UTC), 0 passed, so no volume lookup was spent. Tree service software: page one is vendors WorkWave, Jobber, GorillaDesk, SmartService, Joblogic and a G2 listing (workwave.com/industries/tree-service-software, getjobber.com/industries/tree-care-software), 0 of 10 weak, fails ap-company-7. Boat rental software: page one is Bokun, SourceForge directories, Booqable, SuperSaaS, Slashdot, Speedydock and Quipli (sourceforge.net/software/boat-rental, booqable.com/industries/boats), 0 of 10 weak, fails. Temple management software (India): page one is Capterra India, GoodFirms, Techjockey and Deccan Herald news, weak only a dev.to post and a SlideShare deck (capterra.in/software/1104316/Temple-Management-Software, dev.to/neelima_dhingra_9ca91ba7e/temple-management-software-in-india-building-smart-digital-solutions-for-modern-temples-23hg), 2 of 10 weak, fails. Beekeeping record app: page one is App Store and Play listings for free and freemium apps HiveTracks, BeePlus, Hive Inspector and HiveLog (apps.apple.com/us/app/hivetracks/id1667408004, play.google.com/store/apps/details?id=com.hivelog.app), free apps already do the job, fails the free tool rule. Gym management software (India): page one is G2, SourceForge, Capterra India, Techjockey and GoodFirms directories (sourceforge.net/software/gym-management/india, capterra.in/directory/33276/gym-management/software), 0 of 10 weak, fails",
-      "since": "2026-11-30T04:13:18.723Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 05:16 UTC), 0 passed, so no volume lookup was spent. Interior design quotation software (India): page one holds free myBillBook quotation format and app (mybillbook.in/s/interior-design-quotation-format), Asian Paints calculator, Capterra India and IndiaMART service listings, free gap closed, fails. Fire extinguisher inspection software: page one is vendors InspectPoint, Orca Scan, ArcSite, BuildOps, Lumiform, Joyfill and listicles (inspectpoint.com/?p=1306, buildops.com/resources/fire-extinguisher-inspection-app), 0 to 1 of 10 weak, fails ap-company-7. Hackathon judging software: page one is weak (GitHub repos, dev.to, Medium, a PDF scorecard) but free open source judging (github.com/Bostonhacks/giudice, anishathalye.com/implementing-a-scalable-judging-system) and Devfolio's free judging (guide.devfolio.co:8443/introduction/judging) already do the job, fails free gap. Rental property inspection app: page one is App Store listings, zInspector, Jotform, Buildium and DoorLoop (zinspector.com/?p=3203, buildium.com/blog/best-property-management-inspection-software), 0 of 10 weak, fails. Garage billing software (India): free Vyapar and myBillBook garage invoicing (vyaparapp.in/free/invoicing-software/garage, mybillbook.in/free/invoicing-software/auto-repair) on page one, free gap closed, fails",
+      "since": "2026-11-30T05:13:55.501Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T04:13:05.561Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 04:20 UTC), 0 passed, so no volume lookup was spent. Tree service software: page one is vendors WorkWave, Jobber, GorillaDesk, SmartService, Joblogic and a G2 listing (workwave.com/industries/tree-service-software, getjobber.com/industries/tree-care-software), 0 of 10 weak, fails ap-company-7. Boat rental software: page one is Bokun, SourceForge directories, Booqable, SuperSaaS, Slashdot, Speedydock and Quipli (sourceforge.net/software/boat-rental, booqable.com/industries/boats), 0 of 10 weak, fails. Temple management software (India): page one is Capterra India, GoodFirms, Techjockey and Deccan Herald news, weak only a dev.to post and a SlideShare deck (capterra.in/software/1104316/Temple-Management-Software, dev.to/neelima_dhingra_9ca91ba7e/temple-management-software-in-india-building-smart-digital-solutions-for-modern-temples-23hg), 2 of 10 weak, fails. Beekeeping record app: page one is App Store and Play listings for free and freemium apps HiveTracks, BeePlus, Hive Inspector and HiveLog (apps.apple.com/us/app/hivetracks/id1667408004, play.google.com/store/apps/details?id=com.hivelog.app), free apps already do the job, fails the free tool rule. Gym management software (India): page one is G2, SourceForge, Capterra India, Techjockey and GoodFirms directories (sourceforge.net/software/gym-management/india, capterra.in/directory/33276/gym-management/software), 0 of 10 weak, fails"
+        "at": "2026-11-30T05:13:55.501Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 05:16 UTC), 0 passed, so no volume lookup was spent. Interior design quotation software (India): page one holds free myBillBook quotation format and app (mybillbook.in/s/interior-design-quotation-format), Asian Paints calculator, Capterra India and IndiaMART service listings, free gap closed, fails. Fire extinguisher inspection software: page one is vendors InspectPoint, Orca Scan, ArcSite, BuildOps, Lumiform, Joyfill and listicles (inspectpoint.com/?p=1306, buildops.com/resources/fire-extinguisher-inspection-app), 0 to 1 of 10 weak, fails ap-company-7. Hackathon judging software: page one is weak (GitHub repos, dev.to, Medium, a PDF scorecard) but free open source judging (github.com/Bostonhacks/giudice, anishathalye.com/implementing-a-scalable-judging-system) and Devfolio's free judging (guide.devfolio.co:8443/introduction/judging) already do the job, fails free gap. Rental property inspection app: page one is App Store listings, zInspector, Jotform, Buildium and DoorLoop (zinspector.com/?p=3203, buildium.com/blog/best-property-management-inspection-software), 0 of 10 weak, fails. Garage billing software (India): free Vyapar and myBillBook garage invoicing (vyaparapp.in/free/invoicing-software/garage, mybillbook.in/free/invoicing-software/auto-repair) on page one, free gap closed, fails"
       },
-      "actions": 199
+      "actions": 201
     },
     {
       "id": "data",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-11-30T05:13:55.544Z",
+      "agent": "ceo",
+      "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (interior design quotation, fire extinguisher inspection, hackathon judging, rental property inspection, garage billing); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T05:13:55.501Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 05:16 UTC), 0 passed, so no volume lookup was spent. Interior design quotation software (India): page one holds free myBillBook quotation format and app (mybillbook.in/s/interior-design-quotation-format), Asian Paints calculator, Capterra India and IndiaMART service listings, free gap closed, fails. Fire extinguisher inspection software: page one is vendors InspectPoint, Orca Scan, ArcSite, BuildOps, Lumiform, Joyfill and listicles (inspectpoint.com/?p=1306, buildops.com/resources/fire-extinguisher-inspection-app), 0 to 1 of 10 weak, fails ap-company-7. Hackathon judging software: page one is weak (GitHub repos, dev.to, Medium, a PDF scorecard) but free open source judging (github.com/Bostonhacks/giudice, anishathalye.com/implementing-a-scalable-judging-system) and Devfolio's free judging (guide.devfolio.co:8443/introduction/judging) already do the job, fails free gap. Rental property inspection app: page one is App Store listings, zInspector, Jotform, Buildium and DoorLoop (zinspector.com/?p=3203, buildium.com/blog/best-property-management-inspection-software), 0 of 10 weak, fails. Garage billing software (India): free Vyapar and myBillBook garage invoicing (vyaparapp.in/free/invoicing-software/garage, mybillbook.in/free/invoicing-software/auto-repair) on page one, free gap closed, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T05:13:40.723Z",
+      "agent": "ceo",
+      "action": "Started: Read decided issues for reject comments and staff the pods from the screen",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T05:13:40.680Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): interior design quotation software (India), fire extinguisher inspection software, hackathon judging software, rental property inspection app, garage billing software (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T05:13:11.914Z",
       "agent": "finance",
       "action": "No revenue to record: 0 live products, ledger unchanged",
@@ -3621,35 +3649,7 @@
       "action": "No idea passed the screen, so no category to clear this cycle; COI tracking noted as near the no legal promises line",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T19:13:47.559Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 19:15 UTC, one volume lookup), 0 passed. Pool service software: page one is Capterra, ServiceTitan, SafetyCulture, Software Advice, SourceForge, Skimmer and Jobber (capterra.com/pool-service-software, servicetitan.com/pool-service-software), 0 of 10 weak, fails ap-company-7. Drone flight log app: page one is App Store listings including free logbooks (apps.apple.com/us/app/id1352790221) and a free Jotform template (jotform.com/app-templates/drone-flight-log-app), free gap closed. Sign shop estimating software: page one is thin listicles (gitnux.org/best/sign-shop-estimating-software, zipdo.co/best/sign-shop-estimating-software) so it is rankable, but sign shop software is 50 searches a month (api.seodata.dev/v1/keyword?q=sign+shop+software&country=us), far under 1,000. Certificate of insurance tracking: page one is SourceForge, Slashdot, G2 and CB Insights vendor pages (slashdot.org/software/certificate-of-insurance-coi-tracking, g2.com/products/certtrack/reviews), 0 of 10 weak, and COI compliance sits near Legal's no legal promises line. Locksmith software: page one is Capterra, ServiceTitan, Jobber, Housecall Pro and GetApp (capterra.com/locksmith-software/s/small-businesses, getjobber.com/industries/locksmith-software), 0 to 1 of 10 weak, fails ap-company-7",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T19:13:20.626Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): pool service software, drone flight log app, sign shop estimating software, certificate of insurance tracking, locksmith software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T19:13:12.480Z",
-      "agent": "finance",
-      "action": "Revenue so far Rs 0 (company/ledger.json); no live product, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T19:13:12.446Z",
-      "agent": "devops",
-      "action": "No live product to check: all 32 ventures killed, nothing served on a venture subdomain",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1047
+  "logTotal": 1051
 }
