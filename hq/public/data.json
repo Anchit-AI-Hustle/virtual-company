@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T04:13:06.198Z",
+  "builtAt": "2026-11-30T04:13:20.576Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (tree service, boat rental, temple management, beekeeping records, gym management); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue",
-      "since": "2026-11-30T04:13:05.604Z",
+      "since": "2026-11-30T04:13:18.688Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,9 +1686,9 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Standup written: no live ventures, all 32 ventures killed, CEO and Research screen a fresh batch",
-      "since": "2026-11-30T04:12:07.852Z",
+      "since": "2026-11-30T04:13:18.605Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 ideas cheapest check first (WebSearch page one 04:20 UTC), 0 passed, so no volume lookup was spent. Tree service software: page one is vendors WorkWave, Jobber, GorillaDesk, SmartService, Joblogic and a G2 listing (workwave.com/industries/tree-service-software, getjobber.com/industries/tree-care-software), 0 of 10 weak, fails ap-company-7. Boat rental software: page one is Bokun, SourceForge directories, Booqable, SuperSaaS, Slashdot, Speedydock and Quipli (sourceforge.net/software/boat-rental, booqable.com/industries/boats), 0 of 10 weak, fails. Temple management software (India): page one is Capterra India, GoodFirms, Techjockey and Deccan Herald news, weak only a dev.to post and a SlideShare deck (capterra.in/software/1104316/Temple-Management-Software, dev.to/neelima_dhingra_9ca91ba7e/temple-management-software-in-india-building-smart-digital-solutions-for-modern-temples-23hg), 2 of 10 weak, fails. Beekeeping record app: page one is App Store and Play listings for free and freemium apps HiveTracks, BeePlus, Hive Inspector and HiveLog (apps.apple.com/us/app/hivetracks/id1667408004, play.google.com/store/apps/details?id=com.hivelog.app), free apps already do the job, fails the free tool rule. Gym management software (India): page one is G2, SourceForge, Capterra India, Techjockey and GoodFirms directories (sourceforge.net/software/gym-management/india, capterra.in/directory/33276/gym-management/software), 0 of 10 weak, fails",
-      "since": "2026-11-30T04:13:05.561Z",
+      "since": "2026-11-30T04:13:18.723Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Health check: health.json ok, 0 open platform-alert issues, watchdog last ran 04:05 UTC, no live product URLs to check",
-      "since": "2026-11-30T04:12:07.776Z",
+      "since": "2026-11-30T04:13:18.763Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan with git grep for API key, token and private key patterns across the repo: 0 matches",
-      "since": "2026-11-30T04:12:36.494Z",
+      "since": "2026-11-30T04:13:18.803Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
