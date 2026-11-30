@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T05:13:56.177Z",
+  "builtAt": "2026-11-30T05:14:10.717Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (interior design quotation, fire extinguisher inspection, hackathon judging, rental property inspection, garage billing); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7). No owner comment overturns a decided issue",
-      "since": "2026-11-30T05:13:55.544Z",
+      "since": "2026-11-30T05:14:08.486Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,9 +1686,9 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Standup written: no live ventures, all 32 ventures killed, no reject comments on decided issues, CEO and Research screen a fresh batch",
-      "since": "2026-11-30T05:13:06.733Z",
+      "since": "2026-11-30T05:14:08.560Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 ideas cheapest check first (WebSearch page one 05:16 UTC), 0 passed, so no volume lookup was spent. Interior design quotation software (India): page one holds free myBillBook quotation format and app (mybillbook.in/s/interior-design-quotation-format), Asian Paints calculator, Capterra India and IndiaMART service listings, free gap closed, fails. Fire extinguisher inspection software: page one is vendors InspectPoint, Orca Scan, ArcSite, BuildOps, Lumiform, Joyfill and listicles (inspectpoint.com/?p=1306, buildops.com/resources/fire-extinguisher-inspection-app), 0 to 1 of 10 weak, fails ap-company-7. Hackathon judging software: page one is weak (GitHub repos, dev.to, Medium, a PDF scorecard) but free open source judging (github.com/Bostonhacks/giudice, anishathalye.com/implementing-a-scalable-judging-system) and Devfolio's free judging (guide.devfolio.co:8443/introduction/judging) already do the job, fails free gap. Rental property inspection app: page one is App Store listings, zInspector, Jotform, Buildium and DoorLoop (zinspector.com/?p=3203, buildium.com/blog/best-property-management-inspection-software), 0 of 10 weak, fails. Garage billing software (India): free Vyapar and myBillBook garage invoicing (vyaparapp.in/free/invoicing-software/garage, mybillbook.in/free/invoicing-software/auto-repair) on page one, free gap closed, fails",
-      "since": "2026-11-30T05:13:55.501Z",
+      "since": "2026-11-30T05:14:08.595Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URL check: 0 live products, HQ health ok per watchdog 05:05 UTC",
-      "since": "2026-11-30T05:13:06.770Z",
+      "since": "2026-11-30T05:14:08.523Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 05:14 UTC: no key patterns in tracked files beyond earlier log text",
-      "since": "2026-11-30T05:13:11.878Z",
+      "since": "2026-11-30T05:14:08.630Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1933,9 +1933,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "No revenue to record: 0 live products, ledger unchanged",
-      "since": "2026-11-30T05:13:11.914Z",
+      "since": "2026-11-30T05:14:08.665Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
