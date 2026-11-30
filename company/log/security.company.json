@@ -789,5 +789,12 @@
     "action": "Secret scan: 12 matches for live keys, tokens or private keys in the repo",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-30T18:13:22.081Z",
+    "agent": "security",
+    "action": "Secret scan 18:16 UTC corrected: the 12 matches in the previous line were all earlier scan reports in company/log and hq/public quoting the pattern names (sk_live, ghp_, AKIA) as text; no real keys, tokens or private keys in tracked files",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
