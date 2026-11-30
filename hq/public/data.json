@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T01:12:45.849Z",
+  "builtAt": "2026-11-30T01:13:34.778Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: no idea passed the screen. Tailor apps (India) have the volume but free plans already do the job; courier management software (India) has weak page one but only about 670 buyer searches a month; party rental, snow removal and mobile repair software are held by vendors and directories. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "since": "2026-11-30T00:14:34.125Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating",
+      "since": "2026-11-30T01:13:32.571Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T00:14:22.749Z",
-        "action": "Pods stay empty: no idea passed the screen. Tailor apps (India) have the volume but free plans already do the job; courier management software (India) has weak page one but only about 670 buyer searches a month; party rental, snow removal and mobile repair software are held by vendors and directories. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
+        "at": "2026-11-30T01:13:32.571Z",
+        "action": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating"
       },
-      "actions": 162
+      "actions": 163
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed. Party rental software: page one is Booqable, Rentman, EZO, HoneyBook and other vendors (booqable.com/industries/party, rentman.io/industries/party-rental), 0 of 10 weak, fails ap-company-7. Snow removal software: page one is WorkWave, Aspire, Jobber, Service Fusion, Real Green and SafetyCulture (workwave.com/snow-removal-software, getjobber.com/academy/snow-removal/snow-removal-apps), 0 of 10 weak, fails. Mobile repair shop software: page one is G2, Capterra, RepairShopr and mixed truck and mechanic intent (g2.com/categories/repair-shop, capterra.com/computer-repair-shop-software/pricing-guide), fails. Tailor shop software and tailor apps (India): buyer volume clears the bar (app for tailors 1,600, tailor app 720, tailor software 480, tailoring software 260; api.seodata.dev/v1/keyword?q=tailor+software&country=in) and page one is small single-purpose sites, but free plans already do the job end to end (Juvee free Basic plan with no time limit, juvee.in/blog/best-tailor-apps-india; Tailoring App free for 1 person, tailoringapp.com/blog/best-tailor-apps-india; TailorMate free tier, tailormateapp.com), fails the free tool rule. Courier management software (India): page one passes on WebSearch with 4 of 10 IndiaMART listings (m.indiamart.com/impcat/courier-management-software-services.html) and on Firecrawl India with small vendor blogs, but buyer volume is about 670 a month (courier management software 210, courier software 210, software for courier management 140, courier tracking software 70, courier delivery software 40; api.seodata.dev/v1/keyword?q=courier+management+software&country=in); courier management system at 390 is mostly student project searches and courier tracking app at 1,300 is parcel senders, not buyers, so it fails the 1,000 buyer searches bar. Firecrawl DataForSEO volume call refused: credits ran out until about 22:00 UTC",
-      "since": "2026-11-30T00:14:33.970Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump management software (India): page one is Techjockey, SoftwareSuggest, Capterra and GoodFirms directories (techjockey.com/category/petrol-pump-management-software, softwaresuggest.com/petropulse360), 1 of 10 weak, fails ap-company-7. Optical shop software (India): 3 IndiaMART listings but the rest are Techjockey, Capterra and GoodFirms, and Vyapar's free optical shop billing page ranks (vyaparapp.in/free/billing-software-for-retail-shop/optical-shop), fails the free tool rule. Salon software (India): page one is Capterra, SourceForge, SoftwareSuggest, G2 and App Store apps (capterra.in/directory/30028/salon/software, softwaresuggest.com/salon-software/india), 3 of 10 weak, fails. Driving school software: page one is SourceForge, Capterra, G2, GetApp, Slashdot and Teachworks (capterra.com/driving-school-software, g2.com/categories/driving-school), 0 of 10 weak, fails. Coaching institute management software (India): page one passes with IndiaMART, dev.to and SlideShare pages (m.indiamart.com/city/jaipur/coaching-class-software.html), but buyer volume is about 140 a month (coaching management software 140, coaching institute software 0, coaching class software 0; api.seodata.dev/v1/keyword?q=coaching+management+software&country=in) and free apps already do fees and attendance (apps.apple.com/app/classplus/id1324522260, apps.apple.com/in/app/tufee/id6740474461); it also overlaps the earlier tuition fee management screen, fails",
+      "since": "2026-11-30T01:13:32.533Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T00:14:22.565Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed. Party rental software: page one is Booqable, Rentman, EZO, HoneyBook and other vendors (booqable.com/industries/party, rentman.io/industries/party-rental), 0 of 10 weak, fails ap-company-7. Snow removal software: page one is WorkWave, Aspire, Jobber, Service Fusion, Real Green and SafetyCulture (workwave.com/snow-removal-software, getjobber.com/academy/snow-removal/snow-removal-apps), 0 of 10 weak, fails. Mobile repair shop software: page one is G2, Capterra, RepairShopr and mixed truck and mechanic intent (g2.com/categories/repair-shop, capterra.com/computer-repair-shop-software/pricing-guide), fails. Tailor shop software and tailor apps (India): buyer volume clears the bar (app for tailors 1,600, tailor app 720, tailor software 480, tailoring software 260; api.seodata.dev/v1/keyword?q=tailor+software&country=in) and page one is small single-purpose sites, but free plans already do the job end to end (Juvee free Basic plan with no time limit, juvee.in/blog/best-tailor-apps-india; Tailoring App free for 1 person, tailoringapp.com/blog/best-tailor-apps-india; TailorMate free tier, tailormateapp.com), fails the free tool rule. Courier management software (India): page one passes on WebSearch with 4 of 10 IndiaMART listings (m.indiamart.com/impcat/courier-management-software-services.html) and on Firecrawl India with small vendor blogs, but buyer volume is about 670 a month (courier management software 210, courier software 210, software for courier management 140, courier tracking software 70, courier delivery software 40; api.seodata.dev/v1/keyword?q=courier+management+software&country=in); courier management system at 390 is mostly student project searches and courier tracking app at 1,300 is parcel senders, not buyers, so it fails the 1,000 buyer searches bar. Firecrawl DataForSEO volume call refused: credits ran out until about 22:00 UTC"
+        "at": "2026-11-30T01:13:32.533Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump management software (India): page one is Techjockey, SoftwareSuggest, Capterra and GoodFirms directories (techjockey.com/category/petrol-pump-management-software, softwaresuggest.com/petropulse360), 1 of 10 weak, fails ap-company-7. Optical shop software (India): 3 IndiaMART listings but the rest are Techjockey, Capterra and GoodFirms, and Vyapar's free optical shop billing page ranks (vyaparapp.in/free/billing-software-for-retail-shop/optical-shop), fails the free tool rule. Salon software (India): page one is Capterra, SourceForge, SoftwareSuggest, G2 and App Store apps (capterra.in/directory/30028/salon/software, softwaresuggest.com/salon-software/india), 3 of 10 weak, fails. Driving school software: page one is SourceForge, Capterra, G2, GetApp, Slashdot and Teachworks (capterra.com/driving-school-software, g2.com/categories/driving-school), 0 of 10 weak, fails. Coaching institute management software (India): page one passes with IndiaMART, dev.to and SlideShare pages (m.indiamart.com/city/jaipur/coaching-class-software.html), but buyer volume is about 140 a month (coaching management software 140, coaching institute software 0, coaching class software 0; api.seodata.dev/v1/keyword?q=coaching+management+software&country=in) and free apps already do fees and attendance (apps.apple.com/app/classplus/id1324522260, apps.apple.com/in/app/tufee/id6740474461); it also overlaps the earlier tuition fee management screen, fails"
       },
-      "actions": 191
+      "actions": 193
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-30T01:13:32.571Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T01:13:32.533Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump management software (India): page one is Techjockey, SoftwareSuggest, Capterra and GoodFirms directories (techjockey.com/category/petrol-pump-management-software, softwaresuggest.com/petropulse360), 1 of 10 weak, fails ap-company-7. Optical shop software (India): 3 IndiaMART listings but the rest are Techjockey, Capterra and GoodFirms, and Vyapar's free optical shop billing page ranks (vyaparapp.in/free/billing-software-for-retail-shop/optical-shop), fails the free tool rule. Salon software (India): page one is Capterra, SourceForge, SoftwareSuggest, G2 and App Store apps (capterra.in/directory/30028/salon/software, softwaresuggest.com/salon-software/india), 3 of 10 weak, fails. Driving school software: page one is SourceForge, Capterra, G2, GetApp, Slashdot and Teachworks (capterra.com/driving-school-software, g2.com/categories/driving-school), 0 of 10 weak, fails. Coaching institute management software (India): page one passes with IndiaMART, dev.to and SlideShare pages (m.indiamart.com/city/jaipur/coaching-class-software.html), but buyer volume is about 140 a month (coaching management software 140, coaching institute software 0, coaching class software 0; api.seodata.dev/v1/keyword?q=coaching+management+software&country=in) and free apps already do fees and attendance (apps.apple.com/app/classplus/id1324522260, apps.apple.com/in/app/tufee/id6740474461); it also overlaps the earlier tuition fee management screen, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T01:13:08.599Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): petrol pump management software (India), optical shop software (India), salon software (India), driving school software, coaching institute management software (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T01:12:45.431Z",
       "agent": "ops",
       "action": "Standup 01:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 01:05 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch cheapest check first (ap-company-8)",
@@ -3628,28 +3649,7 @@
       "action": "No live venture, no customer messages to handle",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:13:06.685Z",
-      "agent": "finance",
-      "action": "No live ventures, confirmed revenue still Rs 0 in ledger.json",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:13:06.644Z",
-      "agent": "data",
-      "action": "No live venture, no counts to check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:13:06.612Z",
-      "agent": "security",
-      "action": "Secret scan 16:13 UTC: no key patterns in tracked files",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1018
+  "logTotal": 1021
 }
