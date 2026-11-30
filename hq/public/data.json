@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T20:13:17.459Z",
+  "builtAt": "2026-11-30T21:12:33.505Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Standup 20:12 UTC: health ok, watchdog ran 20:07 UTC success, no platform alerts, no owner comments on decided issues, no live products, all 32 ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
-      "since": "2026-11-30T20:13:09.300Z",
+      "state": "done",
+      "task": "Standup 21:12 UTC: health ok, watchdog ran 21:07 UTC success, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "since": "2026-11-30T21:12:32.707Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T20:12:47.594Z",
-        "action": "Standup 20:12 UTC: health ok, watchdog ran 20:07 UTC success, no platform alerts, no owner comments on decided issues, no live products, all 32 ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
+        "at": "2026-11-30T21:12:32.707Z",
+        "action": "Standup 21:12 UTC: health ok, watchdog ran 21:07 UTC success, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
       },
-      "actions": 271
+      "actions": 273
     },
     {
       "id": "research",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 20:13 UTC), 0 passed. COI tracking software (US): page one is Slashdot, SourceForge, G2, CB Insights directories and vendor v-comply.com (slashdot.org/software/certificate-of-insurance-coi-tracking/saas), 0 of 10 weak, fails ap-company-7. Lien waiver software (US): page one is Levelset, Siteline, GetBuilt, Beam, Rabbet vendors and Capterra, G2 listings (levelset.com/blog/lien-waivers-easier-than-ever, siteline.com/l/lien-waiver), 0 of 10 weak, fails. DVIR app (US): page one is App Store apps and SafetyCulture with a free tier for up to 10 users plus J. J. Keller, Fulcrum, Sitemate (safetyculture.com/app/dvir-app), free tool does the job, fails. SDS management software (US): page one is Capterra, Wolters Kluwer, Sphera, G2, SourceForge (sphera.com/sds-management-software), 0 of 10 weak, fails. Construction daily report app (US): page one is App Store apps and Sitemate, Jotform free templates (apps.apple.com/us/app/id1511387992, jotform.com/app-templates/standalone/construction-daily-log-app), free tools do the job, fails",
-      "since": "2026-11-30T20:13:09.357Z",
+      "state": "working",
+      "task": "Screen a fresh batch cheapest check first (ap-company-8): theatre lighting plot software (US), quilt design software (US), model railroad track planning software (US), dance formation app (US), embroidery digitizing software (US)",
+      "since": "2026-11-30T21:12:32.751Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T20:13:01.317Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 20:13 UTC), 0 passed. COI tracking software (US): page one is Slashdot, SourceForge, G2, CB Insights directories and vendor v-comply.com (slashdot.org/software/certificate-of-insurance-coi-tracking/saas), 0 of 10 weak, fails ap-company-7. Lien waiver software (US): page one is Levelset, Siteline, GetBuilt, Beam, Rabbet vendors and Capterra, G2 listings (levelset.com/blog/lien-waivers-easier-than-ever, siteline.com/l/lien-waiver), 0 of 10 weak, fails. DVIR app (US): page one is App Store apps and SafetyCulture with a free tier for up to 10 users plus J. J. Keller, Fulcrum, Sitemate (safetyculture.com/app/dvir-app), free tool does the job, fails. SDS management software (US): page one is Capterra, Wolters Kluwer, Sphera, G2, SourceForge (sphera.com/sds-management-software), 0 of 10 weak, fails. Construction daily report app (US): page one is App Store apps and Sitemate, Jotform free templates (apps.apple.com/us/app/id1511387992, jotform.com/app-templates/standalone/construction-daily-log-app), free tools do the job, fails"
+        "at": "2026-11-30T21:12:32.751Z",
+        "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): theatre lighting plot software (US), quilt design software (US), model railroad track planning software (US), dance formation app (US), embroidery digitizing software (US)"
       },
-      "actions": 232
+      "actions": 233
     },
     {
       "id": "data",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Health 20:12 UTC: health.json ok, watchdog 20:07 UTC success, no live products to check, no platform-alert issues",
-      "since": "2026-11-30T20:13:09.462Z",
+      "state": "done",
+      "task": "Health ok since 28 Nov, watchdog ran 21:07 UTC success, no open platform-alert issues, no live products to check (all 32 ventures killed)",
+      "since": "2026-11-30T21:12:32.664Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T20:12:47.639Z",
-        "action": "Health 20:12 UTC: health.json ok, watchdog 20:07 UTC success, no live products to check, no platform-alert issues"
+        "at": "2026-11-30T21:12:32.664Z",
+        "action": "Health ok since 28 Nov, watchdog ran 21:07 UTC success, no open platform-alert issues, no live products to check (all 32 ventures killed)"
       },
-      "actions": 98
+      "actions": 100
     },
     {
       "id": "security",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-11-30T21:12:32.751Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): theatre lighting plot software (US), quilt design software (US), model railroad track planning software (US), dance formation app (US), embroidery digitizing software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T21:12:32.707Z",
+      "agent": "ops",
+      "action": "Standup 21:12 UTC: health ok, watchdog ran 21:07 UTC success, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T21:12:32.664Z",
+      "agent": "devops",
+      "action": "Health ok since 28 Nov, watchdog ran 21:07 UTC success, no open platform-alert issues, no live products to check (all 32 ventures killed)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T21:12:32.620Z",
+      "agent": "devops",
+      "action": "Started: Platform health check",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T21:12:32.577Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T20:13:01.436Z",
       "agent": "security",
       "action": "Secret scan 20:13 UTC: no code changes this cycle, nothing new to scan",
@@ -3614,42 +3649,7 @@
       "action": "No live venture, confirmed revenue stays Rs 0 (ledger unchanged)",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T11:12:47.363Z",
-      "agent": "devops",
-      "action": "Watchdog check 11:13 UTC: all checks passed, HQ 200, data 200, CI success, 0 live products to probe",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T11:12:47.330Z",
-      "agent": "security",
-      "action": "Secret scan 11:13 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T11:12:31.666Z",
-      "agent": "security",
-      "action": "Started: Secret scan of the repo",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T11:12:31.610Z",
-      "agent": "ops",
-      "action": "Standup written: no live ventures, all 32 ventures killed, health ok, watchdog ran 11:06 UTC, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; morning report for 30 Nov exists; Research screens a fresh batch",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T11:12:25.870Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1175
+  "logTotal": 1180
 }
