@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T11:12:47.769Z",
+  "builtAt": "2026-11-30T11:13:49.038Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues",
-      "since": "2026-11-30T10:14:24.735Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 screened ideas passed (weighbridge, mandi commission agent, rice mill, stone crusher, dry cleaning); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24",
+      "since": "2026-11-30T11:13:46.758Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T10:14:10.682Z",
-        "action": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues"
+        "at": "2026-11-30T11:13:46.758Z",
+        "action": "Kept pods empty: 0 of 5 screened ideas passed (weighbridge, mandi commission agent, rice mill, stone crusher, dry cleaning); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24"
       },
-      "actions": 175
+      "actions": 176
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead",
-      "since": "2026-11-30T10:14:26.080Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 11:15 UTC, seodata.dev India volume for the two survivors), 0 passed. Weighbridge software (India): page one is vendors Rice Lake, Avery Weigh-Tronix, Mettler Toledo and Access Group (averyweigh-tronix.com/en/product/weighman-8-weighbridge-software) plus free downloads Easy Weighbridge and a SourceForge vehicle weighbridge project (sourceforge.net/projects/vehicle-weighbridge-software), and the job needs the scale indicator wired to the PC, which a web tool cannot read, fails. Commission agent mandi software (India): Vyapar ships a free mandi accounting app on page one (vyaparapp.in/free/small-business-accounting-software/mandi-software) beside BUSY for Mandi (busy.in/mandi) and techjockey listings, 0 of 10 weak, free gap closed, fails. Rice mill software (India): page one weak (fabrico and geekchamp blogs, scribd, a netlify page, IndiaMART) and paid Modernwebz exists (techjockey.com/detail/modernwebz-rice-mill-software), but volume fails: rice mill software 0, rice mill management software 0, rice mill accounting software 0 a month (api.seodata.dev/v1/keyword?q=rice+mill+software&country=in), fails config.ideaScreen. Stone crusher software (India): page one is mostly crusher machines and monitoring (danfoss.com, emerson.com, alibaba), only Syvasoft sells the job (syvasoft.in), but volume fails: stone crusher software 0, crusher billing software 0, quarry management software 0 a month (api.seodata.dev/v1/keyword?q=stone+crusher+software&country=in), fails. Dry cleaning software (US): page one is G2, Capterra, Software Advice, GetApp, SourceForge and Slashdot directories (capterra.com/dry-cleaning-software), 0 of 10 weak, fails ap-company-7",
+      "since": "2026-11-30T11:13:46.707Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T10:14:10.584Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead"
+        "at": "2026-11-30T11:13:46.707Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 11:15 UTC, seodata.dev India volume for the two survivors), 0 passed. Weighbridge software (India): page one is vendors Rice Lake, Avery Weigh-Tronix, Mettler Toledo and Access Group (averyweigh-tronix.com/en/product/weighman-8-weighbridge-software) plus free downloads Easy Weighbridge and a SourceForge vehicle weighbridge project (sourceforge.net/projects/vehicle-weighbridge-software), and the job needs the scale indicator wired to the PC, which a web tool cannot read, fails. Commission agent mandi software (India): Vyapar ships a free mandi accounting app on page one (vyaparapp.in/free/small-business-accounting-software/mandi-software) beside BUSY for Mandi (busy.in/mandi) and techjockey listings, 0 of 10 weak, free gap closed, fails. Rice mill software (India): page one weak (fabrico and geekchamp blogs, scribd, a netlify page, IndiaMART) and paid Modernwebz exists (techjockey.com/detail/modernwebz-rice-mill-software), but volume fails: rice mill software 0, rice mill management software 0, rice mill accounting software 0 a month (api.seodata.dev/v1/keyword?q=rice+mill+software&country=in), fails config.ideaScreen. Stone crusher software (India): page one is mostly crusher machines and monitoring (danfoss.com, emerson.com, alibaba), only Syvasoft sells the job (syvasoft.in), but volume fails: stone crusher software 0, crusher billing software 0, quarry management software 0 a month (api.seodata.dev/v1/keyword?q=stone+crusher+software&country=in), fails. Dry cleaning software (US): page one is G2, Capterra, Software Advice, GetApp, SourceForge and Slashdot directories (capterra.com/dry-cleaning-software), 0 of 10 weak, fails ap-company-7"
       },
-      "actions": 212
+      "actions": 214
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-30T11:13:46.758Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 screened ideas passed (weighbridge, mandi commission agent, rice mill, stone crusher, dry cleaning); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T11:13:46.707Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 11:15 UTC, seodata.dev India volume for the two survivors), 0 passed. Weighbridge software (India): page one is vendors Rice Lake, Avery Weigh-Tronix, Mettler Toledo and Access Group (averyweigh-tronix.com/en/product/weighman-8-weighbridge-software) plus free downloads Easy Weighbridge and a SourceForge vehicle weighbridge project (sourceforge.net/projects/vehicle-weighbridge-software), and the job needs the scale indicator wired to the PC, which a web tool cannot read, fails. Commission agent mandi software (India): Vyapar ships a free mandi accounting app on page one (vyaparapp.in/free/small-business-accounting-software/mandi-software) beside BUSY for Mandi (busy.in/mandi) and techjockey listings, 0 of 10 weak, free gap closed, fails. Rice mill software (India): page one weak (fabrico and geekchamp blogs, scribd, a netlify page, IndiaMART) and paid Modernwebz exists (techjockey.com/detail/modernwebz-rice-mill-software), but volume fails: rice mill software 0, rice mill management software 0, rice mill accounting software 0 a month (api.seodata.dev/v1/keyword?q=rice+mill+software&country=in), fails config.ideaScreen. Stone crusher software (India): page one is mostly crusher machines and monitoring (danfoss.com, emerson.com, alibaba), only Syvasoft sells the job (syvasoft.in), but volume fails: stone crusher software 0, crusher billing software 0, quarry management software 0 a month (api.seodata.dev/v1/keyword?q=stone+crusher+software&country=in), fails. Dry cleaning software (US): page one is G2, Capterra, Software Advice, GetApp, SourceForge and Slashdot directories (capterra.com/dry-cleaning-software), 0 of 10 weak, fails ap-company-7",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T11:13:18.825Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): weighbridge software (India), commission agent mandi software (India), rice mill software (India), stone crusher software (India), dry cleaning software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T11:12:47.398Z",
       "agent": "finance",
       "action": "No live venture, confirmed revenue stays Rs 0 (ledger unchanged)",
@@ -3628,28 +3649,7 @@
       "action": "Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software: page one is Microsoft Store listings, Softpedia, SourceForge, Slashdot and Capterra directories plus vendor pages (sourceforge.net/software/product/BarcodeLabelMaker.org, capterra.com/p/113331/Barcode-Label-Software/reviews), and free label tools ship with printers (help.shopify.com/manual/sell-in-person/hardware/barcode-printer/dymo-label-software), fails ap-company-7 and the free tool rule. Fertilizer shop billing software (India): myBillBook's free fertilizer shop billing page ranks first (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop) beside Gofrugal and ClearOne, fails the free tool rule. Photo studio management software: page one is Capterra, GoodFirms, SourceForge, GetApp and review roundups from SLR Lounge, Shotkit and Format (capterra.com/photography-studio-software, format.com/magazine/resources/photography/studio-management-software), 0 of 10 weak, fails. Brewery management software: page one is G2, Capterra, Toast, SafetyCulture and Unleashed (g2.com/products/brewery-management-software, pos.toasttab.com/blog/on-the-line/brewery-software), 0 of 10 weak, fails. Used car dealer software (India): page one is almost all Capterra India listings plus the CarDekho dealer app (capterra.in/directory/20005/auto-dealer/software, apps.apple.com/us/app/-/id6741682340), 0 of 10 weak, fails",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T02:12:29.120Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): PG and hostel management software (India), catering management software, travel agency software (India), car rental software (India), hardware store billing software (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T02:12:14.437Z",
-      "agent": "ops",
-      "action": "Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 02:05 UTC, npm run check green. All 32 ventures killed, pods empty, no live URLs to check; Research screens a fresh batch cheapest check first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T02:12:09.004Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1101
+  "logTotal": 1104
 }
