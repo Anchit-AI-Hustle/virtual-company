@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T06:14:06.377Z",
+  "builtAt": "2026-11-30T07:12:53.947Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
+      "state": "done",
       "task": "Standup written: no live ventures, all 32 ventures killed, no reject comments on decided issues, CEO and Research screen a fresh batch",
-      "since": "2026-11-30T06:14:02.932Z",
+      "since": "2026-11-30T07:12:34.727Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T06:12:37.444Z",
+        "at": "2026-11-30T07:12:34.727Z",
         "action": "Standup written: no live ventures, all 32 ventures killed, no reject comments on decided issues, CEO and Research screen a fresh batch"
       },
-      "actions": 233
+      "actions": 235
     },
     {
       "id": "research",
@@ -1724,16 +1724,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "No live venture, no counts to read",
-      "since": "2026-11-30T06:14:03.098Z",
+      "state": "done",
+      "task": "No live ventures, so no counts to check",
+      "since": "2026-11-30T07:12:51.596Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:12:18.219Z",
-        "action": "No live venture, no counts to read"
+        "at": "2026-11-30T07:12:51.596Z",
+        "action": "No live ventures, so no counts to check"
       },
-      "actions": 21
+      "actions": 22
     },
     {
       "id": "sizing",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URL check: 0 live products, HQ health ok per watchdog 05:05 UTC",
-      "since": "2026-11-30T06:14:03.535Z",
+      "state": "done",
+      "task": "Watchdog check 07:12 UTC: HQ 200, data 200, CI success, 0 live products to check",
+      "since": "2026-11-30T07:12:51.501Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T05:13:06.770Z",
-        "action": "Live URL check: 0 live products, HQ health ok per watchdog 05:05 UTC"
+        "at": "2026-11-30T07:12:51.501Z",
+        "action": "Watchdog check 07:12 UTC: HQ 200, data 200, CI success, 0 live products to check"
       },
-      "actions": 91
+      "actions": 92
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 05:14 UTC: no key patterns in tracked files beyond earlier log text",
-      "since": "2026-11-30T06:14:03.605Z",
+      "state": "done",
+      "task": "Secret scan 07:12 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
+      "since": "2026-11-30T07:12:51.550Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T05:13:11.878Z",
-        "action": "Secret scan 05:14 UTC: no key patterns in tracked files beyond earlier log text"
+        "at": "2026-11-30T07:12:51.550Z",
+        "action": "Secret scan 07:12 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text"
       },
-      "actions": 101
+      "actions": 102
     },
     {
       "id": "growth",
@@ -1914,16 +1914,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-30T06:14:03.821Z",
+      "state": "done",
+      "task": "No live product, no customer messages to handle",
+      "since": "2026-11-30T07:12:51.685Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:12:18.293Z",
-        "action": "No live venture, no customer messages to handle"
+        "at": "2026-11-30T07:12:51.685Z",
+        "action": "No live product, no customer messages to handle"
       },
-      "actions": 25
+      "actions": 26
     },
     {
       "id": "finance",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "No revenue to record: 0 live products, ledger unchanged",
-      "since": "2026-11-30T06:14:03.881Z",
+      "state": "done",
+      "task": "Revenue still Rs 0 confirmed, no live product, fx unchanged (2026-11-14, xflowpay)",
+      "since": "2026-11-30T07:12:51.648Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T05:13:11.914Z",
-        "action": "No revenue to record: 0 live products, ledger unchanged"
+        "at": "2026-11-30T07:12:51.648Z",
+        "action": "Revenue still Rs 0 confirmed, no live product, fx unchanged (2026-11-14, xflowpay)"
       },
-      "actions": 48
+      "actions": 49
     },
     {
       "id": "legal",
@@ -3091,6 +3091,55 @@
   },
   "log": [
     {
+      "at": "2026-11-30T07:12:51.685Z",
+      "agent": "support",
+      "action": "No live product, no customer messages to handle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:12:51.648Z",
+      "agent": "finance",
+      "action": "Revenue still Rs 0 confirmed, no live product, fx unchanged (2026-11-14, xflowpay)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:12:51.596Z",
+      "agent": "data",
+      "action": "No live ventures, so no counts to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:12:51.550Z",
+      "agent": "security",
+      "action": "Secret scan 07:12 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:12:51.501Z",
+      "agent": "devops",
+      "action": "Watchdog check 07:12 UTC: HQ 200, data 200, CI success, 0 live products to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:12:34.727Z",
+      "agent": "ops",
+      "action": "Standup written: no live ventures, all 32 ventures killed, no reject comments on decided issues, CEO and Research screen a fresh batch",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T07:12:34.686Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 07:12 UTC: health ok, watchdog ran 07:05 UTC, 0 platform alerts, check passing, 0 live products, pods empty",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T06:13:51.710Z",
       "agent": "ceo",
       "action": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea",
@@ -3600,56 +3649,7 @@
       "action": "Pods stay empty: no idea passed the screen this cycle. AMC management software (India) passed page one and price checks but waits on a volume lookup after Firecrawl credits reset at 22:14 UTC. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:14:07.040Z",
-      "agent": "legal",
-      "action": "AMC contract tracking is a plain record keeping tool, no licence or legal promise needed; cleared for screening only",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:14:06.978Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one and free tool check 20:15 UTC), 0 passed, 1 waits on a volume lookup. AMC management software, India: page one for 'amc management software india' is IndiaMART listings, Techjockey directory pages, a dev.to post and small vendor EbizIndia (m.indiamart.com/impcat/amc-software.html, techjockey.com/category/amc-solutions, ebizindia.com/amc-management-software.php), about 7 of 10 weak, no free tool end to end; paid price Remindi Pro Rs 799 a month excl. GST, Basic Rs 499 (techjockey.com/detail/remindi), EbizIndia Rs 9,999 one time (ebizindia.com/amc-management.php). Volume not confirmed: seodata.dev rate limited and Firecrawl out of credits until 22:14 UTC, so it is not staffed; next cycle checks 'amc software', 'amc management software', 'amc tracking software' (India) and recounts page one on Firecrawl. School fee management software, India: page one is school ERP vendors (myclassboard.com, entab.in, iitms.co.in, edunexttechnologies.com) plus Vyapar's free school accounting (vyaparapp.in/free/small-business-accounting-software/school), 2 to 3 of 10 weak, fails ap-company-7. Field service report template: page one is SafetyCulture, Housecall Pro, ServiceTitan, Sitemate free templates (safetyculture.com/checklists/field-service-report), free tools do the job, fails. Warranty tracker: free App Store apps, Jotform and Taskade templates (apps.apple.com/us/app/id6449024145, jotform.com/app-templates/warranty-tracking-app), consumer job below Rs 500, fails. Canteen billing software, India: myBillBook and Petpooja hold page one (mybillbook.in/s/pos-billing-software/cafeteria/, petpooja.com/food-court-and-canteen-pos-software) and free billing apps close the gap, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:13:05.050Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): AMC management software (India), school fee management software (India), field service report template, warranty tracker, canteen billing software (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T20:12:18.185Z",
-      "agent": "finance",
-      "action": "No live product, no revenue to record; ledger unchanged at Rs 0",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:12:18.105Z",
-      "agent": "security",
-      "action": "Secret scan 20:13 UTC: no key patterns in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T20:12:13.539Z",
-      "agent": "security",
-      "action": "Started: Scan repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T20:12:13.499Z",
-      "agent": "devops",
-      "action": "No live products to check; health.json ok, no platform-alert issues",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1056
+  "logTotal": 1063
 }
