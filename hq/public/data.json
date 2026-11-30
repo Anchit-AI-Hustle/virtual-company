@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T03:12:42.062Z",
+  "builtAt": "2026-11-30T03:13:20.456Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on free tools, photo studio, brewery and used car dealer software are held by directories and vendors. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "since": "2026-11-30T02:13:11.528Z",
+      "state": "done",
+      "task": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (auto detailing, junk removal, fence estimating, 3D print quoting, CNC quoting); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7)",
+      "since": "2026-11-30T03:13:17.998Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T02:13:00.523Z",
-        "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on free tools, photo studio, brewery and used car dealer software are held by directories and vendors. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
+        "at": "2026-11-30T03:13:17.998Z",
+        "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (auto detailing, junk removal, fence estimating, 3D print quoting, CNC quoting); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7)"
       },
-      "actions": 164
+      "actions": 166
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software: page one is Microsoft Store listings, Softpedia, SourceForge, Slashdot and Capterra directories plus vendor pages (sourceforge.net/software/product/BarcodeLabelMaker.org, capterra.com/p/113331/Barcode-Label-Software/reviews), and free label tools ship with printers (help.shopify.com/manual/sell-in-person/hardware/barcode-printer/dymo-label-software), fails ap-company-7 and the free tool rule. Fertilizer shop billing software (India): myBillBook's free fertilizer shop billing page ranks first (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop) beside Gofrugal and ClearOne, fails the free tool rule. Photo studio management software: page one is Capterra, GoodFirms, SourceForge, GetApp and review roundups from SLR Lounge, Shotkit and Format (capterra.com/photography-studio-software, format.com/magazine/resources/photography/studio-management-software), 0 of 10 weak, fails. Brewery management software: page one is G2, Capterra, Toast, SafetyCulture and Unleashed (g2.com/products/brewery-management-software, pos.toasttab.com/blog/on-the-line/brewery-software), 0 of 10 weak, fails. Used car dealer software (India): page one is almost all Capterra India listings plus the CarDekho dealer app (capterra.in/directory/20005/auto-dealer/software, apps.apple.com/us/app/-/id6741682340), 0 of 10 weak, fails",
-      "since": "2026-11-30T02:13:13.688Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 03:15 UTC), 0 passed, so no volume lookup was spent. Auto detailing software: page one is SourceForge, G2, Slashdot and GetApp directories plus vendors Jobber, Orderry, Urable and Fieldd (sourceforge.net/software/auto-detailing, getjobber.com/industries/auto-detailing-software), 1 of 10 weak (a hackmd note), fails ap-company-7. Junk removal software: page one is SourceForge, Capterra and vendor roundups from Jobber, Workiz and Method (sourceforge.net/software/junk-removal, workiz.com/blog/best-junk-removal-software), 0 of 10 weak, fails. Fence estimating software: page one is G2, Capterra, SourceForge, Slashdot and vendors ArcSite, Bolster, Jobber and Houzz Pro (g2.com/products/visual-fence-pro/reviews, arcsite.com/feature-details/fence-estimating-software), 0 of 10 weak, fails. 3D printing quote software: page one has trade press and a free WordPress quoting plugin that already does instant quotes end to end (wordpress.org/plugins/3dprint-lite), fails the free tool rule. CNC machine shop quoting software: page one is held by Paperless Parts, CloudNC, AMFG and Modern Machine Shop (paperlessparts.com/processes/cnc-machining, cloudnc.com/quote-agent), 0 of 10 weak, fails",
+      "since": "2026-11-30T03:13:17.937Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T02:13:00.483Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software: page one is Microsoft Store listings, Softpedia, SourceForge, Slashdot and Capterra directories plus vendor pages (sourceforge.net/software/product/BarcodeLabelMaker.org, capterra.com/p/113331/Barcode-Label-Software/reviews), and free label tools ship with printers (help.shopify.com/manual/sell-in-person/hardware/barcode-printer/dymo-label-software), fails ap-company-7 and the free tool rule. Fertilizer shop billing software (India): myBillBook's free fertilizer shop billing page ranks first (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop) beside Gofrugal and ClearOne, fails the free tool rule. Photo studio management software: page one is Capterra, GoodFirms, SourceForge, GetApp and review roundups from SLR Lounge, Shotkit and Format (capterra.com/photography-studio-software, format.com/magazine/resources/photography/studio-management-software), 0 of 10 weak, fails. Brewery management software: page one is G2, Capterra, Toast, SafetyCulture and Unleashed (g2.com/products/brewery-management-software, pos.toasttab.com/blog/on-the-line/brewery-software), 0 of 10 weak, fails. Used car dealer software (India): page one is almost all Capterra India listings plus the CarDekho dealer app (capterra.in/directory/20005/auto-dealer/software, apps.apple.com/us/app/-/id6741682340), 0 of 10 weak, fails"
+        "at": "2026-11-30T03:13:17.937Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 03:15 UTC), 0 passed, so no volume lookup was spent. Auto detailing software: page one is SourceForge, G2, Slashdot and GetApp directories plus vendors Jobber, Orderry, Urable and Fieldd (sourceforge.net/software/auto-detailing, getjobber.com/industries/auto-detailing-software), 1 of 10 weak (a hackmd note), fails ap-company-7. Junk removal software: page one is SourceForge, Capterra and vendor roundups from Jobber, Workiz and Method (sourceforge.net/software/junk-removal, workiz.com/blog/best-junk-removal-software), 0 of 10 weak, fails. Fence estimating software: page one is G2, Capterra, SourceForge, Slashdot and vendors ArcSite, Bolster, Jobber and Houzz Pro (g2.com/products/visual-fence-pro/reviews, arcsite.com/feature-details/fence-estimating-software), 0 of 10 weak, fails. 3D printing quote software: page one has trade press and a free WordPress quoting plugin that already does instant quotes end to end (wordpress.org/plugins/3dprint-lite), fails the free tool rule. CNC machine shop quoting software: page one is held by Paperless Parts, CloudNC, AMFG and Modern Machine Shop (paperlessparts.com/processes/cnc-machining, cloudnc.com/quote-agent), 0 of 10 weak, fails"
       },
-      "actions": 195
+      "actions": 197
     },
     {
       "id": "data",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-11-30T03:13:17.998Z",
+      "agent": "ceo",
+      "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (auto detailing, junk removal, fence estimating, 3D print quoting, CNC quoting); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T03:13:17.937Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 03:15 UTC), 0 passed, so no volume lookup was spent. Auto detailing software: page one is SourceForge, G2, Slashdot and GetApp directories plus vendors Jobber, Orderry, Urable and Fieldd (sourceforge.net/software/auto-detailing, getjobber.com/industries/auto-detailing-software), 1 of 10 weak (a hackmd note), fails ap-company-7. Junk removal software: page one is SourceForge, Capterra and vendor roundups from Jobber, Workiz and Method (sourceforge.net/software/junk-removal, workiz.com/blog/best-junk-removal-software), 0 of 10 weak, fails. Fence estimating software: page one is G2, Capterra, SourceForge, Slashdot and vendors ArcSite, Bolster, Jobber and Houzz Pro (g2.com/products/visual-fence-pro/reviews, arcsite.com/feature-details/fence-estimating-software), 0 of 10 weak, fails. 3D printing quote software: page one has trade press and a free WordPress quoting plugin that already does instant quotes end to end (wordpress.org/plugins/3dprint-lite), fails the free tool rule. CNC machine shop quoting software: page one is held by Paperless Parts, CloudNC, AMFG and Modern Machine Shop (paperlessparts.com/processes/cnc-machining, cloudnc.com/quote-agent), 0 of 10 weak, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T03:13:06.205Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): auto detailing software, junk removal software, fence estimating software, 3D print quoting software, CNC machine shop quoting software",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T03:13:06.147Z",
+      "agent": "ceo",
+      "action": "Started: Staff the pods: 0 open ideas, pods empty, ask Research for a fresh batch",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T03:12:41.562Z",
       "agent": "ops",
       "action": "Standup 03:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 03:05 UTC, npm run check green. All 32 ventures killed, pods empty, no live URLs to check; Research screens a fresh batch cheapest check first (ap-company-8)",
@@ -3621,35 +3649,7 @@
       "action": "Cycle closed: agents idle, check green, pushed",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T17:13:58.696Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: all 5 ideas screened this cycle failed (JHA, SDS and LOTO software pages are vendor held; DVIR and hot work permits already have free tools doing the job). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T17:13:58.640Z",
-      "agent": "research",
-      "action": "Screened 5 US safety-compliance ideas cheapest check first (WebSearch page one and free tool check 17:15 UTC, no volume lookups spent), 0 passed. Job hazard analysis: 'job hazard analysis template' page one is static PDFs (osha.gov/sites/default/files/Job_Hazard_Analysis_Worksheet.pdf, ehs.washington.edu job-hazard-analysis-template-248), but 'JHA software' is HCSS, SafetyCulture, HammerTech, HSI and Evotix (hcss.com/products/job-hazard-safety-analysis, safetyculture.com/apps/job-hazard-analysis-software), 1 to 2 of 10 weak, and SafetyCulture's free JSA checklist closes the gap, fails ap-company-7. SDS management: page one is Capterra, Wolters Kluwer, Sphera, G2 and SourceForge (capterra.com/p/10011972/SDS-Management, sphera.com/sds-management-software), 0 of 10 weak, and free online binders exist (sdsmanager.com/sds-binder), fails. Lockout tagout procedures: the template term is university PDFs, but 'lockout tagout software' is Rockwell, Sitemate, Master Lock, Brady and Conformit (rockwellautomation.com scanesc-lockout-tagout-software, masterlock.com/cloto), about 2 of 10 weak, free editors already do the job (template.net/edit-online/325709, lumiformapp.com/templates/lockout-tagout-procedure-template_35354), and wrong energy-control steps carry real risk to users, fails. DVIR app: page one is free iOS apps, SafetyCulture free up to 10, J. J. Keller, Lytx, Verizon Connect (apps.apple.com/us/app/id6757629689, safetyculture.com/app/dvir-app), and Fleetio's free form tool covers the form term (fleetio.com/tools/vehicle-inspection-form), fails. Hot work permit form: page one is PDFs plus free Jotform fillable permits (form.jotform.com/251805985847170), a free tool doing the job end to end, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T17:13:35.433Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): job hazard analysis, SDS management, lockout tagout procedures, DVIR app, hot work permit",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T17:13:07.806Z",
-      "agent": "ops",
-      "action": "Standup 17:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 17:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1028
+  "logTotal": 1032
 }
