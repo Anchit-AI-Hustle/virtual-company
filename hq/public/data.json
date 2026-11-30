@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T17:12:56.638Z",
+  "builtAt": "2026-11-30T18:12:24.318Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Cycle closed: health ok, watchdog ran 17:06 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
-      "since": "2026-11-30T17:12:53.977Z",
+      "task": "Standup 18:13 UTC: health ok, watchdog ran 18:07 UTC, no platform alerts, no live products, all ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "since": "2026-11-30T18:12:23.336Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T17:12:53.977Z",
-        "action": "Cycle closed: health ok, watchdog ran 17:06 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty"
+        "at": "2026-11-30T18:12:23.336Z",
+        "action": "Standup 18:13 UTC: health ok, watchdog ran 18:07 UTC, no platform alerts, no live products, all ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
       },
-      "actions": 263
+      "actions": 265
     },
     {
       "id": "research",
@@ -3091,6 +3091,20 @@
   },
   "log": [
     {
+      "at": "2026-11-30T18:12:23.336Z",
+      "agent": "ops",
+      "action": "Standup 18:13 UTC: health ok, watchdog ran 18:07 UTC, no platform alerts, no live products, all ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T18:12:23.298Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T17:12:53.977Z",
       "agent": "ops",
       "action": "Cycle closed: health ok, watchdog ran 17:06 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
@@ -3635,21 +3649,7 @@
       "action": "Ruled out marriage bureau software: sensitive personal data (caste, religion, photos) of people seeking marriage carries real risk to users",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T08:13:29.506Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 08:15 UTC), 0 passed, so no volume lookup was spent. Packers and movers software: page one is Capterra and Software Advice listings for ePackBook (capterra.in/software/1061338/epackbook), Picktime, SourceForge, IndiaMART and gitnux, wifitalents and zipdo listicles, 0 of 10 weak, fails ap-company-7. Glass estimating software (US): page one is vendors C.R. Laurence, Smart Glazier, FieldPulse, BuildVision AI (smartglazier.com/for-installers/toolbox/glass-estimating-software, fieldpulse.com/solutions/glass) plus listicles and Glass Magazine, 2 of 10 weak, fails. Marriage bureau software (India): page one is partly weak (slideshare student project, SourceForge kattam, blogspot, small App Store apps) but the job stores photos, caste and religion of people seeking marriage, sensitive personal data with real risk to users, Legal (Vikram) rules it out under the product rules, fails. Scrap management software (India): page one is 8 Capterra India listings (capterra.in/directory/30847/recycling/software) plus dev.to and a ScrapBuddy blog, term mixes scrap yards and industrial scrap auctions, 2 of 10 weak, fails. Gas agency software (India): page one is mostly UK gas engineer software (capterra.com/p/104714/GAS-MANager, bigchange.com) with only 2 Techjockey LPG listings, wrong intent, and LPG distributors book through their oil company's own system, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T08:13:09.093Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): packers and movers software (India), glass estimating software (US), marriage bureau software (India), scrap management software (India), gas agency software (India)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1152
+  "logTotal": 1154
 }
