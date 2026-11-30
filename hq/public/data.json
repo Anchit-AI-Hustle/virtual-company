@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T19:14:09.094Z",
+  "builtAt": "2026-11-30T20:12:48.160Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Cycle closed: health ok, watchdog ran 19:07 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
-      "since": "2026-11-30T19:14:06.967Z",
+      "state": "done",
+      "task": "Standup 20:12 UTC: health ok, watchdog ran 20:07 UTC success, no platform alerts, no owner comments on decided issues, no live products, all 32 ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "since": "2026-11-30T20:12:47.594Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T19:14:06.927Z",
-        "action": "Cycle closed: health ok, watchdog ran 19:07 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty"
+        "at": "2026-11-30T20:12:47.594Z",
+        "action": "Standup 20:12 UTC: health ok, watchdog ran 20:07 UTC success, no platform alerts, no owner comments on decided issues, no live products, all 32 ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
       },
-      "actions": 269
+      "actions": 271
     },
     {
       "id": "research",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 19:16 UTC), 0 passed. Tiffin service software (India): page one is vendors Tiffy, Tiffinware, Rekart, Mewayz and Capterra, Software Advice, GetApp, Techjockey listings (tiffy.io, capterra.com/p/10285899/Tiffinware), 2 of 10 weak, fails ap-company-7. Pottery studio software (US): page one is weak (ceramicsnow.org news, raftlabs.com agency page, digitalfire.com article, baluu.co.uk blog) but seodata.dev shows 0 US searches for pottery studio software, pottery studio management software and ceramics studio software (api.seodata.dev/v1/keyword?q=pottery+studio+software&country=us), fails the 1,000 searches bar; Firecrawl out of credits until 22:14 UTC so no second volume source. Gymnastics meet scoring software (US): page one is App Store apps MeetScore, LiveMeet Judges, TumbleTally and G2, Slashdot, SourceForge, Capterra listings for ProScore and Gymnastics ScoreKeeper (apps.apple.com/in/app/meetscore/id1116415168), 1 of 10 weak, fails. Board game cafe software: page one is the Steam video game Board Game Cafe and its store pages (store.steampowered.com/app/2635260), no buyer intent our pages can match, fails. Choir management software: page one is vendors Chorus Connection, ChoirGenius, Join It plus Capterra and gitnux, zipdo lists (chorusconnection.com/what-is-choir-management-software, choirgenius.com), 2 of 10 weak, fails",
-      "since": "2026-11-30T19:14:06.852Z",
+      "state": "working",
+      "task": "Screen a fresh batch cheapest check first (ap-company-8): COI tracking software (US), lien waiver software (US), DVIR app (US), SDS management software (US), construction daily report app (US)",
+      "since": "2026-11-30T20:12:47.680Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T19:13:56.114Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 19:16 UTC), 0 passed. Tiffin service software (India): page one is vendors Tiffy, Tiffinware, Rekart, Mewayz and Capterra, Software Advice, GetApp, Techjockey listings (tiffy.io, capterra.com/p/10285899/Tiffinware), 2 of 10 weak, fails ap-company-7. Pottery studio software (US): page one is weak (ceramicsnow.org news, raftlabs.com agency page, digitalfire.com article, baluu.co.uk blog) but seodata.dev shows 0 US searches for pottery studio software, pottery studio management software and ceramics studio software (api.seodata.dev/v1/keyword?q=pottery+studio+software&country=us), fails the 1,000 searches bar; Firecrawl out of credits until 22:14 UTC so no second volume source. Gymnastics meet scoring software (US): page one is App Store apps MeetScore, LiveMeet Judges, TumbleTally and G2, Slashdot, SourceForge, Capterra listings for ProScore and Gymnastics ScoreKeeper (apps.apple.com/in/app/meetscore/id1116415168), 1 of 10 weak, fails. Board game cafe software: page one is the Steam video game Board Game Cafe and its store pages (store.steampowered.com/app/2635260), no buyer intent our pages can match, fails. Choir management software: page one is vendors Chorus Connection, ChoirGenius, Join It plus Capterra and gitnux, zipdo lists (chorusconnection.com/what-is-choir-management-software, choirgenius.com), 2 of 10 weak, fails"
+        "at": "2026-11-30T20:12:47.680Z",
+        "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): COI tracking software (US), lien waiver software (US), DVIR app (US), SDS management software (US), construction daily report app (US)"
       },
-      "actions": 230
+      "actions": 231
     },
     {
       "id": "data",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Health 19:13 UTC: watchdog all checks passed, HQ 200, no live products to check, no platform-alert issues",
-      "since": "2026-11-30T19:14:06.768Z",
+      "state": "done",
+      "task": "Health 20:12 UTC: health.json ok, watchdog 20:07 UTC success, no live products to check, no platform-alert issues",
+      "since": "2026-11-30T20:12:47.639Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T19:13:02.563Z",
-        "action": "Health 19:13 UTC: watchdog all checks passed, HQ 200, no live products to check, no platform-alert issues"
+        "at": "2026-11-30T20:12:47.639Z",
+        "action": "Health 20:12 UTC: health.json ok, watchdog 20:07 UTC success, no live products to check, no platform-alert issues"
       },
-      "actions": 97
+      "actions": 98
     },
     {
       "id": "security",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-11-30T20:12:47.680Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): COI tracking software (US), lien waiver software (US), DVIR app (US), SDS management software (US), construction daily report app (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T20:12:47.639Z",
+      "agent": "devops",
+      "action": "Health 20:12 UTC: health.json ok, watchdog 20:07 UTC success, no live products to check, no platform-alert issues",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T20:12:47.594Z",
+      "agent": "ops",
+      "action": "Standup 20:12 UTC: health ok, watchdog ran 20:07 UTC success, no platform alerts, no owner comments on decided issues, no live products, all 32 ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T20:12:32.611Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T19:14:06.927Z",
       "agent": "ops",
       "action": "Cycle closed: health ok, watchdog ran 19:07 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
@@ -3621,35 +3649,7 @@
       "action": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T10:14:10.584Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T10:13:13.822Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): project report for bank loan (India), CMA data software (India), stock statement for bank (India), HS code finder (India), e-way bill bulk generation (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T10:13:13.770Z",
-      "agent": "ops",
-      "action": "Standup written: no live ventures, all 32 ventures killed, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; Research screens a fresh India finance documents batch",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T10:13:13.727Z",
-      "agent": "devops",
-      "action": "Watchdog check 10:13 UTC: health ok, watchdog ran 10:06 UTC success, 0 live products to check",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1168
+  "logTotal": 1172
 }
