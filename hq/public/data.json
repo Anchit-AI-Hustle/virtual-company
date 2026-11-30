@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T15:13:36.668Z",
+  "builtAt": "2026-11-30T16:13:24.274Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1668,15 +1668,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "Kept pods empty: 0 of 5 screened ideas passed (duty slip, tour itinerary builder, pest control report, tent house billing, brokerage bill); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24 or on issue 21",
-      "since": "2026-11-30T15:13:33.838Z",
+      "task": "Kept pods empty: 0 of 5 ideas passed the screen this cycle (bid tabulation closest, failed on search volume); no venture is open, so no lead is staffed",
+      "since": "2026-11-30T16:13:23.699Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T15:13:24.197Z",
-        "action": "Kept pods empty: 0 of 5 screened ideas passed (duty slip, tour itinerary builder, pest control report, tent house billing, brokerage bill); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24 or on issue 21"
+        "at": "2026-11-30T16:13:16.132Z",
+        "action": "Kept pods empty: 0 of 5 ideas passed the screen this cycle (bid tabulation closest, failed on search volume); no venture is open, so no lead is staffed"
       },
-      "actions": 181
+      "actions": 182
     },
     {
       "id": "ops",
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
-      "since": "2026-11-30T15:13:33.985Z",
+      "task": "Cycle closed: health ok, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
+      "since": "2026-11-30T16:13:23.741Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T15:13:33.985Z",
-        "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing"
+        "at": "2026-11-30T16:13:23.741Z",
+        "action": "Cycle closed: health ok, HQ 200, no live products, 0 of 5 ideas passed, pods empty"
       },
-      "actions": 259
+      "actions": 261
     },
     {
       "id": "research",
@@ -1706,15 +1706,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 15:15 UTC), 0 passed, no volume lookups spent. Duty slip software (India cab operators): page one is vendor IndeCab (indecab.com/car-rental-booking-to-billing), Capterra and Software Advice listings for CRMtravel, and free billing from Tally, Busy and Vyapar (vyaparapp.in/free/small-business-accounting-software/travel-agency), 1 of 10 weak, fails ap-company-7. Tour itinerary builder (India): page one is Capterra India listings (capterra.in/software/185084/tripcreator), GoodFirms and vendor Sembark blog posts (sembark.com/blogs/tour-itinerary-builder-for-travel-agencies-dmcs), 2 of 10 weak (issuu, medium), fails. Pest control service report software (US): page one is Capterra, GetApp, G2, SourceForge and list sites zipdo, gitnux, wifitalents, plus a free FieldRoutes report template (fieldroutes.com/resources/templates/pest-control/service-report), 0 of 10 weak, fails. Tent house billing software (India): page one is about tenant utility billing (capterra.com/p/246541) and Tally GST pages (tallysolutions.com/gst-software/tent-house-services), no buyer intent we can match, fails. Brokerage bill format (India): free bill generators from Vyapar and Pice already do the job (vyaparapp.in/invoice-formats/z/brokerage, piceapp.com/blogs/?p=5335), free gap closed, fails",
-      "since": "2026-11-30T15:13:33.889Z",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 16:12 UTC, seodata.dev US volume for the one survivor), 0 passed. Banquet event order template (US): page one is vendor templates from Typeform, TouchBistro, Tripleseat, Roommaster, Toast, Visme and a free BEO builder from Perfect Venue (perfectvenue.com/post/free-beo-banquet-event-order-template-to-download), 3 of 10 weak, fails ap-company-7. Jewelry appraisal software (US): page one is GemGuide, Instappraise, Jewelers Mutual, BriteCo, Jewel360, Capterra, gitnux (gemguide.com/appraisal-software, jewelersmutual.com/resources/business/revenue-boosters/jewelry-appraisal-software), and Jewelers Mutual and BriteCo give jewelers appraisal software free, fails free tool check. GSTR-1 Excel to JSON (India): free converters hold page one (wildandfreetools.com/blog/excel-to-json-gst-gstr1-filing, cleartaxadvisors.in free GSTR-1 JSON generator, taxguru.in utility), fails free tool check. AIA G702 pay application software (US): page one is Trimble x4, Procore x2, Knowify, Levelset, AIA, Autodesk, GetApp (procore.com/library/aia-g702-application-for-payment), 0 of 10 weak, fails ap-company-7. Bid tabulation software (US): page one passes (bid tabulation software: WSDOT PDFs x2, Jotform templates x2, Oracle docs, Euna, Procore, gitnux; bid tabulation template: Georgia DOAS .docx x2, Vermont PDF, Jotform x2, template.net x2, 7 of 10 weak) but volume fails: bid tabulation 590 and bid tab 590 are mostly lookups of public agency bid results, and the tool intent terms total about 420 a month (bid tabulation template 110, bid tab template 110, bid tabulation sheet 70, bid leveling sheet 40, bid leveling software 90; api.seodata.dev/v1/keyword?q=bid+tabulation+template&country=us, api.seodata.dev/v1/keyword?q=bid+leveling&country=us), under 1,000, fails config.ideaScreen. seodata.dev rate limited after 4 lookups",
+      "since": "2026-11-30T16:13:23.658Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T15:13:24.136Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 15:15 UTC), 0 passed, no volume lookups spent. Duty slip software (India cab operators): page one is vendor IndeCab (indecab.com/car-rental-booking-to-billing), Capterra and Software Advice listings for CRMtravel, and free billing from Tally, Busy and Vyapar (vyaparapp.in/free/small-business-accounting-software/travel-agency), 1 of 10 weak, fails ap-company-7. Tour itinerary builder (India): page one is Capterra India listings (capterra.in/software/185084/tripcreator), GoodFirms and vendor Sembark blog posts (sembark.com/blogs/tour-itinerary-builder-for-travel-agencies-dmcs), 2 of 10 weak (issuu, medium), fails. Pest control service report software (US): page one is Capterra, GetApp, G2, SourceForge and list sites zipdo, gitnux, wifitalents, plus a free FieldRoutes report template (fieldroutes.com/resources/templates/pest-control/service-report), 0 of 10 weak, fails. Tent house billing software (India): page one is about tenant utility billing (capterra.com/p/246541) and Tally GST pages (tallysolutions.com/gst-software/tent-house-services), no buyer intent we can match, fails. Brokerage bill format (India): free bill generators from Vyapar and Pice already do the job (vyaparapp.in/invoice-formats/z/brokerage, piceapp.com/blogs/?p=5335), free gap closed, fails"
+        "at": "2026-11-30T16:13:16.084Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 16:12 UTC, seodata.dev US volume for the one survivor), 0 passed. Banquet event order template (US): page one is vendor templates from Typeform, TouchBistro, Tripleseat, Roommaster, Toast, Visme and a free BEO builder from Perfect Venue (perfectvenue.com/post/free-beo-banquet-event-order-template-to-download), 3 of 10 weak, fails ap-company-7. Jewelry appraisal software (US): page one is GemGuide, Instappraise, Jewelers Mutual, BriteCo, Jewel360, Capterra, gitnux (gemguide.com/appraisal-software, jewelersmutual.com/resources/business/revenue-boosters/jewelry-appraisal-software), and Jewelers Mutual and BriteCo give jewelers appraisal software free, fails free tool check. GSTR-1 Excel to JSON (India): free converters hold page one (wildandfreetools.com/blog/excel-to-json-gst-gstr1-filing, cleartaxadvisors.in free GSTR-1 JSON generator, taxguru.in utility), fails free tool check. AIA G702 pay application software (US): page one is Trimble x4, Procore x2, Knowify, Levelset, AIA, Autodesk, GetApp (procore.com/library/aia-g702-application-for-payment), 0 of 10 weak, fails ap-company-7. Bid tabulation software (US): page one passes (bid tabulation software: WSDOT PDFs x2, Jotform templates x2, Oracle docs, Euna, Procore, gitnux; bid tabulation template: Georgia DOAS .docx x2, Vermont PDF, Jotform x2, template.net x2, 7 of 10 weak) but volume fails: bid tabulation 590 and bid tab 590 are mostly lookups of public agency bid results, and the tool intent terms total about 420 a month (bid tabulation template 110, bid tab template 110, bid tabulation sheet 70, bid leveling sheet 40, bid leveling software 90; api.seodata.dev/v1/keyword?q=bid+tabulation+template&country=us, api.seodata.dev/v1/keyword?q=bid+leveling&country=us), under 1,000, fails config.ideaScreen. seodata.dev rate limited after 4 lookups"
       },
-      "actions": 222
+      "actions": 224
     },
     {
       "id": "data",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-11-30T16:13:23.741Z",
+      "agent": "ops",
+      "action": "Cycle closed: health ok, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T16:13:16.132Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 ideas passed the screen this cycle (bid tabulation closest, failed on search volume); no venture is open, so no lead is staffed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T16:13:16.084Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 16:12 UTC, seodata.dev US volume for the one survivor), 0 passed. Banquet event order template (US): page one is vendor templates from Typeform, TouchBistro, Tripleseat, Roommaster, Toast, Visme and a free BEO builder from Perfect Venue (perfectvenue.com/post/free-beo-banquet-event-order-template-to-download), 3 of 10 weak, fails ap-company-7. Jewelry appraisal software (US): page one is GemGuide, Instappraise, Jewelers Mutual, BriteCo, Jewel360, Capterra, gitnux (gemguide.com/appraisal-software, jewelersmutual.com/resources/business/revenue-boosters/jewelry-appraisal-software), and Jewelers Mutual and BriteCo give jewelers appraisal software free, fails free tool check. GSTR-1 Excel to JSON (India): free converters hold page one (wildandfreetools.com/blog/excel-to-json-gst-gstr1-filing, cleartaxadvisors.in free GSTR-1 JSON generator, taxguru.in utility), fails free tool check. AIA G702 pay application software (US): page one is Trimble x4, Procore x2, Knowify, Levelset, AIA, Autodesk, GetApp (procore.com/library/aia-g702-application-for-payment), 0 of 10 weak, fails ap-company-7. Bid tabulation software (US): page one passes (bid tabulation software: WSDOT PDFs x2, Jotform templates x2, Oracle docs, Euna, Procore, gitnux; bid tabulation template: Georgia DOAS .docx x2, Vermont PDF, Jotform x2, template.net x2, 7 of 10 weak) but volume fails: bid tabulation 590 and bid tab 590 are mostly lookups of public agency bid results, and the tool intent terms total about 420 a month (bid tabulation template 110, bid tab template 110, bid tabulation sheet 70, bid leveling sheet 40, bid leveling software 90; api.seodata.dev/v1/keyword?q=bid+tabulation+template&country=us, api.seodata.dev/v1/keyword?q=bid+leveling&country=us), under 1,000, fails config.ideaScreen. seodata.dev rate limited after 4 lookups",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T16:12:30.867Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): banquet event order template (US), bid tabulation software (US), jewelry appraisal software (US), GSTR-1 Excel to JSON (India), AIA G702 pay application software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T16:12:30.814Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T15:13:33.985Z",
       "agent": "ops",
       "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
@@ -3614,42 +3649,7 @@
       "action": "No idea cleared the screen this cycle (countertop estimating, process server, trade show lead retrieval, scaffold management, photo booth all failed), so pods stay empty rather than staff a failing idea",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T07:13:49.108Z",
-      "agent": "legal",
-      "action": "No new category to screen: none of the 5 ideas passed page one, so no legal review was needed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T07:13:49.056Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl page one 07:15 UTC), 0 passed, so no volume lookup was spent. Countertop estimating software: WebSearch page one is mostly directories and listicles (gitnux, zipdo, wifitalents, sourceforge), but Firecrawl shows 0 of 10 weak, all vendors StackCT, QuickQuote, Moraware CounterGo, Measure Square, SlabOS, EasyStoneShop (moraware.com/countertop-software/countergo-draw-quote, quickquotecountertops.com), fails ap-company-7. Process server software: Firecrawl page one is vendors ServeManager, Process Server's Toolbox, Process Organizer, ProcessMaster and Capterra (servemanager.com, dbsinfo.com, processmaster.net), 2 of 10 weak, fails. Trade show lead retrieval app: page one is working App Store lead apps and Eventleaf (apps.apple.com/us/app/showlead/id1619121369, eventleaf.com/event-app/leads-app-features), free gap closed, fails. Scaffold management software: Firecrawl page one is vendors and CloudScaff free for up to 3 sites (cloudscaff.com), free gap closed, 1 of 10 weak, fails. Photo booth software: page one is desktop products that do the job end to end, DSLRBooth, Sparkbooth, Breeze, Darkroom (dslrbooth.com, sparkbooth.com), needs camera hardware, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T07:13:19.925Z",
-      "agent": "research",
-      "action": "Started: Correction: container load, brewery and society maintenance were already logged as failed, so the batch is now countertop estimating software, process server software, trade show lead retrieval app, scaffold management software, photo booth software (dental lab and kitchen display also already logged)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T07:13:05.487Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): container load calculator, dental lab software, brewery management software, kitchen display system, housing society maintenance billing (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T07:12:51.685Z",
-      "agent": "support",
-      "action": "No live product, no customer messages to handle",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1142
+  "logTotal": 1147
 }
