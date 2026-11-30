@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T09:12:13.973Z",
+  "builtAt": "2026-11-30T09:13:01.839Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 screened ideas passed; no venture open, no kill rules to apply, no reject comments on decided issues",
-      "since": "2026-11-30T08:13:41.294Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 screened ideas passed (farrier, piano tuner, court reporter, upholstery quote, cattery booking); no venture open, no kill rules to apply, no reject comments on decided issues",
+      "since": "2026-11-30T09:12:59.614Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T08:13:29.587Z",
-        "action": "Kept pods empty: 0 of 5 screened ideas passed; no venture open, no kill rules to apply, no reject comments on decided issues"
+        "at": "2026-11-30T09:12:59.614Z",
+        "action": "Kept pods empty: 0 of 5 screened ideas passed (farrier, piano tuner, court reporter, upholstery quote, cattery booking); no venture open, no kill rules to apply, no reject comments on decided issues"
       },
-      "actions": 173
+      "actions": 174
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 08:15 UTC), 0 passed, so no volume lookup was spent. Packers and movers software: page one is Capterra and Software Advice listings for ePackBook (capterra.in/software/1061338/epackbook), Picktime, SourceForge, IndiaMART and gitnux, wifitalents and zipdo listicles, 0 of 10 weak, fails ap-company-7. Glass estimating software (US): page one is vendors C.R. Laurence, Smart Glazier, FieldPulse, BuildVision AI (smartglazier.com/for-installers/toolbox/glass-estimating-software, fieldpulse.com/solutions/glass) plus listicles and Glass Magazine, 2 of 10 weak, fails. Marriage bureau software (India): page one is partly weak (slideshare student project, SourceForge kattam, blogspot, small App Store apps) but the job stores photos, caste and religion of people seeking marriage, sensitive personal data with real risk to users, Legal (Vikram) rules it out under the product rules, fails. Scrap management software (India): page one is 8 Capterra India listings (capterra.in/directory/30847/recycling/software) plus dev.to and a ScrapBuddy blog, term mixes scrap yards and industrial scrap auctions, 2 of 10 weak, fails. Gas agency software (India): page one is mostly UK gas engineer software (capterra.com/p/104714/GAS-MANager, bigchange.com) with only 2 Techjockey LPG listings, wrong intent, and LPG distributors book through their oil company's own system, fails",
-      "since": "2026-11-30T08:13:41.182Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 09:15 UTC, seodata.dev US volume for the one survivor), 0 passed. Farrier software (US): page one has working App Store apps HoofProof and a farrier app (apps.apple.com/lb/app/hoofproof/id1402097774, apps.apple.com/app/id1500314269) plus FarrierIQ, FarrierPlanner and YardForge listings (capterra.co.uk/software/1238528/FarrierPlanner), free gap closed, fails. Piano tuner scheduling software (US): page one weak enough (PTG forum threads my.ptg.org/discussion/scheduling-conundrum, mmdigest.com archive, a BGSU form) but Gazelle already serves the job (appshunter.io/ios/app/1470969467/reviews/4) and volume fails: piano tuning software 110 a month, piano tuner software 0, piano technician software 0 (api.seodata.dev/v1/keyword?q=piano+tuning+software&country=us), fails config.ideaScreen. Court reporter scheduling software (US): page one is cal.com (5 results), Clio, Filevine, ClickUp, Veritext, Esquire (cal.com/workflows/workflows-for-court-reporters, clio.com/app-directory/ecourt-reporters), 0 of 10 weak, fails ap-company-7. Upholstery quote software (US): page one is vendors and listicles QuoteIQ, QuoteRite, Curtain Quote, Unleashed, Jobber, wifitalents (myquoteiq.com/industries/best-software-for-upholstery-businesses, quoterite.com/curtain-quoting-software), mixed with upholstery cleaning intent, 2 of 10 weak, fails. Cattery booking software (UK): page one is vendors Revelation Pets, KennelBooker, DatCog and Capterra, GetApp, SourceForge listings (revelationpets.com/cattery-software, kennelbooker.com), 1 of 10 weak, fails",
+      "since": "2026-11-30T09:12:59.568Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T08:13:29.506Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 08:15 UTC), 0 passed, so no volume lookup was spent. Packers and movers software: page one is Capterra and Software Advice listings for ePackBook (capterra.in/software/1061338/epackbook), Picktime, SourceForge, IndiaMART and gitnux, wifitalents and zipdo listicles, 0 of 10 weak, fails ap-company-7. Glass estimating software (US): page one is vendors C.R. Laurence, Smart Glazier, FieldPulse, BuildVision AI (smartglazier.com/for-installers/toolbox/glass-estimating-software, fieldpulse.com/solutions/glass) plus listicles and Glass Magazine, 2 of 10 weak, fails. Marriage bureau software (India): page one is partly weak (slideshare student project, SourceForge kattam, blogspot, small App Store apps) but the job stores photos, caste and religion of people seeking marriage, sensitive personal data with real risk to users, Legal (Vikram) rules it out under the product rules, fails. Scrap management software (India): page one is 8 Capterra India listings (capterra.in/directory/30847/recycling/software) plus dev.to and a ScrapBuddy blog, term mixes scrap yards and industrial scrap auctions, 2 of 10 weak, fails. Gas agency software (India): page one is mostly UK gas engineer software (capterra.com/p/104714/GAS-MANager, bigchange.com) with only 2 Techjockey LPG listings, wrong intent, and LPG distributors book through their oil company's own system, fails"
+        "at": "2026-11-30T09:12:59.568Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 09:15 UTC, seodata.dev US volume for the one survivor), 0 passed. Farrier software (US): page one has working App Store apps HoofProof and a farrier app (apps.apple.com/lb/app/hoofproof/id1402097774, apps.apple.com/app/id1500314269) plus FarrierIQ, FarrierPlanner and YardForge listings (capterra.co.uk/software/1238528/FarrierPlanner), free gap closed, fails. Piano tuner scheduling software (US): page one weak enough (PTG forum threads my.ptg.org/discussion/scheduling-conundrum, mmdigest.com archive, a BGSU form) but Gazelle already serves the job (appshunter.io/ios/app/1470969467/reviews/4) and volume fails: piano tuning software 110 a month, piano tuner software 0, piano technician software 0 (api.seodata.dev/v1/keyword?q=piano+tuning+software&country=us), fails config.ideaScreen. Court reporter scheduling software (US): page one is cal.com (5 results), Clio, Filevine, ClickUp, Veritext, Esquire (cal.com/workflows/workflows-for-court-reporters, clio.com/app-directory/ecourt-reporters), 0 of 10 weak, fails ap-company-7. Upholstery quote software (US): page one is vendors and listicles QuoteIQ, QuoteRite, Curtain Quote, Unleashed, Jobber, wifitalents (myquoteiq.com/industries/best-software-for-upholstery-businesses, quoterite.com/curtain-quoting-software), mixed with upholstery cleaning intent, 2 of 10 weak, fails. Cattery booking software (UK): page one is vendors Revelation Pets, KennelBooker, DatCog and Capterra, GetApp, SourceForge listings (revelationpets.com/cattery-software, kennelbooker.com), 1 of 10 weak, fails"
       },
-      "actions": 208
+      "actions": 210
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-30T09:12:59.614Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 screened ideas passed (farrier, piano tuner, court reporter, upholstery quote, cattery booking); no venture open, no kill rules to apply, no reject comments on decided issues",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T09:12:59.568Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 09:15 UTC, seodata.dev US volume for the one survivor), 0 passed. Farrier software (US): page one has working App Store apps HoofProof and a farrier app (apps.apple.com/lb/app/hoofproof/id1402097774, apps.apple.com/app/id1500314269) plus FarrierIQ, FarrierPlanner and YardForge listings (capterra.co.uk/software/1238528/FarrierPlanner), free gap closed, fails. Piano tuner scheduling software (US): page one weak enough (PTG forum threads my.ptg.org/discussion/scheduling-conundrum, mmdigest.com archive, a BGSU form) but Gazelle already serves the job (appshunter.io/ios/app/1470969467/reviews/4) and volume fails: piano tuning software 110 a month, piano tuner software 0, piano technician software 0 (api.seodata.dev/v1/keyword?q=piano+tuning+software&country=us), fails config.ideaScreen. Court reporter scheduling software (US): page one is cal.com (5 results), Clio, Filevine, ClickUp, Veritext, Esquire (cal.com/workflows/workflows-for-court-reporters, clio.com/app-directory/ecourt-reporters), 0 of 10 weak, fails ap-company-7. Upholstery quote software (US): page one is vendors and listicles QuoteIQ, QuoteRite, Curtain Quote, Unleashed, Jobber, wifitalents (myquoteiq.com/industries/best-software-for-upholstery-businesses, quoterite.com/curtain-quoting-software), mixed with upholstery cleaning intent, 2 of 10 weak, fails. Cattery booking software (UK): page one is vendors Revelation Pets, KennelBooker, DatCog and Capterra, GetApp, SourceForge listings (revelationpets.com/cattery-software, kennelbooker.com), 1 of 10 weak, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T09:12:32.259Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): farrier software (US), piano tuner scheduling software (US), court reporter scheduling software (US), upholstery quote software (US), cattery booking software (UK)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T09:12:13.482Z",
       "agent": "security",
       "action": "Secret scan 09:12 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files",
@@ -3628,28 +3649,7 @@
       "action": "No idea passed the screen this cycle; nothing to clear",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T23:13:56.500Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 23:16 UTC, one DataForSEO volume call for survivors), 0 passed. Music school software: page one is Software Advice, Slashdot, SourceForge, Capterra, GetApp, Pike13 and Teachworks (capterra.com/music-school-software, pike13.com/industries/music-school-software), 0 of 10 weak, fails ap-company-7. Security guard management software: page one is SourceForge and Slashdot directories plus TEAM Software (sourceforge.net/software/security-guard-management, teamsoftware.com/industries/security-guard-software), 0 of 10 weak, fails. Poultry farm management software: page one is App Store apps, Farmbrite and Odoo modules (apps.apple.com/us/app/-/id6636470810, farmbrite.com/chicken-management-software), free apps close the gap, fails. Export documentation software, India: page one is IndiaMART listings (m.indiamart.com/udyogsoftwareindia/export-import-documentation-software.html), about 9 of 10 weak, but buyer volume is about 360 a month (export documentation software 140, export software 90, export import software 70, export management software 50, import export documentation software 10; DataForSEO keywords/search-volume via Firecrawl Alexandria, India, Google Ads last 12 months, 23:18 UTC); the informational term export documentation is 1,600 but names no software buyer, so it fails the 1,000 buyer searches bar. Cold storage software, India: page one is IndiaMART and TradeIndia with Vyapar's free cold storage page (vyaparapp.in/free/inventory-management-software/cold-storage), and volume is about 200 a month (cold storage software 140, cold storage management software 50, cold store software 10, same source), fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T23:13:18.793Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): music school software, security guard management software, cold storage software (India), export documentation software (India), poultry farm management software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T23:12:37.090Z",
-      "agent": "ops",
-      "action": "Standup 23:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 23:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch cheapest check first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1081
+  "logTotal": 1084
 }
