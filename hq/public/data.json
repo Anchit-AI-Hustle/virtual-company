@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T10:14:13.230Z",
+  "builtAt": "2026-11-30T10:14:28.747Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues",
-      "since": "2026-11-30T10:14:10.682Z",
+      "since": "2026-11-30T10:14:24.735Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup written: no live ventures, all 32 ventures killed, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; Research screens a fresh India finance documents batch",
-      "since": "2026-11-30T10:13:13.770Z",
+      "state": "idle",
+      "task": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
+      "since": "2026-11-30T10:14:26.327Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T10:13:13.770Z",
-        "action": "Standup written: no live ventures, all 32 ventures killed, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; Research screens a fresh India finance documents batch"
+        "at": "2026-11-30T10:14:26.278Z",
+        "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing"
       },
-      "actions": 244
+      "actions": 245
     },
     {
       "id": "research",
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead",
-      "since": "2026-11-30T10:14:10.584Z",
+      "since": "2026-11-30T10:14:26.080Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Watchdog check 10:13 UTC: health ok, watchdog ran 10:06 UTC success, 0 live products to check",
-      "since": "2026-11-30T10:13:13.727Z",
+      "since": "2026-11-30T10:14:24.871Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 10:13 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files",
-      "since": "2026-11-30T10:13:13.682Z",
+      "since": "2026-11-30T10:14:26.179Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1952,9 +1952,9 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear",
-      "since": "2026-11-30T10:14:10.629Z",
+      "since": "2026-11-30T10:14:25.832Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,13 @@
   },
   "log": [
     {
+      "at": "2026-11-30T10:14:26.278Z",
+      "agent": "ops",
+      "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-30T10:14:10.682Z",
       "agent": "ceo",
       "action": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues",
@@ -3642,14 +3649,7 @@
       "action": "Pods stay empty: no idea passed the screen. Tailor apps (India) have the volume but free plans already do the job; courier management software (India) has weak page one but only about 670 buyer searches a month; party rental, snow removal and mobile repair software are held by vendors and directories. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T00:14:22.693Z",
-      "agent": "devops",
-      "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1094
+  "logTotal": 1095
 }
