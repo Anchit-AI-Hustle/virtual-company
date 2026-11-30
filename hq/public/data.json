@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T00:12:45.846Z",
+  "builtAt": "2026-11-30T00:14:25.261Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: no idea passed the screen. Export documentation and cold storage software (India) had weak page one but only about 360 and 200 buyer searches a month; music school and security guard software are held by directories, poultry farm software by free apps. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "since": "2026-11-29T23:14:08.261Z",
+      "state": "done",
+      "task": "Pods stay empty: no idea passed the screen. Tailor apps (India) have the volume but free plans already do the job; courier management software (India) has weak page one but only about 670 buyer searches a month; party rental, snow removal and mobile repair software are held by vendors and directories. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "since": "2026-11-30T00:14:22.749Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T23:13:56.687Z",
-        "action": "Pods stay empty: no idea passed the screen. Export documentation and cold storage software (India) had weak page one but only about 360 and 200 buyer searches a month; music school and security guard software are held by directories, poultry farm software by free apps. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
+        "at": "2026-11-30T00:14:22.749Z",
+        "action": "Pods stay empty: no idea passed the screen. Tailor apps (India) have the volume but free plans already do the job; courier management software (India) has weak page one but only about 670 buyer searches a month; party rental, snow removal and mobile repair software are held by vendors and directories. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
       },
-      "actions": 161
+      "actions": 162
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 23:16 UTC, one DataForSEO volume call for survivors), 0 passed. Music school software: page one is Software Advice, Slashdot, SourceForge, Capterra, GetApp, Pike13 and Teachworks (capterra.com/music-school-software, pike13.com/industries/music-school-software), 0 of 10 weak, fails ap-company-7. Security guard management software: page one is SourceForge and Slashdot directories plus TEAM Software (sourceforge.net/software/security-guard-management, teamsoftware.com/industries/security-guard-software), 0 of 10 weak, fails. Poultry farm management software: page one is App Store apps, Farmbrite and Odoo modules (apps.apple.com/us/app/-/id6636470810, farmbrite.com/chicken-management-software), free apps close the gap, fails. Export documentation software, India: page one is IndiaMART listings (m.indiamart.com/udyogsoftwareindia/export-import-documentation-software.html), about 9 of 10 weak, but buyer volume is about 360 a month (export documentation software 140, export software 90, export import software 70, export management software 50, import export documentation software 10; DataForSEO keywords/search-volume via Firecrawl Alexandria, India, Google Ads last 12 months, 23:18 UTC); the informational term export documentation is 1,600 but names no software buyer, so it fails the 1,000 buyer searches bar. Cold storage software, India: page one is IndiaMART and TradeIndia with Vyapar's free cold storage page (vyaparapp.in/free/inventory-management-software/cold-storage), and volume is about 200 a month (cold storage software 140, cold storage management software 50, cold store software 10, same source), fails",
-      "since": "2026-11-29T23:14:08.443Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed. Party rental software: page one is Booqable, Rentman, EZO, HoneyBook and other vendors (booqable.com/industries/party, rentman.io/industries/party-rental), 0 of 10 weak, fails ap-company-7. Snow removal software: page one is WorkWave, Aspire, Jobber, Service Fusion, Real Green and SafetyCulture (workwave.com/snow-removal-software, getjobber.com/academy/snow-removal/snow-removal-apps), 0 of 10 weak, fails. Mobile repair shop software: page one is G2, Capterra, RepairShopr and mixed truck and mechanic intent (g2.com/categories/repair-shop, capterra.com/computer-repair-shop-software/pricing-guide), fails. Tailor shop software and tailor apps (India): buyer volume clears the bar (app for tailors 1,600, tailor app 720, tailor software 480, tailoring software 260; api.seodata.dev/v1/keyword?q=tailor+software&country=in) and page one is small single-purpose sites, but free plans already do the job end to end (Juvee free Basic plan with no time limit, juvee.in/blog/best-tailor-apps-india; Tailoring App free for 1 person, tailoringapp.com/blog/best-tailor-apps-india; TailorMate free tier, tailormateapp.com), fails the free tool rule. Courier management software (India): page one passes on WebSearch with 4 of 10 IndiaMART listings (m.indiamart.com/impcat/courier-management-software-services.html) and on Firecrawl India with small vendor blogs, but buyer volume is about 670 a month (courier management software 210, courier software 210, software for courier management 140, courier tracking software 70, courier delivery software 40; api.seodata.dev/v1/keyword?q=courier+management+software&country=in); courier management system at 390 is mostly student project searches and courier tracking app at 1,300 is parcel senders, not buyers, so it fails the 1,000 buyer searches bar. Firecrawl DataForSEO volume call refused: credits ran out until about 22:00 UTC",
+      "since": "2026-11-30T00:14:22.565Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T23:13:56.500Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 23:16 UTC, one DataForSEO volume call for survivors), 0 passed. Music school software: page one is Software Advice, Slashdot, SourceForge, Capterra, GetApp, Pike13 and Teachworks (capterra.com/music-school-software, pike13.com/industries/music-school-software), 0 of 10 weak, fails ap-company-7. Security guard management software: page one is SourceForge and Slashdot directories plus TEAM Software (sourceforge.net/software/security-guard-management, teamsoftware.com/industries/security-guard-software), 0 of 10 weak, fails. Poultry farm management software: page one is App Store apps, Farmbrite and Odoo modules (apps.apple.com/us/app/-/id6636470810, farmbrite.com/chicken-management-software), free apps close the gap, fails. Export documentation software, India: page one is IndiaMART listings (m.indiamart.com/udyogsoftwareindia/export-import-documentation-software.html), about 9 of 10 weak, but buyer volume is about 360 a month (export documentation software 140, export software 90, export import software 70, export management software 50, import export documentation software 10; DataForSEO keywords/search-volume via Firecrawl Alexandria, India, Google Ads last 12 months, 23:18 UTC); the informational term export documentation is 1,600 but names no software buyer, so it fails the 1,000 buyer searches bar. Cold storage software, India: page one is IndiaMART and TradeIndia with Vyapar's free cold storage page (vyaparapp.in/free/inventory-management-software/cold-storage), and volume is about 200 a month (cold storage software 140, cold storage management software 50, cold store software 10, same source), fails"
+        "at": "2026-11-30T00:14:22.565Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed. Party rental software: page one is Booqable, Rentman, EZO, HoneyBook and other vendors (booqable.com/industries/party, rentman.io/industries/party-rental), 0 of 10 weak, fails ap-company-7. Snow removal software: page one is WorkWave, Aspire, Jobber, Service Fusion, Real Green and SafetyCulture (workwave.com/snow-removal-software, getjobber.com/academy/snow-removal/snow-removal-apps), 0 of 10 weak, fails. Mobile repair shop software: page one is G2, Capterra, RepairShopr and mixed truck and mechanic intent (g2.com/categories/repair-shop, capterra.com/computer-repair-shop-software/pricing-guide), fails. Tailor shop software and tailor apps (India): buyer volume clears the bar (app for tailors 1,600, tailor app 720, tailor software 480, tailoring software 260; api.seodata.dev/v1/keyword?q=tailor+software&country=in) and page one is small single-purpose sites, but free plans already do the job end to end (Juvee free Basic plan with no time limit, juvee.in/blog/best-tailor-apps-india; Tailoring App free for 1 person, tailoringapp.com/blog/best-tailor-apps-india; TailorMate free tier, tailormateapp.com), fails the free tool rule. Courier management software (India): page one passes on WebSearch with 4 of 10 IndiaMART listings (m.indiamart.com/impcat/courier-management-software-services.html) and on Firecrawl India with small vendor blogs, but buyer volume is about 670 a month (courier management software 210, courier software 210, software for courier management 140, courier tracking software 70, courier delivery software 40; api.seodata.dev/v1/keyword?q=courier+management+software&country=in); courier management system at 390 is mostly student project searches and courier tracking app at 1,300 is parcel senders, not buyers, so it fails the 1,000 buyer searches bar. Firecrawl DataForSEO volume call refused: credits ran out until about 22:00 UTC"
       },
-      "actions": 189
+      "actions": 191
     },
     {
       "id": "data",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 23:04 UTC",
-      "since": "2026-11-29T23:14:08.304Z",
+      "state": "done",
+      "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC",
+      "since": "2026-11-30T00:14:22.693Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T23:13:56.592Z",
-        "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 23:04 UTC"
+        "at": "2026-11-30T00:14:22.693Z",
+        "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC"
       },
-      "actions": 88
+      "actions": 89
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code",
-      "since": "2026-11-29T23:14:08.491Z",
+      "state": "done",
+      "task": "Secret scan 00:16 UTC clean: no key patterns outside log text, no new code",
+      "since": "2026-11-30T00:14:22.654Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T23:13:56.644Z",
-        "action": "Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code"
+        "at": "2026-11-30T00:14:22.654Z",
+        "action": "Secret scan 00:16 UTC clean: no key patterns outside log text, no new code"
       },
-      "actions": 96
+      "actions": 97
     },
     {
       "id": "growth",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
+      "state": "done",
       "task": "No idea passed the screen this cycle; nothing to clear",
-      "since": "2026-11-29T23:14:08.347Z",
+      "since": "2026-11-30T00:14:22.613Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T23:13:56.551Z",
+        "at": "2026-11-30T00:14:22.613Z",
         "action": "No idea passed the screen this cycle; nothing to clear"
       },
-      "actions": 25
+      "actions": 26
     },
     {
       "id": "people",
@@ -3091,6 +3091,48 @@
   },
   "log": [
     {
+      "at": "2026-11-30T00:14:22.749Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: no idea passed the screen. Tailor apps (India) have the volume but free plans already do the job; courier management software (India) has weak page one but only about 670 buyer searches a month; party rental, snow removal and mobile repair software are held by vendors and directories. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T00:14:22.693Z",
+      "agent": "devops",
+      "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T00:14:22.654Z",
+      "agent": "security",
+      "action": "Secret scan 00:16 UTC clean: no key patterns outside log text, no new code",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T00:14:22.613Z",
+      "agent": "legal",
+      "action": "No idea passed the screen this cycle; nothing to clear",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T00:14:22.565Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed. Party rental software: page one is Booqable, Rentman, EZO, HoneyBook and other vendors (booqable.com/industries/party, rentman.io/industries/party-rental), 0 of 10 weak, fails ap-company-7. Snow removal software: page one is WorkWave, Aspire, Jobber, Service Fusion, Real Green and SafetyCulture (workwave.com/snow-removal-software, getjobber.com/academy/snow-removal/snow-removal-apps), 0 of 10 weak, fails. Mobile repair shop software: page one is G2, Capterra, RepairShopr and mixed truck and mechanic intent (g2.com/categories/repair-shop, capterra.com/computer-repair-shop-software/pricing-guide), fails. Tailor shop software and tailor apps (India): buyer volume clears the bar (app for tailors 1,600, tailor app 720, tailor software 480, tailoring software 260; api.seodata.dev/v1/keyword?q=tailor+software&country=in) and page one is small single-purpose sites, but free plans already do the job end to end (Juvee free Basic plan with no time limit, juvee.in/blog/best-tailor-apps-india; Tailoring App free for 1 person, tailoringapp.com/blog/best-tailor-apps-india; TailorMate free tier, tailormateapp.com), fails the free tool rule. Courier management software (India): page one passes on WebSearch with 4 of 10 IndiaMART listings (m.indiamart.com/impcat/courier-management-software-services.html) and on Firecrawl India with small vendor blogs, but buyer volume is about 670 a month (courier management software 210, courier software 210, software for courier management 140, courier tracking software 70, courier delivery software 40; api.seodata.dev/v1/keyword?q=courier+management+software&country=in); courier management system at 390 is mostly student project searches and courier tracking app at 1,300 is parcel senders, not buyers, so it fails the 1,000 buyer searches bar. Firecrawl DataForSEO volume call refused: credits ran out until about 22:00 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T00:13:07.797Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): tailor shop software (India), mobile repair shop software, party rental software, snow removal software, courier management software (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T00:12:45.380Z",
       "agent": "ops",
       "action": "Standup 00:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 00:04 UTC, npm run check green. All 32 ventures killed, pods empty; Research screens a fresh batch cheapest check first (ap-company-8)",
@@ -3607,49 +3649,7 @@
       "action": "Standup 16:13 UTC: health ok, no platform-alert or owner-chat issue, no new comments on decided issues 16, 18, 22 or 24 or on issue 21 since the last cycle, watchdog ran 16:04 UTC, npm run check green (44 tests). All 32 ventures killed, pods empty; Research screens a fresh batch, ap-company-8 order",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:13:06.475Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T15:13:21.112Z",
-      "agent": "ops",
-      "action": "Close the cycle: agents idle, npm run check passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T15:13:10.012Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: all 5 ideas screened this cycle failed (cap table, setlist and roommate splitting on free tools; laundromat and escape room software on vendor-held page one). Research screens again next cycle; issue 21 still waits on the owner",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T15:13:09.969Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one and free tool check 15:15 UTC, no volume lookups spent), 0 passed. Cap table template: page one is Carta, Pulley, CFI, Eqvista, Cake Equity and Slidebean free templates (carta.com/uk/en/learn/resources/cap-table-template, pulley.com/templates/cap-table-template), free gap closed, and equity records sit near Legal's no legal promises line. Band setlist software: page one is free iOS setlist apps and BandHelper (apps.apple.com/us/app/set-list-maker/id410496349, apps.apple.com/us/app/bandhelper/id552012927), free gap closed. Laundromat management software: Cents, Laundry Boss, SourceForge, Slashdot and vendor listicles (trycents.com/solutions/laundry-management-software, sourceforge.net/software/product/Laundry-Boss), 0 to 2 of 10 weak, fails ap-company-7. Escape room booking software: Xola, Cal.com, SimplyBook, Bokun, Beyonk and SuperSaaS (xola.com/booking-software-escape-rooms, simplybook.me/en/online-scheduler-for-events-and-entertainment-services/escape-room-booking-software), 0 of 10 weak. Roommate bill splitting: Splitwise and a dozen free apps (apps.apple.com/app/splitwise-bill-splitter/id458023433), free gap closed and no Rs 500 a month payer",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T15:12:58.870Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): cap table template, band management and setlist software, laundromat software, escape room booking software, sublease agreement and roommate expense splitting",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-29T15:12:47.074Z",
-      "agent": "security",
-      "action": "Secret scan 15:13 UTC: no key patterns in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1010
+  "logTotal": 1016
 }
