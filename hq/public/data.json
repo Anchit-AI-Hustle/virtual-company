@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T02:12:14.873Z",
+  "builtAt": "2026-11-30T02:13:02.730Z",
   "report": {
     "date": "2026-11-29",
     "text": "# Morning report, 2026-11-29\n\nBuilt from the company's books at 07:47 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Pods stay empty: all 4 ideas screened this cycle failed (solar quotations on volume and the free OpenSolar, septic, chimney and...; Kabir: Standup 02:13 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 02:02 UTC, npm run check green (44 tests). No venture...; Kabir: Close the cycle: agents idle, npm run check passes\n- Strategy and Data: Meera: Screened 4 ideas (seodata.dev IN and US 02:14 UTC, WebSearch 02:16 UTC), 0 passed config.ideaScreen. Solar installer quotations, India:...; Meera: Screened 6 India ideas (seodata.dev IN 01:13 UTC, WebSearch page one 01:15 UTC; Firecrawl DataForSEO out of credits, request de7af6fd), 0...; Meera: Screened 4 ideas (seodata.dev IN and US 00:14 UTC, WebSearch page one 00:16 UTC), 0 passed config.ideaScreen. GSTR-2B reconciliation for...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of tracked files (live and test keys, GitHub, AWS, Slack, Vercel tokens, private keys): 0 hits; Neel: No live product to check: every venture is killed; HQ health ok per health.json; Tara: Secret scan clean: no API keys, tokens or private keys in the repo\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No revenue to record: 0 live products, ledger unchanged at Rs 0; Nikhil: No live ventures, confirmed revenue still Rs 0 in ledger.json\n- Venture leads: Ayaan on temp-log: Validated: 7 sourced demand signals (FreshCheq USD 50/mo, LogChill USD 24/location, PassMyKitchen USD 29, FoodDocs USD 69, ThermoWorks USD...; Mahi on tech-pack: Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing...; Mahi on tech-pack: Validated: 7 sourced demand signals (Etsy 10.5k-sale and 764-sale tech pack template shops, Make it British GBP 39 bundle, Techpacker USD...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 31 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: OSHA Log: killed, Tech Pack Builder: killed, Kitchen Temp Log: killed.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating",
-      "since": "2026-11-30T01:13:44.432Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on free tools, photo studio, brewery and used car dealer software are held by directories and vendors. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "since": "2026-11-30T02:13:00.523Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T01:13:32.571Z",
-        "action": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating"
+        "at": "2026-11-30T02:13:00.523Z",
+        "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on free tools, photo studio, brewery and used car dealer software are held by directories and vendors. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner"
       },
-      "actions": 163
+      "actions": 164
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump management software (India): page one is Techjockey, SoftwareSuggest, Capterra and GoodFirms directories (techjockey.com/category/petrol-pump-management-software, softwaresuggest.com/petropulse360), 1 of 10 weak, fails ap-company-7. Optical shop software (India): 3 IndiaMART listings but the rest are Techjockey, Capterra and GoodFirms, and Vyapar's free optical shop billing page ranks (vyaparapp.in/free/billing-software-for-retail-shop/optical-shop), fails the free tool rule. Salon software (India): page one is Capterra, SourceForge, SoftwareSuggest, G2 and App Store apps (capterra.in/directory/30028/salon/software, softwaresuggest.com/salon-software/india), 3 of 10 weak, fails. Driving school software: page one is SourceForge, Capterra, G2, GetApp, Slashdot and Teachworks (capterra.com/driving-school-software, g2.com/categories/driving-school), 0 of 10 weak, fails. Coaching institute management software (India): page one passes with IndiaMART, dev.to and SlideShare pages (m.indiamart.com/city/jaipur/coaching-class-software.html), but buyer volume is about 140 a month (coaching management software 140, coaching institute software 0, coaching class software 0; api.seodata.dev/v1/keyword?q=coaching+management+software&country=in) and free apps already do fees and attendance (apps.apple.com/app/classplus/id1324522260, apps.apple.com/in/app/tufee/id6740474461); it also overlaps the earlier tuition fee management screen, fails",
-      "since": "2026-11-30T01:13:44.548Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software: page one is Microsoft Store listings, Softpedia, SourceForge, Slashdot and Capterra directories plus vendor pages (sourceforge.net/software/product/BarcodeLabelMaker.org, capterra.com/p/113331/Barcode-Label-Software/reviews), and free label tools ship with printers (help.shopify.com/manual/sell-in-person/hardware/barcode-printer/dymo-label-software), fails ap-company-7 and the free tool rule. Fertilizer shop billing software (India): myBillBook's free fertilizer shop billing page ranks first (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop) beside Gofrugal and ClearOne, fails the free tool rule. Photo studio management software: page one is Capterra, GoodFirms, SourceForge, GetApp and review roundups from SLR Lounge, Shotkit and Format (capterra.com/photography-studio-software, format.com/magazine/resources/photography/studio-management-software), 0 of 10 weak, fails. Brewery management software: page one is G2, Capterra, Toast, SafetyCulture and Unleashed (g2.com/products/brewery-management-software, pos.toasttab.com/blog/on-the-line/brewery-software), 0 of 10 weak, fails. Used car dealer software (India): page one is almost all Capterra India listings plus the CarDekho dealer app (capterra.in/directory/20005/auto-dealer/software, apps.apple.com/us/app/-/id6741682340), 0 of 10 weak, fails",
+      "since": "2026-11-30T02:13:00.483Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T01:13:32.533Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump management software (India): page one is Techjockey, SoftwareSuggest, Capterra and GoodFirms directories (techjockey.com/category/petrol-pump-management-software, softwaresuggest.com/petropulse360), 1 of 10 weak, fails ap-company-7. Optical shop software (India): 3 IndiaMART listings but the rest are Techjockey, Capterra and GoodFirms, and Vyapar's free optical shop billing page ranks (vyaparapp.in/free/billing-software-for-retail-shop/optical-shop), fails the free tool rule. Salon software (India): page one is Capterra, SourceForge, SoftwareSuggest, G2 and App Store apps (capterra.in/directory/30028/salon/software, softwaresuggest.com/salon-software/india), 3 of 10 weak, fails. Driving school software: page one is SourceForge, Capterra, G2, GetApp, Slashdot and Teachworks (capterra.com/driving-school-software, g2.com/categories/driving-school), 0 of 10 weak, fails. Coaching institute management software (India): page one passes with IndiaMART, dev.to and SlideShare pages (m.indiamart.com/city/jaipur/coaching-class-software.html), but buyer volume is about 140 a month (coaching management software 140, coaching institute software 0, coaching class software 0; api.seodata.dev/v1/keyword?q=coaching+management+software&country=in) and free apps already do fees and attendance (apps.apple.com/app/classplus/id1324522260, apps.apple.com/in/app/tufee/id6740474461); it also overlaps the earlier tuition fee management screen, fails"
+        "at": "2026-11-30T02:13:00.483Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software: page one is Microsoft Store listings, Softpedia, SourceForge, Slashdot and Capterra directories plus vendor pages (sourceforge.net/software/product/BarcodeLabelMaker.org, capterra.com/p/113331/Barcode-Label-Software/reviews), and free label tools ship with printers (help.shopify.com/manual/sell-in-person/hardware/barcode-printer/dymo-label-software), fails ap-company-7 and the free tool rule. Fertilizer shop billing software (India): myBillBook's free fertilizer shop billing page ranks first (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop) beside Gofrugal and ClearOne, fails the free tool rule. Photo studio management software: page one is Capterra, GoodFirms, SourceForge, GetApp and review roundups from SLR Lounge, Shotkit and Format (capterra.com/photography-studio-software, format.com/magazine/resources/photography/studio-management-software), 0 of 10 weak, fails. Brewery management software: page one is G2, Capterra, Toast, SafetyCulture and Unleashed (g2.com/products/brewery-management-software, pos.toasttab.com/blog/on-the-line/brewery-software), 0 of 10 weak, fails. Used car dealer software (India): page one is almost all Capterra India listings plus the CarDekho dealer app (capterra.in/directory/20005/auto-dealer/software, apps.apple.com/us/app/-/id6741682340), 0 of 10 weak, fails"
       },
-      "actions": 193
+      "actions": 195
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-30T02:13:00.523Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on free tools, photo studio, brewery and used car dealer software are held by directories and vendors. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T02:13:00.483Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software: page one is Microsoft Store listings, Softpedia, SourceForge, Slashdot and Capterra directories plus vendor pages (sourceforge.net/software/product/BarcodeLabelMaker.org, capterra.com/p/113331/Barcode-Label-Software/reviews), and free label tools ship with printers (help.shopify.com/manual/sell-in-person/hardware/barcode-printer/dymo-label-software), fails ap-company-7 and the free tool rule. Fertilizer shop billing software (India): myBillBook's free fertilizer shop billing page ranks first (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop) beside Gofrugal and ClearOne, fails the free tool rule. Photo studio management software: page one is Capterra, GoodFirms, SourceForge, GetApp and review roundups from SLR Lounge, Shotkit and Format (capterra.com/photography-studio-software, format.com/magazine/resources/photography/studio-management-software), 0 of 10 weak, fails. Brewery management software: page one is G2, Capterra, Toast, SafetyCulture and Unleashed (g2.com/products/brewery-management-software, pos.toasttab.com/blog/on-the-line/brewery-software), 0 of 10 weak, fails. Used car dealer software (India): page one is almost all Capterra India listings plus the CarDekho dealer app (capterra.in/directory/20005/auto-dealer/software, apps.apple.com/us/app/-/id6741682340), 0 of 10 weak, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T02:12:29.120Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): PG and hostel management software (India), catering management software, travel agency software (India), car rental software (India), hardware store billing software (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T02:12:14.437Z",
       "agent": "ops",
       "action": "Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 02:05 UTC, npm run check green. All 32 ventures killed, pods empty, no live URLs to check; Research screens a fresh batch cheapest check first (ap-company-8)",
@@ -3628,28 +3649,7 @@
       "action": "Cycle closed: agents idle, check green, pushed",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:14:04.240Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: all 4 ideas screened this cycle failed the page one check (punch cards, DJ booking, car wash and barber booking all vendor or directory held). No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:14:04.204Z",
-      "agent": "research",
-      "action": "Screened 4 US ideas cheapest check first (WebSearch page one and free tool check 16:16 UTC, no volume lookups spent), 0 passed. Digital punch card app: page one is App Store listings (apps.apple.com/us/app/digipunchcard/id1210848618), Stamp Me (stampme.com), Capterra and G2 Punchly pages (capterra.com/p/10037054/Punchly) and vendor blogs (loop.fans, buildfire.com), 0 to 2 of 10 weak. DJ booking software: page one is HoneyBook, Check Cherry, Picktime, DJ Intelligence, Anolla, SourceForge and G2 (honeybook.com/dj-booking-software, checkcherry.com/dj-booking-software), 0 of 10 weak. Car wash software: page one is SourceForge, Slashdot, Capterra, DRB Washify, FlexWash, EasyWeek and listicles (sourceforge.net/software/car-wash-management, capterra.com/p/10031374/FlexWash), 0 of 10 weak. Barber shop booking software: page one is Zoho Bookings, Wix, Booker, Acuity, Zenoti, SimplyBook and Booksy, several with free plans (zoho.com/bookings/industries/barber-booking-app.html, biz.booksy.com/en-us/who-loves-us/barber), 0 of 10 weak and free tools close the gap. All fail the ap-company-7 page one check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-29T16:13:41.975Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh US batch cheapest check first (ap-company-8): digital loyalty punch cards, DJ booking software, car wash software, recipe nutrition label maker",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1023
+  "logTotal": 1026
 }
