@@ -782,5 +782,12 @@
     "action": "Secret scan clean: no live product, no new code since last scan",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-11-30T18:13:06.753Z",
+    "agent": "security",
+    "action": "Secret scan: 12 matches for live keys, tokens or private keys in the repo",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
