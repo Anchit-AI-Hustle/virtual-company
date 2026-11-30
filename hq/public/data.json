@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T06:13:52.337Z",
+  "builtAt": "2026-11-30T06:14:06.377Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "No idea cleared the screen this cycle (bar bending schedule, BOQ, concrete mix design, rate analysis, roofing takeoff all failed), so pods stay empty rather than staff a failing idea",
-      "since": "2026-11-30T06:13:51.710Z",
+      "since": "2026-11-30T06:14:02.851Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,9 +1686,9 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Standup written: no live ventures, all 32 ventures killed, no reject comments on decided issues, CEO and Research screen a fresh batch",
-      "since": "2026-11-30T06:12:37.444Z",
+      "since": "2026-11-30T06:14:02.932Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 ideas cheapest check first (WebSearch and Firecrawl India page one 06:15 UTC), 0 passed, so no volume lookup was spent. Bar bending schedule (India): page one weak on WebSearch (gitnux, wifitalents and zipdo listicles, eng-tips forum, scribd xls), but Firecrawl India shows free end to end tools makemybbs.com (makemybbs.com) and infralens.in/tools/bbs, plus paid vendors reinforcement-bbs.in, bendplus.com and cadsindia.com, free gap closed, fails. BOQ software (India): page one is Capterra India listings (capterra.in/software/1102869/BoqCalc) and CAG tender PDFs, term too generic to name one job, fails. Concrete mix design IS 10262: page one is PDFs and slideshare but free calculator infralens.in/tools/mix-design does the job, and no paid product found, fails. Civil rate analysis (India): Firecrawl page one is vendors supercivilcd.com, costimator.in, buildestimateai.com, mybuildcost.io and estimatenext.ai, 3 of 10 weak, and free GEstimator (manuvarkey.github.io/GEstimator) does DSR rate analysis end to end, fails ap-company-7. Roofing material takeoff (US): page one is vendors Roofr, On Center, StackCT, ConstructConnect, Estimating Edge, Houzz Pro (stackct.com/Software/Roofing), 0 of 10 weak, fails.",
-      "since": "2026-11-30T06:13:51.655Z",
+      "since": "2026-11-30T06:14:03.010Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,7 +1726,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "No live venture, no counts to read",
-      "since": "2026-11-30T02:13:11.583Z",
+      "since": "2026-11-30T06:14:03.098Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1745,7 +1745,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-11-30T02:13:13.867Z",
+      "since": "2026-11-30T06:14:03.179Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,7 +1764,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-11-30T02:13:13.583Z",
+      "since": "2026-11-30T06:14:03.250Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1783,7 +1783,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-11-30T02:13:11.645Z",
+      "since": "2026-11-30T06:14:03.328Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1802,7 +1802,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
-      "since": "2026-11-30T02:13:11.770Z",
+      "since": "2026-11-30T06:14:03.404Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1821,7 +1821,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Seatwise live regression after Growth change: all product checks pass, 0 errors from our code, still 3 Cloudflare-injected console errors per page; waiting on ap-4",
-      "since": "2026-11-30T02:13:13.632Z",
+      "since": "2026-11-30T06:14:03.469Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1840,7 +1840,7 @@
       "charter": "agents/devops.md",
       "state": "idle",
       "task": "Live URL check: 0 live products, HQ health ok per watchdog 05:05 UTC",
-      "since": "2026-11-30T05:14:08.523Z",
+      "since": "2026-11-30T06:14:03.535Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1859,7 +1859,7 @@
       "charter": "agents/security.md",
       "state": "idle",
       "task": "Secret scan 05:14 UTC: no key patterns in tracked files beyond earlier log text",
-      "since": "2026-11-30T05:14:08.630Z",
+      "since": "2026-11-30T06:14:03.605Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,7 +1878,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-30T02:13:11.896Z",
+      "since": "2026-11-30T06:14:03.676Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,7 +1897,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then",
-      "since": "2026-11-30T02:13:13.747Z",
+      "since": "2026-11-30T06:14:03.752Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1916,7 +1916,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "No live venture, no customer messages to handle",
-      "since": "2026-11-30T02:13:13.922Z",
+      "since": "2026-11-30T06:14:03.821Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1935,7 +1935,7 @@
       "charter": "agents/finance.md",
       "state": "idle",
       "task": "No revenue to record: 0 live products, ledger unchanged",
-      "since": "2026-11-30T05:14:08.665Z",
+      "since": "2026-11-30T06:14:03.881Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,7 +1954,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "No idea passed the screen this cycle; nothing to clear",
-      "since": "2026-11-30T02:13:13.414Z",
+      "since": "2026-11-30T06:14:03.943Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,7 +1973,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-11-30T02:13:13.529Z",
+      "since": "2026-11-30T06:14:04.005Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
