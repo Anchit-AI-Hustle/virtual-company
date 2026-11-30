@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T10:13:16.418Z",
+  "builtAt": "2026-11-30T10:14:13.230Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 screened ideas passed (farrier, piano tuner, court reporter, upholstery quote, cattery booking); no venture open, no kill rules to apply, no reject comments on decided issues",
-      "since": "2026-11-30T09:13:11.413Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues",
+      "since": "2026-11-30T10:14:10.682Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T09:12:59.614Z",
-        "action": "Kept pods empty: 0 of 5 screened ideas passed (farrier, piano tuner, court reporter, upholstery quote, cattery booking); no venture open, no kill rules to apply, no reject comments on decided issues"
+        "at": "2026-11-30T10:14:10.682Z",
+        "action": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues"
       },
-      "actions": 174
+      "actions": 175
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "working",
-      "task": "Screen a fresh batch cheapest check first (ap-company-8): project report for bank loan (India), CMA data software (India), stock statement for bank (India), HS code finder (India), e-way bill bulk generation (India)",
-      "since": "2026-11-30T10:13:13.822Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead",
+      "since": "2026-11-30T10:14:10.584Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T10:13:13.822Z",
-        "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): project report for bank loan (India), CMA data software (India), stock statement for bank (India), HS code finder (India), e-way bill bulk generation (India)"
+        "at": "2026-11-30T10:14:10.584Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead"
       },
-      "actions": 211
+      "actions": 212
     },
     {
       "id": "data",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Ruled out marriage bureau software: sensitive personal data (caste, religion, photos) of people seeking marriage carries real risk to users",
-      "since": "2026-11-30T08:13:41.237Z",
+      "state": "done",
+      "task": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear",
+      "since": "2026-11-30T10:14:10.629Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T08:13:29.548Z",
-        "action": "Ruled out marriage bureau software: sensitive personal data (caste, religion, photos) of people seeking marriage carries real risk to users"
+        "at": "2026-11-30T10:14:10.629Z",
+        "action": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear"
       },
-      "actions": 28
+      "actions": 29
     },
     {
       "id": "people",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-11-30T10:14:10.682Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 screened ideas passed (project report for bank loan, CMA data, stock statement, HS code finder, e-way bill bulk); no venture open, no kill rules to apply, no reject comments on decided issues",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T10:14:10.629Z",
+      "agent": "legal",
+      "action": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T10:14:10.584Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 10:14 UTC, seodata.dev India volume for the two survivors), 0 passed. Project report for bank loan (India): page one is weak (scribd x3, slideshare, grinnell PDFs, tumblr, Google Sites, jotform, template.net) and volume passes (project report for bank loan 3,600, bank loan project report format 1,000, api.seodata.dev/v1/keyword?q=project+report+for+bank+loan&country=in), paid Finline exists (finline.in/project-report/others), but FileBob gives a free no-signup generator with projected P&L, balance sheet, cash flow, repayment schedule and DSCR (filebob.in/financial-project-report/free-project-report-bank-loan.html), free gap closed, and Legal flags the job as loan-adjacent, fails. CMA data software (India): page one weak (tutorialspoint, slideshare, issuu, Google Sites, fiverr) and cma report 1,300 a month, but the same FileBob tool generates CMA data free and calcguru.in gives a free CMA Excel template (calcguru.in/?p=3720), fails. Stock statement for bank (India): page one is scribd formats and Brex (wrong intent); the paid job is a CA-certified statement we cannot issue (patronaccounting.com/stock-statement-certificate), fails. HS code finder (India): free finders from Tally, Wise, Drip Capital, eximpe and DGFT hold page one (tallysolutions.com/business-tools-templates/free-hsn-code-finder), fails. E-way bill bulk generation (India): page one is ClearTax, Tally, Zoho, Busy and the government portal's own free bulk tool (cleartax.in/s/bulk-generate-gst-eway-bill), fails. Firecrawl credits ran out this cycle; pages read with plain fetches instead",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-11-30T10:13:13.822Z",
       "agent": "research",
       "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): project report for bank loan (India), CMA data software (India), stock statement for bank (India), HS code finder (India), e-way bill bulk generation (India)",
@@ -3628,28 +3649,7 @@
       "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T00:14:22.654Z",
-      "agent": "security",
-      "action": "Secret scan 00:16 UTC clean: no key patterns outside log text, no new code",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T00:14:22.613Z",
-      "agent": "legal",
-      "action": "No idea passed the screen this cycle; nothing to clear",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T00:14:22.565Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed. Party rental software: page one is Booqable, Rentman, EZO, HoneyBook and other vendors (booqable.com/industries/party, rentman.io/industries/party-rental), 0 of 10 weak, fails ap-company-7. Snow removal software: page one is WorkWave, Aspire, Jobber, Service Fusion, Real Green and SafetyCulture (workwave.com/snow-removal-software, getjobber.com/academy/snow-removal/snow-removal-apps), 0 of 10 weak, fails. Mobile repair shop software: page one is G2, Capterra, RepairShopr and mixed truck and mechanic intent (g2.com/categories/repair-shop, capterra.com/computer-repair-shop-software/pricing-guide), fails. Tailor shop software and tailor apps (India): buyer volume clears the bar (app for tailors 1,600, tailor app 720, tailor software 480, tailoring software 260; api.seodata.dev/v1/keyword?q=tailor+software&country=in) and page one is small single-purpose sites, but free plans already do the job end to end (Juvee free Basic plan with no time limit, juvee.in/blog/best-tailor-apps-india; Tailoring App free for 1 person, tailoringapp.com/blog/best-tailor-apps-india; TailorMate free tier, tailormateapp.com), fails the free tool rule. Courier management software (India): page one passes on WebSearch with 4 of 10 IndiaMART listings (m.indiamart.com/impcat/courier-management-software-services.html) and on Firecrawl India with small vendor blogs, but buyer volume is about 670 a month (courier management software 210, courier software 210, software for courier management 140, courier tracking software 70, courier delivery software 40; api.seodata.dev/v1/keyword?q=courier+management+software&country=in); courier management system at 390 is mostly student project searches and courier tracking app at 1,300 is parcel senders, not buyers, so it fails the 1,000 buyer searches bar. Firecrawl DataForSEO volume call refused: credits ran out until about 22:00 UTC",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1091
+  "logTotal": 1094
 }
