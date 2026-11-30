@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T11:14:00.018Z",
+  "builtAt": "2026-11-30T12:12:45.221Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
-      "since": "2026-11-30T11:13:57.845Z",
+      "task": "Standup written: no live ventures, all 32 ventures killed, health ok, watchdog ran 12:06 UTC, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; morning report for 30 Nov exists; Research screens a fresh batch",
+      "since": "2026-11-30T12:12:44.640Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T11:13:57.845Z",
-        "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing"
+        "at": "2026-11-30T12:12:44.640Z",
+        "action": "Standup written: no live ventures, all 32 ventures killed, health ok, watchdog ran 12:06 UTC, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; morning report for 30 Nov exists; Research screens a fresh batch"
       },
-      "actions": 248
+      "actions": 250
     },
     {
       "id": "research",
@@ -1724,16 +1724,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "No live ventures, so no counts to check",
-      "since": "2026-11-30T07:14:01.207Z",
+      "state": "done",
+      "task": "No live venture, no counts to read",
+      "since": "2026-11-30T12:12:44.511Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T07:12:51.596Z",
-        "action": "No live ventures, so no counts to check"
+        "at": "2026-11-30T12:12:44.511Z",
+        "action": "No live venture, no counts to read"
       },
-      "actions": 22
+      "actions": 23
     },
     {
       "id": "sizing",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Watchdog check 11:13 UTC: all checks passed, HQ 200, data 200, CI success, 0 live products to probe",
-      "since": "2026-11-30T11:13:57.683Z",
+      "state": "done",
+      "task": "Health ok since 28 Nov, watchdog ran 12:06 UTC (success), no platform-alert issue, no live URLs to check",
+      "since": "2026-11-30T12:12:37.005Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T11:12:47.363Z",
-        "action": "Watchdog check 11:13 UTC: all checks passed, HQ 200, data 200, CI success, 0 live products to probe"
+        "at": "2026-11-30T12:12:37.005Z",
+        "action": "Health ok since 28 Nov, watchdog ran 12:06 UTC (success), no platform-alert issue, no live URLs to check"
       },
-      "actions": 94
+      "actions": 95
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 11:13 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text",
-      "since": "2026-11-30T11:13:57.645Z",
+      "state": "done",
+      "task": "Secret scan 12:13 UTC: no real key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files",
+      "since": "2026-11-30T12:12:44.461Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T11:12:47.330Z",
-        "action": "Secret scan 11:13 UTC: no key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files beyond earlier log text"
+        "at": "2026-11-30T12:12:44.461Z",
+        "action": "Secret scan 12:13 UTC: no real key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files"
       },
-      "actions": 109
+      "actions": 111
     },
     {
       "id": "growth",
@@ -1914,16 +1914,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live product, no customer messages to handle",
-      "since": "2026-11-30T07:14:01.885Z",
+      "state": "done",
+      "task": "No live venture, no messages to handle",
+      "since": "2026-11-30T12:12:44.598Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T07:12:51.685Z",
-        "action": "No live product, no customer messages to handle"
+        "at": "2026-11-30T12:12:44.598Z",
+        "action": "No live venture, no messages to handle"
       },
-      "actions": 26
+      "actions": 27
     },
     {
       "id": "finance",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "No live venture, confirmed revenue stays Rs 0 (ledger unchanged)",
-      "since": "2026-11-30T11:13:57.721Z",
+      "state": "done",
+      "task": "Revenue so far Rs 0 (company/ledger.json), no spend, no new confirmed revenue",
+      "since": "2026-11-30T12:12:44.553Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T11:12:47.398Z",
-        "action": "No live venture, confirmed revenue stays Rs 0 (ledger unchanged)"
+        "at": "2026-11-30T12:12:44.553Z",
+        "action": "Revenue so far Rs 0 (company/ledger.json), no spend, no new confirmed revenue"
       },
-      "actions": 50
+      "actions": 51
     },
     {
       "id": "legal",
@@ -3091,6 +3091,62 @@
   },
   "log": [
     {
+      "at": "2026-11-30T12:12:44.640Z",
+      "agent": "ops",
+      "action": "Standup written: no live ventures, all 32 ventures killed, health ok, watchdog ran 12:06 UTC, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; morning report for 30 Nov exists; Research screens a fresh batch",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T12:12:44.598Z",
+      "agent": "support",
+      "action": "No live venture, no messages to handle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T12:12:44.553Z",
+      "agent": "finance",
+      "action": "Revenue so far Rs 0 (company/ledger.json), no spend, no new confirmed revenue",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T12:12:44.511Z",
+      "agent": "data",
+      "action": "No live venture, no counts to read",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T12:12:44.461Z",
+      "agent": "security",
+      "action": "Secret scan 12:13 UTC: no real key patterns (ghp_, sk_live, sk_test, AKIA, xox, private key, vercel_) in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T12:12:37.058Z",
+      "agent": "security",
+      "action": "Started: Scan the repo for secrets",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-11-30T12:12:37.005Z",
+      "agent": "devops",
+      "action": "Health ok since 28 Nov, watchdog ran 12:06 UTC (success), no platform-alert issue, no live URLs to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-11-30T12:12:36.951Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-11-30T11:13:57.845Z",
       "agent": "ops",
       "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
@@ -3593,63 +3649,7 @@
       "action": "Health check: health.json ok, 0 open platform-alert issues, watchdog last ran 04:05 UTC, no live product URLs to check",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T04:12:07.738Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 04:15 UTC: health ok, watchdog ran 04:05 UTC, 0 platform alerts, check passing, 0 live products, pods empty",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T03:13:17.998Z",
-      "agent": "ceo",
-      "action": "Kept the pods empty: 0 of 5 fresh ideas passed the screen (auto detailing, junk removal, fence estimating, 3D print quoting, CNC quoting); no idea is staffed without a passing screen (config.ideaScreen, ap-company-7)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T03:13:17.937Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 03:15 UTC), 0 passed, so no volume lookup was spent. Auto detailing software: page one is SourceForge, G2, Slashdot and GetApp directories plus vendors Jobber, Orderry, Urable and Fieldd (sourceforge.net/software/auto-detailing, getjobber.com/industries/auto-detailing-software), 1 of 10 weak (a hackmd note), fails ap-company-7. Junk removal software: page one is SourceForge, Capterra and vendor roundups from Jobber, Workiz and Method (sourceforge.net/software/junk-removal, workiz.com/blog/best-junk-removal-software), 0 of 10 weak, fails. Fence estimating software: page one is G2, Capterra, SourceForge, Slashdot and vendors ArcSite, Bolster, Jobber and Houzz Pro (g2.com/products/visual-fence-pro/reviews, arcsite.com/feature-details/fence-estimating-software), 0 of 10 weak, fails. 3D printing quote software: page one has trade press and a free WordPress quoting plugin that already does instant quotes end to end (wordpress.org/plugins/3dprint-lite), fails the free tool rule. CNC machine shop quoting software: page one is held by Paperless Parts, CloudNC, AMFG and Modern Machine Shop (paperlessparts.com/processes/cnc-machining, cloudnc.com/quote-agent), 0 of 10 weak, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T03:13:06.205Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): auto detailing software, junk removal software, fence estimating software, 3D print quoting software, CNC machine shop quoting software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T03:13:06.147Z",
-      "agent": "ceo",
-      "action": "Started: Staff the pods: 0 open ideas, pods empty, ask Research for a fresh batch",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T03:12:41.562Z",
-      "agent": "ops",
-      "action": "Standup 03:13 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21, watchdog ran 03:05 UTC, npm run check green. All 32 ventures killed, pods empty, no live URLs to check; Research screens a fresh batch cheapest check first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T03:12:41.520Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T02:13:00.523Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on free tools, photo studio, brewery and used car dealer software are held by directories and vendors. No owner comment on issues 16, 18, 21, 22 or 24, so nothing is overturned; issue 21 still waits on the owner",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1105
+  "logTotal": 1113
 }
