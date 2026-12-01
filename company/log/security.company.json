@@ -859,5 +859,19 @@
     "action": "Secret scan 04:20 UTC: no keys, tokens or private keys in tracked files",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T05:12:12.041Z",
+    "agent": "security",
+    "action": "Started: Scan the repo for secrets",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T05:12:27.408Z",
+    "agent": "security",
+    "action": "Secret scan 05:20 UTC: no tokens, keys or private keys in tracked files",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
