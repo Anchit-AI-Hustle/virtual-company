@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T12:13:28.141Z",
+  "builtAt": "2026-12-01T13:12:49.406Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Standup 12:15 UTC: health ok, watchdog ran 12:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
-      "since": "2026-12-01T12:13:25.002Z",
+      "state": "done",
+      "task": "Standup 13:15 UTC: health ok, watchdog ran 13:09 UTC (success), check passing, no platform-alert, no owner-chat issue, no owner comment on issues 16, 18, 21, 22, 24; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
+      "since": "2026-12-01T13:12:45.315Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T12:12:40.660Z",
-        "action": "Standup 12:15 UTC: health ok, watchdog ran 12:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check"
+        "at": "2026-12-01T13:12:45.315Z",
+        "action": "Standup 13:15 UTC: health ok, watchdog ran 13:09 UTC (success), check passing, no platform-alert, no owner-chat issue, no owner comment on issues 16, 18, 21, 22, 24; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check"
       },
-      "actions": 318
+      "actions": 320
     },
     {
       "id": "research",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 12:15 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
-      "since": "2026-12-01T12:13:25.454Z",
+      "state": "done",
+      "task": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
+      "since": "2026-12-01T13:12:48.860Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T12:12:47.133Z",
-        "action": "Secret scan 12:15 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files"
+        "at": "2026-12-01T13:12:48.860Z",
+        "action": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names"
       },
-      "actions": 135
+      "actions": 137
     },
     {
       "id": "growth",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-12-01T13:12:48.860Z",
+      "agent": "security",
+      "action": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T13:12:45.361Z",
+      "agent": "security",
+      "action": "Started: Scan the repo for secrets",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T13:12:45.315Z",
+      "agent": "ops",
+      "action": "Standup 13:15 UTC: health ok, watchdog ran 13:09 UTC (success), check passing, no platform-alert, no owner-chat issue, no owner comment on issues 16, 18, 21, 22, 24; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T13:12:45.270Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T12:13:14.165Z",
       "agent": "ceo",
       "action": "Pods stay empty: 0 of 5 ideas in the 12:15 UTC batch passed the screen (GSTR-2B and 26AS reconciliation, bank statement and Tally to Excel, e-invoice bulk generation all fail on a free tool or vendor held page one); no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
@@ -3621,35 +3649,7 @@
       "action": "Started: Staff the pods: pods empty, Research screened a fresh batch of 5 (ap-company-8)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T05:12:27.506Z",
-      "agent": "research",
-      "action": "Blocked: Firecrawl out of credits until about 22:20 UTC: DataForSEO volume and second source page one checks cannot run; makerspace management software waits for them",
-      "ventureId": null,
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-01T05:12:27.464Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 05:20 UTC), 0 passed, no volume lookups spent. Handyman business software: top 10 is Jobber (2), Houzz, Housecall Pro (2), vcita (2), WorkWave, guideflow and Capterra (getjobber.com/industries/handyman-business-software, capterra.com/handyman-software), 1 of 10 weak, fails ap-company-7. Appliance repair software: top 10 is Slashdot (2), SourceForge, WorkWave, Jobber, Housecall Pro (2), ServiceTitan, Service Fusion and Aptora (servicetitan.com/appliance-repair-software, aptora.com/industries/appliance-repair-software), 0 of 10 weak, fails. Flooring estimating software: top 10 is Software Advice (2), Buildxact (2), SourceForge (2), PlanSwift, InvoiceOwl, Estimating Edge and Houzz (softwareadvice.com/construction/flooring-estimating-comparison, planswift.com/?p=8675), 0 of 10 weak, fails. Drywall estimating software: top 10 is Buildxact (2), Jobber, Estimating Edge (2), PlanSwift, On Center, an App Store app, STACK and FieldPulse (stackct.com/drywall-estimating-software, fieldpulse.com/industries/drywall-estimating-software), 0 of 10 weak, fails. Garage door service software: top 10 is WorkWave, ServiceTitan (2), Capterra, Jobber, Zoho FSM, Service Fusion (2), SourceForge and Software Advice (servicetitan.com/garage-door-software, capterra.com/garage-door-software), 0 of 10 weak, fails. Makerspace management software still waits for a volume lookup when Firecrawl credits refresh",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T05:12:27.408Z",
-      "agent": "security",
-      "action": "Secret scan 05:20 UTC: no tokens, keys or private keys in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T05:12:12.041Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1333
+  "logTotal": 1337
 }
