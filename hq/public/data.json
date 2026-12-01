@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T06:13:34.321Z",
+  "builtAt": "2026-12-01T07:12:31.203Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Closed the cycle 06:17 UTC: check passing, agents idle, research blocked on Firecrawl credits, pods empty",
-      "since": "2026-12-01T06:13:32.253Z",
+      "state": "done",
+      "task": "Standup 07:13 UTC: health ok, watchdog ran 07:08 UTC, check passing, no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty",
+      "since": "2026-12-01T07:12:26.798Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T06:13:32.217Z",
-        "action": "Closed the cycle 06:17 UTC: check passing, agents idle, research blocked on Firecrawl credits, pods empty"
+        "at": "2026-12-01T07:12:26.798Z",
+        "action": "Standup 07:13 UTC: health ok, watchdog ran 07:08 UTC, check passing, no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty"
       },
-      "actions": 300
+      "actions": 302
     },
     {
       "id": "research",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 06:08 UTC",
-      "since": "2026-12-01T06:13:31.627Z",
+      "state": "done",
+      "task": "No live products to check: all 32 ventures killed; HQ health ok per watchdog 07:08 UTC",
+      "since": "2026-12-01T07:12:30.550Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T06:12:45.219Z",
-        "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 06:08 UTC"
+        "at": "2026-12-01T07:12:30.550Z",
+        "action": "No live products to check: all 32 ventures killed; HQ health ok per watchdog 07:08 UTC"
       },
-      "actions": 108
+      "actions": 109
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 06:13 UTC: 0 key patterns found outside log text, no new code",
-      "since": "2026-12-01T06:13:31.664Z",
+      "state": "done",
+      "task": "Secret scan 07:14 UTC: no real key patterns in tracked files; matches are earlier scan reports quoting pattern names",
+      "since": "2026-12-01T07:12:30.507Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T06:12:45.259Z",
-        "action": "Secret scan 06:13 UTC: 0 key patterns found outside log text, no new code"
+        "at": "2026-12-01T07:12:30.507Z",
+        "action": "Secret scan 07:14 UTC: no real key patterns in tracked files; matches are earlier scan reports quoting pattern names"
       },
-      "actions": 128
+      "actions": 129
     },
     {
       "id": "growth",
@@ -1914,16 +1914,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live venture, no customer messages to handle",
-      "since": "2026-12-01T06:13:31.736Z",
+      "state": "done",
+      "task": "No live venture, no messages to handle",
+      "since": "2026-12-01T07:12:30.643Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T06:12:45.336Z",
-        "action": "No live venture, no customer messages to handle"
+        "at": "2026-12-01T07:12:30.643Z",
+        "action": "No live venture, no messages to handle"
       },
-      "actions": 30
+      "actions": 31
     },
     {
       "id": "finance",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "No revenue to record: ledger unchanged, no live product",
-      "since": "2026-12-01T06:13:31.702Z",
+      "state": "done",
+      "task": "Revenue confirmed so far: Rs 0 (no live product, ledger unchanged)",
+      "since": "2026-12-01T07:12:30.600Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T06:12:45.297Z",
-        "action": "No revenue to record: ledger unchanged, no live product"
+        "at": "2026-12-01T07:12:30.600Z",
+        "action": "Revenue confirmed so far: Rs 0 (no live product, ledger unchanged)"
       },
-      "actions": 53
+      "actions": 54
     },
     {
       "id": "legal",
@@ -3091,6 +3091,48 @@
   },
   "log": [
     {
+      "at": "2026-12-01T07:12:30.643Z",
+      "agent": "support",
+      "action": "No live venture, no messages to handle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T07:12:30.600Z",
+      "agent": "finance",
+      "action": "Revenue confirmed so far: Rs 0 (no live product, ledger unchanged)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T07:12:30.550Z",
+      "agent": "devops",
+      "action": "No live products to check: all 32 ventures killed; HQ health ok per watchdog 07:08 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T07:12:30.507Z",
+      "agent": "security",
+      "action": "Secret scan 07:14 UTC: no real key patterns in tracked files; matches are earlier scan reports quoting pattern names",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T07:12:26.798Z",
+      "agent": "ops",
+      "action": "Standup 07:13 UTC: health ok, watchdog ran 07:08 UTC, check passing, no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T07:12:26.752Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T06:13:32.217Z",
       "agent": "ops",
       "action": "Closed the cycle 06:17 UTC: check passing, agents idle, research blocked on Firecrawl credits, pods empty",
@@ -3607,49 +3649,7 @@
       "action": "Started: Decide and staff pods",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-30T23:13:30.311Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 23:16 UTC), 0 passed, no volume lookups spent. Pilot logbook app (US): page one is App Store and Play Store listings for mature logbook apps (apps.apple.com/us/app/id879530289, play.google.com/store/apps/details?id=com.pilotpro), 0 weak, fails ap-company-7. Recording studio booking software (US): page one is vendors EasyWeek, mid.as, Koalendar, Spacebring, Booknetic, Lemonbooking and Cal.com with free scheduling tiers that close the gap, only 3 weak (portotheme.com, wifitalents.com, gitnux.org lists) (cal.com/blog/best-studio-booking-software, koalendar.com/scheduling-software-for/recording-studio), fails. Coworking space software (India): page one is Capterra India, SourceForge, GoodFirms, Software Advice listings (capterra.in/software/1325979/Coworking-Space-Management-Software), 0 of 10 weak, fails. School library management software (India): page one is IndiaMART, school ERP vendors Entab, Skolaro, Edunext, Weblink and SoftwareSuggest, Capterra directories (softwaresuggest.com/library-management-software, entab.in/entab-blog-library.html), 1 weak, fails. Food truck software (US): page one is GetApp, Capterra, Odoo, Poster, TruckHub vendors and gitnux, wifitalents, zipdo lists (capterra.com/food-truck-pos-systems-software, gitnux.org/best/food-truck-management-software), 3 of 10 weak, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T23:13:18.674Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): pilot logbook app (US), recording studio booking software (US), coworking space software (India), school library management software (India), food truck software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T23:12:59.887Z",
-      "agent": "ops",
-      "action": "Standup 23:12 UTC: health ok, watchdog ran 23:07 UTC success, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T23:12:59.847Z",
-      "agent": "devops",
-      "action": "Health ok since 28 Nov, watchdog ran 23:07 UTC success, watchdog.js all checks passed, no open platform-alert issues, no live products to check (all 32 ventures killed)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T23:12:46.285Z",
-      "agent": "devops",
-      "action": "Started: Platform health check",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T23:12:46.245Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1273
+  "logTotal": 1279
 }
