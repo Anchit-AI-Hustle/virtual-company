@@ -1,6 +1,11 @@
 {
-  "status": "ok",
-  "since": "2026-12-01T03:53:20.658Z",
-  "problems": [],
-  "lastRedeployAt": "2026-12-01T03:38:20.192Z"
+  "status": "problem",
+  "since": "2026-12-01T21:25:35.308Z",
+  "problems": [
+    {
+      "id": "hq-stale",
+      "text": "HQ is showing books from 2026-12-01T21:13 UTC, older than the latest work. The watchdog rebuilds them now."
+    }
+  ],
+  "lastRedeployAt": "2026-12-01T21:25:35.308Z"
 }
