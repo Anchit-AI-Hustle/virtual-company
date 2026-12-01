@@ -2392,5 +2392,19 @@
     "action": "Closed the cycle: agents idle, check passing",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T21:12:27.324Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T21:12:49.812Z",
+    "agent": "ops",
+    "action": "Standup 21:15 UTC: health ok, watchdog current, 0 open ventures, research screened 5 ideas, 0 passed",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

@@ -1027,5 +1027,19 @@
     "action": "Secret scan 20:15 UTC: no real keys, tokens or private keys in tracked files",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T21:12:27.407Z",
+    "agent": "security",
+    "action": "Started: Secret scan of the repo",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T21:12:27.458Z",
+    "agent": "security",
+    "action": "Secret scan clean",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

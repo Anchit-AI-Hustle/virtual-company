@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T20:13:25.736Z",
+  "builtAt": "2026-12-01T21:12:52.341Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "since": "2026-12-01T20:13:21.959Z",
+      "state": "done",
+      "task": "No idea cleared the screen this cycle (bail bond, distillery, SPC, SOP, mobile DJ software all fail page one), pods stay empty; ap-company-6 still pending with the owner, no reject comments on decided issues",
+      "since": "2026-12-01T21:12:49.723Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T20:13:07.383Z",
-        "action": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
+        "at": "2026-12-01T21:12:49.723Z",
+        "action": "No idea cleared the screen this cycle (bail bond, distillery, SPC, SOP, mobile DJ software all fail page one), pods stay empty; ap-company-6 still pending with the owner, no reject comments on decided issues"
       },
-      "actions": 226
+      "actions": 227
     },
     {
       "id": "ops",
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Closed the cycle: agents idle, check passing",
-      "since": "2026-12-01T20:13:23.461Z",
+      "state": "done",
+      "task": "Standup 21:15 UTC: health ok, watchdog current, 0 open ventures, research screened 5 ideas, 0 passed",
+      "since": "2026-12-01T21:12:49.812Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T20:13:23.416Z",
-        "action": "Closed the cycle: agents idle, check passing"
+        "at": "2026-12-01T21:12:49.812Z",
+        "action": "Standup 21:15 UTC: health ok, watchdog current, 0 open ventures, research screened 5 ideas, 0 passed"
       },
-      "actions": 343
+      "actions": 345
     },
     {
       "id": "research",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 20:20 UTC), 0 passed, no volume lookups spent. Flex printing job software (India): page one is Capterra India x9 (capterra.in/directory/32235/print-management/software), SourceForge, softwareconnect roundups, goclixy and designnbuy vendor pages, under 4 weak, fails ap-company-7. Furniture quotation software (India): free tools on page one (vyaparapp.in/quotation-formats/furniture, api1.vyaparapp.in/free/inventory-management-software/furniture, mybillbook.in/s/interior-design-quotation-format) beside Odoo, Capterra, SourceForge, Slashdot, IndiaMART, fails freeGap and ap-company-7. Sports academy management software (India): openeducat.org in 7 languages, free App Store apps (apps.apple.com/us/app/trackmyacademy/id1603192043), Capterra x4, Slashdot, kibisports vendor blog, fails. Shrimp farm management software (India): page one is funded startup news (inc42.com/startups/aquaconnect-shrimp-farmers-app), free company apps (skretting.com/en-in/skretting-360), ICAR and FAO pages, no buyer search intent our pages could serve, fails. Photography studio software (India): Capterra India x17 (capterra.in/directory/30594/photography-studio/software) and goclixy vendor page, 0 of 10 weak, fails ap-company-7",
-      "since": "2026-12-01T20:13:23.236Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, no volume lookups spent. Bail bond software: top 10 is SourceForge (2), Slashdot (2), Capterra (2), Captira, plus weak guideflow.com/blog/bail-bonds-software, slideshare and gitnux.org/best/bail-bond-software, 3 of 10 weak (needs 4). Distillery software: SourceForge (2), Slashdot (2), Unleashed (2), Acctivate, Premier Systems, Sovos ShipCompliant, 1 of 10 weak. SPC software: JMP and Capterra directories (6), SourceForge, Advantive, Quality America, 0 of 10 weak. SOP software: Process Street (2), Whatfix (2), Zoho Learn, SafetyCulture (2), SourceForge, Capterra, G2, 0 of 10 weak. Mobile DJ software: HoneyBook (2), Check Cherry, DJ Intelligence, GetApp, SourceForge, Agiled, djtechtools.com blog, 1 of 10 weak.",
+      "since": "2026-12-01T21:12:49.676Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T20:13:07.348Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 20:20 UTC), 0 passed, no volume lookups spent. Flex printing job software (India): page one is Capterra India x9 (capterra.in/directory/32235/print-management/software), SourceForge, softwareconnect roundups, goclixy and designnbuy vendor pages, under 4 weak, fails ap-company-7. Furniture quotation software (India): free tools on page one (vyaparapp.in/quotation-formats/furniture, api1.vyaparapp.in/free/inventory-management-software/furniture, mybillbook.in/s/interior-design-quotation-format) beside Odoo, Capterra, SourceForge, Slashdot, IndiaMART, fails freeGap and ap-company-7. Sports academy management software (India): openeducat.org in 7 languages, free App Store apps (apps.apple.com/us/app/trackmyacademy/id1603192043), Capterra x4, Slashdot, kibisports vendor blog, fails. Shrimp farm management software (India): page one is funded startup news (inc42.com/startups/aquaconnect-shrimp-farmers-app), free company apps (skretting.com/en-in/skretting-360), ICAR and FAO pages, no buyer search intent our pages could serve, fails. Photography studio software (India): Capterra India x17 (capterra.in/directory/30594/photography-studio/software) and goclixy vendor page, 0 of 10 weak, fails ap-company-7"
+        "at": "2026-12-01T21:12:49.676Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, no volume lookups spent. Bail bond software: top 10 is SourceForge (2), Slashdot (2), Capterra (2), Captira, plus weak guideflow.com/blog/bail-bonds-software, slideshare and gitnux.org/best/bail-bond-software, 3 of 10 weak (needs 4). Distillery software: SourceForge (2), Slashdot (2), Unleashed (2), Acctivate, Premier Systems, Sovos ShipCompliant, 1 of 10 weak. SPC software: JMP and Capterra directories (6), SourceForge, Advantive, Quality America, 0 of 10 weak. SOP software: Process Street (2), Whatfix (2), Zoho Learn, SafetyCulture (2), SourceForge, Capterra, G2, 0 of 10 weak. Mobile DJ software: HoneyBook (2), Check Cherry, DJ Intelligence, GetApp, SourceForge, Agiled, djtechtools.com blog, 1 of 10 weak."
       },
-      "actions": 283
+      "actions": 285
     },
     {
       "id": "data",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Watchdog check 20:15 UTC: HQ 200, data 200, CI success, 0 live products to check",
-      "since": "2026-12-01T20:13:22.094Z",
+      "state": "done",
+      "task": "Health ok, no platform-alert issues, watchdog ran 21:10 UTC, no live products to check",
+      "since": "2026-12-01T21:12:27.365Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T20:12:11.929Z",
-        "action": "Watchdog check 20:15 UTC: HQ 200, data 200, CI success, 0 live products to check"
+        "at": "2026-12-01T21:12:27.365Z",
+        "action": "Health ok, no platform-alert issues, watchdog ran 21:10 UTC, no live products to check"
       },
-      "actions": 116
+      "actions": 117
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 20:15 UTC: no real keys, tokens or private keys in tracked files",
-      "since": "2026-12-01T20:13:23.324Z",
+      "state": "done",
+      "task": "Secret scan clean",
+      "since": "2026-12-01T21:12:27.458Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T20:12:11.974Z",
-        "action": "Secret scan 20:15 UTC: no real keys, tokens or private keys in tracked files"
+        "at": "2026-12-01T21:12:27.458Z",
+        "action": "Secret scan clean"
       },
-      "actions": 149
+      "actions": 151
     },
     {
       "id": "growth",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Books 20:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "since": "2026-12-01T20:13:22.219Z",
+      "state": "done",
+      "task": "No revenue recorded: no live product, Rs 0 so far",
+      "since": "2026-12-01T21:12:49.769Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T20:12:12.015Z",
-        "action": "Books 20:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record"
+        "at": "2026-12-01T21:12:49.769Z",
+        "action": "No revenue recorded: no live product, Rs 0 so far"
       },
-      "actions": 63
+      "actions": 64
     },
     {
       "id": "legal",
@@ -3091,6 +3091,69 @@
   },
   "log": [
     {
+      "at": "2026-12-01T21:12:49.812Z",
+      "agent": "ops",
+      "action": "Standup 21:15 UTC: health ok, watchdog current, 0 open ventures, research screened 5 ideas, 0 passed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T21:12:49.769Z",
+      "agent": "finance",
+      "action": "No revenue recorded: no live product, Rs 0 so far",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T21:12:49.723Z",
+      "agent": "ceo",
+      "action": "No idea cleared the screen this cycle (bail bond, distillery, SPC, SOP, mobile DJ software all fail page one), pods stay empty; ap-company-6 still pending with the owner, no reject comments on decided issues",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T21:12:49.676Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, no volume lookups spent. Bail bond software: top 10 is SourceForge (2), Slashdot (2), Capterra (2), Captira, plus weak guideflow.com/blog/bail-bonds-software, slideshare and gitnux.org/best/bail-bond-software, 3 of 10 weak (needs 4). Distillery software: SourceForge (2), Slashdot (2), Unleashed (2), Acctivate, Premier Systems, Sovos ShipCompliant, 1 of 10 weak. SPC software: JMP and Capterra directories (6), SourceForge, Advantive, Quality America, 0 of 10 weak. SOP software: Process Street (2), Whatfix (2), Zoho Learn, SafetyCulture (2), SourceForge, Capterra, G2, 0 of 10 weak. Mobile DJ software: HoneyBook (2), Check Cherry, DJ Intelligence, GetApp, SourceForge, Agiled, djtechtools.com blog, 1 of 10 weak.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T21:12:27.503Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): bail bond software (US), distillery software (US), SPC software (US), SOP software (US), mobile DJ software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T21:12:27.458Z",
+      "agent": "security",
+      "action": "Secret scan clean",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T21:12:27.407Z",
+      "agent": "security",
+      "action": "Started: Secret scan of the repo",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T21:12:27.365Z",
+      "agent": "devops",
+      "action": "Health ok, no platform-alert issues, watchdog ran 21:10 UTC, no live products to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T21:12:27.324Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T20:13:23.416Z",
       "agent": "ops",
       "action": "Closed the cycle: agents idle, check passing",
@@ -3586,70 +3649,7 @@
       "action": "Screened 5 ideas cheapest check first (WebSearch page one 13:20 UTC), 0 fully passed, 2 cleared page one and free tool. Calibration management software (US): page one is Fluke, Capterra (2), SourceForge, Geekflare, Software Advice, Slashdot, G2 vendor and directory pages, fails. BRSR reporting software (India): SAP and Deloitte, Benchmark Gensuite, Achilles, The Sustainability Cloud, Oren vendor pages, fails. POSH annual report (India): page one is free templates and law firm guides (shrm.org/in/topics-tools/tools/template-for-filing-posh-annual-report, keka.com/compliance/forms/annual-posh-compliance-report) for a once a year form, no paid product found, fails on paid price. Factories Act registers (India): page one for 'factories act statutory registers software' and 'factory act registers in excel format' is mostly govt PDFs (labour.gov.in, indiacode.nic.in, fabkerala.gov.in), slideshare, scribd, a lawyersclubindia forum thread and small sites (futurexsolutions.com, deccanlawhouse.com), well over 4 of 10 weak, no free tool does it end to end; paid price not yet confirmed (saasworthy.com/product/digiliance/pricing shows no INR price). FSSAI FSMS plan (India): page one is FSSAI guidance PDFs (fssai.gov.in, foodregulatory.fssai.gov.in), slideshare, vikaspedia and service pages (indiafilings.com/learn/fsms-plan-preparation, kanakkupillai.com, cleartax.in), over 4 weak, no free tool; paid price not yet confirmed. Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh about 22:15 UTC) and seodata.dev/v1/keyword now returns 404",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T13:12:53.967Z",
-      "agent": "ceo",
-      "action": "Started: Staff the pods: pods empty, Research screens a fresh batch of 5 (ap-company-8)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T13:12:53.914Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): Factories Act statutory registers (India), FSSAI food safety plan FSMS (India), calibration management software (US), BRSR reporting software (India), POSH annual report (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T13:12:48.860Z",
-      "agent": "security",
-      "action": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T13:12:45.361Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T13:12:45.315Z",
-      "agent": "ops",
-      "action": "Standup 13:15 UTC: health ok, watchdog ran 13:09 UTC (success), check passing, no platform-alert, no owner-chat issue, no owner comment on issues 16, 18, 21, 22, 24; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T13:12:45.270Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T12:13:14.165Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: 0 of 5 ideas in the 12:15 UTC batch passed the screen (GSTR-2B and 26AS reconciliation, bank statement and Tally to Excel, e-invoice bulk generation all fail on a free tool or vendor held page one); no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T12:13:14.117Z",
-      "agent": "ceo",
-      "action": "Started: Staff the pods: pods empty, Research screened a fresh batch of 5 (ap-company-8)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T12:13:14.075Z",
-      "agent": "research",
-      "action": "Screened 5 India ideas cheapest check first (WebSearch page one 12:20 UTC), 0 passed, no volume lookups spent. GSTR-2B reconciliation software: a free Google Sheets add-on does it end to end (workspace.google.com/marketplace/app/gstr2b_reconciler/1005859264831), Tally has it built in (help.tallysolutions.com/india-gst-status-gstr-2b-reconciliation-tally-2/), open source on GitHub (github.com/vkWeb/gstr-reconciliation), rest is ClearTax, myBillBook, Busy, Taxilla, GSTZen vendor pages, freeGap fails. 26AS reconciliation software: page one is KPMG (3), ClearTax (2), GetApp, Capterra, G2, Computax, Cashflo, BDO, PwC, fewer than 4 weak, fails ap-company-7. Bank statement to Excel converter (India): free converters already do the job (aiaccountant.com/resources/bank-statement-converter, taxfetchindia.com/tools/bank-pdf-to-excel), top 10 is Adobe, Capterra (3), Product Hunt, freeGap fails. Tally to Excel converter: Tally exports to Excel itself (help.tallysolutions.com/docs/te9rel49/Data_Management/Export_to_Excel.htm) and free XLTOOL and excel2tally tools rank (softpedia.com, sourceforge.net/projects/excel2tally), freeGap fails. E-invoice bulk generation Excel: the government IRP offers a free bulk generation tool (mastersindia.co/blog/bulk-upload-in-e-invoicing-offline-tool/, cleartax.in/s/gst-irp-e-invoice-bulk-generation), freeGap fails",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1410
+  "logTotal": 1419
 }
