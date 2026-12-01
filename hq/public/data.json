@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T11:14:42.597Z",
+  "builtAt": "2026-12-01T12:12:49.907Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Correction: this cycle's standup, scan, screen and close lines were labelled 11:15 to 11:25 UTC but ran 11:10 to 11:14 UTC by the clock; the act.js timestamps are the true times",
-      "since": "2026-12-01T11:14:42.172Z",
+      "state": "done",
+      "task": "Standup 12:15 UTC: health ok, watchdog ran 12:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
+      "since": "2026-12-01T12:12:40.660Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T11:14:42.140Z",
-        "action": "Correction: this cycle's standup, scan, screen and close lines were labelled 11:15 to 11:25 UTC but ran 11:10 to 11:14 UTC by the clock; the act.js timestamps are the true times"
+        "at": "2026-12-01T12:12:40.660Z",
+        "action": "Standup 12:15 UTC: health ok, watchdog ran 12:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check"
       },
-      "actions": 316
+      "actions": 318
     },
     {
       "id": "research",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 11:20 UTC), 0 passed, no volume lookups spent. Chess tournament pairing software: free tools do the job end to end (soss.sourceforge.net, SWIPS Chrome extension sourceforge.net/p/swips/wiki, PairFX sourceforge.net/projects/pairfx, ChessManager free tier chessmanager.com), freeGap fails. Race timing software: page one is MyLaps, RaceResult (2), RunSignup RaceDay Scoring (free with RunSignup, info.runsignup.com/raceday-scoring/raceday-scoring-features), Athlinks, ChronoTrack, Webscorer (2), RaceEntry and list sites, freeGap fails and fewer than 4 weak. Regatta management software: free Regatta Network and Yachtscoring plus App Store apps (regattanetwork.com/html/regatta.html, yachtscoring.com), freeGap fails. Debate tournament software: Tabroom is free from the NSDA (tabroom.com/index/about.mhtml) and Tabbycat is open source (tabbycat.readthedocs.io), freeGap fails. Esports tournament software: page one is G2, SourceForge, Slashdot, Toornament, gitnux and wifitalents lists (g2.com/categories/esports-management, toornament.com/p/get-your-tournament-platform), 0 of 10 weak, fails ap-company-7",
-      "since": "2026-12-01T11:13:24.643Z",
+      "state": "working",
+      "task": "Screen a fresh batch cheapest check first (ap-company-8): GSTR-2B reconciliation software (India), 26AS reconciliation software (India), bank statement to Excel converter (India), Tally to Excel converter (India), e-invoice bulk generation Excel (India)",
+      "since": "2026-12-01T12:12:47.241Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T11:13:15.060Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 11:20 UTC), 0 passed, no volume lookups spent. Chess tournament pairing software: free tools do the job end to end (soss.sourceforge.net, SWIPS Chrome extension sourceforge.net/p/swips/wiki, PairFX sourceforge.net/projects/pairfx, ChessManager free tier chessmanager.com), freeGap fails. Race timing software: page one is MyLaps, RaceResult (2), RunSignup RaceDay Scoring (free with RunSignup, info.runsignup.com/raceday-scoring/raceday-scoring-features), Athlinks, ChronoTrack, Webscorer (2), RaceEntry and list sites, freeGap fails and fewer than 4 weak. Regatta management software: free Regatta Network and Yachtscoring plus App Store apps (regattanetwork.com/html/regatta.html, yachtscoring.com), freeGap fails. Debate tournament software: Tabroom is free from the NSDA (tabroom.com/index/about.mhtml) and Tabbycat is open source (tabbycat.readthedocs.io), freeGap fails. Esports tournament software: page one is G2, SourceForge, Slashdot, Toornament, gitnux and wifitalents lists (g2.com/categories/esports-management, toornament.com/p/get-your-tournament-platform), 0 of 10 weak, fails ap-company-7"
+        "at": "2026-12-01T12:12:47.241Z",
+        "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): GSTR-2B reconciliation software (India), 26AS reconciliation software (India), bank statement to Excel converter (India), Tally to Excel converter (India), e-invoice bulk generation Excel (India)"
       },
-      "actions": 265
+      "actions": 266
     },
     {
       "id": "data",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 11:16 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
-      "since": "2026-12-01T11:13:25.145Z",
+      "state": "done",
+      "task": "Secret scan 12:15 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
+      "since": "2026-12-01T12:12:47.133Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T11:12:04.490Z",
-        "action": "Secret scan 11:16 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files"
+        "at": "2026-12-01T12:12:47.133Z",
+        "action": "Secret scan 12:15 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files"
       },
-      "actions": 133
+      "actions": 135
     },
     {
       "id": "growth",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Books 11:16 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "since": "2026-12-01T11:13:25.387Z",
+      "state": "done",
+      "task": "Books 12:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
+      "since": "2026-12-01T12:12:47.182Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T11:12:04.530Z",
-        "action": "Books 11:16 UTC: no live venture, confirmed revenue Rs 0, nothing to record"
+        "at": "2026-12-01T12:12:47.182Z",
+        "action": "Books 12:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record"
       },
-      "actions": 57
+      "actions": 59
     },
     {
       "id": "legal",
@@ -3091,6 +3091,55 @@
   },
   "log": [
     {
+      "at": "2026-12-01T12:12:47.241Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): GSTR-2B reconciliation software (India), 26AS reconciliation software (India), bank statement to Excel converter (India), Tally to Excel converter (India), e-invoice bulk generation Excel (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T12:12:47.182Z",
+      "agent": "finance",
+      "action": "Books 12:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T12:12:47.133Z",
+      "agent": "security",
+      "action": "Secret scan 12:15 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T12:12:40.754Z",
+      "agent": "finance",
+      "action": "Started: Record revenue",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T12:12:40.708Z",
+      "agent": "security",
+      "action": "Started: Scan the repo for secrets",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T12:12:40.660Z",
+      "agent": "ops",
+      "action": "Standup 12:15 UTC: health ok, watchdog ran 12:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue; issue 21 (ap-company-6) still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T12:12:40.613Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T11:14:42.140Z",
       "agent": "ops",
       "action": "Correction: this cycle's standup, scan, screen and close lines were labelled 11:15 to 11:25 UTC but ran 11:10 to 11:14 UTC by the clock; the act.js timestamps are the true times",
@@ -3600,56 +3649,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T04:13:54.120Z",
-      "agent": "ops",
-      "action": "Closed the cycle 04:25 UTC: check passing, agents idle except Research (blocked on Firecrawl credits), pods empty",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T04:13:47.504Z",
-      "agent": "ceo",
-      "action": "Keeps pods empty: 0 of 5 ideas passed the screen this cycle; makerspace management software waits for volume and a second source check when Firecrawl credits refresh; ap-company-6 still waits on the owner",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T04:13:47.445Z",
-      "agent": "research",
-      "action": "Blocked: Firecrawl out of credits until about 22:20 UTC: DataForSEO volume and second source page one checks cannot run; makerspace management software waits for them",
-      "ventureId": null,
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-01T04:13:47.395Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 04:20 UTC), 0 passed, Firecrawl lookups blocked. Bounce house rental software: page one is Booqable (2), Capterra (2), Quipli, Twice Commerce, Rentopian, Check Cherry, Reservety beside guideflow and gitnux lists (booqable.com/industries/inflatable-rental-software, rentopian.com/bounce-house-rental-software-to-manage-bookings-and-inventory), 2 of 10 weak, fails ap-company-7. Cricket club management software: page one is Class Manager, TeamLinkt, SportMember, Spond, PlayHQ, Pitchero, ClubSports365 and Booking Ninjas, and Spond is a free club app that does the job (spond.com/activity/cricket-2), fails on free tool. Lab inventory management software: page one is G2 (4 pages), Slashdot, SourceForge, SafetyCulture lists, Sapio and LabArchives (g2.com/categories/lab-inventory-management, labarchives.com/products/inventory), 1 of 10 weak, fails. Climbing gym software: page one is G2 (2), Zen Planner, ROLLER (2), Slashdot, Rock Gym Pro, RhinoFit and one Mountain Project forum thread (roller.software/industries/climbing-gyms-software, zenplanner.com/climbing-gym-software), 1 of 10 weak, fails. Makerspace management software: page one passes on WebSearch, 6 of 10 weak (university wiki and library pages at sandbox.umd.edu and libraries.uta.edu, docs.pinpoint.umd.edu, a GitHub project github.com/bennetthermanoff/maker-pass-server, sites.tufts.edu) beside Spacebring, Omnify and Zipper, but the second source check and DataForSEO volume could not run: Firecrawl is out of credits (refresh in about 18 hours), so it is held unscreened, not staffed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T04:13:47.345Z",
-      "agent": "security",
-      "action": "Secret scan 04:20 UTC: no keys, tokens or private keys in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T04:13:18.976Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T04:13:18.925Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): bounce house rental software (US), cricket club management software, lab inventory management software (US), climbing gym software (US), makerspace management software (US)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1323
+  "logTotal": 1330
 }
