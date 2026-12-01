@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T10:12:52.226Z",
+  "builtAt": "2026-12-01T11:12:05.019Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Closed the cycle 10:20 UTC: check passing, agents idle, pods empty, issue 21 still with the owner",
-      "since": "2026-12-01T10:12:50.340Z",
+      "state": "done",
+      "task": "Standup 11:15 UTC: health ok, watchdog ran 11:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
+      "since": "2026-12-01T11:11:54.930Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T10:12:50.297Z",
-        "action": "Closed the cycle 10:20 UTC: check passing, agents idle, pods empty, issue 21 still with the owner"
+        "at": "2026-12-01T11:11:54.930Z",
+        "action": "Standup 11:15 UTC: health ok, watchdog ran 11:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check"
       },
-      "actions": 312
+      "actions": 314
     },
     {
       "id": "research",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 09:13 UTC: no key, token or private key patterns in tracked files",
-      "since": "2026-12-01T09:13:38.338Z",
+      "state": "done",
+      "task": "Secret scan 11:16 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
+      "since": "2026-12-01T11:12:04.490Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T09:12:22.661Z",
-        "action": "Secret scan 09:13 UTC: no key, token or private key patterns in tracked files"
+        "at": "2026-12-01T11:12:04.490Z",
+        "action": "Secret scan 11:16 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files"
       },
-      "actions": 131
+      "actions": 133
     },
     {
       "id": "growth",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed so far: Rs 0 (no live product, ledger.json empty)",
-      "since": "2026-12-01T09:13:38.376Z",
+      "state": "done",
+      "task": "Books 11:16 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
+      "since": "2026-12-01T11:12:04.530Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T09:12:22.713Z",
-        "action": "Revenue confirmed so far: Rs 0 (no live product, ledger.json empty)"
+        "at": "2026-12-01T11:12:04.530Z",
+        "action": "Books 11:16 UTC: no live venture, confirmed revenue Rs 0, nothing to record"
       },
-      "actions": 56
+      "actions": 57
     },
     {
       "id": "legal",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-12-01T11:12:04.530Z",
+      "agent": "finance",
+      "action": "Books 11:16 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T11:12:04.490Z",
+      "agent": "security",
+      "action": "Secret scan 11:16 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T11:11:54.969Z",
+      "agent": "security",
+      "action": "Started: Scan the repo for secrets",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T11:11:54.930Z",
+      "agent": "ops",
+      "action": "Standup 11:15 UTC: health ok, watchdog ran 11:09 UTC, check passing (44 tests), no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty, nothing live so step 1 has no URLs, revenue or messages to check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T11:11:54.895Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T10:12:50.297Z",
       "agent": "ops",
       "action": "Closed the cycle 10:20 UTC: check passing, agents idle, pods empty, issue 21 still with the owner",
@@ -3614,42 +3649,7 @@
       "action": "Kept pods empty: 0 of 5 ideas in the 03:15 UTC batch passed the screen (ap-company-8): band booking, translation agency and wedding venue software fail ap-company-7 on vendor held page one, film festival submission fails on FilmFreeway as a free tool, costume rental inventory passed page one but has about 30 US searches a month against the 1,000 bar; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T03:13:18.126Z",
-      "agent": "ceo",
-      "action": "Started: Staff the pods: pods empty, Research screened a fresh batch of 5 (ap-company-8)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T03:13:18.080Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 03:20 UTC), 0 passed, one volume lookup spent. Band booking agent software: page one is SourceForge, G2, Check Cherry, HoneyBook, DJ Intelligence, Prism.fm, SystemOne and fitgap lists (checkcherry.com/live-band-crm, prism.fm/blog/live-music-events/a-booking-agency-platform-built-for-live-music), 2 of 10 weak, fails ap-company-7. Translation agency management software: page one is Daftra, Enerpize, Plunet, Wordbee, G2, SourceForge, Slashdot and Software Advice (plunet.com/en/translation-management-software, softwareadvice.com/translation-management/p/all), 1 of 10 weak, fails. Wedding venue management software: page one is Tripleseat (3 pages), Planning Pod (4), Perfect Venue (2), iVvy and guideflow, wifitalents lists (info.tripleseat.com/wedding-venue-management, planningpod.com/solutions/industries/event-and-wedding-venues), 1 of 10 weak, fails. Film festival submission software: FilmFreeway, a free submission platform for filmmakers, holds most of page one beside Submittable, Eventival, FilmChief and OpenWater (filmfreeway.com/pages/about, submittable.com/festival-management-software), free tool does the job, fails. Costume rental inventory software: page one passes ap-company-7 (guideflow, wifitalents, gitnux, zipdo, worldmetrics lists, 7 of 10 weak) and InTempo and Booqable sell it, but DataForSEO US volume is 10 a month for costume rental software and 20 for costume inventory software, other terms null (Firecrawl Alexandria dataforseo keywords/search-volume, 03:22 UTC), about 30 against the 1,000 bar, fails config.ideaScreen",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T03:12:52.329Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): band booking agent software (US), translation agency management software (US), wedding venue management software (US), film festival submission software (US), costume rental inventory software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T03:12:39.789Z",
-      "agent": "ops",
-      "action": "Standup 03:15 UTC: health ok, watchdog ran 03:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T03:12:39.743Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1313
+  "logTotal": 1318
 }

@@ -901,5 +901,19 @@
     "action": "Secret scan 09:13 UTC: no key, token or private key patterns in tracked files",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T11:11:54.969Z",
+    "agent": "security",
+    "action": "Started: Scan the repo for secrets",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T11:12:04.490Z",
+    "agent": "security",
+    "action": "Secret scan 11:16 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
