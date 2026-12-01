@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T07:13:25.598Z",
+  "builtAt": "2026-12-01T07:13:39.016Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Kept pods empty: 0 of 5 ideas in the 07:20 UTC batch passed the screen (ap-company-7, ap-company-8): cabinet shop, propane delivery, bridal shop, dumpster rental and limo dispatch software all fail on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "since": "2026-12-01T07:13:23.053Z",
+      "since": "2026-12-01T07:13:36.176Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 07:13 UTC: health ok, watchdog ran 07:08 UTC, check passing, no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty",
-      "since": "2026-12-01T07:12:26.798Z",
+      "state": "idle",
+      "task": "Closed the cycle 07:22 UTC: check passing, agents idle, pods empty, issue 21 still with the owner",
+      "since": "2026-12-01T07:13:36.547Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T07:12:26.798Z",
-        "action": "Standup 07:13 UTC: health ok, watchdog ran 07:08 UTC, check passing, no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty"
+        "at": "2026-12-01T07:13:36.500Z",
+        "action": "Closed the cycle 07:22 UTC: check passing, agents idle, pods empty, issue 21 still with the owner"
       },
-      "actions": 302
+      "actions": 303
     },
     {
       "id": "research",
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 US ideas cheapest check first (WebSearch page one 07:20 UTC), 0 passed, no volume lookups spent. Cabinet shop software: page one is SourceForge (2), Autodesk blog (2), Woodworking Network directory (2), Wood Shop News sponsored post and 2 finewoodworking.com forum threads beside wifitalents and gitnux lists (finewoodworking.com/forum/cabinet-software-almost-finished-2, hexagon.com/products/product-groups/computer-aided-manufacturing-cad-cam-software/cabinet-vision), 2 of 10 weak, and the job is CAD design no one cycle build can match, fails ap-company-7. Propane delivery software: page one is Cargas (2), PDI brochures (2), environmental-expert, guideflow, Shipday, LP Gas Magazine and gitnux lists (cargasenergy.com/propane, fleetpanda.com/solutions/industry/propane-delivery), 0 weak, fails. Bridal shop software: page one is CloudBridal (2), BridalLive (2), Capterra (3 country sites), wifitalents, gitnux and TrustRadius (bridallive.com/why-shops-choose-bridallive-what-sets-our-bridal-software-apart, capterra.com/p/187468/BridalLive), 0 weak, fails. Dumpster rental software: page one is Docket (2), Capterra, Booqable (2), guideflow, Product Hunt, CurbWaste, GetApp and cieTrade (yourdocket.com/dumpster-rental-software, booqable.com/industries/dumpsters), 1 of 10 weak, fails. Limo dispatch software: page one is guideflow, SourceForge (2), Capterra (2), G2, Slashdot and Limo Anywhere (2) (limoanywhere.com/limousine-dispatch-software, capterra.com/p/92380/Limo-Anywhere), 0 weak, fails",
-      "since": "2026-12-01T07:13:22.997Z",
+      "since": "2026-12-01T07:13:36.221Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live products to check: all 32 ventures killed; HQ health ok per watchdog 07:08 UTC",
-      "since": "2026-12-01T07:12:30.550Z",
+      "since": "2026-12-01T07:13:36.308Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 07:14 UTC: no real key patterns in tracked files; matches are earlier scan reports quoting pattern names",
-      "since": "2026-12-01T07:12:30.507Z",
+      "since": "2026-12-01T07:13:36.265Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1914,9 +1914,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live venture, no messages to handle",
-      "since": "2026-12-01T07:12:30.643Z",
+      "since": "2026-12-01T07:13:36.405Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1933,9 +1933,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed so far: Rs 0 (no live product, ledger unchanged)",
-      "since": "2026-12-01T07:12:30.600Z",
+      "since": "2026-12-01T07:13:36.359Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,13 @@
   },
   "log": [
     {
+      "at": "2026-12-01T07:13:36.500Z",
+      "agent": "ops",
+      "action": "Closed the cycle 07:22 UTC: check passing, agents idle, pods empty, issue 21 still with the owner",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-01T07:13:23.053Z",
       "agent": "ceo",
       "action": "Kept pods empty: 0 of 5 ideas in the 07:20 UTC batch passed the screen (ap-company-7, ap-company-8): cabinet shop, propane delivery, bridal shop, dumpster rental and limo dispatch software all fail on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
@@ -3642,14 +3649,7 @@
       "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): forklift inspection app (US), fire watch log (US), scaffold inspection software (US), aerial lift inspection app (US), fire door inspection software (US)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T00:12:15.922Z",
-      "agent": "ops",
-      "action": "Standup 00:12 UTC: health ok, watchdog ran 00:07 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1283
+  "logTotal": 1284
 }
