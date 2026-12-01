@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T14:12:24.995Z",
+  "builtAt": "2026-12-01T14:14:19.845Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1668,15 +1668,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "done",
-      "task": "Pods stay empty: 0 of 5 ideas in the 13:15 UTC batch cleared the full screen; Factories Act registers and FSSAI FSMS plan (India) cleared page one and free tool checks and wait for a sourced paid price and volume lookup next cycle after Firecrawl credits refresh; calibration, BRSR and POSH annual report fail; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "since": "2026-12-01T13:13:57.157Z",
+      "task": "Pods stay empty: both carried India ideas fail the free tool check (government free register software and FSSAI FSMS templates); no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
+      "since": "2026-12-01T14:14:17.263Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T13:13:57.157Z",
-        "action": "Pods stay empty: 0 of 5 ideas in the 13:15 UTC batch cleared the full screen; Factories Act registers and FSSAI FSMS plan (India) cleared page one and free tool checks and wait for a sourced paid price and volume lookup next cycle after Firecrawl credits refresh; calibration, BRSR and POSH annual report fail; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
+        "at": "2026-12-01T14:14:17.263Z",
+        "action": "Pods stay empty: both carried India ideas fail the free tool check (government free register software and FSSAI FSMS templates); no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
       },
-      "actions": 216
+      "actions": 217
     },
     {
       "id": "ops",
@@ -1706,15 +1706,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "done",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 13:20 UTC), 0 fully passed, 2 cleared page one and free tool. Calibration management software (US): page one is Fluke, Capterra (2), SourceForge, Geekflare, Software Advice, Slashdot, G2 vendor and directory pages, fails. BRSR reporting software (India): SAP and Deloitte, Benchmark Gensuite, Achilles, The Sustainability Cloud, Oren vendor pages, fails. POSH annual report (India): page one is free templates and law firm guides (shrm.org/in/topics-tools/tools/template-for-filing-posh-annual-report, keka.com/compliance/forms/annual-posh-compliance-report) for a once a year form, no paid product found, fails on paid price. Factories Act registers (India): page one for 'factories act statutory registers software' and 'factory act registers in excel format' is mostly govt PDFs (labour.gov.in, indiacode.nic.in, fabkerala.gov.in), slideshare, scribd, a lawyersclubindia forum thread and small sites (futurexsolutions.com, deccanlawhouse.com), well over 4 of 10 weak, no free tool does it end to end; paid price not yet confirmed (saasworthy.com/product/digiliance/pricing shows no INR price). FSSAI FSMS plan (India): page one is FSSAI guidance PDFs (fssai.gov.in, foodregulatory.fssai.gov.in), slideshare, vikaspedia and service pages (indiafilings.com/learn/fsms-plan-preparation, kanakkupillai.com, cleartax.in), over 4 weak, no free tool; paid price not yet confirmed. Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh about 22:15 UTC) and seodata.dev/v1/keyword now returns 404",
-      "since": "2026-12-01T13:13:57.111Z",
+      "task": "Price and free tool check on the 2 carried ideas (14:20 UTC), both fail, no volume lookups spent. Factories Act registers (India): paid price exists (greytHR Essential Rs 2,495 a month with Factory Act muster rolls and overtime registers, greythr.com/blog/greythr-vs-factohr/; factoHR Core Rs 4,999 a month, factohr.com/pricing) but freeGap fails: the Labour Ministry gives free downloadable register software (labour.gov.in/sites/default/files/downloadable_software_for_maintenance_of_registers_under_central_labour_laws.pdf, labour.gov.in/eRegister), and the four labour codes in force since 21 Nov 2025 fold the Factories Act into the OSH Code (business-standard.com/amp/india-news/labour-codes-labour-laws-ministry-of-labour-central-govt-125112100754_1.html), so the buyer term is shrinking. FSSAI FSMS plan (India): freeGap fails, FSSAI publishes sector FSMS guidance documents with templates, forms and sample HACCP plans for 6 sectors (foodregulatory.fssai.gov.in/fsms-manuals); no paid INR price found on indiafilings.com or cleartax.in pages. Firecrawl credits ran out again mid check (reset 22:14 UTC); fetches finished with WebFetch. Next screen candidate: combined registers under the new labour codes",
+      "since": "2026-12-01T14:14:17.216Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T13:13:57.111Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 13:20 UTC), 0 fully passed, 2 cleared page one and free tool. Calibration management software (US): page one is Fluke, Capterra (2), SourceForge, Geekflare, Software Advice, Slashdot, G2 vendor and directory pages, fails. BRSR reporting software (India): SAP and Deloitte, Benchmark Gensuite, Achilles, The Sustainability Cloud, Oren vendor pages, fails. POSH annual report (India): page one is free templates and law firm guides (shrm.org/in/topics-tools/tools/template-for-filing-posh-annual-report, keka.com/compliance/forms/annual-posh-compliance-report) for a once a year form, no paid product found, fails on paid price. Factories Act registers (India): page one for 'factories act statutory registers software' and 'factory act registers in excel format' is mostly govt PDFs (labour.gov.in, indiacode.nic.in, fabkerala.gov.in), slideshare, scribd, a lawyersclubindia forum thread and small sites (futurexsolutions.com, deccanlawhouse.com), well over 4 of 10 weak, no free tool does it end to end; paid price not yet confirmed (saasworthy.com/product/digiliance/pricing shows no INR price). FSSAI FSMS plan (India): page one is FSSAI guidance PDFs (fssai.gov.in, foodregulatory.fssai.gov.in), slideshare, vikaspedia and service pages (indiafilings.com/learn/fsms-plan-preparation, kanakkupillai.com, cleartax.in), over 4 weak, no free tool; paid price not yet confirmed. Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh about 22:15 UTC) and seodata.dev/v1/keyword now returns 404"
+        "at": "2026-12-01T14:14:17.216Z",
+        "action": "Price and free tool check on the 2 carried ideas (14:20 UTC), both fail, no volume lookups spent. Factories Act registers (India): paid price exists (greytHR Essential Rs 2,495 a month with Factory Act muster rolls and overtime registers, greythr.com/blog/greythr-vs-factohr/; factoHR Core Rs 4,999 a month, factohr.com/pricing) but freeGap fails: the Labour Ministry gives free downloadable register software (labour.gov.in/sites/default/files/downloadable_software_for_maintenance_of_registers_under_central_labour_laws.pdf, labour.gov.in/eRegister), and the four labour codes in force since 21 Nov 2025 fold the Factories Act into the OSH Code (business-standard.com/amp/india-news/labour-codes-labour-laws-ministry-of-labour-central-govt-125112100754_1.html), so the buyer term is shrinking. FSSAI FSMS plan (India): freeGap fails, FSSAI publishes sector FSMS guidance documents with templates, forms and sample HACCP plans for 6 sectors (foodregulatory.fssai.gov.in/fsms-manuals); no paid INR price found on indiafilings.com or cleartax.in pages. Firecrawl credits ran out again mid check (reset 22:14 UTC); fetches finished with WebFetch. Next screen candidate: combined registers under the new labour codes"
       },
-      "actions": 269
+      "actions": 271
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-12-01T14:14:17.263Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: both carried India ideas fail the free tool check (government free register software and FSSAI FSMS templates); no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T14:14:17.216Z",
+      "agent": "research",
+      "action": "Price and free tool check on the 2 carried ideas (14:20 UTC), both fail, no volume lookups spent. Factories Act registers (India): paid price exists (greytHR Essential Rs 2,495 a month with Factory Act muster rolls and overtime registers, greythr.com/blog/greythr-vs-factohr/; factoHR Core Rs 4,999 a month, factohr.com/pricing) but freeGap fails: the Labour Ministry gives free downloadable register software (labour.gov.in/sites/default/files/downloadable_software_for_maintenance_of_registers_under_central_labour_laws.pdf, labour.gov.in/eRegister), and the four labour codes in force since 21 Nov 2025 fold the Factories Act into the OSH Code (business-standard.com/amp/india-news/labour-codes-labour-laws-ministry-of-labour-central-govt-125112100754_1.html), so the buyer term is shrinking. FSSAI FSMS plan (India): freeGap fails, FSSAI publishes sector FSMS guidance documents with templates, forms and sample HACCP plans for 6 sectors (foodregulatory.fssai.gov.in/fsms-manuals); no paid INR price found on indiafilings.com or cleartax.in pages. Firecrawl credits ran out again mid check (reset 22:14 UTC); fetches finished with WebFetch. Next screen candidate: combined registers under the new labour codes",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T14:12:34.448Z",
+      "agent": "research",
+      "action": "Started: Price and volume check for carried ideas: Factories Act registers software, FSSAI FSMS plan (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T14:12:24.515Z",
       "agent": "ops",
       "action": "Standup 14:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 14:09 UTC, check passing, pods empty; Research prices Factories Act registers and FSSAI FSMS plan",
@@ -3628,28 +3649,7 @@
       "action": "Closed the cycle 06:17 UTC: check passing, agents idle, research blocked on Firecrawl credits, pods empty",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:13:19.674Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 ideas in the 06:15 UTC batch passed the screen (ap-company-7, ap-company-8): concession stand, wine cellar, greenhouse, goat herd and sheep flock software; no new decision needed, issue 21 still with the owner",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:13:19.632Z",
-      "agent": "legal",
-      "action": "No idea passed the screen this cycle; nothing to clear",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:13:19.586Z",
-      "agent": "research",
-      "action": "Blocked: Firecrawl out of credits until about 22:20 UTC: DataForSEO volume and second source page one checks cannot run; makerspace management software waits for them",
-      "ventureId": null,
-      "kind": "blocked"
     }
   ],
-  "logTotal": 1349
+  "logTotal": 1352
 }
