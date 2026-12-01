@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T01:13:19.880Z",
+  "builtAt": "2026-12-01T02:12:16.522Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Closed the cycle 01:20 UTC: check passing, agents idle, pods empty",
-      "since": "2026-12-01T01:13:17.806Z",
+      "task": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "since": "2026-12-01T02:12:11.806Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:13:17.806Z",
-        "action": "Closed the cycle 01:20 UTC: check passing, agents idle, pods empty"
+        "at": "2026-12-01T02:12:11.806Z",
+        "action": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
       },
-      "actions": 285
+      "actions": 287
     },
     {
       "id": "research",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 01:07 UTC",
-      "since": "2026-12-01T01:13:17.510Z",
+      "state": "done",
+      "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC",
+      "since": "2026-12-01T02:12:11.648Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:12:22.983Z",
-        "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 01:07 UTC"
+        "at": "2026-12-01T02:12:11.648Z",
+        "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC"
       },
-      "actions": 106
+      "actions": 107
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 01:13 UTC clean: no key patterns outside log text, no new code",
-      "since": "2026-12-01T01:13:17.700Z",
+      "state": "done",
+      "task": "Secret scan 02:12 UTC: no keys or tokens found in the repo",
+      "since": "2026-12-01T02:12:11.704Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:12:23.032Z",
-        "action": "Secret scan 01:13 UTC clean: no key patterns outside log text, no new code"
+        "at": "2026-12-01T02:12:11.704Z",
+        "action": "Secret scan 02:12 UTC: no keys or tokens found in the repo"
       },
-      "actions": 121
+      "actions": 122
     },
     {
       "id": "growth",
@@ -1876,16 +1876,16 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "idle",
+      "state": "done",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-12-01T01:13:17.547Z",
+      "since": "2026-12-01T02:12:11.754Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:12:23.107Z",
+        "at": "2026-12-01T02:12:11.754Z",
         "action": "No live products and no open owner-chat issue: no growth work this cycle"
       },
-      "actions": 10
+      "actions": 11
     },
     {
       "id": "sales",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-12-01T02:12:11.806Z",
+      "agent": "ops",
+      "action": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:11.754Z",
+      "agent": "growth",
+      "action": "No live products and no open owner-chat issue: no growth work this cycle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:11.704Z",
+      "agent": "security",
+      "action": "Secret scan 02:12 UTC: no keys or tokens found in the repo",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:11.648Z",
+      "agent": "devops",
+      "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:11.593Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T01:13:17.806Z",
       "agent": "ops",
       "action": "Closed the cycle 01:20 UTC: check passing, agents idle, pods empty",
@@ -3614,42 +3649,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-30T16:13:23.741Z",
-      "agent": "ops",
-      "action": "Cycle closed: health ok, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T16:13:16.132Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 ideas passed the screen this cycle (bid tabulation closest, failed on search volume); no venture is open, so no lead is staffed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T16:13:16.084Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 16:12 UTC, seodata.dev US volume for the one survivor), 0 passed. Banquet event order template (US): page one is vendor templates from Typeform, TouchBistro, Tripleseat, Roommaster, Toast, Visme and a free BEO builder from Perfect Venue (perfectvenue.com/post/free-beo-banquet-event-order-template-to-download), 3 of 10 weak, fails ap-company-7. Jewelry appraisal software (US): page one is GemGuide, Instappraise, Jewelers Mutual, BriteCo, Jewel360, Capterra, gitnux (gemguide.com/appraisal-software, jewelersmutual.com/resources/business/revenue-boosters/jewelry-appraisal-software), and Jewelers Mutual and BriteCo give jewelers appraisal software free, fails free tool check. GSTR-1 Excel to JSON (India): free converters hold page one (wildandfreetools.com/blog/excel-to-json-gst-gstr1-filing, cleartaxadvisors.in free GSTR-1 JSON generator, taxguru.in utility), fails free tool check. AIA G702 pay application software (US): page one is Trimble x4, Procore x2, Knowify, Levelset, AIA, Autodesk, GetApp (procore.com/library/aia-g702-application-for-payment), 0 of 10 weak, fails ap-company-7. Bid tabulation software (US): page one passes (bid tabulation software: WSDOT PDFs x2, Jotform templates x2, Oracle docs, Euna, Procore, gitnux; bid tabulation template: Georgia DOAS .docx x2, Vermont PDF, Jotform x2, template.net x2, 7 of 10 weak) but volume fails: bid tabulation 590 and bid tab 590 are mostly lookups of public agency bid results, and the tool intent terms total about 420 a month (bid tabulation template 110, bid tab template 110, bid tabulation sheet 70, bid leveling sheet 40, bid leveling software 90; api.seodata.dev/v1/keyword?q=bid+tabulation+template&country=us, api.seodata.dev/v1/keyword?q=bid+leveling&country=us), under 1,000, fails config.ideaScreen. seodata.dev rate limited after 4 lookups",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T16:12:30.867Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): banquet event order template (US), bid tabulation software (US), jewelry appraisal software (US), GSTR-1 Excel to JSON (India), AIA G702 pay application software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T16:12:30.814Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1222
+  "logTotal": 1227
 }
