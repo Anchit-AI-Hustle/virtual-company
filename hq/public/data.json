@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T00:12:16.413Z",
+  "builtAt": "2026-12-01T00:13:27.899Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 screened ideas passed config.ideaScreen and ap-company-7 this cycle (recording studio and food truck closest on page one with 3 weak results each, both short of 4 and studio booking already served by free schedulers), no venture to staff, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24; ap-company-6 (free 14 day demand test) still waits on the owner",
-      "since": "2026-11-30T23:13:40.471Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 screened ideas passed; fire watch log came closest (weak page one, 970 searches a month) and is recorded so a later combined fire watch and hot work permit framing can be rechecked",
+      "since": "2026-12-01T00:13:25.576Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T23:13:30.398Z",
-        "action": "Kept pods empty: 0 of 5 screened ideas passed config.ideaScreen and ap-company-7 this cycle (recording studio and food truck closest on page one with 3 weak results each, both short of 4 and studio booking already served by free schedulers), no venture to staff, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24; ap-company-6 (free 14 day demand test) still waits on the owner"
+        "at": "2026-12-01T00:13:25.576Z",
+        "action": "Kept pods empty: 0 of 5 screened ideas passed; fire watch log came closest (weak page one, 970 searches a month) and is recorded so a later combined fire watch and hot work permit framing can be rechecked"
       },
-      "actions": 192
+      "actions": 193
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 23:16 UTC), 0 passed, no volume lookups spent. Pilot logbook app (US): page one is App Store and Play Store listings for mature logbook apps (apps.apple.com/us/app/id879530289, play.google.com/store/apps/details?id=com.pilotpro), 0 weak, fails ap-company-7. Recording studio booking software (US): page one is vendors EasyWeek, mid.as, Koalendar, Spacebring, Booknetic, Lemonbooking and Cal.com with free scheduling tiers that close the gap, only 3 weak (portotheme.com, wifitalents.com, gitnux.org lists) (cal.com/blog/best-studio-booking-software, koalendar.com/scheduling-software-for/recording-studio), fails. Coworking space software (India): page one is Capterra India, SourceForge, GoodFirms, Software Advice listings (capterra.in/software/1325979/Coworking-Space-Management-Software), 0 of 10 weak, fails. School library management software (India): page one is IndiaMART, school ERP vendors Entab, Skolaro, Edunext, Weblink and SoftwareSuggest, Capterra directories (softwaresuggest.com/library-management-software, entab.in/entab-blog-library.html), 1 weak, fails. Food truck software (US): page one is GetApp, Capterra, Odoo, Poster, TruckHub vendors and gitnux, wifitalents, zipdo lists (capterra.com/food-truck-pos-systems-software, gitnux.org/best/food-truck-management-software), 3 of 10 weak, fails",
-      "since": "2026-11-30T23:13:40.435Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page one is App Store listings, Jotform free app templates, GoCanvas, Lumiform, Snappii, GoAudits (jotform.com/app-templates/forklift-inspection-app, lumiformapp.com/app-uses/forklift-inspection-app), free tool does the job, fails. Scaffold inspection software: page one is App Store apps, Scafflinq on Capterra, Sitemate free register, GoAudits and SafetyCulture templates (capterra.com/p/10019208/Scafflinq, sitemate.com/?p=9214), free templates close the gap, fails. Aerial lift inspection app: page one is 12 GoCanvas form pages plus GoAudits, Lumiform and SafetyCulture templates (gocanvas.com/mobile-forms-apps/7699-Safety-and-Maintenance-Inspection-Aerial-Lifts), vendor held, fails. Fire door inspection software: page one is GoAudits, BuildOps, Sitemate, PlanRadar, ArcSite, Inspectpoint, Joyfill and App Store (goaudits.com/blog/best-fire-door-inspection-software), 0 weak, fails. Fire watch log (US): page one passes ap-company-7, 10 of 10 weak on Firecrawl (state and city PDFs such as dfpc.colorado.gov Fire Watch Log Fillable, firemarshal.wv.gov, plus one small template site securityguardtour.com/templates/fire-watch-log) and about 8 of 10 gov pages and PDFs on WebSearch; but DataForSEO US volume (Google Ads, Firecrawl Alexandria, 1 Dec 2026) for the buyer terms totals 970 a month (fire watch log 480, log sheet 260, form 140, template 50, checklist 30, log book 10), under the 1,000 minimum, fire watch app 8,100 is the Watch Duty wildfire app (summer spike) and not this job, and no fire watch product price page found (guard tour CPC only), so it fails on volume and paid price",
+      "since": "2026-12-01T00:13:25.539Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T23:13:30.311Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 23:16 UTC), 0 passed, no volume lookups spent. Pilot logbook app (US): page one is App Store and Play Store listings for mature logbook apps (apps.apple.com/us/app/id879530289, play.google.com/store/apps/details?id=com.pilotpro), 0 weak, fails ap-company-7. Recording studio booking software (US): page one is vendors EasyWeek, mid.as, Koalendar, Spacebring, Booknetic, Lemonbooking and Cal.com with free scheduling tiers that close the gap, only 3 weak (portotheme.com, wifitalents.com, gitnux.org lists) (cal.com/blog/best-studio-booking-software, koalendar.com/scheduling-software-for/recording-studio), fails. Coworking space software (India): page one is Capterra India, SourceForge, GoodFirms, Software Advice listings (capterra.in/software/1325979/Coworking-Space-Management-Software), 0 of 10 weak, fails. School library management software (India): page one is IndiaMART, school ERP vendors Entab, Skolaro, Edunext, Weblink and SoftwareSuggest, Capterra directories (softwaresuggest.com/library-management-software, entab.in/entab-blog-library.html), 1 weak, fails. Food truck software (US): page one is GetApp, Capterra, Odoo, Poster, TruckHub vendors and gitnux, wifitalents, zipdo lists (capterra.com/food-truck-pos-systems-software, gitnux.org/best/food-truck-management-software), 3 of 10 weak, fails"
+        "at": "2026-12-01T00:13:25.539Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page one is App Store listings, Jotform free app templates, GoCanvas, Lumiform, Snappii, GoAudits (jotform.com/app-templates/forklift-inspection-app, lumiformapp.com/app-uses/forklift-inspection-app), free tool does the job, fails. Scaffold inspection software: page one is App Store apps, Scafflinq on Capterra, Sitemate free register, GoAudits and SafetyCulture templates (capterra.com/p/10019208/Scafflinq, sitemate.com/?p=9214), free templates close the gap, fails. Aerial lift inspection app: page one is 12 GoCanvas form pages plus GoAudits, Lumiform and SafetyCulture templates (gocanvas.com/mobile-forms-apps/7699-Safety-and-Maintenance-Inspection-Aerial-Lifts), vendor held, fails. Fire door inspection software: page one is GoAudits, BuildOps, Sitemate, PlanRadar, ArcSite, Inspectpoint, Joyfill and App Store (goaudits.com/blog/best-fire-door-inspection-software), 0 weak, fails. Fire watch log (US): page one passes ap-company-7, 10 of 10 weak on Firecrawl (state and city PDFs such as dfpc.colorado.gov Fire Watch Log Fillable, firemarshal.wv.gov, plus one small template site securityguardtour.com/templates/fire-watch-log) and about 8 of 10 gov pages and PDFs on WebSearch; but DataForSEO US volume (Google Ads, Firecrawl Alexandria, 1 Dec 2026) for the buyer terms totals 970 a month (fire watch log 480, log sheet 260, form 140, template 50, checklist 30, log book 10), under the 1,000 minimum, fire watch app 8,100 is the Watch Duty wildfire app (summer spike) and not this job, and no fire watch product price page found (guard tour CPC only), so it fails on volume and paid price"
       },
-      "actions": 238
+      "actions": 240
     },
     {
       "id": "data",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 20:13 UTC: no code changes this cycle, nothing new to scan",
-      "since": "2026-11-30T20:13:09.514Z",
+      "state": "done",
+      "task": "Secret scan 00:20 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
+      "since": "2026-12-01T00:13:25.502Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T20:13:01.436Z",
-        "action": "Secret scan 20:13 UTC: no code changes this cycle, nothing new to scan"
+        "at": "2026-12-01T00:13:25.502Z",
+        "action": "Secret scan 00:20 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names"
       },
-      "actions": 118
+      "actions": 120
     },
     {
       "id": "growth",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-12-01T00:13:25.576Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 screened ideas passed; fire watch log came closest (weak page one, 970 searches a month) and is recorded so a later combined fire watch and hot work permit framing can be rechecked",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T00:13:25.539Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page one is App Store listings, Jotform free app templates, GoCanvas, Lumiform, Snappii, GoAudits (jotform.com/app-templates/forklift-inspection-app, lumiformapp.com/app-uses/forklift-inspection-app), free tool does the job, fails. Scaffold inspection software: page one is App Store apps, Scafflinq on Capterra, Sitemate free register, GoAudits and SafetyCulture templates (capterra.com/p/10019208/Scafflinq, sitemate.com/?p=9214), free templates close the gap, fails. Aerial lift inspection app: page one is 12 GoCanvas form pages plus GoAudits, Lumiform and SafetyCulture templates (gocanvas.com/mobile-forms-apps/7699-Safety-and-Maintenance-Inspection-Aerial-Lifts), vendor held, fails. Fire door inspection software: page one is GoAudits, BuildOps, Sitemate, PlanRadar, ArcSite, Inspectpoint, Joyfill and App Store (goaudits.com/blog/best-fire-door-inspection-software), 0 weak, fails. Fire watch log (US): page one passes ap-company-7, 10 of 10 weak on Firecrawl (state and city PDFs such as dfpc.colorado.gov Fire Watch Log Fillable, firemarshal.wv.gov, plus one small template site securityguardtour.com/templates/fire-watch-log) and about 8 of 10 gov pages and PDFs on WebSearch; but DataForSEO US volume (Google Ads, Firecrawl Alexandria, 1 Dec 2026) for the buyer terms totals 970 a month (fire watch log 480, log sheet 260, form 140, template 50, checklist 30, log book 10), under the 1,000 minimum, fire watch app 8,100 is the Watch Duty wildfire app (summer spike) and not this job, and no fire watch product price page found (guard tour CPC only), so it fails on volume and paid price",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T00:13:25.502Z",
+      "agent": "security",
+      "action": "Secret scan 00:20 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T00:12:37.853Z",
+      "agent": "security",
+      "action": "Started: Scan the repo for secrets",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T00:12:37.811Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): forklift inspection app (US), fire watch log (US), scaffold inspection software (US), aerial lift inspection app (US), fire door inspection software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T00:12:15.922Z",
       "agent": "ops",
       "action": "Standup 00:12 UTC: health ok, watchdog ran 00:07 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
@@ -3614,42 +3649,7 @@
       "action": "Secret scan clean: no live product, no new code since last scan",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T14:12:26.605Z",
-      "agent": "ops",
-      "action": "Standup written: no live ventures, all 32 ventures killed, health ok, watchdog ran 14:06 UTC, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; morning report for 30 Nov exists; npm run check passes (44 tests); Research screens a fresh batch",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T14:12:26.548Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T13:12:59.290Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 screened ideas passed (process server, cemetery, lumber tally, photo booth, crane rental India); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24 or on issue 21",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T13:12:59.246Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 13:15 UTC), 0 passed, no volume lookups spent. Process server software (US): page one is ServeManager (servemanager.com), G2, Capterra and list sites slashdot, sourceforge, gitnux, zipdo, wifitalents (sourceforge.net/software/process-server), 0 of 10 weak, fails ap-company-7. Cemetery management software (US): page one is G2, Capterra x2, Software Advice x2, PlotBox and webCemeteries (capterra.com/cemetery-software), 0 of 10 weak, fails. Lumber tally app (US): page one is small apps, but free tally calculators already do the job (mwm.ai/apps/lumber-tally-calculator/6777472341, apps.apple.com/us/app/tally-out/id6444243675) beside TallyExpress from Fordaq and DMSi (tallyexpress.com), free gap closed, fails. Photo booth business software (US): page one is vendors Boothbook, Flashquotes, Snapbar, LumaBooth, Darkroom on B&H and Capterra (flashquotes.com/blog/photo-booth-business-software), 2 of 10 weak (a payhip blog, an slrlounge review), and booth capture needs camera and printer control a web tool cannot do, fails. Crane rental software (India): page one is news on the MYCRANE marketplace and IndiaMART listings (rermag.com/business-technology/international-rental-business/article/55376605), searchers want to rent a crane, not buy software, no buyer intent, fails.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T13:12:44.832Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): process server software (US), cemetery management software (US), lumber tally app (US), photo booth business software (US), crane rental software (India)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1204
+  "logTotal": 1209
 }
