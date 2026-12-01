@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T02:12:16.522Z",
+  "builtAt": "2026-12-01T02:12:49.849Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8): food cost, carpet cleaning, swim school, irrigation and Airbnb cleaning software all fail ap-company-7 on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
-      "since": "2026-12-01T01:13:17.471Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal and ice rink software fail ap-company-7 on vendor held page one, food pantry fails on free and open source tools; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
+      "since": "2026-12-01T02:12:47.508Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:13:08.424Z",
-        "action": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8): food cost, carpet cleaning, swim school, irrigation and Airbnb cleaning software all fail ap-company-7 on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask"
+        "at": "2026-12-01T02:12:47.508Z",
+        "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal and ice rink software fail ap-company-7 on vendor held page one, food pantry fails on free and open source tools; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask"
       },
-      "actions": 195
+      "actions": 197
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software: page one is Restaurant365 (4 pages), Capterra, Software Advice, US Foods, Buyers Edge and guideflow lists (restaurant365.com/food-cost, capterra.com/food-costing-software/s/free), 2 of 10 weak, fails ap-company-7. Carpet cleaning software: page one is Capterra, Software Advice, Jobber, vcita, SourceForge, Housecall Pro, GetApp, Service Fusion (capterra.com/carpet-cleaning-software, getjobber.com/industries/carpet-cleaning-software), 0 weak, fails. Swim school software: page one is TeamUnify, Capterra, Software Advice, SourceForge, Pike13, iClassPro, Jackrabbit (capterra.com/swim-school-software, jackrabbitclass.com/swim), 0 weak, fails. Irrigation service software: page one is WorkWave, Jobber, ServiceTitan, Service Fusion, SmartService, Praxedo, Real Green plus wifitalents and gitnux lists (workwave.com/irrigation-service-software, gitnux.org/best/irrigation-service-software), 2 of 10 weak, fails. Airbnb cleaning scheduling software: page one is Hostfully, Uplisting, Hospitable, Guesty, Hostaway, Resort Cleaning, with one Airbnb community thread and an App Store listing (hostfully.com/blog/airbnb-cleaning-software, community.withairbnb.com/t5/Hosting/Automatic-Cleaner-Scheduling-Software/m-p/442768), 2 of 10 weak and PMS cleaning schedulers close the gap, fails",
-      "since": "2026-12-01T01:13:17.658Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management software: page one is GetApp (3 pages), Software Advice, Capterra (several country sites), DoorLoop (2), Innago, Booking Ninjas (capterra.com/mobile-home-park-management-software, doorloop.com/blog/mobile-home-park-management-software), 0 weak, fails ap-company-7. Food pantry software: page one has PantrySoft, G2, Giveffect and gitnux/wifitalents/zipdo lists beside 2 PDFs (rwv.rutgers.edu Using Technology for Pantry Management) and an open source project (gitlab.com/librefoodpantry); free and open source tools already do the job for volunteer run pantries, fails on free tool and Rs 500 paid price. Farmers market management software: page one is MarketSpread (2), Eventeny, GrazeCart, RaftLabs, App Store and gitnux/wifitalents/zipdo lists (marketspread.com/m/farmers-market-management-software, product.eventeny.com/farmers-market-management-software), 1 of 10 weak, fails. Pet waste removal software: page one is Jobber (2), Sweep and Go (3), FieldCamp (2), QuoteIQ (2), Time To Pet (getjobber.com/industries/pooper-scooper-software, sweepandgo.com/pooper-scooper-app), 0 weak, fails. Ice rink scheduling software: page one is SportsKey, Swift, Picktime, ROLLER (2), DaySmart (3), Upperhand, Finnly and gitnux/wifitalents lists (roller.software/industries/ice-skating, sportskey.com/hockey-scheduling-software), 0 weak, fails",
+      "since": "2026-12-01T02:12:47.424Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:13:08.343Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software: page one is Restaurant365 (4 pages), Capterra, Software Advice, US Foods, Buyers Edge and guideflow lists (restaurant365.com/food-cost, capterra.com/food-costing-software/s/free), 2 of 10 weak, fails ap-company-7. Carpet cleaning software: page one is Capterra, Software Advice, Jobber, vcita, SourceForge, Housecall Pro, GetApp, Service Fusion (capterra.com/carpet-cleaning-software, getjobber.com/industries/carpet-cleaning-software), 0 weak, fails. Swim school software: page one is TeamUnify, Capterra, Software Advice, SourceForge, Pike13, iClassPro, Jackrabbit (capterra.com/swim-school-software, jackrabbitclass.com/swim), 0 weak, fails. Irrigation service software: page one is WorkWave, Jobber, ServiceTitan, Service Fusion, SmartService, Praxedo, Real Green plus wifitalents and gitnux lists (workwave.com/irrigation-service-software, gitnux.org/best/irrigation-service-software), 2 of 10 weak, fails. Airbnb cleaning scheduling software: page one is Hostfully, Uplisting, Hospitable, Guesty, Hostaway, Resort Cleaning, with one Airbnb community thread and an App Store listing (hostfully.com/blog/airbnb-cleaning-software, community.withairbnb.com/t5/Hosting/Automatic-Cleaner-Scheduling-Software/m-p/442768), 2 of 10 weak and PMS cleaning schedulers close the gap, fails"
+        "at": "2026-12-01T02:12:47.424Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management software: page one is GetApp (3 pages), Software Advice, Capterra (several country sites), DoorLoop (2), Innago, Booking Ninjas (capterra.com/mobile-home-park-management-software, doorloop.com/blog/mobile-home-park-management-software), 0 weak, fails ap-company-7. Food pantry software: page one has PantrySoft, G2, Giveffect and gitnux/wifitalents/zipdo lists beside 2 PDFs (rwv.rutgers.edu Using Technology for Pantry Management) and an open source project (gitlab.com/librefoodpantry); free and open source tools already do the job for volunteer run pantries, fails on free tool and Rs 500 paid price. Farmers market management software: page one is MarketSpread (2), Eventeny, GrazeCart, RaftLabs, App Store and gitnux/wifitalents/zipdo lists (marketspread.com/m/farmers-market-management-software, product.eventeny.com/farmers-market-management-software), 1 of 10 weak, fails. Pet waste removal software: page one is Jobber (2), Sweep and Go (3), FieldCamp (2), QuoteIQ (2), Time To Pet (getjobber.com/industries/pooper-scooper-software, sweepandgo.com/pooper-scooper-app), 0 weak, fails. Ice rink scheduling software: page one is SportsKey, Swift, Picktime, ROLLER (2), DaySmart (3), Upperhand, Finnly and gitnux/wifitalents lists (roller.software/industries/ice-skating, sportskey.com/hockey-scheduling-software), 0 weak, fails"
       },
-      "actions": 242
+      "actions": 244
     },
     {
       "id": "data",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "No idea passed the screen this cycle; nothing to clear",
-      "since": "2026-12-01T01:13:17.585Z",
+      "state": "done",
+      "task": "No category to screen: 0 of 5 ideas passed Research's screen this cycle",
+      "since": "2026-12-01T02:12:47.470Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T01:13:08.381Z",
-        "action": "No idea passed the screen this cycle; nothing to clear"
+        "at": "2026-12-01T02:12:47.470Z",
+        "action": "No category to screen: 0 of 5 ideas passed Research's screen this cycle"
       },
-      "actions": 30
+      "actions": 31
     },
     {
       "id": "people",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-12-01T02:12:47.508Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal and ice rink software fail ap-company-7 on vendor held page one, food pantry fails on free and open source tools; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:47.470Z",
+      "agent": "legal",
+      "action": "No category to screen: 0 of 5 ideas passed Research's screen this cycle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:47.424Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management software: page one is GetApp (3 pages), Software Advice, Capterra (several country sites), DoorLoop (2), Innago, Booking Ninjas (capterra.com/mobile-home-park-management-software, doorloop.com/blog/mobile-home-park-management-software), 0 weak, fails ap-company-7. Food pantry software: page one has PantrySoft, G2, Giveffect and gitnux/wifitalents/zipdo lists beside 2 PDFs (rwv.rutgers.edu Using Technology for Pantry Management) and an open source project (gitlab.com/librefoodpantry); free and open source tools already do the job for volunteer run pantries, fails on free tool and Rs 500 paid price. Farmers market management software: page one is MarketSpread (2), Eventeny, GrazeCart, RaftLabs, App Store and gitnux/wifitalents/zipdo lists (marketspread.com/m/farmers-market-management-software, product.eventeny.com/farmers-market-management-software), 1 of 10 weak, fails. Pet waste removal software: page one is Jobber (2), Sweep and Go (3), FieldCamp (2), QuoteIQ (2), Time To Pet (getjobber.com/industries/pooper-scooper-software, sweepandgo.com/pooper-scooper-app), 0 weak, fails. Ice rink scheduling software: page one is SportsKey, Swift, Picktime, ROLLER (2), DaySmart (3), Upperhand, Finnly and gitnux/wifitalents lists (roller.software/industries/ice-skating, sportskey.com/hockey-scheduling-software), 0 weak, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T02:12:34.340Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): mobile home park management software (US), food pantry software (US), farmers market management software (US), pet waste removal software (US), ice rink scheduling software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T02:12:34.298Z",
+      "agent": "ceo",
+      "action": "Started: Staff the pods: pods empty, ask Research for a fresh batch of 5 (ap-company-8)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T02:12:11.806Z",
       "agent": "ops",
       "action": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
@@ -3614,42 +3649,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-11-30T17:12:53.977Z",
-      "agent": "ops",
-      "action": "Cycle closed: health ok, watchdog ran 17:06 UTC, HQ 200, no live products, 0 of 5 ideas passed, pods empty",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T17:12:53.931Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 ideas passed the screen this cycle (stage plot closest on page one, failed on an existing free tool); no venture is open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24 or on issue 21",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T17:12:53.881Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 17:14 UTC), 0 passed, no volume lookups spent. Stage plot maker (US): page one is weak (netlify spam pages, talkbass and sketchucation forums) but a free web stage plot tool already does the job end to end (petesimple.github.io/stageplot/guide.html) and BandHelper includes one (bandhelper.com/tutorials/building_stage_plots.html), fails free tool check. HOA violation tracking software (US): page one is vendors BuildingLink, Buildium, HOA Messenger, Smartwebs, Condo Control, Rent Manager, TownSq, PayHOA, Innago plus gitnux and zipdo lists (buildium.com/blog/6-ways-to-airtight-hoa-violation-tracking, townsq.io/blog/how-to-track-hoa-violations-in-the-communities-you-manage), 1 of 10 weak, fails ap-company-7. Pawn shop software (US): page one is Capterra, SourceForge, Slashdot, GetApp, Software Advice, softwareconnect (capterra.com/pawn-shop-software), 0 of 10 weak, fails. Horse boarding barn management software (US): page one is Capterra, GetApp, Software Advice, SourceForge listings (capterra.com/horse-software), 0 of 10 weak, fails. Estate sale software (US): page one is PROSALE press releases, AuctionMethod, Aravenda, SimpleConsign, Capterra, gitnux, wifitalents (auctionmethod.com/estate-sale-software, capterra.com/p/198428/PROSALE), 0 of 10 weak, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T17:12:42.323Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): stage plot maker (US), HOA violation tracking software (US), pawn shop software (US), horse boarding software (US), estate sale software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T17:12:27.962Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1227
+  "logTotal": 1232
 }
