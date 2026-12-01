@@ -2308,5 +2308,19 @@
     "action": "Closed the cycle: agents idle, check passing",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T17:12:36.846Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T17:12:55.168Z",
+    "agent": "ops",
+    "action": "Standup 17:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 17:09 UTC, check passing, pods empty; Research screens fresh ideas",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
