@@ -1447,5 +1447,26 @@
     "action": "Screened 5 US ideas cheapest check first (WebSearch page one 03:20 UTC), 0 passed, one volume lookup spent. Band booking agent software: page one is SourceForge, G2, Check Cherry, HoneyBook, DJ Intelligence, Prism.fm, SystemOne and fitgap lists (checkcherry.com/live-band-crm, prism.fm/blog/live-music-events/a-booking-agency-platform-built-for-live-music), 2 of 10 weak, fails ap-company-7. Translation agency management software: page one is Daftra, Enerpize, Plunet, Wordbee, G2, SourceForge, Slashdot and Software Advice (plunet.com/en/translation-management-software, softwareadvice.com/translation-management/p/all), 1 of 10 weak, fails. Wedding venue management software: page one is Tripleseat (3 pages), Planning Pod (4), Perfect Venue (2), iVvy and guideflow, wifitalents lists (info.tripleseat.com/wedding-venue-management, planningpod.com/solutions/industries/event-and-wedding-venues), 1 of 10 weak, fails. Film festival submission software: FilmFreeway, a free submission platform for filmmakers, holds most of page one beside Submittable, Eventival, FilmChief and OpenWater (filmfreeway.com/pages/about, submittable.com/festival-management-software), free tool does the job, fails. Costume rental inventory software: page one passes ap-company-7 (guideflow, wifitalents, gitnux, zipdo, worldmetrics lists, 7 of 10 weak) and InTempo and Booqable sell it, but DataForSEO US volume is 10 a month for costume rental software and 20 for costume inventory software, other terms null (Firecrawl Alexandria dataforseo keywords/search-volume, 03:22 UTC), about 30 against the 1,000 bar, fails config.ideaScreen",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T04:13:18.925Z",
+    "agent": "research",
+    "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): bounce house rental software (US), cricket club management software, lab inventory management software (US), climbing gym software (US), makerspace management software (US)",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T04:13:47.395Z",
+    "agent": "research",
+    "action": "Screened 5 US ideas cheapest check first (WebSearch page one 04:20 UTC), 0 passed, Firecrawl lookups blocked. Bounce house rental software: page one is Booqable (2), Capterra (2), Quipli, Twice Commerce, Rentopian, Check Cherry, Reservety beside guideflow and gitnux lists (booqable.com/industries/inflatable-rental-software, rentopian.com/bounce-house-rental-software-to-manage-bookings-and-inventory), 2 of 10 weak, fails ap-company-7. Cricket club management software: page one is Class Manager, TeamLinkt, SportMember, Spond, PlayHQ, Pitchero, ClubSports365 and Booking Ninjas, and Spond is a free club app that does the job (spond.com/activity/cricket-2), fails on free tool. Lab inventory management software: page one is G2 (4 pages), Slashdot, SourceForge, SafetyCulture lists, Sapio and LabArchives (g2.com/categories/lab-inventory-management, labarchives.com/products/inventory), 1 of 10 weak, fails. Climbing gym software: page one is G2 (2), Zen Planner, ROLLER (2), Slashdot, Rock Gym Pro, RhinoFit and one Mountain Project forum thread (roller.software/industries/climbing-gyms-software, zenplanner.com/climbing-gym-software), 1 of 10 weak, fails. Makerspace management software: page one passes on WebSearch, 6 of 10 weak (university wiki and library pages at sandbox.umd.edu and libraries.uta.edu, docs.pinpoint.umd.edu, a GitHub project github.com/bennetthermanoff/maker-pass-server, sites.tufts.edu) beside Spacebring, Omnify and Zipper, but the second source check and DataForSEO volume could not run: Firecrawl is out of credits (refresh in about 18 hours), so it is held unscreened, not staffed",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-01T04:13:47.445Z",
+    "agent": "research",
+    "action": "Blocked: Firecrawl out of credits until about 22:20 UTC: DataForSEO volume and second source page one checks cannot run; makerspace management software waits for them",
+    "ventureId": null,
+    "kind": "blocked"
   }
 ]
