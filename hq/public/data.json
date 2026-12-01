@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T19:13:17.603Z",
+  "builtAt": "2026-12-01T19:13:31.482Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods stay empty: 0 of 5 ideas in the 19:15 UTC batch cleared ap-company-7 page one or the free tool check; first Hindi-term screen (ap-company-6 option 3) found the same vendors and free apps on page one; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "since": "2026-12-01T19:13:14.981Z",
+      "since": "2026-12-01T19:13:27.787Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 19:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 19:10 UTC, check passing (44 tests), pods empty, no reject comments on decided issues; Research screens fresh ideas",
-      "since": "2026-12-01T19:12:07.289Z",
+      "state": "idle",
+      "task": "Closed the cycle: agents idle, check passing",
+      "since": "2026-12-01T19:13:29.142Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T19:12:07.289Z",
-        "action": "Standup 19:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 19:10 UTC, check passing (44 tests), pods empty, no reject comments on decided issues; Research screens fresh ideas"
+        "at": "2026-12-01T19:13:29.096Z",
+        "action": "Closed the cycle: agents idle, check passing"
       },
-      "actions": 339
+      "actions": 340
     },
     {
       "id": "research",
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 ideas cheapest check first (WebSearch page one 19:20 UTC), 0 passed, no volume lookups spent. First test of ap-company-6 option 3 (Hindi terms). Custom house agent software (India): top 10 is Wikipedia, Shiprocket blog x4, Amazon seller blog, APEDA directory, with only 3 weak (fliphtml5.com/yvcvg/Customs_Compliance_Software_Guide, cha360.in, hashnode.com/@hansinfomatic), fails ap-company-7. School transport fee software (India): Entab, Schoolites, Fedena, iitms, Orell, Capterra India x5, SourceForge (sourceforge.net/software/school-transportation/india/), 1 of 10 weak, fails. Hindi 'billing software dukan ke liye': Odoo, Tally x2, IndiaMART x3, SourceForge, Flipkart (tallysolutions.com/billing-software/retail/), 0 weak, fails. Hindi 'udhar khata app': OkCredit free app ranks (apps.apple.com/in/app/okcredit-udhar-bahi-khata/id1488748286), fails freeGap. Hindi 'GST bill banane wala software': Tally Hindi blogs, knowyourgst articles and news, GSTN free software (bloombergquint.com/gst/gstn-starts-offering-free-software-to-msmes-for-filing-gst-returns), fails freeGap. Hindi page one is held by the same vendors or free apps; WebSearch is US only, so a Hindi read is indicative, not final",
-      "since": "2026-12-01T19:13:14.935Z",
+      "since": "2026-12-01T19:13:27.935Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,7 +1726,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "No live venture counts to read",
-      "since": "2026-12-01T17:13:51.461Z",
+      "since": "2026-12-01T19:13:28.012Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1745,7 +1745,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-01T17:13:54.351Z",
+      "since": "2026-12-01T19:13:28.085Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,7 +1764,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-01T17:13:53.971Z",
+      "since": "2026-12-01T19:13:28.168Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1783,7 +1783,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-12-01T17:13:51.533Z",
+      "since": "2026-12-01T19:13:28.241Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1802,7 +1802,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
-      "since": "2026-12-01T17:13:51.707Z",
+      "since": "2026-12-01T19:13:28.331Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1821,7 +1821,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Seatwise live regression after Growth change: all product checks pass, 0 errors from our code, still 3 Cloudflare-injected console errors per page; waiting on ap-4",
-      "since": "2026-12-01T17:13:54.041Z",
+      "since": "2026-12-01T19:13:28.409Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1840,7 +1840,7 @@
       "charter": "agents/devops.md",
       "state": "idle",
       "task": "Watchdog check 17:15 UTC: HQ 200, data 200, CI success, 0 live products to check",
-      "since": "2026-12-01T17:13:51.612Z",
+      "since": "2026-12-01T19:13:28.502Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan clean: no keys or tokens in the repo",
-      "since": "2026-12-01T19:12:07.393Z",
+      "since": "2026-12-01T19:13:28.594Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,7 +1878,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-12-01T17:13:51.850Z",
+      "since": "2026-12-01T19:13:28.668Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,7 +1897,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then",
-      "since": "2026-12-01T17:13:54.177Z",
+      "since": "2026-12-01T19:13:28.746Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1916,7 +1916,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "No live ventures, no customer messages to handle",
-      "since": "2026-12-01T17:13:54.459Z",
+      "since": "2026-12-01T19:13:28.817Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1935,7 +1935,7 @@
       "charter": "agents/finance.md",
       "state": "idle",
       "task": "Books 16:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "since": "2026-12-01T17:13:51.781Z",
+      "since": "2026-12-01T19:13:28.896Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,7 +1954,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "No idea passed the screen this cycle; nothing to clear",
-      "since": "2026-12-01T17:13:53.741Z",
+      "since": "2026-12-01T19:13:28.983Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,7 +1973,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-01T17:13:53.897Z",
+      "since": "2026-12-01T19:13:29.053Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,13 @@
   },
   "log": [
     {
+      "at": "2026-12-01T19:13:29.096Z",
+      "agent": "ops",
+      "action": "Closed the cycle: agents idle, check passing",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-01T19:13:14.981Z",
       "agent": "ceo",
       "action": "Pods stay empty: 0 of 5 ideas in the 19:15 UTC batch cleared ap-company-7 page one or the free tool check; first Hindi-term screen (ap-company-6 option 3) found the same vendors and free apps on page one; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
@@ -3642,14 +3649,7 @@
       "action": "Screened 5 US ideas cheapest check first (WebSearch page one 11:20 UTC), 0 passed, no volume lookups spent. Chess tournament pairing software: free tools do the job end to end (soss.sourceforge.net, SWIPS Chrome extension sourceforge.net/p/swips/wiki, PairFX sourceforge.net/projects/pairfx, ChessManager free tier chessmanager.com), freeGap fails. Race timing software: page one is MyLaps, RaceResult (2), RunSignup RaceDay Scoring (free with RunSignup, info.runsignup.com/raceday-scoring/raceday-scoring-features), Athlinks, ChronoTrack, Webscorer (2), RaceEntry and list sites, freeGap fails and fewer than 4 weak. Regatta management software: free Regatta Network and Yachtscoring plus App Store apps (regattanetwork.com/html/regatta.html, yachtscoring.com), freeGap fails. Debate tournament software: Tabroom is free from the NSDA (tabroom.com/index/about.mhtml) and Tabbycat is open source (tabbycat.readthedocs.io), freeGap fails. Esports tournament software: page one is G2, SourceForge, Slashdot, Toornament, gitnux and wifitalents lists (g2.com/categories/esports-management, toornament.com/p/get-your-tournament-platform), 0 of 10 weak, fails ap-company-7",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T11:13:00.179Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): chess tournament pairing software (US), race timing software (US), regatta management software (US), debate tournament software (US), esports tournament software (US)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1398
+  "logTotal": 1399
 }
