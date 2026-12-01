@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T13:14:07.889Z",
+  "builtAt": "2026-12-01T14:12:24.995Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1687,15 +1687,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Closed the cycle 13:25 UTC: check passing, agents idle, pods empty, issue 21 still with the owner; 2 India ideas carried to next screen",
-      "since": "2026-12-01T13:14:07.393Z",
+      "task": "Standup 14:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 14:09 UTC, check passing, pods empty; Research prices Factories Act registers and FSSAI FSMS plan",
+      "since": "2026-12-01T14:12:24.515Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T13:14:07.393Z",
-        "action": "Closed the cycle 13:25 UTC: check passing, agents idle, pods empty, issue 21 still with the owner; 2 India ideas carried to next screen"
+        "at": "2026-12-01T14:12:24.515Z",
+        "action": "Standup 14:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 14:09 UTC, check passing, pods empty; Research prices Factories Act registers and FSSAI FSMS plan"
       },
-      "actions": 322
+      "actions": 324
     },
     {
       "id": "research",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "No live products to check: all 32 ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
-      "since": "2026-12-01T12:13:25.400Z",
+      "state": "done",
+      "task": "No live products to check: all ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
+      "since": "2026-12-01T14:12:24.424Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T09:12:22.624Z",
-        "action": "No live products to check: all 32 ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)"
+        "at": "2026-12-01T14:12:24.424Z",
+        "action": "No live products to check: all ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)"
       },
-      "actions": 111
+      "actions": 112
     },
     {
       "id": "security",
@@ -1858,15 +1858,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
-      "since": "2026-12-01T13:12:48.860Z",
+      "task": "Secret scan 14:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
+      "since": "2026-12-01T14:12:24.378Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T13:12:48.860Z",
-        "action": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names"
+        "at": "2026-12-01T14:12:24.378Z",
+        "action": "Secret scan 14:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs"
       },
-      "actions": 137
+      "actions": 139
     },
     {
       "id": "growth",
@@ -1933,16 +1933,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Books 12:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "since": "2026-12-01T12:13:25.668Z",
+      "state": "done",
+      "task": "Books 14:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
+      "since": "2026-12-01T14:12:24.470Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T12:12:47.182Z",
-        "action": "Books 12:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record"
+        "at": "2026-12-01T14:12:24.470Z",
+        "action": "Books 14:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record"
       },
-      "actions": 59
+      "actions": 60
     },
     {
       "id": "legal",
@@ -3091,6 +3091,48 @@
   },
   "log": [
     {
+      "at": "2026-12-01T14:12:24.515Z",
+      "agent": "ops",
+      "action": "Standup 14:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 14:09 UTC, check passing, pods empty; Research prices Factories Act registers and FSSAI FSMS plan",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T14:12:24.470Z",
+      "agent": "finance",
+      "action": "Books 14:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T14:12:24.424Z",
+      "agent": "devops",
+      "action": "No live products to check: all ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T14:12:24.378Z",
+      "agent": "security",
+      "action": "Secret scan 14:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T14:12:11.048Z",
+      "agent": "security",
+      "action": "Started: Scan the repo for secrets",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T14:12:11.004Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T13:14:07.393Z",
       "agent": "ops",
       "action": "Closed the cycle 13:25 UTC: check passing, agents idle, pods empty, issue 21 still with the owner; 2 India ideas carried to next screen",
@@ -3607,49 +3649,7 @@
       "action": "Blocked: Firecrawl out of credits until about 22:20 UTC: DataForSEO volume and second source page one checks cannot run; makerspace management software waits for them",
       "ventureId": null,
       "kind": "blocked"
-    },
-    {
-      "at": "2026-12-01T06:13:19.540Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 06:15 UTC), 0 passed, no volume lookups spent. Concession stand software: top 10 is Lightspeed ShopKeep, Vanco, RevTrak, eSoftPlanner, i3 Verticals (2), Yellow Dog, a Medium vendor post, Global Payments and GoBound (revtrak.com/school-concession-software, yellowdogsoftware.com/concessioninventory), 0 of 10 weak, fails ap-company-7. Wine cellar inventory app: page one is App Store listings for InVintory, CellarEye, My Wine Cellar and Cellar Manager (apps.apple.com/us/app/id1434754695, apps.apple.com/us/app/-/id1581071593), free apps already do the job end to end, fails. Greenhouse management software: top 10 is Guideflow, an Issuu document, MSU Extension (2), Greenhouse Grower (2), Folio3 (2), Gitnux and AgricultureXPRT (canr.msu.edu/news/a_comparison_of_greenhouse_software_programs_for_managing_profits_and_sched, issuu.com/tacticalheads/docs/software-for-managing-greenhouses), at most 3 of 10 weak, fails. Goat herd management software: top 10 is UNIFORM-Agri (5), My Goat Manager on the App Store, SoftwareOne, G2 and Farmbrite (uniform-agri.com/us/solutions/for-dairy-goat-farmers, farmbrite.com/goat-management-software), 0 of 10 weak, fails. Sheep flock management software: top 10 is My Sheep Manager on the App Store (3), Herdwatch (2), FlockFinder, a KHAS academic record, iLivestock and HerdBoss (herdwatch.com/solutions/sheep, apps.apple.com/us/app/-/id6480585227), 1 of 10 weak and free apps on page one, fails. Makerspace management software still waits for a volume lookup when Firecrawl credits refresh",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:13:04.300Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): concession stand software (US), wine cellar inventory app (US), greenhouse management software (US), goat herd management software (US), sheep flock management software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T06:12:45.382Z",
-      "agent": "growth",
-      "action": "No live products and no open owner-chat issue: no growth work this cycle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:12:45.336Z",
-      "agent": "support",
-      "action": "No live venture, no customer messages to handle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:12:45.297Z",
-      "agent": "finance",
-      "action": "No revenue to record: ledger unchanged, no live product",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T06:12:45.259Z",
-      "agent": "security",
-      "action": "Secret scan 06:13 UTC: 0 key patterns found outside log text, no new code",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1343
+  "logTotal": 1349
 }

@@ -943,5 +943,19 @@
     "action": "Secret scan 13:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T14:12:11.048Z",
+    "agent": "security",
+    "action": "Started: Scan the repo for secrets",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T14:12:24.378Z",
+    "agent": "security",
+    "action": "Secret scan 14:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
