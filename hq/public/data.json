@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T02:12:49.849Z",
+  "builtAt": "2026-12-01T02:13:00.864Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,9 +1667,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal and ice rink software fail ap-company-7 on vendor held page one, food pantry fails on free and open source tools; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
-      "since": "2026-12-01T02:12:47.508Z",
+      "since": "2026-12-01T02:12:58.376Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
-      "since": "2026-12-01T02:12:11.806Z",
+      "state": "idle",
+      "task": "Closed the cycle 02:18 UTC: check passing, agents idle, pods empty",
+      "since": "2026-12-01T02:12:58.649Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T02:12:11.806Z",
-        "action": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
+        "at": "2026-12-01T02:12:58.603Z",
+        "action": "Closed the cycle 02:18 UTC: check passing, agents idle, pods empty"
       },
-      "actions": 287
+      "actions": 288
     },
     {
       "id": "research",
@@ -1705,9 +1705,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management software: page one is GetApp (3 pages), Software Advice, Capterra (several country sites), DoorLoop (2), Innago, Booking Ninjas (capterra.com/mobile-home-park-management-software, doorloop.com/blog/mobile-home-park-management-software), 0 weak, fails ap-company-7. Food pantry software: page one has PantrySoft, G2, Giveffect and gitnux/wifitalents/zipdo lists beside 2 PDFs (rwv.rutgers.edu Using Technology for Pantry Management) and an open source project (gitlab.com/librefoodpantry); free and open source tools already do the job for volunteer run pantries, fails on free tool and Rs 500 paid price. Farmers market management software: page one is MarketSpread (2), Eventeny, GrazeCart, RaftLabs, App Store and gitnux/wifitalents/zipdo lists (marketspread.com/m/farmers-market-management-software, product.eventeny.com/farmers-market-management-software), 1 of 10 weak, fails. Pet waste removal software: page one is Jobber (2), Sweep and Go (3), FieldCamp (2), QuoteIQ (2), Time To Pet (getjobber.com/industries/pooper-scooper-software, sweepandgo.com/pooper-scooper-app), 0 weak, fails. Ice rink scheduling software: page one is SportsKey, Swift, Picktime, ROLLER (2), DaySmart (3), Upperhand, Finnly and gitnux/wifitalents lists (roller.software/industries/ice-skating, sportskey.com/hockey-scheduling-software), 0 weak, fails",
-      "since": "2026-12-01T02:12:47.424Z",
+      "since": "2026-12-01T02:12:58.413Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1838,9 +1838,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC",
-      "since": "2026-12-01T02:12:11.648Z",
+      "since": "2026-12-01T02:12:58.489Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1857,9 +1857,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 02:12 UTC: no keys or tokens found in the repo",
-      "since": "2026-12-01T02:12:11.704Z",
+      "since": "2026-12-01T02:12:58.528Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1876,9 +1876,9 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-12-01T02:12:11.754Z",
+      "since": "2026-12-01T02:12:58.563Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1952,9 +1952,9 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "No category to screen: 0 of 5 ideas passed Research's screen this cycle",
-      "since": "2026-12-01T02:12:47.470Z",
+      "since": "2026-12-01T02:12:58.451Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3091,6 +3091,13 @@
   },
   "log": [
     {
+      "at": "2026-12-01T02:12:58.603Z",
+      "agent": "ops",
+      "action": "Closed the cycle 02:18 UTC: check passing, agents idle, pods empty",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-01T02:12:47.508Z",
       "agent": "ceo",
       "action": "Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal and ice rink software fail ap-company-7 on vendor held page one, food pantry fails on free and open source tools; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
@@ -3642,14 +3649,7 @@
       "action": "Standup 18:13 UTC: health ok, watchdog ran 18:07 UTC, no platform alerts, no live products, all ventures killed, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T18:12:23.298Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1232
+  "logTotal": 1233
 }
