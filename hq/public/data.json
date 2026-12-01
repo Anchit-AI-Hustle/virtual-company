@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T09:13:40.440Z",
+  "builtAt": "2026-12-01T10:12:27.100Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Closed the cycle 09:17 UTC: check passing, agents idle, pods empty, issue 21 still with the owner",
-      "since": "2026-12-01T09:13:40.018Z",
+      "state": "done",
+      "task": "Standup 10:12 UTC: health ok, watchdog ran 10:08 UTC, check passing (44 tests), no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty",
+      "since": "2026-12-01T10:12:26.606Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T09:13:39.979Z",
-        "action": "Closed the cycle 09:17 UTC: check passing, agents idle, pods empty, issue 21 still with the owner"
+        "at": "2026-12-01T10:12:26.606Z",
+        "action": "Standup 10:12 UTC: health ok, watchdog ran 10:08 UTC, check passing (44 tests), no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty"
       },
-      "actions": 309
+      "actions": 311
     },
     {
       "id": "research",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 09:15 UTC, seodata.dev US volume for the two survivors), 0 passed. Tip pool calculator: free calculators fill page one (pos.toasttab.com/resources/tip-pooling-calculator, 7shifts.com/resources/templates/tip-pooling-calculator, connecteam.com/free-tools/free-tip-pooling-calculator, useferry.com/tip-pooling-calculator), free gap closed, fails. Submittal log software: page one is Sitemate, Fieldwire (2), Bluebeam, Autodesk (3), Buildertrend, Procore, eSub (sitemate.com/?p=31424, fieldwire.com/lp/submittals), about 2 of 10 weak, fails ap-company-7. Salon booth rent tracking: page one is Homebase, Vagaro (2), Salonist (3), Mangomint, GlossGenius, Booksy and GetApp (mangomint.com/solutions/booth-rental-salon-software, vagaro.com/pro/automatic-rent-fees), 0 weak, fails. 3 week lookahead schedule: page one is mostly weak (smartsheet community thread, navfac PDF, thin template pages) but free templates from projectmanager.com and mastt.com and a free Taskade app do the job, and volume is tiny: 3 week look ahead schedule 70, 3 week look ahead 140, look ahead schedule 140 (api.seodata.dev/v1/keyword?q=look+ahead+schedule&country=us), fails the 1,000 bar. Wholesale line sheet maker: page one weak (community.etsy.com thread, template.net, techwalla, ganoksin forum) but buyer terms are small: line sheet template 480, sample line sheet 320, line sheet maker 30 (api.seodata.dev/v1/keyword?q=line+sheet+template&country=us), and line sheet was already logged as failed earlier in this log, fails; lesson: grep the log for every term before searching, as ap-company-8 says",
-      "since": "2026-12-01T09:13:38.261Z",
+      "state": "working",
+      "task": "Screen a fresh batch cheapest check first (ap-company-8): IFTA fuel tax reporting software (US), volunteer hour tracking software (US), church contribution statement software (US), pickleball league software (US), tutoring business software (US)",
+      "since": "2026-12-01T10:12:26.642Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T09:13:27.563Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 09:15 UTC, seodata.dev US volume for the two survivors), 0 passed. Tip pool calculator: free calculators fill page one (pos.toasttab.com/resources/tip-pooling-calculator, 7shifts.com/resources/templates/tip-pooling-calculator, connecteam.com/free-tools/free-tip-pooling-calculator, useferry.com/tip-pooling-calculator), free gap closed, fails. Submittal log software: page one is Sitemate, Fieldwire (2), Bluebeam, Autodesk (3), Buildertrend, Procore, eSub (sitemate.com/?p=31424, fieldwire.com/lp/submittals), about 2 of 10 weak, fails ap-company-7. Salon booth rent tracking: page one is Homebase, Vagaro (2), Salonist (3), Mangomint, GlossGenius, Booksy and GetApp (mangomint.com/solutions/booth-rental-salon-software, vagaro.com/pro/automatic-rent-fees), 0 weak, fails. 3 week lookahead schedule: page one is mostly weak (smartsheet community thread, navfac PDF, thin template pages) but free templates from projectmanager.com and mastt.com and a free Taskade app do the job, and volume is tiny: 3 week look ahead schedule 70, 3 week look ahead 140, look ahead schedule 140 (api.seodata.dev/v1/keyword?q=look+ahead+schedule&country=us), fails the 1,000 bar. Wholesale line sheet maker: page one weak (community.etsy.com thread, template.net, techwalla, ganoksin forum) but buyer terms are small: line sheet template 480, sample line sheet 320, line sheet maker 30 (api.seodata.dev/v1/keyword?q=line+sheet+template&country=us), and line sheet was already logged as failed earlier in this log, fails; lesson: grep the log for every term before searching, as ap-company-8 says"
+        "at": "2026-12-01T10:12:26.642Z",
+        "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): IFTA fuel tax reporting software (US), volunteer hour tracking software (US), church contribution statement software (US), pickleball league software (US), tutoring business software (US)"
       },
-      "actions": 261
+      "actions": 262
     },
     {
       "id": "data",
@@ -3091,6 +3091,27 @@
   },
   "log": [
     {
+      "at": "2026-12-01T10:12:26.642Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): IFTA fuel tax reporting software (US), volunteer hour tracking software (US), church contribution statement software (US), pickleball league software (US), tutoring business software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T10:12:26.606Z",
+      "agent": "ops",
+      "action": "Standup 10:12 UTC: health ok, watchdog ran 10:08 UTC, check passing (44 tests), no platform-alert, no owner-chat issue, no comments on decided issues 16, 18, 22, 24; issue 21 still waits on the owner; all 32 ventures killed, pods empty",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T10:12:13.945Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T09:13:39.979Z",
       "agent": "ops",
       "action": "Closed the cycle 09:17 UTC: check passing, agents idle, pods empty, issue 21 still with the owner",
@@ -3628,28 +3649,7 @@
       "action": "Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management software: page one is GetApp (3 pages), Software Advice, Capterra (several country sites), DoorLoop (2), Innago, Booking Ninjas (capterra.com/mobile-home-park-management-software, doorloop.com/blog/mobile-home-park-management-software), 0 weak, fails ap-company-7. Food pantry software: page one has PantrySoft, G2, Giveffect and gitnux/wifitalents/zipdo lists beside 2 PDFs (rwv.rutgers.edu Using Technology for Pantry Management) and an open source project (gitlab.com/librefoodpantry); free and open source tools already do the job for volunteer run pantries, fails on free tool and Rs 500 paid price. Farmers market management software: page one is MarketSpread (2), Eventeny, GrazeCart, RaftLabs, App Store and gitnux/wifitalents/zipdo lists (marketspread.com/m/farmers-market-management-software, product.eventeny.com/farmers-market-management-software), 1 of 10 weak, fails. Pet waste removal software: page one is Jobber (2), Sweep and Go (3), FieldCamp (2), QuoteIQ (2), Time To Pet (getjobber.com/industries/pooper-scooper-software, sweepandgo.com/pooper-scooper-app), 0 weak, fails. Ice rink scheduling software: page one is SportsKey, Swift, Picktime, ROLLER (2), DaySmart (3), Upperhand, Finnly and gitnux/wifitalents lists (roller.software/industries/ice-skating, sportskey.com/hockey-scheduling-software), 0 weak, fails",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T02:12:34.340Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): mobile home park management software (US), food pantry software (US), farmers market management software (US), pet waste removal software (US), ice rink scheduling software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T02:12:34.298Z",
-      "agent": "ceo",
-      "action": "Started: Staff the pods: pods empty, ask Research for a fresh batch of 5 (ap-company-8)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T02:12:11.806Z",
-      "agent": "ops",
-      "action": "Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1306
+  "logTotal": 1309
 }
