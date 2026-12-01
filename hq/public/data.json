@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T17:12:55.919Z",
+  "builtAt": "2026-12-01T17:13:41.438Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: none of 5 freshly screened ideas cleared ap-company-7 page one or the free tool check; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "since": "2026-12-01T16:13:48.475Z",
+      "state": "done",
+      "task": "Pods stay empty: 0 of 5 ideas in the 17:15 UTC batch cleared the full screen; hostel mess management (India) carried for a free tool, paid price and volume check after Firecrawl credits refresh; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
+      "since": "2026-12-01T17:13:38.876Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T16:13:37.439Z",
-        "action": "Pods stay empty: none of 5 freshly screened ideas cleared ap-company-7 page one or the free tool check; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
+        "at": "2026-12-01T17:13:38.876Z",
+        "action": "Pods stay empty: 0 of 5 ideas in the 17:15 UTC batch cleared the full screen; hostel mess management (India) carried for a free tool, paid price and volume check after Firecrawl credits refresh; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
       },
-      "actions": 219
+      "actions": 221
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 16:20 UTC), 0 passed, no volume lookups spent. School report card software (India): school ERP vendors (schoolites.com/student-report-card-software, skolaro.com, openeducat.org, classonapp.com), Capterra India x4, IndiaMART x2, Slashdot, 2 of 10 weak, fails ap-company-7. Construction labour attendance app (India): free Play Store and App Store apps do the job end to end (play.google.com/store/apps/details?id=com.msm.WorkPe, apps.apple.com/in/app/the-hajiri-app/id1470437130) beside Powerplay (getpowerplay.in/labour-management/), fails freeGap. Electrical estimating software (US): Capterra, ServiceTitan, Software Advice, G2, SourceForge, Slashdot (capterra.com/electrical-estimating-software/), 0 of 10 weak, fails. Solar proposal software (India): SurgePV, SourceForge, Capterra India, G2 and installer vendor blogs (surgepv.com/best-solar-software/proposal-india), 0 of 10 weak, fails. Veterinary clinic software (India): Capterra India fills page one (capterra.in/directory/30617/veterinary/software), 0 of 10 weak, fails",
-      "since": "2026-12-01T16:13:48.667Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 17:20 UTC), 0 fully passed, no volume lookups spent. Jewellery billing software (India): free tools do it end to end (vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop, refrens.com/jewellery-software) beside Tally, myBillBook, Busy, Swipe vendor pages, fails freeGap and ap-company-7. Transport bilty software (India): page one is Techjockey, SoftwareSuggest, Capterra, SourceForge, Slashdot, G2, AMCS directory and vendor pages, under 4 weak, fails. Sweet shop billing software (India): Vyapar free (vyaparapp.in/free/billing-software-for-retail-shop/sweet-shop) plus Gofrugal, QueueBuster, Restroworks vendor pages, fails freeGap. Yoga studio software (US): Mindbody, Glofox, Capterra, Software Advice, Uscreen, Virtuagym, 0 of 10 weak, fails. Hostel mess management software (India): page one 6 of 10 weak (scribd.com/document/1030965813/Mess-Management, upwork.com service listing, GitHub student projects x2, ecosyste.ms, peerlist.io article) beside Spacebasic (spacebasic.com/mess-management-system) and Odoo, but a free Play Store app is live (play.google.com/store/apps/details?id=in.commandhq.mess), no sourced paid monthly price found, and the Firecrawl second source and volume lookup were refused (credits out until 22:14 UTC); carried, not staffed",
+      "since": "2026-12-01T17:13:38.831Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T16:13:37.385Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 16:20 UTC), 0 passed, no volume lookups spent. School report card software (India): school ERP vendors (schoolites.com/student-report-card-software, skolaro.com, openeducat.org, classonapp.com), Capterra India x4, IndiaMART x2, Slashdot, 2 of 10 weak, fails ap-company-7. Construction labour attendance app (India): free Play Store and App Store apps do the job end to end (play.google.com/store/apps/details?id=com.msm.WorkPe, apps.apple.com/in/app/the-hajiri-app/id1470437130) beside Powerplay (getpowerplay.in/labour-management/), fails freeGap. Electrical estimating software (US): Capterra, ServiceTitan, Software Advice, G2, SourceForge, Slashdot (capterra.com/electrical-estimating-software/), 0 of 10 weak, fails. Solar proposal software (India): SurgePV, SourceForge, Capterra India, G2 and installer vendor blogs (surgepv.com/best-solar-software/proposal-india), 0 of 10 weak, fails. Veterinary clinic software (India): Capterra India fills page one (capterra.in/directory/30617/veterinary/software), 0 of 10 weak, fails"
+        "at": "2026-12-01T17:13:38.831Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 17:20 UTC), 0 fully passed, no volume lookups spent. Jewellery billing software (India): free tools do it end to end (vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop, refrens.com/jewellery-software) beside Tally, myBillBook, Busy, Swipe vendor pages, fails freeGap and ap-company-7. Transport bilty software (India): page one is Techjockey, SoftwareSuggest, Capterra, SourceForge, Slashdot, G2, AMCS directory and vendor pages, under 4 weak, fails. Sweet shop billing software (India): Vyapar free (vyaparapp.in/free/billing-software-for-retail-shop/sweet-shop) plus Gofrugal, QueueBuster, Restroworks vendor pages, fails freeGap. Yoga studio software (US): Mindbody, Glofox, Capterra, Software Advice, Uscreen, Virtuagym, 0 of 10 weak, fails. Hostel mess management software (India): page one 6 of 10 weak (scribd.com/document/1030965813/Mess-Management, upwork.com service listing, GitHub student projects x2, ecosyste.ms, peerlist.io article) beside Spacebasic (spacebasic.com/mess-management-system) and Odoo, but a free Play Store app is live (play.google.com/store/apps/details?id=in.commandhq.mess), no sourced paid monthly price found, and the Firecrawl second source and volume lookup were refused (credits out until 22:14 UTC); carried, not staffed"
       },
-      "actions": 275
+      "actions": 277
     },
     {
       "id": "data",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-12-01T17:13:38.876Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: 0 of 5 ideas in the 17:15 UTC batch cleared the full screen; hostel mess management (India) carried for a free tool, paid price and volume check after Firecrawl credits refresh; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T17:13:38.831Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 17:20 UTC), 0 fully passed, no volume lookups spent. Jewellery billing software (India): free tools do it end to end (vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop, refrens.com/jewellery-software) beside Tally, myBillBook, Busy, Swipe vendor pages, fails freeGap and ap-company-7. Transport bilty software (India): page one is Techjockey, SoftwareSuggest, Capterra, SourceForge, Slashdot, G2, AMCS directory and vendor pages, under 4 weak, fails. Sweet shop billing software (India): Vyapar free (vyaparapp.in/free/billing-software-for-retail-shop/sweet-shop) plus Gofrugal, QueueBuster, Restroworks vendor pages, fails freeGap. Yoga studio software (US): Mindbody, Glofox, Capterra, Software Advice, Uscreen, Virtuagym, 0 of 10 weak, fails. Hostel mess management software (India): page one 6 of 10 weak (scribd.com/document/1030965813/Mess-Management, upwork.com service listing, GitHub student projects x2, ecosyste.ms, peerlist.io article) beside Spacebasic (spacebasic.com/mess-management-system) and Odoo, but a free Play Store app is live (play.google.com/store/apps/details?id=in.commandhq.mess), no sourced paid monthly price found, and the Firecrawl second source and volume lookup were refused (credits out until 22:14 UTC); carried, not staffed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T17:13:15.356Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): jewellery billing software (India), transport bilty software (India), sweet shop billing software (India), yoga studio software (US), hostel mess management software (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T17:13:15.310Z",
+      "agent": "ceo",
+      "action": "Started: Staff the pods: pods empty, Research screens a fresh batch of 5 (ap-company-8)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T17:12:55.168Z",
       "agent": "ops",
       "action": "Standup 17:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 17:09 UTC, check passing, pods empty; Research screens fresh ideas",
@@ -3621,35 +3649,7 @@
       "action": "Started: Staff the pods: pods empty, Research screens a fresh batch of 5 (ap-company-8)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T09:12:22.753Z",
-      "agent": "support",
-      "action": "No live ventures, no customer messages to handle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T09:12:22.713Z",
-      "agent": "finance",
-      "action": "Revenue confirmed so far: Rs 0 (no live product, ledger.json empty)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T09:12:22.661Z",
-      "agent": "security",
-      "action": "Secret scan 09:13 UTC: no key, token or private key patterns in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T09:12:22.624Z",
-      "agent": "devops",
-      "action": "No live products to check: all 32 ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1377
+  "logTotal": 1381
 }
