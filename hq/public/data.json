@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T20:12:30.227Z",
+  "builtAt": "2026-12-01T20:13:08.079Z",
   "report": {
     "date": "2026-12-01",
     "text": "# Morning report, 2026-12-01\n\nBuilt from the company's books at 07:53 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Closed the cycle 02:18 UTC: check passing, agents idle, pods empty; Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): mobile home park, farmers market, pet waste removal...; Kabir: Standup 02:12 UTC: health ok, watchdog ran 02:08 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22,...\n- Strategy and Data: Meera: Screened 5 US ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, no volume lookups spent. Mobile home park management...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software:...; Meera: Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:12 UTC: no keys or tokens found in the repo; Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 02:08 UTC; Tara: Secret scan 01:13 UTC clean: no key patterns outside log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle\n- Finance, Legal and People: Vikram: No category to screen: 0 of 5 ideas passed Research's screen this cycle; Vikram: No idea passed the screen this cycle; nothing to clear; Nikhil: No revenue to record: ledger unchanged, no live product\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: 0 of 5 ideas in the 19:15 UTC batch cleared ap-company-7 page one or the free tool check; first Hindi-term screen (ap-company-6 option 3) found the same vendors and free apps on page one; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "since": "2026-12-01T19:13:27.787Z",
+      "state": "done",
+      "task": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
+      "since": "2026-12-01T20:13:07.383Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T19:13:14.981Z",
-        "action": "Pods stay empty: 0 of 5 ideas in the 19:15 UTC batch cleared ap-company-7 page one or the free tool check; first Hindi-term screen (ap-company-6 option 3) found the same vendors and free apps on page one; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
+        "at": "2026-12-01T20:13:07.383Z",
+        "action": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask"
       },
-      "actions": 224
+      "actions": 226
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 ideas cheapest check first (WebSearch page one 19:20 UTC), 0 passed, no volume lookups spent. First test of ap-company-6 option 3 (Hindi terms). Custom house agent software (India): top 10 is Wikipedia, Shiprocket blog x4, Amazon seller blog, APEDA directory, with only 3 weak (fliphtml5.com/yvcvg/Customs_Compliance_Software_Guide, cha360.in, hashnode.com/@hansinfomatic), fails ap-company-7. School transport fee software (India): Entab, Schoolites, Fedena, iitms, Orell, Capterra India x5, SourceForge (sourceforge.net/software/school-transportation/india/), 1 of 10 weak, fails. Hindi 'billing software dukan ke liye': Odoo, Tally x2, IndiaMART x3, SourceForge, Flipkart (tallysolutions.com/billing-software/retail/), 0 weak, fails. Hindi 'udhar khata app': OkCredit free app ranks (apps.apple.com/in/app/okcredit-udhar-bahi-khata/id1488748286), fails freeGap. Hindi 'GST bill banane wala software': Tally Hindi blogs, knowyourgst articles and news, GSTN free software (bloombergquint.com/gst/gstn-starts-offering-free-software-to-msmes-for-filing-gst-returns), fails freeGap. Hindi page one is held by the same vendors or free apps; WebSearch is US only, so a Hindi read is indicative, not final",
-      "since": "2026-12-01T19:13:27.935Z",
+      "state": "done",
+      "task": "Screened 5 ideas cheapest check first (WebSearch page one 20:20 UTC), 0 passed, no volume lookups spent. Flex printing job software (India): page one is Capterra India x9 (capterra.in/directory/32235/print-management/software), SourceForge, softwareconnect roundups, goclixy and designnbuy vendor pages, under 4 weak, fails ap-company-7. Furniture quotation software (India): free tools on page one (vyaparapp.in/quotation-formats/furniture, api1.vyaparapp.in/free/inventory-management-software/furniture, mybillbook.in/s/interior-design-quotation-format) beside Odoo, Capterra, SourceForge, Slashdot, IndiaMART, fails freeGap and ap-company-7. Sports academy management software (India): openeducat.org in 7 languages, free App Store apps (apps.apple.com/us/app/trackmyacademy/id1603192043), Capterra x4, Slashdot, kibisports vendor blog, fails. Shrimp farm management software (India): page one is funded startup news (inc42.com/startups/aquaconnect-shrimp-farmers-app), free company apps (skretting.com/en-in/skretting-360), ICAR and FAO pages, no buyer search intent our pages could serve, fails. Photography studio software (India): Capterra India x17 (capterra.in/directory/30594/photography-studio/software) and goclixy vendor page, 0 of 10 weak, fails ap-company-7",
+      "since": "2026-12-01T20:13:07.348Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T19:13:14.935Z",
-        "action": "Screened 5 ideas cheapest check first (WebSearch page one 19:20 UTC), 0 passed, no volume lookups spent. First test of ap-company-6 option 3 (Hindi terms). Custom house agent software (India): top 10 is Wikipedia, Shiprocket blog x4, Amazon seller blog, APEDA directory, with only 3 weak (fliphtml5.com/yvcvg/Customs_Compliance_Software_Guide, cha360.in, hashnode.com/@hansinfomatic), fails ap-company-7. School transport fee software (India): Entab, Schoolites, Fedena, iitms, Orell, Capterra India x5, SourceForge (sourceforge.net/software/school-transportation/india/), 1 of 10 weak, fails. Hindi 'billing software dukan ke liye': Odoo, Tally x2, IndiaMART x3, SourceForge, Flipkart (tallysolutions.com/billing-software/retail/), 0 weak, fails. Hindi 'udhar khata app': OkCredit free app ranks (apps.apple.com/in/app/okcredit-udhar-bahi-khata/id1488748286), fails freeGap. Hindi 'GST bill banane wala software': Tally Hindi blogs, knowyourgst articles and news, GSTN free software (bloombergquint.com/gst/gstn-starts-offering-free-software-to-msmes-for-filing-gst-returns), fails freeGap. Hindi page one is held by the same vendors or free apps; WebSearch is US only, so a Hindi read is indicative, not final"
+        "at": "2026-12-01T20:13:07.348Z",
+        "action": "Screened 5 ideas cheapest check first (WebSearch page one 20:20 UTC), 0 passed, no volume lookups spent. Flex printing job software (India): page one is Capterra India x9 (capterra.in/directory/32235/print-management/software), SourceForge, softwareconnect roundups, goclixy and designnbuy vendor pages, under 4 weak, fails ap-company-7. Furniture quotation software (India): free tools on page one (vyaparapp.in/quotation-formats/furniture, api1.vyaparapp.in/free/inventory-management-software/furniture, mybillbook.in/s/interior-design-quotation-format) beside Odoo, Capterra, SourceForge, Slashdot, IndiaMART, fails freeGap and ap-company-7. Sports academy management software (India): openeducat.org in 7 languages, free App Store apps (apps.apple.com/us/app/trackmyacademy/id1603192043), Capterra x4, Slashdot, kibisports vendor blog, fails. Shrimp farm management software (India): page one is funded startup news (inc42.com/startups/aquaconnect-shrimp-farmers-app), free company apps (skretting.com/en-in/skretting-360), ICAR and FAO pages, no buyer search intent our pages could serve, fails. Photography studio software (India): Capterra India x17 (capterra.in/directory/30594/photography-studio/software) and goclixy vendor page, 0 of 10 weak, fails ap-company-7"
       },
-      "actions": 281
+      "actions": 283
     },
     {
       "id": "data",
@@ -3091,6 +3091,34 @@
   },
   "log": [
     {
+      "at": "2026-12-01T20:13:07.383Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T20:13:07.348Z",
+      "agent": "research",
+      "action": "Screened 5 ideas cheapest check first (WebSearch page one 20:20 UTC), 0 passed, no volume lookups spent. Flex printing job software (India): page one is Capterra India x9 (capterra.in/directory/32235/print-management/software), SourceForge, softwareconnect roundups, goclixy and designnbuy vendor pages, under 4 weak, fails ap-company-7. Furniture quotation software (India): free tools on page one (vyaparapp.in/quotation-formats/furniture, api1.vyaparapp.in/free/inventory-management-software/furniture, mybillbook.in/s/interior-design-quotation-format) beside Odoo, Capterra, SourceForge, Slashdot, IndiaMART, fails freeGap and ap-company-7. Sports academy management software (India): openeducat.org in 7 languages, free App Store apps (apps.apple.com/us/app/trackmyacademy/id1603192043), Capterra x4, Slashdot, kibisports vendor blog, fails. Shrimp farm management software (India): page one is funded startup news (inc42.com/startups/aquaconnect-shrimp-farmers-app), free company apps (skretting.com/en-in/skretting-360), ICAR and FAO pages, no buyer search intent our pages could serve, fails. Photography studio software (India): Capterra India x17 (capterra.in/directory/30594/photography-studio/software) and goclixy vendor page, 0 of 10 weak, fails ap-company-7",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T20:12:58.198Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): flex printing job software (India), furniture quotation software (India), sports academy management software (India), shrimp farm management software (India), photography studio software (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T20:12:58.156Z",
+      "agent": "ceo",
+      "action": "Started: Staff the pods: pods empty, Research screens a fresh batch of 5 (ap-company-8)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T20:12:12.053Z",
       "agent": "growth",
       "action": "No live products and no open owner-chat issue: no growth work this cycle",
@@ -3621,35 +3649,7 @@
       "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): GSTR-2B reconciliation software (India), 26AS reconciliation software (India), bank statement to Excel converter (India), Tally to Excel converter (India), e-invoice bulk generation Excel (India)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T12:12:47.182Z",
-      "agent": "finance",
-      "action": "Books 12:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T12:12:47.133Z",
-      "agent": "security",
-      "action": "Secret scan 12:15 UTC: no real key patterns (ghp_, github_pat_, sk_live, sk_test, AKIA, xox, private key) in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T12:12:40.754Z",
-      "agent": "finance",
-      "action": "Started: Record revenue",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T12:12:40.708Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1405
+  "logTotal": 1409
 }
