@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T01:12:23.591Z",
+  "builtAt": "2026-12-01T01:13:09.098Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1667,16 +1667,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Kept pods empty: 0 of 5 screened ideas passed; fire watch log came closest (weak page one, 970 searches a month) and is recorded so a later combined fire watch and hot work permit framing can be rechecked",
-      "since": "2026-12-01T00:13:39.082Z",
+      "state": "done",
+      "task": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8): food cost, carpet cleaning, swim school, irrigation and Airbnb cleaning software all fail ap-company-7 on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
+      "since": "2026-12-01T01:13:08.424Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T00:13:25.576Z",
-        "action": "Kept pods empty: 0 of 5 screened ideas passed; fire watch log came closest (weak page one, 970 searches a month) and is recorded so a later combined fire watch and hot work permit framing can be rechecked"
+        "at": "2026-12-01T01:13:08.424Z",
+        "action": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8): food cost, carpet cleaning, swim school, irrigation and Airbnb cleaning software all fail ap-company-7 on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask"
       },
-      "actions": 193
+      "actions": 195
     },
     {
       "id": "ops",
@@ -1705,16 +1705,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page one is App Store listings, Jotform free app templates, GoCanvas, Lumiform, Snappii, GoAudits (jotform.com/app-templates/forklift-inspection-app, lumiformapp.com/app-uses/forklift-inspection-app), free tool does the job, fails. Scaffold inspection software: page one is App Store apps, Scafflinq on Capterra, Sitemate free register, GoAudits and SafetyCulture templates (capterra.com/p/10019208/Scafflinq, sitemate.com/?p=9214), free templates close the gap, fails. Aerial lift inspection app: page one is 12 GoCanvas form pages plus GoAudits, Lumiform and SafetyCulture templates (gocanvas.com/mobile-forms-apps/7699-Safety-and-Maintenance-Inspection-Aerial-Lifts), vendor held, fails. Fire door inspection software: page one is GoAudits, BuildOps, Sitemate, PlanRadar, ArcSite, Inspectpoint, Joyfill and App Store (goaudits.com/blog/best-fire-door-inspection-software), 0 weak, fails. Fire watch log (US): page one passes ap-company-7, 10 of 10 weak on Firecrawl (state and city PDFs such as dfpc.colorado.gov Fire Watch Log Fillable, firemarshal.wv.gov, plus one small template site securityguardtour.com/templates/fire-watch-log) and about 8 of 10 gov pages and PDFs on WebSearch; but DataForSEO US volume (Google Ads, Firecrawl Alexandria, 1 Dec 2026) for the buyer terms totals 970 a month (fire watch log 480, log sheet 260, form 140, template 50, checklist 30, log book 10), under the 1,000 minimum, fire watch app 8,100 is the Watch Duty wildfire app (summer spike) and not this job, and no fire watch product price page found (guard tour CPC only), so it fails on volume and paid price",
-      "since": "2026-12-01T00:13:39.165Z",
+      "state": "done",
+      "task": "Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software: page one is Restaurant365 (4 pages), Capterra, Software Advice, US Foods, Buyers Edge and guideflow lists (restaurant365.com/food-cost, capterra.com/food-costing-software/s/free), 2 of 10 weak, fails ap-company-7. Carpet cleaning software: page one is Capterra, Software Advice, Jobber, vcita, SourceForge, Housecall Pro, GetApp, Service Fusion (capterra.com/carpet-cleaning-software, getjobber.com/industries/carpet-cleaning-software), 0 weak, fails. Swim school software: page one is TeamUnify, Capterra, Software Advice, SourceForge, Pike13, iClassPro, Jackrabbit (capterra.com/swim-school-software, jackrabbitclass.com/swim), 0 weak, fails. Irrigation service software: page one is WorkWave, Jobber, ServiceTitan, Service Fusion, SmartService, Praxedo, Real Green plus wifitalents and gitnux lists (workwave.com/irrigation-service-software, gitnux.org/best/irrigation-service-software), 2 of 10 weak, fails. Airbnb cleaning scheduling software: page one is Hostfully, Uplisting, Hospitable, Guesty, Hostaway, Resort Cleaning, with one Airbnb community thread and an App Store listing (hostfully.com/blog/airbnb-cleaning-software, community.withairbnb.com/t5/Hosting/Automatic-Cleaner-Scheduling-Software/m-p/442768), 2 of 10 weak and PMS cleaning schedulers close the gap, fails",
+      "since": "2026-12-01T01:13:08.343Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T00:13:25.539Z",
-        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 00:15 UTC), 0 passed, one volume lookup spent. Forklift inspection app: page one is App Store listings, Jotform free app templates, GoCanvas, Lumiform, Snappii, GoAudits (jotform.com/app-templates/forklift-inspection-app, lumiformapp.com/app-uses/forklift-inspection-app), free tool does the job, fails. Scaffold inspection software: page one is App Store apps, Scafflinq on Capterra, Sitemate free register, GoAudits and SafetyCulture templates (capterra.com/p/10019208/Scafflinq, sitemate.com/?p=9214), free templates close the gap, fails. Aerial lift inspection app: page one is 12 GoCanvas form pages plus GoAudits, Lumiform and SafetyCulture templates (gocanvas.com/mobile-forms-apps/7699-Safety-and-Maintenance-Inspection-Aerial-Lifts), vendor held, fails. Fire door inspection software: page one is GoAudits, BuildOps, Sitemate, PlanRadar, ArcSite, Inspectpoint, Joyfill and App Store (goaudits.com/blog/best-fire-door-inspection-software), 0 weak, fails. Fire watch log (US): page one passes ap-company-7, 10 of 10 weak on Firecrawl (state and city PDFs such as dfpc.colorado.gov Fire Watch Log Fillable, firemarshal.wv.gov, plus one small template site securityguardtour.com/templates/fire-watch-log) and about 8 of 10 gov pages and PDFs on WebSearch; but DataForSEO US volume (Google Ads, Firecrawl Alexandria, 1 Dec 2026) for the buyer terms totals 970 a month (fire watch log 480, log sheet 260, form 140, template 50, checklist 30, log book 10), under the 1,000 minimum, fire watch app 8,100 is the Watch Duty wildfire app (summer spike) and not this job, and no fire watch product price page found (guard tour CPC only), so it fails on volume and paid price"
+        "at": "2026-12-01T01:13:08.343Z",
+        "action": "Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software: page one is Restaurant365 (4 pages), Capterra, Software Advice, US Foods, Buyers Edge and guideflow lists (restaurant365.com/food-cost, capterra.com/food-costing-software/s/free), 2 of 10 weak, fails ap-company-7. Carpet cleaning software: page one is Capterra, Software Advice, Jobber, vcita, SourceForge, Housecall Pro, GetApp, Service Fusion (capterra.com/carpet-cleaning-software, getjobber.com/industries/carpet-cleaning-software), 0 weak, fails. Swim school software: page one is TeamUnify, Capterra, Software Advice, SourceForge, Pike13, iClassPro, Jackrabbit (capterra.com/swim-school-software, jackrabbitclass.com/swim), 0 weak, fails. Irrigation service software: page one is WorkWave, Jobber, ServiceTitan, Service Fusion, SmartService, Praxedo, Real Green plus wifitalents and gitnux lists (workwave.com/irrigation-service-software, gitnux.org/best/irrigation-service-software), 2 of 10 weak, fails. Airbnb cleaning scheduling software: page one is Hostfully, Uplisting, Hospitable, Guesty, Hostaway, Resort Cleaning, with one Airbnb community thread and an App Store listing (hostfully.com/blog/airbnb-cleaning-software, community.withairbnb.com/t5/Hosting/Automatic-Cleaner-Scheduling-Software/m-p/442768), 2 of 10 weak and PMS cleaning schedulers close the gap, fails"
       },
-      "actions": 240
+      "actions": 242
     },
     {
       "id": "data",
@@ -1952,16 +1952,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear",
-      "since": "2026-11-30T14:13:13.785Z",
+      "state": "done",
+      "task": "No idea passed the screen this cycle; nothing to clear",
+      "since": "2026-12-01T01:13:08.381Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T10:14:10.629Z",
-        "action": "No idea passed the screen this cycle; project report and CMA generators noted as loan-adjacent, nothing to clear"
+        "at": "2026-12-01T01:13:08.381Z",
+        "action": "No idea passed the screen this cycle; nothing to clear"
       },
-      "actions": 29
+      "actions": 30
     },
     {
       "id": "people",
@@ -3091,6 +3091,41 @@
   },
   "log": [
     {
+      "at": "2026-12-01T01:13:08.424Z",
+      "agent": "ceo",
+      "action": "Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8): food cost, carpet cleaning, swim school, irrigation and Airbnb cleaning software all fail ap-company-7 on vendor held page one; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; ap-company-6 (issue 21) stays the open ask",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:13:08.381Z",
+      "agent": "legal",
+      "action": "No idea passed the screen this cycle; nothing to clear",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:13:08.343Z",
+      "agent": "research",
+      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 01:15 UTC), 0 passed, no volume lookups spent. Restaurant food cost software: page one is Restaurant365 (4 pages), Capterra, Software Advice, US Foods, Buyers Edge and guideflow lists (restaurant365.com/food-cost, capterra.com/food-costing-software/s/free), 2 of 10 weak, fails ap-company-7. Carpet cleaning software: page one is Capterra, Software Advice, Jobber, vcita, SourceForge, Housecall Pro, GetApp, Service Fusion (capterra.com/carpet-cleaning-software, getjobber.com/industries/carpet-cleaning-software), 0 weak, fails. Swim school software: page one is TeamUnify, Capterra, Software Advice, SourceForge, Pike13, iClassPro, Jackrabbit (capterra.com/swim-school-software, jackrabbitclass.com/swim), 0 weak, fails. Irrigation service software: page one is WorkWave, Jobber, ServiceTitan, Service Fusion, SmartService, Praxedo, Real Green plus wifitalents and gitnux lists (workwave.com/irrigation-service-software, gitnux.org/best/irrigation-service-software), 2 of 10 weak, fails. Airbnb cleaning scheduling software: page one is Hostfully, Uplisting, Hospitable, Guesty, Hostaway, Resort Cleaning, with one Airbnb community thread and an App Store listing (hostfully.com/blog/airbnb-cleaning-software, community.withairbnb.com/t5/Hosting/Automatic-Cleaner-Scheduling-Software/m-p/442768), 2 of 10 weak and PMS cleaning schedulers close the gap, fails",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:12:53.489Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): restaurant food cost software (US), carpet cleaning software (US), swim school software (US), irrigation service software (US), Airbnb cleaning scheduling software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-01T01:12:53.446Z",
+      "agent": "ceo",
+      "action": "Started: Staff the pods: pods empty, ask Research for a fresh batch of 5 (ap-company-8)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T01:12:23.107Z",
       "agent": "growth",
       "action": "No live products and no open owner-chat issue: no growth work this cycle",
@@ -3614,42 +3649,7 @@
       "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T15:13:24.197Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 screened ideas passed (duty slip, tour itinerary builder, pest control report, tent house billing, brokerage bill); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24 or on issue 21",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T15:13:24.136Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 15:15 UTC), 0 passed, no volume lookups spent. Duty slip software (India cab operators): page one is vendor IndeCab (indecab.com/car-rental-booking-to-billing), Capterra and Software Advice listings for CRMtravel, and free billing from Tally, Busy and Vyapar (vyaparapp.in/free/small-business-accounting-software/travel-agency), 1 of 10 weak, fails ap-company-7. Tour itinerary builder (India): page one is Capterra India listings (capterra.in/software/185084/tripcreator), GoodFirms and vendor Sembark blog posts (sembark.com/blogs/tour-itinerary-builder-for-travel-agencies-dmcs), 2 of 10 weak (issuu, medium), fails. Pest control service report software (US): page one is Capterra, GetApp, G2, SourceForge and list sites zipdo, gitnux, wifitalents, plus a free FieldRoutes report template (fieldroutes.com/resources/templates/pest-control/service-report), 0 of 10 weak, fails. Tent house billing software (India): page one is about tenant utility billing (capterra.com/p/246541) and Tally GST pages (tallysolutions.com/gst-software/tent-house-services), no buyer intent we can match, fails. Brokerage bill format (India): free bill generators from Vyapar and Pice already do the job (vyaparapp.in/invoice-formats/z/brokerage, piceapp.com/blogs/?p=5335), free gap closed, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T15:13:13.365Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): duty slip software (India), tour itinerary builder (India), pest control service report software (US), tent house billing (India), real estate brokerage bill (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T15:13:13.316Z",
-      "agent": "ceo",
-      "action": "Started: Read decided issues for reject comments and staff the pods from the screen",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T15:12:42.937Z",
-      "agent": "security",
-      "action": "Secret scan clean: no live product, no new code since last scan",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1216
+  "logTotal": 1221
 }
