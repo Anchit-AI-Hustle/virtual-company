@@ -1006,5 +1006,19 @@
     "action": "Secret scan clean: no keys or tokens in the repo",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T19:12:07.339Z",
+    "agent": "security",
+    "action": "Started: Secret scan",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-01T19:12:07.393Z",
+    "agent": "security",
+    "action": "Secret scan clean: no keys or tokens in the repo",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
