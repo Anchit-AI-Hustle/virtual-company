@@ -684,5 +684,12 @@
     "action": "Platform check 00:12 UTC: health.json ok since 28 Nov, watchdog ran 00:07 UTC, no platform-alert issues, no live products to probe",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-01T01:12:22.983Z",
+    "agent": "devops",
+    "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 01:07 UTC",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

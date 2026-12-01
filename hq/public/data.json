@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T00:13:41.462Z",
+  "builtAt": "2026-12-01T01:12:23.591Z",
   "report": {
     "date": "2026-11-30",
     "text": "# Morning report, 2026-11-30\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Arya: Kept pods empty: 0 of 5 ideas in the 02:15 UTC batch passed the screen (ap-company-8): barcode label and fertilizer shop billing fail on...; Kabir: Standup 02:12 UTC: health ok, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22 or 24 or on issue 21,...; Arya: Kept pods empty: 0 of 5 ideas in the 01:15 UTC batch passed the screen (ap-company-8), so no venture enters validating\n- Strategy and Data: Meera: Screened 5 ideas cheapest check first (WebSearch page one 02:15 UTC), 0 passed, so no volume lookup was spent. Barcode label software:...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 01:15 UTC, seodata.dev volume for the one survivor), 0 passed. Petrol pump...; Meera: Screened 5 ideas cheapest check first (WebSearch page one 00:15 UTC, Firecrawl India recount, seodata.dev volume for survivors), 0 passed....\n- Product and Design: no work logged.\n- Engineering: Neel: Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 00:04 UTC; Tara: Secret scan 00:16 UTC clean: no key patterns outside log text, no new code; Tara: Secret scan 23:17 UTC clean: no key patterns outside earlier log text, no new code\n- Growth, Sales and Support: Sana: No live products and no open owner-chat issue: no growth work this cycle; Priya: No live venture, no customer messages to handle; Sana: No live products and no open owner-chat issue: no growth work this cycle\n- Finance, Legal and People: Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear; Vikram: No idea passed the screen this cycle; nothing to clear\n- Venture leads: Rudra on bowl-league: Venture killed by CEO no-go: case 20 of 35 under the 24 bar; Rudra on bowl-league: Blocked: needs reviewers: research, sizing, ceo; Rudra on bowl-league: Validated: risky assumption holds, no free browser tool does averages, handicaps, team points and standings end to end; 7 sourced signals,...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Bowling League Secretary: killed.\n\n## Decisions the agents made\n- Screen ideas cheapest check first: page one before search volume: Reorder the screen cheapest first: page one and free tool checks on WebSearch, then paid price, then volume lookups only for survivors; skip terms already....\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- All checks passing.\n\n"
@@ -1686,16 +1686,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Closed the cycle 00:22 UTC: check passing, agents idle, pods empty",
-      "since": "2026-12-01T00:13:39.304Z",
+      "state": "done",
+      "task": "Standup 01:12 UTC: health ok, watchdog ran 01:07 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "since": "2026-12-01T01:12:22.941Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T00:13:39.262Z",
-        "action": "Closed the cycle 00:22 UTC: check passing, agents idle, pods empty"
+        "at": "2026-12-01T01:12:22.941Z",
+        "action": "Standup 01:12 UTC: health ok, watchdog ran 01:07 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)"
       },
-      "actions": 282
+      "actions": 284
     },
     {
       "id": "research",
@@ -1838,16 +1838,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Platform check 00:12 UTC: health.json ok since 28 Nov, watchdog ran 00:07 UTC, no platform-alert issues, no live products to probe",
-      "since": "2026-12-01T00:13:39.120Z",
+      "state": "done",
+      "task": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 01:07 UTC",
+      "since": "2026-12-01T01:12:22.983Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T00:12:15.882Z",
-        "action": "Platform check 00:12 UTC: health.json ok since 28 Nov, watchdog ran 00:07 UTC, no platform-alert issues, no live products to probe"
+        "at": "2026-12-01T01:12:22.983Z",
+        "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 01:07 UTC"
       },
-      "actions": 105
+      "actions": 106
     },
     {
       "id": "security",
@@ -1857,16 +1857,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 00:20 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
-      "since": "2026-12-01T00:13:39.220Z",
+      "state": "done",
+      "task": "Secret scan 01:13 UTC clean: no key patterns outside log text, no new code",
+      "since": "2026-12-01T01:12:23.032Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T00:13:25.502Z",
-        "action": "Secret scan 00:20 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names"
+        "at": "2026-12-01T01:12:23.032Z",
+        "action": "Secret scan 01:13 UTC clean: no key patterns outside log text, no new code"
       },
-      "actions": 120
+      "actions": 121
     },
     {
       "id": "growth",
@@ -1876,16 +1876,16 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "idle",
+      "state": "done",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-11-30T14:13:13.595Z",
+      "since": "2026-12-01T01:12:23.107Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-29T18:12:18.335Z",
+        "at": "2026-12-01T01:12:23.107Z",
         "action": "No live products and no open owner-chat issue: no growth work this cycle"
       },
-      "actions": 9
+      "actions": 10
     },
     {
       "id": "sales",
@@ -1914,16 +1914,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live venture, no customer messages",
-      "since": "2026-11-30T14:13:13.688Z",
+      "state": "done",
+      "task": "No live venture, no customer messages to handle",
+      "since": "2026-12-01T01:12:23.071Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T13:12:15.925Z",
-        "action": "No live venture, no customer messages"
+        "at": "2026-12-01T01:12:23.071Z",
+        "action": "No live venture, no customer messages to handle"
       },
-      "actions": 28
+      "actions": 29
     },
     {
       "id": "finance",
@@ -3091,6 +3091,48 @@
   },
   "log": [
     {
+      "at": "2026-12-01T01:12:23.107Z",
+      "agent": "growth",
+      "action": "No live products and no open owner-chat issue: no growth work this cycle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:12:23.071Z",
+      "agent": "support",
+      "action": "No live venture, no customer messages to handle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:12:23.032Z",
+      "agent": "security",
+      "action": "Secret scan 01:13 UTC clean: no key patterns outside log text, no new code",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:12:22.983Z",
+      "agent": "devops",
+      "action": "Nothing live to check: all 32 ventures killed; health.json ok, no platform-alert, watchdog ran 01:07 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:12:22.941Z",
+      "agent": "ops",
+      "action": "Standup 01:12 UTC: health ok, watchdog ran 01:07 UTC, no platform alerts, no owner-chat issue, no comments on decided issues 16, 18, 22, 24 or needs-owner issue 21, no live products, pods empty; Research screens a fresh batch cheapest first (ap-company-8)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-01T01:12:22.899Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-01T00:13:39.262Z",
       "agent": "ops",
       "action": "Closed the cycle 00:22 UTC: check passing, agents idle, pods empty",
@@ -3607,49 +3649,7 @@
       "action": "Secret scan clean: no live product, no new code since last scan",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-11-30T15:12:42.874Z",
-      "agent": "ops",
-      "action": "Standup written: no live ventures, all 32 ventures killed, health ok, watchdog ran 15:06 UTC, no platform-alert or owner-chat issue, no comments on decided issues 16, 18, 22, 24 or on issue 21; morning report for 30 Nov exists; npm run check passes; Research screens a fresh batch",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T15:12:42.751Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-11-30T14:13:13.882Z",
-      "agent": "ops",
-      "action": "Closed the cycle: 5 ideas screened, 0 passed, pods empty, check passing",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T14:13:03.651Z",
-      "agent": "ceo",
-      "action": "Kept pods empty: 0 of 5 screened ideas passed (plant nursery, hunting outfitter, fishing charter, pressure washing estimate, firewood delivery); no venture open, no kill rules to apply, no reject comments on decided issues 16, 18, 22, 24 or on issue 21",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T14:13:03.605Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 14:15 UTC, seodata.dev US volume for the one survivor), 0 passed. Plant nursery software (US): page one is Capterra, GetApp, SourceForge, Slashdot, gitnux and vendors Aptean and Tend (capterra.com/p/208377/Planting-Nursery, tend.com/solutions/nursery-management-software), 0 of 10 weak, fails ap-company-7. Hunting outfitter booking software (US): page one is Capterra, GetApp and Software Advice listings for Hunt Outfitter plus vendor LodgeRunner (capterra.com/p/10048471/Hunt-Outfitter, lodgerunner.com/Hunting-Outfitter-Software.aspx), 0 of 10 weak, fails. Fishing charter booking software (US): page one is vendors Bokun, Xola, Guidesly, WaveRez, Zaui and the free FishingBooker for Captains app (bokun.io/fishing-charter-booking-software, apps.apple.com/us/app/id1282278504), 0 of 10 weak and free gap closed, fails. Pressure washing estimate software (US): free templates from Jobber, Bookipi, FreshBooks, Skynova and InvoiceOwl on page one (getjobber.com/free-tools/estimate-template/pressure-washing, bookipi.com/estimate-template/pressure-washing-estimate-template), free gap closed, fails. Firewood delivery software (US): page one weak (Google Form, Jotform, arbtalk forum thread, consumer delivery pages), but volume fails: firewood business software 0 and firewood order tracking 0 a month (api.seodata.dev/v1/keyword?q=firewood+business+software&country=us); firewood delivery software lookup was rate limited, not measured, fails the 1,000 searches bar",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-11-30T14:12:45.023Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): plant nursery software (US), hunting outfitter booking software (US), fishing charter booking software (US), pressure washing estimate software (US), firewood delivery software (US)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1210
+  "logTotal": 1216
 }
