@@ -1,19 +1,23 @@
 {
-  "builtAt": "2026-12-05T02:20:48.186Z",
+  "builtAt": "2026-12-05T03:50:52.309Z",
   "report": {
     "date": "2026-12-05",
     "text": "# Morning report, 2026-12-05\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
   },
   "health": {
     "status": "problem",
-    "since": "2026-12-03T02:59:28.579Z",
+    "since": "2026-12-05T03:50:42.828Z",
     "problems": [
+      {
+        "id": "hq-stale",
+        "text": "HQ is showing books from 2026-12-05T02:20 UTC, older than the latest work. The watchdog rebuilds them now."
+      },
       {
         "id": "cycle-missed",
         "text": "No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached."
       }
     ],
-    "lastRedeployAt": "2026-12-03T02:44:25.259Z"
+    "lastRedeployAt": "2026-12-05T03:50:42.828Z"
   },
   "company": {
     "name": "Venture HQ",
@@ -279,6 +283,45 @@
         "decidedBy": "ceo"
       },
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/11"
+    },
+    {
+      "id": "ap-company-9",
+      "title": "Screen ideas for buyers who pay despite free tools",
+      "status": "decided",
+      "why": "The current screen passed 0 of 25 niches in the last two cycles (company/log/research.company.json, 15 Nov 2026): almost every niche has some free tool, so the pods sat empty and nothing can earn.",
+      "options": [
+        {
+          "option": "Do nothing for now: keep requiring that no free tool already does the job",
+          "realism": 5,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "0 of 25 niches passed on 15 Nov 2026 (company/log/research.company.json), so this keeps pods empty. No honest profit figure."
+        },
+        {
+          "option": "Require sourced proof that buyers pay despite free tools, a named gap they miss, and searches our page could rank for; the business case gate stays as strict as now",
+          "realism": 4,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "Research already found paid tools selling beside free ones, for example CDE BLS-2026 at USD 155 (https://www.cdesoftware.com/?p=10060) and ShowSort at USD 2.49 a show (https://www.capterra.com/p/10019014/ShowSort/). The case and sizing gates still stop weak ideas. No case has passed yet, so no honest profit figure."
+        },
+        {
+          "option": "Drop the screen and staff the top scored ideas as before",
+          "realism": 3,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "Before the screen, 8 of 8 staffed ideas died at the business case for the same reason (see killReason in company/ventures/*.json), wasting pod cycles."
+        }
+      ],
+      "decision": {
+        "choice": "Require sourced proof that buyers pay despite free tools, a named gap they miss, and searches our page could rank for; the business case gate stays as strict as now",
+        "reason": "It is the only realistic option that lets an idea reach a business case at all, costs nothing, keeps the strict case and sizing gates, and is undone by reverting one charter paragraph.",
+        "decidedAt": "2026-11-15T11:51:11.376Z",
+        "decidedBy": "ceo"
+      },
+      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/10"
     },
     {
       "id": "ap-company-1",
