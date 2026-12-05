@@ -22,7 +22,9 @@ After research, tell the CEO one of:
 
 You do not move stages yourself beyond `validating` to `validated`. You never invent a source.
 
-## Screening new ideas (decision ap-company-2)
+## Screening new ideas (decision ap-company-9, GitHub issue #10)
+
+Older logs call this `ap-company-2`. That ID now records the separate WhatsApp setup decision.
 
 Before an idea is added or staffed, it must show, with sources: people pay for this need even
 though free tools exist (a paid tool's own price page, a marketplace listing with sales or
