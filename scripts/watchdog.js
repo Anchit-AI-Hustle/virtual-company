@@ -3,7 +3,7 @@
 // live product answers, and that the scheduled work sessions are still happening.
 // It writes company/health.json only when the picture changes, so a healthy platform causes
 // no commits and no deploys. When HQ is behind the books it asks for a fresh deploy, at most
-// once an hour, by touching health.json (a push is what makes Vercel rebuild HQ).
+// once 10 minutes, by touching health.json so the workflow rebuilds the GitHub data.
 const fs = require('node:fs');
 const path = require('node:path');
 const { execSync } = require('node:child_process');
@@ -33,11 +33,19 @@ function assess(s) {
   else if (!/id="stage"|class="plan"|Office/.test(s.hq.body || '')) add('hq-broken', 'HQ loaded but the office page is missing.');
   else if (s.pageInRepo && s.hq.body !== s.pageInRepo) add('hq-page-behind', 'The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md).');
   let redeploy = false;
-  if (!s.data || s.data.status !== 200 || !s.data.json) add('hq-data', 'HQ could not read its data from GitHub, so the office would look empty.');
+  const servedAt = s.data && s.data.json && s.data.json.builtAt;
+  const built = typeof servedAt === 'string' ? Date.parse(servedAt) : NaN;
+  if (!s.data || s.data.status !== 200 || !Number.isFinite(built)) add('hq-data', 'HQ could not read its data from GitHub, so the office would look empty.');
   else if (s.booksChangedAt) {
-    const built = Date.parse(s.data.json.builtAt), changed = Date.parse(s.booksChangedAt);
-    if (built < changed && s.now - changed > LIMITS.deployGraceMs) {
-      add('hq-stale', `HQ is showing books from ${s.data.json.builtAt.slice(0, 16)} UTC, older than the latest work. The watchdog rebuilds them now.`);
+    const changed = Date.parse(s.booksChangedAt);
+    const dataChanged = Date.parse(s.dataChangedAt);
+    const expected = Date.parse(s.expectedBuiltAt);
+    // Use commit times when comparing the generated file with its inputs. The build time is
+    // normally a few seconds before the commit containing both files, which is not stale.
+    const unbuiltInputs = (Number.isFinite(dataChanged) ? dataChanged : built) < changed;
+    const behindCheckout = Number.isFinite(expected) && built < expected;
+    if ((unbuiltInputs || behindCheckout) && s.now - changed > LIMITS.deployGraceMs) {
+      add('hq-stale', `HQ is showing books from ${servedAt.slice(0, 16)} UTC, older than the latest work. The watchdog rebuilds them now.`);
       const last = s.health && s.health.lastRedeployAt ? Date.parse(s.health.lastRedeployAt) : 0;
       redeploy = s.now - last > LIMITS.redeployEveryMs;
     }
@@ -87,7 +95,8 @@ async function gather(root, now) {
   const repo = process.env.GITHUB_REPOSITORY || 'Anchit-AI-Hustle/virtual-company';
   const d = await get(`https://raw.githubusercontent.com/${repo}/main/hq/public/data.json`);
   let json = null; try { json = JSON.parse(d.body); } catch (e) { json = null; }
-  try { const local = read('hq/public/data.json'); if (json && local.builtAt) json = Object.assign({}, json, { builtAt: local.builtAt }); } catch (e) { /* no local copy: use GitHub's */ }
+  let expectedBuiltAt = null;
+  try { expectedBuiltAt = read('hq/public/data.json').builtAt; } catch (e) { /* no local copy */ }
   const products = [], unapproved = [];
   for (const f of fs.readdirSync(path.join(root, 'company/ventures')).filter((x) => x.endsWith('.json'))) {
     const v = read('company/ventures/' + f);
@@ -104,6 +113,8 @@ async function gather(root, now) {
   }
   let booksChangedAt = null;
   try { booksChangedAt = execSync('git log -1 --format=%cI -- company cases ":(exclude)company/health.json"', { cwd: root }).toString().trim() || null; } catch (e) { booksChangedAt = null; }
+  let dataChangedAt = null;
+  try { dataChangedAt = execSync('git log -1 --format=%cI -- hq/public/data.json', { cwd: root }).toString().trim() || null; } catch (e) { /* no history */ }
   let ci = null;
   try {
     const repo = process.env.GITHUB_REPOSITORY || 'Anchit-AI-Hustle/virtual-company';
@@ -118,7 +129,7 @@ async function gather(root, now) {
   } catch (e) { ci = null; }
   const hf = path.join(root, 'company/health.json');
   const health = fs.existsSync(hf) ? read('company/health.json') : null;
-  return { now, hq, pageInRepo, data: { status: d.status, json }, products, unapproved, ci, cycles: (config.schedule || {}).cycles, lastWorkAt, booksChangedAt, health };
+  return { now, hq, pageInRepo, data: { status: d.status, json }, products, unapproved, ci, cycles: (config.schedule || {}).cycles, lastWorkAt, booksChangedAt, dataChangedAt, expectedBuiltAt, health };
 }
 
 module.exports = { assess, nextHealth, lastDueAt, LIMITS };
