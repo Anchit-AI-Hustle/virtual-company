@@ -647,3 +647,20 @@ test('an idea staffed after the owner set the idea screen needs paid demand and 
   assert.ok(!rules(fixture({ ventures: [venture(Object.assign({}, at, { screen: ok }))] })).includes('screen'));
   assert.ok(!rules(fixture({ ventures: [venture(Object.assign({}, at, { stageSince: '2026-11-20T00:00:00Z' }))] })).includes('screen'), 'ideas staffed before the rule are not judged by it');
 });
+
+test('watchdog checks the actual served snapshot and permits pre-commit build timestamps', () => {
+  const { assess } = require('../scripts/watchdog.js');
+  const sameCommit = '2026-11-14T11:30:03Z';
+  const expectedBuiltAt = '2026-11-14T11:30:00Z';
+  const base = {
+    now: Date.parse('2026-11-14T12:00:00Z'),
+    hq: { status: 200, body: 'class="plan"' },
+    booksChangedAt: sameCommit, dataChangedAt: sameCommit, expectedBuiltAt,
+    data: { status: 200, json: { builtAt: expectedBuiltAt } }
+  };
+  const ids = (overrides) => assess({ ...base, ...overrides }).problems.map((p) => p.id);
+  assert.deepStrictEqual(ids({}), [], 'data and books were published together');
+  assert.deepStrictEqual(ids({ data: { status: 200, json: { builtAt: '2026-11-14T11:00:00Z' } } }), ['hq-stale']);
+  assert.deepStrictEqual(ids({ dataChangedAt: '2026-11-14T11:00:00Z' }), ['hq-stale']);
+  assert.deepStrictEqual(ids({ data: { status: 200, json: { builtAt: 'not-a-date' } } }), ['hq-data']);
+});
