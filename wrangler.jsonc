@@ -4,7 +4,7 @@
   // and the page's own origin serves them back so scripts/collect-answers.js can read them.
   "name": "virtual-company",
   "compatibility_date": "2024-09-24",
-  "main": "./hq/worker.js",
+  "main": "./worker.js",
   "assets": {
     "directory": "./hq/public",
     "binding": "ASSETS"
