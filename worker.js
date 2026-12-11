@@ -1,0 +1,234 @@
+// Worker entry for HQ (hq.anchit-tandon.com).
+//
+// Serves the static HQ page from hq/public and the two small endpoints the page and Meta call.
+// On Vercel these were hq/api/decide.mjs and hq/api/whatsapp.mjs, and answers lived in a Vercel
+// Blob store. Here the answers live in Cloudflare KV (binding ANSWERS) and are served back from
+// this origin at /answers/... and /whatsapp/..., which is the shape
+// scripts/collect-answers.js already reads: it asks for <base>/answers/issue-<n>.json and
+// <base>/whatsapp/index.json, with <base> = company/config.json answersBlobBase.
+//
+// The rules are the ones the Vercel functions had: an answer is accepted only for a decision that
+// is pending right now (per the page's own data.json), the optional OWNER_PASSCODE is honoured,
+// and only signed WhatsApp deliveries from the owner's own number are stored.
+
+const json = (status, obj) =>
+  new Response(JSON.stringify(obj), {
+    status,
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }
+  });
+
+function validRequest(body) {
+  if (!body || typeof body !== 'object') return 'bad request';
+  if (!Number.isInteger(body.issue) || body.issue < 1) return 'issue must be a number';
+  if (!['approve', 'reject'].includes(body.answer)) return 'answer must be approve or reject';
+  if (body.note && (typeof body.note !== 'string' || body.note.length > 1000)) return 'note too long';
+  return null;
+}
+
+async function sha256(text) {
+  return new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)));
+}
+
+function sameBytes(a, b) {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a[i] ^ b[i];
+  return diff === 0;
+}
+
+async function passcodeOk(given, expected) {
+  if (!expected || typeof given !== 'string' || given.length < 4) return false;
+  return sameBytes(await sha256(given), await sha256(expected));
+}
+
+// The decisions waiting on the owner, taken from the same data.json the page renders.
+async function pendingIssues(env, origin) {
+  const res = await env.ASSETS.fetch(new Request(new URL('/data.json', origin).toString()));
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const data = await res.json();
+  return (data.approvals || [])
+    .filter((a) => a.status === 'pending' && a.issueUrl)
+    .map((a) => Number((a.issueUrl.match(/\/issues\/(\d+)/) || [])[1]))
+    .filter(Boolean);
+}
+
+async function decide(request, env, origin) {
+  if (!env.ANSWERS) return json(503, { error: 'not set up' });
+  let body;
+  try {
+    body = await request.json();
+  } catch (e) {
+    return json(400, { error: 'bad request' });
+  }
+  if (env.OWNER_PASSCODE && !(await passcodeOk(request.headers.get('x-owner-passcode'), env.OWNER_PASSCODE))) {
+    await new Promise((r) => setTimeout(r, 800)); // slows down guessing
+    return json(401, { error: 'wrong passcode' });
+  }
+  const bad = validRequest(body);
+  if (bad) return json(400, { error: bad });
+  let open;
+  try {
+    open = await pendingIssues(env, origin);
+  } catch (e) {
+    return json(502, { error: 'could not check the decision' });
+  }
+  if (!open.includes(body.issue)) return json(409, { error: 'this decision is not waiting for an answer' });
+  const record = {
+    issue: body.issue,
+    answer: body.answer,
+    note: (body.note || '').trim(),
+    at: new Date().toISOString(),
+    id: crypto.randomUUID()
+  };
+  try {
+    await env.ANSWERS.put('answers/issue-' + body.issue + '.json', JSON.stringify(record));
+  } catch (e) {
+    return json(502, { error: 'could not save the answer' });
+  }
+  return json(200, { ok: true });
+}
+
+async function verifySignature(raw, header, secret) {
+  if (!secret || !header || !header.startsWith('sha256=')) return false;
+  const key = await crypto.subtle.importKey(
+    'raw',
+    new TextEncoder().encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign']
+  );
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(raw)));
+  const hex = Array.from(sig).map((b) => b.toString(16).padStart(2, '0')).join('');
+  const got = header.slice(7);
+  return sameBytes(new TextEncoder().encode(got), new TextEncoder().encode(hex));
+}
+
+function ownerMessages(payload, ownerNumber) {
+  const owner = String(ownerNumber || '').replace(/\D/g, '');
+  const out = [];
+  if (!owner) return out;
+  for (const e of (payload && payload.entry) || []) {
+    for (const c of e.changes || []) {
+      for (const m of (c.value && c.value.messages) || []) {
+        if (String(m.from).replace(/\D/g, '') !== owner) continue;
+        const text =
+          m.type === 'text' ? m.text && m.text.body
+          : m.type === 'button' ? m.button && m.button.text
+          : m.type === 'interactive' ? ((m.interactive && (m.interactive.button_reply || m.interactive.list_reply)) || {}).title
+          : '(' + m.type + ' message)';
+        out.push({ id: m.id, at: new Date(Number(m.timestamp) * 1000).toISOString(), text: String(text || '').slice(0, 4000) });
+      }
+    }
+  }
+  return out;
+}
+
+const safeName = (id) => String(id).replace(/[^A-Za-z0-9._=-]/g, '_');
+
+async function saveMessages(env, msgs) {
+  for (const m of msgs) {
+    await env.ANSWERS.put('whatsapp/' + safeName(m.id) + '.json', JSON.stringify(m));
+  }
+  let index = [];
+  try {
+    const cur = await env.ANSWERS.get('whatsapp/index.json');
+    if (cur) index = JSON.parse(cur);
+  } catch (e) {
+    index = [];
+  }
+  const ids = new Set(index);
+  for (const m of msgs) if (!ids.has(m.id)) index.push(m.id);
+  await env.ANSWERS.put('whatsapp/index.json', JSON.stringify(index.slice(-500)));
+}
+
+async function whatsapp(request, env) {
+  const url = new URL(request.url);
+  if (request.method === 'GET') {
+    const token = env.WHATSAPP_VERIFY_TOKEN;
+    if (token && url.searchParams.get('hub.mode') === 'subscribe' && url.searchParams.get('hub.verify_token') === token) {
+      return new Response(url.searchParams.get('hub.challenge') || '', { status: 200 });
+    }
+    return new Response('Forbidden', { status: 403 });
+  }
+  if (!env.ANSWERS) return new Response('Not set up', { status: 503 });
+  const raw = await request.text();
+  if (!(await verifySignature(raw, request.headers.get('x-hub-signature-256'), env.WHATSAPP_APP_SECRET))) {
+    return new Response('Bad signature', { status: 401 });
+  }
+  let payload;
+  try {
+    payload = JSON.parse(raw);
+  } catch (e) {
+    return new Response('ok');
+  }
+  const msgs = ownerMessages(payload, env.OWNER_WHATSAPP);
+  if (!msgs.length) return new Response('ok');
+  try {
+    await saveMessages(env, msgs);
+  } catch (e) {
+    // Meta retries a failed delivery, so report the failure instead of losing the message.
+    return new Response('Could not file the message', { status: 500 });
+  }
+  return new Response('ok');
+}
+
+// The stored answers, in the shape the watchdog's collector asks for.
+async function serveStored(request, env) {
+  if (!env.ANSWERS) return json(503, { error: 'not set up' });
+  const path = new URL(request.url).pathname.replace(/^\/+/, '');
+  if (!/^(answers|whatsapp)\/[A-Za-z0-9._=-]+\.json$/.test(path)) return json(404, { error: 'not found' });
+  const text = await env.ANSWERS.get(path);
+  if (text === null) return json(404, { error: 'not found' });
+  return new Response(text, {
+    status: 200,
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }
+  });
+}
+
+// Says whether the store really works: a write, a read back through the public route, a delete.
+async function health(env, origin) {
+  const out = { ok: true, store: !!env.ANSWERS, write: null, read: null, deleted: null, pending: null };
+  try {
+    out.pending = (await pendingIssues(env, origin)).length;
+  } catch (e) {
+    out.ok = false;
+    out.pending = 'unreadable: ' + e.message;
+  }
+  if (!env.ANSWERS) {
+    out.ok = false;
+    return json(200, out);
+  }
+  const key = 'answers/issue-0.json';
+  const probe = { issue: 0, answer: 'approve', note: 'health check', at: new Date().toISOString(), id: 'health' };
+  try {
+    await env.ANSWERS.put(key, JSON.stringify(probe));
+    out.write = (await env.ANSWERS.get(key)) ? 'ok' : 'missing';
+    const res = await serveStored(new Request(new URL('/' + key, origin).toString()), env);
+    const body = await res.text();
+    out.read = res.status === 200 && body.includes('"issue":0') ? 'ok' : 'status ' + res.status;
+    await env.ANSWERS.delete(key);
+    out.deleted = (await env.ANSWERS.get(key)) === null;
+  } catch (e) {
+    out.ok = false;
+    out.write = 'error: ' + e.message;
+  }
+  if (out.write !== 'ok' || out.read !== 'ok' || out.deleted !== true) out.ok = false;
+  return json(200, out);
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const path = url.pathname;
+
+    if (path === '/api/health') return health(env, url.origin);
+    if (path === '/api/decide') {
+      if (request.method !== 'POST') return json(405, { error: 'use POST' });
+      return decide(request, env, url.origin);
+    }
+    if (path === '/api/whatsapp') return whatsapp(request, env);
+    if (path.startsWith('/answers/') || path.startsWith('/whatsapp/')) return serveStored(request, env);
+
+    return env.ASSETS.fetch(request);
+  }
+};

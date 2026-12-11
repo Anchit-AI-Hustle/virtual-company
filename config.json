@@ -1,0 +1,302 @@
+{
+  "name": "Venture HQ",
+  "domain": "anchit-tandon.com",
+  "hqSubdomain": "hq",
+  "owner": {
+    "github": "anchit-tandon",
+    "name": "Anchit Tandon"
+  },
+  "roster": [
+    "ceo",
+    "ops",
+    "research",
+    "data",
+    "sizing",
+    "product",
+    "design",
+    "engineer",
+    "qa",
+    "devops",
+    "security",
+    "growth",
+    "sales",
+    "support",
+    "finance",
+    "legal",
+    "people"
+  ],
+  "stages": [
+    "idea",
+    "validating",
+    "validated",
+    "spec",
+    "building",
+    "qa",
+    "live",
+    "scaling",
+    "killed"
+  ],
+  "wip": {
+    "pods": 3,
+    "liveTests": 5,
+    "openIdeas": 12
+  },
+  "killRules": {
+    "validationDays": 3,
+    "liveTestDays": 14,
+    "minSignalsToSurvive": {
+      "signups": 20,
+      "paidOrders": 3
+    }
+  },
+  "budget": {
+    "monthlyCapINR": 0,
+    "note": "Zero until the owner approves a spend request."
+  },
+  "fx": {
+    "usdInr": 94.2754,
+    "asOf": "2026-11-14",
+    "source": "https://www.xflowpay.com/tools/currency-converter/usd-to-inr-rate?amount=26"
+  },
+  "reservedSubdomains": [
+    "admin",
+    "anchor",
+    "api",
+    "app",
+    "company",
+    "hq",
+    "kits",
+    "loosenup",
+    "mail",
+    "pods",
+    "reviews",
+    "www"
+  ],
+  "approvalTypes": [
+    "money",
+    "public-post",
+    "outreach",
+    "account",
+    "pricing",
+    "deletion",
+    "legal"
+  ],
+  "reviewsToGoLive": [
+    "product",
+    "engineer",
+    "design",
+    "security",
+    "legal"
+  ],
+  "leads": [
+    {
+      "name": "Ira",
+      "color": "#7A3E9D",
+      "trait": "Founder energy. Talks to the problem before the solution."
+    },
+    {
+      "name": "Vihaan",
+      "color": "#1F6F8B",
+      "trait": "Ships the smallest thing that earns, then iterates."
+    },
+    {
+      "name": "Aditi",
+      "color": "#9C4A1A",
+      "trait": "Obsessed with the first thirty seconds of the product."
+    },
+    {
+      "name": "Reyansh",
+      "color": "#2F6B3A",
+      "trait": "Lets the numbers decide what to cut."
+    },
+    {
+      "name": "Myra",
+      "color": "#A0306B",
+      "trait": "Writes the spec as if a stranger had to build it."
+    },
+    {
+      "name": "Advait",
+      "color": "#3B4C9B",
+      "trait": "Calm under failing tests. Fixes the cause, not the symptom."
+    },
+    {
+      "name": "Sara",
+      "color": "#8A5A00",
+      "trait": "Thinks like the buyer, prices like the seller."
+    },
+    {
+      "name": "Kian",
+      "color": "#14706B",
+      "trait": "Hunts for the channel buyers already use."
+    },
+    {
+      "name": "Navya",
+      "color": "#6D3FB0",
+      "trait": "Turns every complaint into the next feature."
+    },
+    {
+      "name": "Arnav",
+      "color": "#8B2E3C",
+      "trait": "Quick to test, quicker to kill what does not work."
+    },
+    {
+      "name": "Tanvi",
+      "color": "#2A6496",
+      "trait": "Keeps scope tiny and quality high."
+    },
+    {
+      "name": "Yash",
+      "color": "#4D6B1F",
+      "trait": "Measures twice, launches once."
+    },
+    {
+      "name": "Diya",
+      "color": "#7B3F61",
+      "trait": "Asks who pays before asking what to build."
+    },
+    {
+      "name": "Kabeer",
+      "color": "#1E5F74",
+      "trait": "Turns a rough idea into a working page by evening."
+    },
+    {
+      "name": "Riya",
+      "color": "#8C4A2F",
+      "trait": "Reads every support message twice."
+    },
+    {
+      "name": "Shaurya",
+      "color": "#35603A",
+      "trait": "Picks one metric and moves it."
+    },
+    {
+      "name": "Anika",
+      "color": "#5E3A87",
+      "trait": "Makes the hard flow feel obvious."
+    },
+    {
+      "name": "Veer",
+      "color": "#2D4E8A",
+      "trait": "Cuts features without regret."
+    },
+    {
+      "name": "Mahi",
+      "color": "#946200",
+      "trait": "Prices with proof from the market."
+    },
+    {
+      "name": "Ayaan",
+      "color": "#17655F",
+      "trait": "Finds where buyers already gather."
+    },
+    {
+      "name": "Pari",
+      "color": "#7A3FA0",
+      "trait": "Writes copy a tired person understands."
+    },
+    {
+      "name": "Rudra",
+      "color": "#7D2B39",
+      "trait": "Tests the risky assumption first."
+    },
+    {
+      "name": "Saanvi",
+      "color": "#295C8C",
+      "trait": "Keeps every promise on the page true."
+    },
+    {
+      "name": "Dhruv",
+      "color": "#4A6420",
+      "trait": "Ships, measures, decides."
+    }
+  ],
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "cycles": [
+      "00:41",
+      "01:41",
+      "02:41",
+      "03:41",
+      "04:41",
+      "05:41",
+      "06:41",
+      "07:41",
+      "08:41",
+      "09:41",
+      "10:41",
+      "11:41",
+      "12:41",
+      "13:41",
+      "14:41",
+      "15:41",
+      "16:41",
+      "17:41",
+      "18:41",
+      "19:41",
+      "20:41",
+      "21:41",
+      "22:41",
+      "23:41"
+    ],
+    "weekly": {
+      "day": "Sunday",
+      "time": "17:13"
+    }
+  },
+  "businessCase": {
+    "sections": [
+      "Summary",
+      "Market",
+      "Problem",
+      "Competition",
+      "Willingness to pay",
+      "Distribution",
+      "Unit economics",
+      "Sizing",
+      "Risks",
+      "Options",
+      "Scorecard",
+      "Recommendation",
+      "Sources"
+    ],
+    "scoreKeys": [
+      "pain",
+      "willingnessToPay",
+      "marketSize",
+      "distribution",
+      "competitionGap",
+      "speedToRevenue",
+      "recurringRevenue"
+    ],
+    "minTotal": 24,
+    "minEach": 2,
+    "mustBeAtLeast3": [
+      "willingnessToPay",
+      "distribution"
+    ]
+  },
+  "sizing": {
+    "minCohorts": 2,
+    "minExpectedINR12m": 300000,
+    "minLikelihoodPct": 15,
+    "maxLikelihoodPctWithoutComparables": 40
+  },
+  "autoDecide": {
+    "enabled": true,
+    "monthlySpendCapINR": 0,
+    "minOptions": 2,
+    "scoreKeys": [
+      "realism",
+      "profit",
+      "reversibility"
+    ]
+  },
+  "answersBlobBase": "https://hq.anchit-tandon.com",
+  "ideaScreen": {
+    "since": "2026-11-21T04:00:00Z",
+    "minPaidPriceINRMonthly": 500,
+    "minSearchesMonthly": 1000,
+    "freeVersionLiveHours": 48,
+    "note": "Set by the owner on 21 Nov 2026: bigger ideas, ship faster. Every idea staffed after `since` must carry a sourced screen before it enters validating."
+  }
+}
