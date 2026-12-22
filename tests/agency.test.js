@@ -29,7 +29,7 @@ test('outbound stages cannot be entered without explicit owner approval', () => 
 
 test('won client needs confirmed payment evidence', () => {
   assert.ok(validate({ ...base(), prospects: [prospect({ status: 'won' })] }).some((x) => x.includes('won requires')));
-  const s = { ...base(), prospects: [prospect({ status: 'won', monthlyPaymentINR: 25000, startDate: '2026-12-22', paymentEvidenceUrl: 'https://payments.example/receipt/1' })] };
+  const s = { ...base(), prospects: [prospect({ status: 'won', outreachApproval: { approvedByOwner: true, issueUrl: 'https://github.com/example/repo/issues/9' }, monthlyPaymentINR: 25000, startDate: '2026-12-22', paymentEvidenceUrl: 'https://payments.example/receipt/1' })] };
   assert.deepEqual(validate(s), []);
 });
 
