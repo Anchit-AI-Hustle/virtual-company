@@ -4,10 +4,466 @@
     "payingClients": 15
   },
   "offer": {
-    "status": "not_defined"
+    "status": "draft",
+    "nicheId": "wp-care-plan",
+    "name": "WordPress Care Plan",
+    "promise": "Your WordPress site kept updated, backed up and checked every week, with a plain-English report each month.",
+    "buyer": "Owner or manager of an Indian small business or professional firm with a WordPress brochure site of up to about 20 pages and no in-house developer.",
+    "problem": "The site runs an outdated WordPress core and plugins, which wordpress.org says is not maintained, has no tested backup, and nobody checks whether pages and the enquiry form still work after changes.",
+    "deliverables": [
+      "Weekly core, plugin and theme updates, each batch preceded by a full backup stored in storage the client owns",
+      "After every update batch: visual check of the home, service and contact pages and a test submission of the enquiry form",
+      "Monthly check for broken links, failed form deliveries and unknown admin users",
+      "Monthly plain-English report of what was updated, what was checked and what needs a decision",
+      "Up to 30 minutes of small text or image edits per month",
+      "Email support with a reply within 2 business days"
+    ],
+    "cadence": "Weekly updates and checks; monthly report; month-to-month, cancel any time",
+    "exclusions": [
+      "Malware or hacked-site recovery (quoted separately)",
+      "Redesigns, new pages, new features or custom code",
+      "Hosting, domains and premium plugin or theme licences (client pays these directly)",
+      "WooCommerce or other online stores and membership sites",
+      "SEO rankings, traffic or lead outcomes, which are not promised",
+      "Round-the-clock emergency response"
+    ],
+    "capacity": "15 sites at most. Webueno estimates 3 to 6 hours of careful monthly work for a small site, so 15 sites is about 45 to 90 hours a month for one person.",
+    "proof": "No client results yet. Proof plan: before any pitch, show each prospect the public signal we observed (its generator tag versus the wordpress.org release page), and after the first month share the report format, never a promised outcome.",
+    "competitorPrices": [
+      {
+        "name": "Squadcoders website maintenance (India)",
+        "price": "from Rs 5,000 a month",
+        "sourceUrl": "https://squadcoders.com/guides/website-maintenance-plan-cost-india/"
+      },
+      {
+        "name": "Bloom Agency maintenance packages (India)",
+        "price": "Rs 36,000 to Rs 99,000 a year",
+        "sourceUrl": "https://bloomagency.in/website-maintenance-packages/"
+      },
+      {
+        "name": "WP Maintenance Agency",
+        "price": "$99, $199 or $349 a month",
+        "sourceUrl": "https://wpmaintenanceagency.com/pricing/"
+      },
+      {
+        "name": "Webueno care plans",
+        "price": "$10, $20 or $60 a month per site, support extra at $42 an hour",
+        "sourceUrl": "https://webueno.com/wordpress-maintenance-cost/"
+      }
+    ],
+    "proposedPrice": {
+      "amountINR": 3999,
+      "period": "month",
+      "requiresOwnerApproval": true,
+      "rationale": "Below the Rs 5,000 Indian entry price and inside the Rs 3,000 to Rs 8,250 monthly range implied by Bloom Agency, for a one-person service with no track record yet. USD is not shown because Finance has not recorded a rate today."
+    },
+    "purchasable": false,
+    "pricingApproval": null,
+    "tiers": null,
+    "tiersNote": "One tier only: no second or third scope has a defensible separate price yet."
   },
-  "prospects": [],
+  "prospects": [
+    {
+      "id": "realwax-industries",
+      "status": "researched",
+      "businessName": "RealWax Industries",
+      "website": "https://www.realwax.in/",
+      "sourceUrl": "https://www.realwax.in/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 3.9.40 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Textile auxiliaries maker, incorporated 2004, part of Decora Group.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 5,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "c-bia",
+      "status": "researched",
+      "businessName": "C-BIA for Business Analytics",
+      "website": "https://c-bia.com/",
+      "sourceUrl": "https://c-bia.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 4.5.32 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Pune business analytics firm. Tech firm, so it may prefer to fix this in house.",
+      "contactRole": "Leadership team (site has a Leadership and Team page)",
+      "fitScore": 3,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "contours-consulting-engineers",
+      "status": "researched",
+      "businessName": "Contours Consulting Engineers",
+      "website": "https://www.contoursconsulting.com/",
+      "sourceUrl": "https://www.contoursconsulting.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 4.9 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Turnkey design and engineering services firm.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 5,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "saravi-consultants",
+      "status": "researched",
+      "businessName": "Saravi Consultants",
+      "website": "https://saraviconsultants.com/",
+      "sourceUrl": "https://saraviconsultants.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 4.9.26 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Gurugram SAP and technology consulting firm. Tech firm, so it may prefer to fix this in house.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 3,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "fimosys",
+      "status": "researched",
+      "businessName": "FimoSys",
+      "website": "https://fimosys.com/",
+      "sourceUrl": "https://fimosys.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 5.7.2 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Payroll processing and HR management services provider.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 4,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "emblaze-training",
+      "status": "researched",
+      "businessName": "Emblaze Training & Services",
+      "website": "https://emblazetraining.com/",
+      "sourceUrl": "https://emblazetraining.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 6.2.4 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Corporate training and recruitment assistance firm; footer copyright reads 2024.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 4,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "srg-architects",
+      "status": "researched",
+      "businessName": "Spatial Research Group Architects",
+      "website": "https://srgarchitects.in/",
+      "sourceUrl": "https://srgarchitects.in/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 6.5.15 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Architecture firm in Faridabad (Delhi NCR) and Lucknow.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 4,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "one-idea",
+      "status": "researched",
+      "businessName": "One iDea",
+      "website": "https://oneidea1.com/",
+      "sourceUrl": "https://oneidea1.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 6.6.12 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Brand leadership and digital branding consultancy. Marketing firm, so it may maintain its own site.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 2,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "tiroha-stratedge",
+      "status": "researched",
+      "businessName": "Tiroha Stratedge Pvt Ltd",
+      "website": "https://tirohastratedge.com/",
+      "sourceUrl": "https://tirohastratedge.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 6.8.13 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Business solutions company; footer copyright reads 2025.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 3,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "studio-asa",
+      "status": "researched",
+      "businessName": "Studio AsA",
+      "website": "https://studioasa.in/",
+      "sourceUrl": "https://studioasa.in/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 6.8.13 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Pune commercial interior design and office fit-out studio.",
+      "contactRole": "Founder and principal architect (role named on the homepage)",
+      "fitScore": 4,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "timber-tweak-designz",
+      "status": "researched",
+      "businessName": "Timber Tweak Designz",
+      "website": "https://timbertweakdesignz.com/",
+      "sourceUrl": "https://timbertweakdesignz.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 7.0.9 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Malleshwaram, Bengaluru interior design studio.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 3,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "visionary-consultancy",
+      "status": "researched",
+      "businessName": "Visionary Consultancy",
+      "website": "https://visionaryconsultancy.in/",
+      "sourceUrl": "https://visionaryconsultancy.in/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 7.0.9 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Pune commercial real estate firm (office and retail spaces).",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 3,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "mpg-engineering",
+      "status": "researched",
+      "businessName": "MPG Engineering Consultancy Pvt Ltd",
+      "website": "https://www.mpgindia.in/",
+      "sourceUrl": "https://www.mpgindia.in/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 7.1.5 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Noida highway and bridge project consultancy; footer copyright reads 2023. Only one release behind, so the need is weaker.",
+      "contactRole": "Business development (site lists a bd@ address)",
+      "fitScore": 2,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "arielle-sourcing",
+      "status": "researched",
+      "businessName": "Arielle Sourcing Pvt Ltd",
+      "website": "https://www.ariellesourcing.com/",
+      "sourceUrl": "https://www.ariellesourcing.com/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 7.1.5 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Noida lifestyle products sourcing agency founded 2008; footer copyright reads 2024. Only one release behind, so the need is weaker.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 2,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    },
+    {
+      "id": "school-estate-coorg",
+      "status": "researched",
+      "businessName": "School Estate",
+      "website": "https://schoolestate.in/",
+      "sourceUrl": "https://schoolestate.in/",
+      "problem": "Homepage source (opened 22 Dec 2026) declares WordPress 7.0.9 in its generator tag; wordpress.org says only the latest 7.2 series is safe and actively maintained (https://wordpress.org/download/releases/). Heritage homestay in Coorg; the site also runs WooCommerce. WooCommerce stores are excluded from the draft offer, so fit is low.",
+      "contactRole": "Owner or director (no named role published; enquiry form or email on the contact page)",
+      "fitScore": 2,
+      "observedAt": "2026-12-22",
+      "leadSource": "public website source and web search"
+    }
+  ],
   "payments": [],
   "toolCosts": [],
-  "updatedAt": "2026-12-22T16:24:00.411Z"
+  "updatedAt": "2026-12-22T16:26:37.807Z",
+  "market": {
+    "researchedAt": "2026-12-22",
+    "researchedBy": "research (Market Scout)",
+    "scoringNote": "Each axis 1 to 5, higher is better. deliveryRisk is inverted: 5 means the lowest delivery risk. Monthly buyer search volumes were not measured (no free keyword tool used), so searchReach reflects how far a buyer can be found and evidenced from public sources, not a search count. Every source listed was opened this cycle.",
+    "niches": [
+      {
+        "id": "wp-care-plan",
+        "name": "WordPress care plan for small-business sites (updates, backups, checks, monthly report)",
+        "decision": "selected",
+        "scores": {
+          "buyerUrgency": 3,
+          "abilityToPay": 4,
+          "repeatNeed": 5,
+          "proofOfDemand": 4,
+          "deliveryRepeatability": 5,
+          "searchReach": 3,
+          "deliveryRisk": 3
+        },
+        "total": 27,
+        "evidence": "Agencies publish monthly plans at $99, $199 and $349 (wpmaintenanceagency.com). Webueno puts small business brochure sites at $50 to $250 a month and freelancer retainers at $50 to $300. Indian providers list Rs 5,000 a month (squadcoders.com) and Rs 36,000 to Rs 99,000 a year (bloomagency.in). W3Techs: WordPress runs 37.6% of all websites. wordpress.org: only the latest 7.2 series is safe and actively maintained, so an outdated site is publicly visible in its generator tag, which gives evidence-backed prospecting. An Upwork client paid hourly to recover a site neglected for 5 months. ManageWP offers a free tier for unlimited sites, so delivery needs no paid tools.",
+        "disconfirming": "Cheap automated plans exist at $10 a month (Webueno), and many hosts bundle updates. The Upwork maintenance job drew 50+ proposals, so supply is crowded and was one-off, not recurring. Urgency is low until a site breaks. Delivery needs admin access to client sites, and a bad update can take a site down.",
+        "sources": [
+          "https://wpmaintenanceagency.com/pricing/",
+          "https://webueno.com/wordpress-maintenance-cost/",
+          "https://squadcoders.com/guides/website-maintenance-plan-cost-india/",
+          "https://bloomagency.in/website-maintenance-packages/",
+          "https://w3techs.com/technologies/details/cm-wordpress",
+          "https://wordpress.org/download/releases/",
+          "https://managewp.com/pricing",
+          "https://www.upwork.com/freelance-jobs/apply/WordPress-Site-Maintenance-and-Optimization_~022130015968694876914/"
+        ]
+      },
+      {
+        "id": "podcast-editing",
+        "name": "Podcast audio and video editing on a weekly retainer",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 4,
+          "abilityToPay": 3,
+          "repeatNeed": 5,
+          "proofOfDemand": 4,
+          "deliveryRepeatability": 3,
+          "searchReach": 2,
+          "deliveryRisk": 4
+        },
+        "total": 25,
+        "evidence": "Pristine Podcasts lists audio-only editing at $80 to $180 per 60 minute episode and its own full package at $249 per episode. An ongoing Upwork post from a UK client (49 hires) pays $15 to $30 an hour.",
+        "disconfirming": "Offshore marketplace rates ($15 to $30 an hour) compress price. Quality depends on editorial judgement (hooks, pacing) that is hard to standardise, the best AI editing tools are paid, and a prospect need cannot be evidenced from public pages without subjective listening.",
+        "sources": [
+          "https://pristinepodcasts.com/blog/podcast-video-editing-cost",
+          "https://www.upwork.com/freelance-jobs/apply/Podcast-Editor-for-Squadcast-Riverside_~022115202984019099333/"
+        ]
+      },
+      {
+        "id": "bookkeeping",
+        "name": "Monthly bookkeeping for small businesses",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 3,
+          "abilityToPay": 5,
+          "repeatNeed": 5,
+          "proofOfDemand": 4,
+          "deliveryRepeatability": 4,
+          "searchReach": 2,
+          "deliveryRisk": 1
+        },
+        "total": 24,
+        "evidence": "US small businesses pay $300 to $1,200 a month; basic categorising and reconciliation runs $200 to $500 (outsourcedaccountants.us).",
+        "disconfirming": "Highest delivery risk: errors carry financial and tax consequences, the work needs bank and ledger access, and it sits next to regulated accounting work the constitution tells us to avoid.",
+        "sources": [
+          "https://outsourcedaccountants.us/bookkeeping-costs-for-small-business/"
+        ]
+      },
+      {
+        "id": "shopify-catalog",
+        "name": "Shopify product listing and catalog management",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 3,
+          "abilityToPay": 3,
+          "repeatNeed": 4,
+          "proofOfDemand": 3,
+          "deliveryRepeatability": 5,
+          "searchReach": 2,
+          "deliveryRisk": 4
+        },
+        "total": 24,
+        "evidence": "FHAVI lists ongoing product management at $149 to $399 a month and uploads at $1.50 to $8 per product.",
+        "disconfirming": "Highly commoditised offshore work billed per product; the observed need (poor listings) is subjective and the buyer pool is narrower than WordPress.",
+        "sources": [
+          "https://fhavi.net/services/product-management"
+        ]
+      },
+      {
+        "id": "gbp-india",
+        "name": "Google Business Profile management for Indian local businesses",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 2,
+          "abilityToPay": 1,
+          "repeatNeed": 4,
+          "proofOfDemand": 3,
+          "deliveryRepeatability": 5,
+          "searchReach": 3,
+          "deliveryRisk": 4
+        },
+        "total": 22,
+        "evidence": "An IndiaMART listing prices GBP set up and management at Rs 1,000 a month. Local agencies such as One Digi Global sell GBP optimisation and review workflows.",
+        "disconfirming": "Ability to pay is very low (Rs 1,000 a month), so 15 clients would earn little; posting and replying publicly in a client name needs careful approval each time.",
+        "sources": [
+          "https://www.indiamart.com/proddetail/google-business-profile-set-up-2856535624473.html",
+          "https://onedigiglobal.com/gmb-optimization"
+        ]
+      },
+      {
+        "id": "review-replies",
+        "name": "Managed Google review responses",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 3,
+          "abilityToPay": 2,
+          "repeatNeed": 5,
+          "proofOfDemand": 3,
+          "deliveryRepeatability": 5,
+          "searchReach": 2,
+          "deliveryRisk": 3
+        },
+        "total": 23,
+        "evidence": "RecensioAI sells AI review replies at EUR 77 a month and a human-managed tier at EUR 249 a month.",
+        "disconfirming": "Software with AI replies undercuts a manual service; replies speak publicly for the client, which raises delivery risk.",
+        "sources": [
+          "https://recensioai.com/blog/google-review-management-software"
+        ]
+      },
+      {
+        "id": "seo-blog-content",
+        "name": "Monthly SEO blog article packages",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 2,
+          "abilityToPay": 2,
+          "repeatNeed": 4,
+          "proofOfDemand": 3,
+          "deliveryRepeatability": 4,
+          "searchReach": 2,
+          "deliveryRisk": 3
+        },
+        "total": 20,
+        "evidence": "Human-written articles are still sold (theseoagent.ai compares agency rates).",
+        "disconfirming": "An AI tool sells up to 30 articles a month for $99, about $3.30 a post, so the price floor has collapsed; outcomes depend on rankings we cannot promise.",
+        "sources": [
+          "https://www.theseoagent.ai/features/seo-content-writing-services"
+        ]
+      },
+      {
+        "id": "video-repurposing",
+        "name": "Short-form clips repurposed from long videos and podcasts",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 2,
+          "abilityToPay": 2,
+          "repeatNeed": 4,
+          "proofOfDemand": 2,
+          "deliveryRepeatability": 4,
+          "searchReach": 2,
+          "deliveryRisk": 4
+        },
+        "total": 20,
+        "evidence": "Editing agencies charge $500 to $5,000 a month (cliphaus.net).",
+        "disconfirming": "AI clipping tools cost $20 to $100 a month (cliphaus.net). On NanoCorp, 35 AI-run businesses started in this niche and none has made a real sale.",
+        "sources": [
+          "https://cliphaus.net/blog/best-video-repurposing-services",
+          "https://www.nanocorp.so/companies/ideas/video-repurposing-and-short-clips"
+        ]
+      },
+      {
+        "id": "amazon-listings",
+        "name": "Amazon listing optimisation retainer",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 3,
+          "abilityToPay": 4,
+          "repeatNeed": 3,
+          "proofOfDemand": 3,
+          "deliveryRepeatability": 3,
+          "searchReach": 2,
+          "deliveryRisk": 2
+        },
+        "total": 20,
+        "evidence": "Small-seller retainers run about $450 to $1,800 a month (xneeti.com).",
+        "disconfirming": "Needs Seller Central access where mistakes affect account health, buyers judge on sales outcomes we cannot promise, and the work is specialised.",
+        "sources": [
+          "https://xneeti.com/blog/amazon-seo-pricing"
+        ]
+      },
+      {
+        "id": "newsletter-management",
+        "name": "Done-for-you email newsletter for small businesses",
+        "decision": "rejected",
+        "scores": {
+          "buyerUrgency": 2,
+          "abilityToPay": 3,
+          "repeatNeed": 5,
+          "proofOfDemand": 3,
+          "deliveryRepeatability": 4,
+          "searchReach": 2,
+          "deliveryRisk": 4
+        },
+        "total": 23,
+        "evidence": "US small businesses pay freelancers $150 to $600 per newsletter issue (designflux.net).",
+        "disconfirming": "Low urgency, and the observed need (no newsletter) is not evidence that a business wants one.",
+        "sources": [
+          "https://designflux.net/how-much-does-email-newsletter-design-cost/"
+        ]
+      }
+    ],
+    "selectedNicheId": "wp-care-plan",
+    "selectionReason": "Highest total (27 of 35) with the strongest sourced evidence: published monthly prices in India and abroad, a buyer pool of 37.6% of all websites, zero-spend delivery on a free tool tier, and a need that is publicly verifiable per prospect (a generator tag older than the 7.2 series wordpress.org says is the only safe one). Risks kept in view: low urgency, crowded and cheap automated competition, and admin access to client sites. Bookkeeping pays more but was rejected for delivery and regulatory risk."
+  }
 }
