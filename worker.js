@@ -11,6 +11,10 @@
 // is pending right now (per the page's own data.json), the optional OWNER_PASSCODE is honoured,
 // and only signed WhatsApp deliveries from the owner's own number are stored.
 
+import { handle, ownerMayDecide } from './business/api.mjs';
+import { migrate } from './business/schema.mjs';
+import { tick } from './business/engine.mjs';
+
 const json = (status, obj) =>
   new Response(JSON.stringify(obj), {
     status,
@@ -75,6 +79,10 @@ async function decide(request, env, origin) {
     await new Promise((r) => setTimeout(r, 800)); // slows down guessing
     return json(401, { error: 'wrong passcode' });
   }
+  // Once the owner has signed in on /business, only a signed-in owner can answer decisions.
+  let allowed;
+  try { allowed = await ownerMayDecide(request, env); } catch (e) { return json(503, { error: 'could not check your sign-in' }); }
+  if (!allowed) return json(401, { error: 'sign in first', signIn: true });
   const bad = validRequest(body);
   if (bad) return json(400, { error: bad });
   let open;
@@ -240,10 +248,18 @@ async function health(env, origin) {
 }
 
 export default {
-  async fetch(request, env) {
+  // Cloudflare calls this every five minutes, whether or not anyone has HQ open.
+  async scheduled(event, env) {
+    if (!env.DB) throw new Error('The business database is not connected');
+    await migrate(env.DB);
+    console.log('tick', JSON.stringify(await tick(env)));
+  },
+
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    if (path === '/api/biz' || path.startsWith('/api/biz/')) return handle(request, env, ctx);
     if (path === '/api/health') return health(env, url.origin);
     if (path === '/api/decide') {
       if (request.method !== 'POST') return json(405, { error: 'use POST' });

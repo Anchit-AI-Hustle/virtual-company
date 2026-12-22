@@ -65,8 +65,8 @@
   @media (max-width: 519px) { #name { display: none; } .office-bar .now { font-size: 0.75rem; } }
 
   .nav { grid-area: tabs; display: flex; background: var(--sheet); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
-  .nav button { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 0; background: none; font-size: 0.6875rem; font-weight: 600; color: var(--ink-soft); cursor: pointer; position: relative; min-height: 44px; }
-  .nav button svg { width: 22px; height: 22px; }
+  .nav button, .nav a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 0; background: none; font-size: 0.6875rem; font-weight: 600; color: var(--ink-soft); cursor: pointer; position: relative; min-height: 44px; text-decoration: none; }
+  .nav button svg, .nav a svg { width: 22px; height: 22px; }
   .nav button[aria-current="page"] { color: var(--ink); }
   .nav button[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 25%; right: 25%; height: 3px; border-radius: 0 0 3px 3px; background: var(--ink); }
   .badge { position: absolute; top: 6px; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--you); color: var(--ink); font-size: 0.6875rem; line-height: 18px; text-align: center; }
@@ -79,7 +79,7 @@
   @media (min-width: 900px) {
     .app { grid-template-columns: var(--rail) 1fr; grid-template-rows: var(--top) 1fr; grid-template-areas: "top top" "tabs main"; }
     .nav { flex-direction: column; justify-content: flex-start; gap: 4px; padding: 10px 8px; border-top: 0; border-right: 1px solid var(--line); }
-    .nav button { flex: none; min-height: 64px; border-radius: 12px; font-size: 0.75rem; }
+    .nav button, .nav a { flex: none; min-height: 64px; border-radius: 12px; font-size: 0.75rem; }
     .nav button[aria-current="page"] { background: var(--paper); }
     .nav button[aria-current="page"]::before { top: 14px; bottom: 14px; left: -8px; right: auto; width: 3px; height: auto; border-radius: 0 3px 3px 0; }
     .iconbtn .lbl { display: inline; }
@@ -318,6 +318,7 @@
     <button type="button" data-view="pipeline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Pipeline</button>
     <button type="button" data-view="activity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Activity</button>
     <button type="button" data-view="money"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h10M7 9h10M9 5c5 0 6 2 6 4s-2 4-6 4l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Money</button>
+    <a href="/business"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Business</a>
   </nav>
 
   <main class="main with-side" id="main">
@@ -645,6 +646,7 @@
             .then(function (res) {
               guide.textContent = ''; btn.disabled = false;
 if (res.status === 200) { given[n] = res.j.answer || { issue: n, answer: word, note: '', at: new Date().toISOString() }; render(applyAnswers(data)); return; }
+              if (res.status === 401 && res.j.signIn) { var sl = el('li'); sl.appendChild(document.createTextNode('This device is not signed in. ')); var sa = el('a', null, 'Sign in here'); sa.href = '/business'; sl.appendChild(sa); sl.appendChild(document.createTextNode(', then come back and answer.')); guide.appendChild(sl); return; }
               if (res.status === 401) { var had = !!pass; try { localStorage.removeItem('hq-owner-passcode'); } catch (e) { /* private mode */ } if (had) guide.appendChild(el('li', null, 'That passcode is not right. Try again.')); askPasscode(word, btn); return; }
               if (res.status === 409) { guide.appendChild(el('li', null, 'Not saved: ' + res.j.error + '.')); return; }
               var l = el('li'); l.appendChild(document.createTextNode('HQ could not send it (' + (res.j.error || res.status) + '). ')); var a = el('a', null, 'Answer on GitHub instead'); a.href = u + '#new_comment_field'; a.target = '_blank'; a.rel = 'noopener'; l.appendChild(a); guide.appendChild(l);

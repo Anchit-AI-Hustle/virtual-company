@@ -8,5 +8,8 @@
   "keep_vars": true,
   "assets": { "directory": "./hq/public", "binding": "ASSETS" },
   "kv_namespaces": [{ "binding": "ANSWERS", "id": "37d118a65bda4b84ac4e264d722a3434" }],
+  // The business database. Cloudflare creates it on the first deploy and keeps it linked by name.
+  "d1_databases": [{ "binding": "DB", "database_name": "virtual-company-business" }],
+  "triggers": { "crons": ["*/5 * * * *"] },
   "observability": { "enabled": true }
 }
