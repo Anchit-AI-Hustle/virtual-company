@@ -84,7 +84,28 @@ jobs:
         if: always()
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/collect-answers.js
+        run: |
+          git fetch -q origin main && git reset -q --hard origin/main
+          node scripts/collect-answers.js
+          git add company/approvals
+          git diff --cached --quiet && exit 0
+          node scripts/validate.js
+          node scripts/build-hq.js >/dev/null
+          git config user.name "watchdog"
+          git config user.email "watchdog@users.noreply.github.com"
+          git add hq/public/data.json hq/public/history.json
+          git commit -q -m "Owner's answers: decisions marked as answered"
+          for i in 1 2 3 4; do
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node scripts/collect-answers.js && node scripts/build-hq.js >/dev/null
+            git add company/approvals hq/public/data.json hq/public/history.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Owner's answers: decisions marked as answered"
+            sleep $((i*5))
+          done
+          exit 1
       - name: Keep waiting decisions open (closing an issue is not an answer)
         if: always()
         env:

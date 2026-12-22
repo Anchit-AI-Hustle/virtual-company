@@ -219,6 +219,8 @@ function validate(dir) {
     if (a.status === 'pending') for (const f of ['title', 'why', 'youDo']) if (typeof a[f] !== 'string' || !a[f].trim()) err('approval', `${tag}: a pending decision needs a plain ${f} for the owner`);
     if (a.title && a.title.length > 70) err('approval', `${tag}: title must be 70 characters or fewer`);
     if ((a.status === 'approved' || a.status === 'rejected') && (a.decidedBy !== 'owner' || !a.decidedAt)) err('approval', `${tag}: only the owner can decide an approval`);
+    if (a.carriedOut && (!a.carriedOut.at || !(a.carriedOut.result || '').trim())) err('approval', `${tag}: carriedOut needs at and a plain result`);
+    if (a.choices && !(Array.isArray(a.choices.options) && a.choices.options.length > 1 && (a.choices.label || '').trim())) err('approval', `${tag}: choices needs a label and at least two options`);
     if (a.status === 'pending' && (a.decidedBy || a.decidedAt)) err('approval', `${tag}: pending approval cannot carry a decision`);
   }
 

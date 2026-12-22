@@ -48,9 +48,11 @@
   details.report li { margin: 3px 0; line-height: 1.45; overflow-wrap: anywhere; }
   .asksh { margin: 18px 0 8px; font-size: 1.0625rem; }
   .ask.done { border-left-color: #0B7A5E; background: #F1F7F3; }
+  .ask.answered { border-left-color: #3F6FD8; background: #EEF3FC; }
+  .ask .pick { display: block; width: 100%; max-width: 320px; min-height: 44px; margin-top: 6px; padding: 8px 10px; font: inherit; border: 1px solid #8894A9; border-radius: 10px; background: #fff; }
   .ask .chosen { font-weight: 700; margin: 4px 0; }
   table.cohorts tr.pick td { font-weight: 700; background: #E6F4EE; }
-  .ask .step2 { margin: 12px 0 6px; font-weight: 700; }
+  .ask .step2 { display: block; margin: 12px 0 6px; font-weight: 700; }
   .ask .howto input.pass { display: block; width: 100%; max-width: 320px; margin: 6px 0 8px; padding: 10px 12px; font: inherit; border: 1px solid #C9C4B8; border-radius: 10px; }
   .ask .howto li.done { font-weight: 700; color: #0B5E47; }
   .ask .howto { margin: 10px 0 0; padding-left: 20px; font-size: 0.9375rem; line-height: 1.5; background: #F6F4EE; border-radius: 10px; padding: 10px 12px 10px 30px; }
@@ -529,7 +531,45 @@
     box.appendChild(el('h3', 'asksh', 'Needs you'));
     if (!d.approvals.length) box.appendChild(el('p', 'empty', 'Nothing needs you. The agents decide everything themselves after checking how realistic and profitable each option is. Something only lands here when it truly needs your own login or ID.'));
     else renderPending(d, box, nx);
+    renderAnswered(d, box, nx);
     renderDecided(d, box);
+  }
+  // Decisions the owner has answered: off the waiting list at once, shown here until and after
+  // the agents have done what the answer asks for.
+  function renderAnswered(d, box, nx) {
+    var list = d.answered || [];
+    if (!list.length) return;
+    box.appendChild(el('h3', 'asksh', 'You answered'));
+    var ul = el('ul', 'asks');
+    list.forEach(function (a) {
+      var li = el('li', 'ask answered');
+      li.appendChild(el('h3', null, a.title));
+      li.appendChild(el('p', 'when later', (a.status === 'approved' ? 'Approved ' : 'You said no ') + when(a.decidedAt)));
+      if (a.ownerNote) li.appendChild(el('p', null, 'Your note: ' + a.ownerNote));
+      li.appendChild(el('p', 'chosen', a.carriedOut ? 'Done: ' + a.carriedOut.result : 'Being carried out. The agents act on it in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.'));
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+  }
+  // Answers given on HQ but not yet in the books (they arrive within about 15 minutes).
+  var given = {};
+  function issueOf(a) { return Number(((a.issueUrl || '').match(/\/issues\/(\d+)/) || [])[1]) || 0; }
+  function applyAnswers(d) {
+    var waiting = [], done = (d.answered || []).slice();
+    d.approvals.forEach(function (a) {
+      var g = given[issueOf(a)];
+      if (g) done.unshift({ id: a.id, title: a.title, status: g.answer === 'approve' ? 'approved' : 'rejected', decidedAt: g.at, ownerNote: g.note, carriedOut: null });
+      else waiting.push(a);
+    });
+    return Object.assign({}, d, { approvals: waiting, answered: done });
+  }
+  function loadAnswers(d) {
+    var issues = d.approvals.map(issueOf).filter(Boolean);
+    if (!issues.length) return Promise.resolve(d);
+    return json('/api/answers?issues=' + issues.join(','), { cache: 'no-store' })
+      .then(function (r) { r.answers.forEach(function (g) { given[g.issue] = g; }); })
+      .catch(function () { /* the list still works; it updates on the next load */ })
+      .then(function () { return applyAnswers(d); });
   }
   function renderDecided(d, box) {
     var list = d.decisions || [];
@@ -558,7 +598,7 @@
   }
   function renderPending(d, box, nx) {
     var list = d.approvals.slice().sort(function (a, b) { return (b.urgent ? 1 : 0) - (a.urgent ? 1 : 0); });
-    box.appendChild(el('p', 'asksintro', plural(list.length, 'task needs', 'tasks need') + ' your own login or ID. For each one: do the step it asks, then tell the agents yes or no. Your answer is read in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.'));
+    box.appendChild(el('p', 'asksintro', plural(list.length, 'task needs', 'tasks need') + ' you. Press Approve or Say no once. It leaves this list straight away and the agents carry it out in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.'));
     var ul = el('ul', 'asks');
     list.forEach(function (a, i) {
       var li = el('li', 'ask');
@@ -566,12 +606,18 @@
       li.appendChild(el('p', 'when ' + (a.urgent ? 'now' : 'later'), a.urgent ? 'Needed before anything can launch' : 'Can wait until a product is ready'));
       var dl = el('dl');
       function row(k, v) { if (!v) return; dl.appendChild(el('dt', null, k)); dl.appendChild(el('dd', null, v)); }
-      row('Why it matters', a.why); row('Step 1: what you do', a.youDo); row('If you say no', a.ifNo);
+      row('Why it matters', a.why); row('What you decide', a.youDo); row('If you say no', a.ifNo);
       row('Cost', typeof a.costINR === 'number' && a.costINR > 0 ? inr(a.costINR) : 'Free');
       li.appendChild(dl);
       var u = safeUrl(a.issueUrl);
       if (u) {
-        li.appendChild(el('p', 'step2', 'Step 2: tell the agents your answer'));
+        // Some decisions need one more detail with the yes, such as which channel to use.
+        var pick = null;
+        if (a.choices) {
+          var pl = el('label', 'step2', a.choices.label); pick = el('select', 'pick');
+          [''].concat(a.choices.options).forEach(function (o) { var op = el('option', null, o || 'Choose one'); op.value = o; pick.appendChild(op); });
+          pl.appendChild(pick); li.appendChild(pl);
+        }
         var act = el('p', 'actions');
         var guide = el('ol', 'howto'); guide.hidden = true;
         var n = Number((u.match(/\/issues\/(\d+)/) || [])[1]);
@@ -586,6 +632,7 @@
         }
         function answer(word, btn) {
           return function () {
+            if (word === 'approve' && pick && !pick.value) { guide.textContent = ''; guide.hidden = false; guide.appendChild(el('li', null, 'Choose an option above first.')); pick.focus(); return; }
             var pass = null; try { pass = localStorage.getItem('hq-owner-passcode'); } catch (e) { pass = null; }
             guide.textContent = ''; guide.hidden = false;
             send(word, pass, btn);
@@ -593,13 +640,13 @@
         }
         function send(word, pass, btn) {
           guide.textContent = ''; guide.appendChild(el('li', null, 'Sending...')); btn.disabled = true;
-          fetch('/api/decide', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-owner-passcode': pass || '' }, body: JSON.stringify({ issue: n, answer: word }) })
+          fetch('/api/decide', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-owner-passcode': pass || '' }, body: JSON.stringify({ issue: n, answer: word, note: word === 'approve' && pick ? pick.value : '' }) })
             .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
             .then(function (res) {
               guide.textContent = ''; btn.disabled = false;
-              if (res.status === 200) { guide.appendChild(el('li', 'done', (word === 'approve' ? 'Approved' : 'Answered no') + '. It reaches the agents within 15 minutes, and they act on it in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.')); return; }
+if (res.status === 200) { given[n] = res.j.answer || { issue: n, answer: word, note: '', at: new Date().toISOString() }; render(applyAnswers(data)); return; }
               if (res.status === 401) { var had = !!pass; try { localStorage.removeItem('hq-owner-passcode'); } catch (e) { /* private mode */ } if (had) guide.appendChild(el('li', null, 'That passcode is not right. Try again.')); askPasscode(word, btn); return; }
-              if (res.status === 409) { guide.appendChild(el('li', 'done', 'Already answered. This list updates after the next work session.')); return; }
+              if (res.status === 409) { guide.appendChild(el('li', null, 'Not saved: ' + res.j.error + '.')); return; }
               var l = el('li'); l.appendChild(document.createTextNode('HQ could not send it (' + (res.j.error || res.status) + '). ')); var a = el('a', null, 'Answer on GitHub instead'); a.href = u + '#new_comment_field'; a.target = '_blank'; a.rel = 'noopener'; l.appendChild(a); guide.appendChild(l);
             })
             .catch(function () { btn.disabled = false; guide.textContent = ''; guide.appendChild(el('li', null, 'No connection. Try again in a moment.')); });
@@ -611,7 +658,6 @@
       ul.appendChild(li);
     });
     box.appendChild(ul);
-    box.appendChild(el('p', 'help', 'Already answered? This list updates after the next work session' + (nx ? ' (' + nx + ' IST)' : '') + ', when the agents read your comment. Only comments from your own GitHub account count.'));
   }
 
   // Pipeline
@@ -818,8 +864,11 @@
     latestData()
       .then(function (d) {
         if (!d || !d.office || !d.ventures) throw new Error('bad data');
+        return loadAnswers(d);
+      })
+      .then(function (d) {
         fails = 0;
-        try { if (!data || d.builtAt !== data.builtAt) render(d); else renderStatus(d); }
+        try { if (!data || d.builtAt !== data.builtAt || d.approvals.length !== data.approvals.length) render(d); else renderStatus(d); }
         catch (err) { if (window.console) console.warn('HQ could not draw this update', err); return; }
         save(d);
       })

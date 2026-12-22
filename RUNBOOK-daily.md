@@ -32,7 +32,8 @@ if not, start the keeper: `gh api -X POST repos/Anchit-AI-Hustle/virtual-company
 
 ## 2. Decide and staff the pods (`ceo`, Arya)
 
-Follow `agents/ceo.md`: read the owner's decisions on approval issues, apply kill rules, keep
+Follow `agents/ceo.md`: first carry out every answered decision that still has `carriedOut: null`
+in `company/approvals/`, then read the owner's comments on decided issues, apply kill rules, keep
 at least 5 scored ideas (with `research`, Meera, and `legal`, Vikram, screening categories),
 and give every venture being worked its own lead, up to `wip.pods` at once. Commit,
 `bash scripts/push.sh`.

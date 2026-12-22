@@ -5,7 +5,7 @@
   "title": "Let a free tool go live as a 14 day test before the business case",
   "ask": "Amend CLAUDE.md so a screened idea may put one free, labelled demand-test tool live on its subdomain for 14 days (after QA, security and legal pass), and the business case then scores distribution from its real search impressions and visits instead of a guess",
   "why": "26 of 26 ventures have been killed and nothing has shipped since 14 Nov. On 28 Nov all three new pods (work-order, change-order, tc-desk) reached validated with 7 or 8 sourced signals each, then failed the case at 18 or 19 of 35 with distribution at 2 every time: a brand new subdomain is assumed unable to outrank vendors, and the gate needs 3. Under search-only reach that guess can never be beaten without real data, so the gate as written stops every idea before any test.",
-  "youDo": "Comment on the linked issue starting with approve to allow the 14 day demand test (the agents then add the rule to CLAUDE.md and agents/ceo.md and run it on the strongest killed idea, work-order), or reject to keep the gates as they are.",
+  "youDo": "Whether one free, clearly labelled test tool may go live for 14 days before the business case. If yes, the agents add the rule and run it on the strongest stopped idea, work-order. If no, the gates stay as they are.",
   "ifNo": "The company keeps screening and killing ideas at the business case. Expect more cycles with nothing live.",
   "urgent": false,
   "costINR": 0,

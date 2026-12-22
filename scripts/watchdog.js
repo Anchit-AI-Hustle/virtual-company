@@ -31,7 +31,7 @@ function assess(s) {
   const add = (id, text) => problems.push({ id, text });
   if (!s.hq || s.hq.status !== 200) add('hq-down', `HQ did not load (${s.hq ? 'HTTP ' + s.hq.status : 'no answer'}).`);
   else if (!/id="stage"|class="plan"|Office/.test(s.hq.body || '')) add('hq-broken', 'HQ loaded but the office page is missing.');
-  else if (s.pageInRepo && s.hq.body !== s.pageInRepo) add('hq-page-behind', 'The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md).');
+  else if (s.pageInRepo && s.hq.body !== s.pageInRepo) add('hq-page-behind', 'The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running (agents/devops.md).');
   let redeploy = false;
   const servedAt = s.data && s.data.json && s.data.json.builtAt;
   const built = typeof servedAt === 'string' ? Date.parse(servedAt) : NaN;

@@ -95,8 +95,15 @@ analysing how realistic and profitable each one is. Never leave a decision waiti
    owner can overturn it by commenting `reject`. `node scripts/validate.js` checks all of this.
 4. Only when the chosen option itself needs the owner's hands (his identity, logins or DNS),
    keep `status: "pending"` with `youDo`, `ifNo`, `urgent` and an issue labelled `needs-owner`
-   whose answer is a comment starting with approve or reject (closing it is not an answer; the
-   watchdog reopens it). Always look first for an option that does not need him.
+   (closing the issue is not an answer; the watchdog reopens it). He answers once, with the
+   Approve and Say no buttons on HQ, so `youDo` says what he is deciding and never sends him to
+   GitHub. When a yes needs one more detail, add `choices: { label, options }` and HQ asks for it
+   with the button; his pick arrives as `ownerNote`. Always look first for an option that does not need him.
+   **Carry out every answer.** The watchdog marks an answered decision `approved` or `rejected`
+   with `carriedOut: null`. First thing each cycle, find every file with `carriedOut: null`, do
+   all of what the answer asks for in that session, then set `carriedOut: { at, result }` with a
+   plain sentence on what now exists or changed. If part of it is blocked, leave it null and say
+   what is missing in the log. Never file the same question again.
 5. Each cycle, read comments on decided issues. A comment from the owner's login starting with
    `reject` overturns the decision: set `status: "overturned"` with `overturnedAt`, undo what
    can be undone, and decide again without that option.

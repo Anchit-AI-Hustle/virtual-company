@@ -618,11 +618,50 @@ test('collect-answers files each HQ answer and WhatsApp message once', async () 
   const comments = { 13: [], 99: [] };
   const github = { comments: async (n) => comments[n], comment: async (n, body) => comments[n].push({ body }), reopen: async () => {}, chatIssue: async () => 99 };
   const first = await collect(root, { fetchImpl, github, base });
-  assert.deepEqual(first, { answers: 1, whatsapp: 1 });
+  assert.deepEqual(first, { answers: 1, whatsapp: 1, settled: 1 });
+  const settled = JSON.parse(fsx.readFileSync(px.join(root, 'company/approvals/a.json'), 'utf8'));
+  assert.strictEqual(settled.status, 'approved'); assert.strictEqual(settled.decidedBy, 'owner'); assert.strictEqual(settled.ownerNote, 'go'); assert.strictEqual(settled.carriedOut, null);
   assert.match(comments[13][0].body, /^approve: go/);
   assert.match(comments[99][0].body, /From Anchit on WhatsApp/);
   const second = await collect(root, { fetchImpl, github, base });
-  assert.deepEqual(second, { answers: 0, whatsapp: 0 });
+  assert.deepEqual(second, { answers: 0, whatsapp: 0, settled: 0 });
+});
+
+test('an answered decision leaves the waiting list; only the owner can answer on GitHub', async () => {
+  const { collect } = require('../scripts/collect-answers.js');
+  const { buildHq } = require('../scripts/build-hq.js');
+  const pend = (id, n) => ({ id, ventureId: null, type: 'account', ask: 'x', title: 'Decide ' + n, why: 'w', youDo: 'y', costINR: 0, status: 'pending', issueUrl: 'https://github.com/x/y/issues/' + n, createdAt: '2026-11-14T03:00:00Z' });
+  const dir = fixture({ approvals: [pend('ap-1', 5), pend('ap-2', 6), pend('ap-3', 7)] });
+  const by = (login, body) => ({ user: { login }, body, created_at: '2026-11-14T05:00:00Z' });
+  const comments = { 5: [by('Owner', 'Approve, by email please')], 6: [by('stranger', 'approve')], 7: [by('owner', '**reject**')] };
+  const github = { comments: async (n) => comments[n], comment: async () => assert.fail('nothing to file'), reopen: async () => {}, chatIssue: async () => 0 };
+  const out = await collect(dir, { fetchImpl: async () => ({ ok: false, status: 404 }), github, base: 'https://hq.test', ownerLogin: 'owner' });
+  assert.strictEqual(out.settled, 2);
+  assert.deepStrictEqual(validate(dir), []);
+  const d = buildHq(dir);
+  assert.deepStrictEqual(d.approvals.map((a) => a.id), ['ap-2'], 'a stranger cannot answer');
+  assert.deepStrictEqual(d.answered.map((a) => [a.id, a.status, a.carriedOut]).sort(), [['ap-1', 'approved', null], ['ap-3', 'rejected', null]]);
+  assert.strictEqual(d.answered.find((a) => a.id === 'ap-1').ownerNote, 'by email please');
+});
+
+test('HQ worker accepts an answer to a decision newer than its own deploy, and shows it back', async () => {
+  const worker = (await import('../worker.js')).default;
+  const kv = new Map();
+  const env = {
+    ANSWERS: { put: async (k, v) => { kv.set(k, v); }, get: async (k, t) => (kv.has(k) ? (t === 'json' ? JSON.parse(kv.get(k)) : kv.get(k)) : null) },
+    ASSETS: { fetch: async () => new Response(JSON.stringify({ approvals: [{ status: 'pending', issueUrl: 'https://github.com/x/y/issues/21' }] })) }
+  };
+  const real = globalThis.fetch;
+  const post = (issue) => worker.fetch(new Request('https://hq.test/api/decide', { method: 'POST', body: JSON.stringify({ issue, answer: 'approve', note: 'LinkedIn' }) }), env, {});
+  try {
+    globalThis.fetch = async () => new Response(JSON.stringify({ approvals: [{ status: 'pending', issueUrl: 'https://github.com/x/y/issues/33' }] }));
+    assert.strictEqual((await post(33)).status, 200, 'the new decision is accepted');
+    assert.strictEqual((await post(21)).status, 409, 'an old one is refused');
+    const back = await (await worker.fetch(new Request('https://hq.test/api/answers?issues=33,21,abc'), env, {})).json();
+    assert.deepStrictEqual(back.answers.map((a) => [a.issue, a.answer, a.note]), [[33, 'approve', 'LinkedIn']]);
+    globalThis.fetch = async () => { throw new Error('offline'); };
+    assert.strictEqual((await post(21)).status, 200, 'falls back to the deployed copy');
+  } finally { globalThis.fetch = real; }
 });
 
 test('watchdog flags a live HQ page that is behind the repo', () => {

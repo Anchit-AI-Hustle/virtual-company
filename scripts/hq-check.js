@@ -59,6 +59,7 @@ function serve() {
   const types = { '.html': 'text/html', '.json': 'application/json', '.js': 'text/javascript' };
   const server = http.createServer((req, res) => {
     const url = req.url.split('?')[0];
+    if (url === '/api/answers') { res.writeHead(200, { 'content-type': 'application/json' }); return res.end('{"answers":[]}'); }
     const file = path.join(pub, url === '/' ? 'index.html' : url);
     if (!file.startsWith(pub) || !fs.existsSync(file)) { res.writeHead(404); return res.end('not found'); }
     res.writeHead(200, { 'content-type': types[path.extname(file)] || 'text/plain' });
@@ -75,6 +76,11 @@ function serve() {
   let failed = false;
   for (const [width, height] of [[390, 844], [820, 1180], [1440, 900]]) {
     const page = await browser.newPage({ viewport: { width, height } });
+    if (!base) { // The page reads GitHub first: give it the local books, so this checks this copy.
+      const reply = (body, type) => (r) => r.fulfill({ body: body(), contentType: type, headers: { 'access-control-allow-origin': '*' } });
+      await page.route('https://api.github.com/**', reply(() => 'a'.repeat(40), 'text/plain'));
+      await page.route('https://raw.githubusercontent.com/**/data.json', reply(() => JSON.stringify(localData()), 'application/json'));
+    }
     const problems = [];
     page.on('console', (m) => { if (m.type() === 'error') problems.push('console: ' + m.text()); });
     page.on('pageerror', (e) => problems.push('pageerror: ' + e.message));
@@ -128,7 +134,7 @@ function serve() {
     // Every section opens from the navigation and never scrolls the page.
     for (const v of ['decisions', 'pipeline', 'activity', 'money']) {
       await page.locator(`.nav button[data-view="${v}"]`).click();
-      const vf = await page.evaluate((v) => ({ shown: !document.getElementById('view-' + v).hidden, scroll: document.documentElement.scrollHeight - window.innerHeight, asks: document.querySelectorAll('.ask:not(.done)').length, done: document.querySelectorAll('.ask.done').length, stations: document.querySelectorAll('.station').length, feed: document.querySelectorAll('#feed li').length }), v);
+      const vf = await page.evaluate((v) => ({ shown: !document.getElementById('view-' + v).hidden, scroll: document.documentElement.scrollHeight - window.innerHeight, asks: document.querySelectorAll('.ask:not(.done):not(.answered)').length, done: document.querySelectorAll('.ask.done').length, stations: document.querySelectorAll('.station').length, feed: document.querySelectorAll('#feed li').length }), v);
       if (!vf.shown) problems.push(v + ' did not open');
       if (vf.scroll > 1) problems.push(v + ' makes the page scroll');
       if (v === 'decisions' && (vf.asks !== want.approvals.length || vf.done !== (want.decisions || []).length)) problems.push(`decisions shows ${vf.asks} of ${want.approvals.length} waiting and ${vf.done} of ${(want.decisions || []).length} decided`);

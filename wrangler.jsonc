@@ -1,0 +1,12 @@
+{
+  // HQ (hq.anchit-tandon.com) runs on Cloudflare: the static page in hq/public plus worker.js.
+  // Cloudflare builds and deploys it on every push to main.
+  "name": "virtual-company",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-01",
+  // Settings added in the Cloudflare dashboard (such as OWNER_PASSCODE) survive a deploy.
+  "keep_vars": true,
+  "assets": { "directory": "./hq/public", "binding": "ASSETS" },
+  "kv_namespaces": [{ "binding": "ANSWERS", "id": "37d118a65bda4b84ac4e264d722a3434" }],
+  "observability": { "enabled": true }
+}

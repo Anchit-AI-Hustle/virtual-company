@@ -9,7 +9,7 @@
   "ifNo": "HQ keeps serving its older page with current data. Every future product release stays blocked; the agents keep researching and building locally.",
   "urgent": true,
   "costINR": 0,
-  "status": "pending",
+  "status": "withdrawn",
   "createdAt": "2026-12-22T16:20:00.000Z",
   "options": [
     {
@@ -37,5 +37,6 @@
       "basis": "This session has no Cloudflare deploy tools and setting up an account needs the owner's identity, which CLAUDE.md forbids the agents to use."
     }
   ],
-  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/32"
+  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/32",
+  "withdrawnReason": "The diagnosis was wrong. HQ is served by the Cloudflare Worker virtual-company, not Vercel (hq.anchit-tandon.com/api/health answers from worker.js), so the Vercel block does not stop HQ. It only stops new products on Vercel, and those can be released on Cloudflare. Nothing here needs the owner."
 }

@@ -64,6 +64,8 @@ function buildHq(dir) {
     },
     decisions: approvals.filter((a) => a.status === 'decided' || a.status === 'overturned').map((a) => ({ id: a.id, title: a.title, status: a.status, why: a.why, options: a.options, decision: a.decision, issueUrl: a.issueUrl })).sort((a, b) => ((b.decision || {}).decidedAt || '').localeCompare((a.decision || {}).decidedAt || '')),
     approvals: approvals.filter((a) => a.status === 'pending').sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || '')),
+    // Answered by the owner since carriedOut exists: null until an agent has done the work.
+    answered: approvals.filter((a) => ['approved', 'rejected'].includes(a.status) && 'carriedOut' in a).map((a) => ({ id: a.id, title: a.title, status: a.status, decidedAt: a.decidedAt, ownerNote: a.ownerNote || null, carriedOut: a.carriedOut, issueUrl: a.issueUrl })).sort((a, b) => b.decidedAt.localeCompare(a.decidedAt)),
     ventures: sorted.map((v) => ({
       id: v.id, title: v.title, oneLiner: v.oneLiner, customer: v.customer, revenueModel: v.revenueModel,
       priceINR: v.priceINR, stage: v.stage, score: (v.score || {}).total || 0, url: v.url, nextAction: v.nextAction,

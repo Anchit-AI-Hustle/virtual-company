@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T16:27:47.935Z",
+  "builtAt": "2026-12-22T16:42:28.180Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -478,95 +478,13 @@
   ],
   "approvals": [
     {
-      "id": "ap-company-11",
-      "ventureId": null,
-      "type": "public-post",
-      "title": "Approve the WordPress Care Plan price and an outreach channel",
-      "ask": "Approve (or change) the draft service offer 'WordPress Care Plan' at Rs 3,999 a month for up to 15 Indian small-business WordPress sites, and name one channel (for example email from an address you choose) through which the agents may draft first messages for your review",
-      "why": "The service lane scored 10 niches on 22 Dec 2026 and selected the WordPress care plan (27 of 35, agency/state.json). Fifteen real Indian businesses whose homepages declare outdated WordPress versions are researched. agency/BOTS.md requires your approval of the exact price and of each outbound channel before any offer is shown or any message is sent.",
-      "youDo": "Comment on the linked issue starting with approve to accept Rs 3,999 a month and say which channel to use, or approve with a different price, or reject to stop the lane on this niche. Nothing is ever sent without your yes on the exact message as well.",
-      "ifNo": "Prospects stay researched only, no drafts are written, and the lane earns nothing.",
-      "urgent": false,
-      "costINR": 0,
-      "status": "pending",
-      "createdAt": "2026-12-22T17:10:00.000Z",
-      "options": [
-        {
-          "option": "Do nothing for now: keep the offer as a draft and only research",
-          "realism": 5,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "No contact means no clients, so no honest profit figure."
-        },
-        {
-          "option": "Owner approves Rs 3,999 a month and one channel; agents draft each first message (under 70 words) for his approval before anything is sent",
-          "realism": 3,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "Indian entry price Rs 5,000 a month (https://squadcoders.com) and Rs 36,000 to Rs 99,000 a year (https://bloomagency.in), sources in agency/state.json. Realism 3 because sending needs the owner's identity. No client has paid yet, so no honest profit figure."
-        },
-        {
-          "option": "Agents contact the 15 businesses themselves without approval",
-          "realism": 1,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": false,
-          "basis": "CLAUDE.md forbids messages to people who did not contact us first without owner approval."
-        }
-      ],
-      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/33"
-    },
-    {
-      "id": "ap-company-10",
-      "ventureId": null,
-      "type": "account",
-      "title": "Unblock the Vercel team: Vercel blocked new deploys for fair use",
-      "ask": "Open the Vercel dashboard for team anchit-ai-hustle, read the fair use notice, and resolve it (wait out the window, contact Vercel support, or change plan only if you choose to spend)",
-      "why": "On 22 Dec 2026 at 16:14 UTC a production deploy of venture-hq returned 402 resource_creation_blocked: 'Your Team exceeded our fair use limits and has been blocked.' HQ still loads (HTTP 200) and reads live data from GitHub, but its page code is behind the repo, and no new product can be released until the block is lifted.",
-      "youDo": "Comment on the linked issue starting with approve once the Vercel team can create deployments again (the agents then redeploy HQ and confirm READY), or reject to tell the agents to keep HQ as it is and plan releases elsewhere.",
-      "ifNo": "HQ keeps serving its older page with current data. Every future product release stays blocked; the agents keep researching and building locally.",
-      "urgent": true,
-      "costINR": 0,
-      "status": "pending",
-      "createdAt": "2026-12-22T16:20:00.000Z",
-      "options": [
-        {
-          "option": "Do nothing for now: leave HQ on its older page and keep building locally",
-          "realism": 5,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "HQ returns 200 and its data comes from GitHub (CLAUDE.md hosting rules). No release is possible, so no honest profit number."
-        },
-        {
-          "option": "Owner checks the Vercel team in his dashboard and resolves the fair use block without spending",
-          "realism": 3,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "Vercel API error 402 resource_creation_blocked, request iad1::sq5vn-1797955958456-c6e59fefe152, 22 Dec 2026. Only the account owner can see and act on billing and fair use notices. Realism 3 because it needs his login."
-        },
-        {
-          "option": "Move releases to Cloudflare Pages as the primary host",
-          "realism": 1,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "This session has no Cloudflare deploy tools and setting up an account needs the owner's identity, which CLAUDE.md forbids the agents to use."
-        }
-      ],
-      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/32"
-    },
-    {
       "id": "ap-company-6",
       "ventureId": null,
       "type": "public-post",
       "title": "Let a free tool go live as a 14 day test before the business case",
       "ask": "Amend CLAUDE.md so a screened idea may put one free, labelled demand-test tool live on its subdomain for 14 days (after QA, security and legal pass), and the business case then scores distribution from its real search impressions and visits instead of a guess",
       "why": "26 of 26 ventures have been killed and nothing has shipped since 14 Nov. On 28 Nov all three new pods (work-order, change-order, tc-desk) reached validated with 7 or 8 sourced signals each, then failed the case at 18 or 19 of 35 with distribution at 2 every time: a brand new subdomain is assumed unable to outrank vendors, and the gate needs 3. Under search-only reach that guess can never be beaten without real data, so the gate as written stops every idea before any test.",
-      "youDo": "Comment on the linked issue starting with approve to allow the 14 day demand test (the agents then add the rule to CLAUDE.md and agents/ceo.md and run it on the strongest killed idea, work-order), or reject to keep the gates as they are.",
+      "youDo": "Whether one free, clearly labelled test tool may go live for 14 days before the business case. If yes, the agents add the rule and run it on the strongest stopped idea, work-order. If no, the gates stay as they are.",
       "ifNo": "The company keeps screening and killing ideas at the business case. Expect more cycles with nothing live.",
       "urgent": false,
       "costINR": 0,
@@ -599,6 +517,17 @@
         }
       ],
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/21"
+    }
+  ],
+  "answered": [
+    {
+      "id": "ap-company-11",
+      "title": "Approve the WordPress Care Plan price and an outreach channel",
+      "status": "approved",
+      "decidedAt": "2026-12-22T16:39:45Z",
+      "ownerNote": "Email from my Gmail",
+      "carriedOut": null,
+      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/33"
     }
   ],
   "ventures": [

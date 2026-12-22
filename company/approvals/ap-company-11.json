@@ -5,11 +5,11 @@
   "title": "Approve the WordPress Care Plan price and an outreach channel",
   "ask": "Approve (or change) the draft service offer 'WordPress Care Plan' at Rs 3,999 a month for up to 15 Indian small-business WordPress sites, and name one channel (for example email from an address you choose) through which the agents may draft first messages for your review",
   "why": "The service lane scored 10 niches on 22 Dec 2026 and selected the WordPress care plan (27 of 35, agency/state.json). Fifteen real Indian businesses whose homepages declare outdated WordPress versions are researched. agency/BOTS.md requires your approval of the exact price and of each outbound channel before any offer is shown or any message is sent.",
-  "youDo": "Comment on the linked issue starting with approve to accept Rs 3,999 a month and say which channel to use, or approve with a different price, or reject to stop the lane on this niche. Nothing is ever sent without your yes on the exact message as well.",
+  "youDo": "Whether to offer the WordPress Care Plan at Rs 3,999 a month, and which channel the agents may write drafts for. Say no to stop this service. This is not permission to send: you approve each exact message separately.",
   "ifNo": "Prospects stay researched only, no drafts are written, and the lane earns nothing.",
   "urgent": false,
   "costINR": 0,
-  "status": "pending",
+  "status": "approved",
   "createdAt": "2026-12-22T17:10:00.000Z",
   "options": [
     {
@@ -37,5 +37,18 @@
       "basis": "CLAUDE.md forbids messages to people who did not contact us first without owner approval."
     }
   ],
-  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/33"
+  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/33",
+  "choices": {
+    "label": "If yes, which channel may the agents draft for?",
+    "options": [
+      "Email from my Gmail",
+      "LinkedIn",
+      "Email and LinkedIn"
+    ]
+  },
+  "decidedBy": "owner",
+  "decidedAt": "2026-12-22T16:39:45Z",
+  "answer": "Owner chose \"Yes, by email from my Gmail\" on the decision card in the project thread",
+  "ownerNote": "Email from my Gmail",
+  "carriedOut": null
 }
