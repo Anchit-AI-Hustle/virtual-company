@@ -42,3 +42,8 @@ at once. Batch them: one clear ask is better than five small ones.
 
 One number per venture per week: paid orders. Signups second. If a change does not move
 either after a week, undo it or try the next thing, and log what you learned.
+
+
+## Service revenue lane
+
+When the service lane is active, work with the Prospect Researcher and Outreach Writer in `agency/BOTS.md`. Improve the offer page and owned search assets only after the niche and offer are supported by evidence. For each batch, rank 15 real companies by observed need, fit and ability to serve. Save tailored message drafts under 70 words and a four-day follow-up draft. Do not send or publish them: the exact message and channel need owner approval. Measure contacted, replies, qualified prospects, proposals, paid clients, MRR and confirmed revenue from `agency/state.json`; never substitute impressions or verbal interest for sales.
