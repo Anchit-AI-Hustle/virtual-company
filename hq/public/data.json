@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T16:26:48.665Z",
+  "builtAt": "2026-12-22T16:27:47.935Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -477,6 +477,47 @@
     }
   ],
   "approvals": [
+    {
+      "id": "ap-company-11",
+      "ventureId": null,
+      "type": "public-post",
+      "title": "Approve the WordPress Care Plan price and an outreach channel",
+      "ask": "Approve (or change) the draft service offer 'WordPress Care Plan' at Rs 3,999 a month for up to 15 Indian small-business WordPress sites, and name one channel (for example email from an address you choose) through which the agents may draft first messages for your review",
+      "why": "The service lane scored 10 niches on 22 Dec 2026 and selected the WordPress care plan (27 of 35, agency/state.json). Fifteen real Indian businesses whose homepages declare outdated WordPress versions are researched. agency/BOTS.md requires your approval of the exact price and of each outbound channel before any offer is shown or any message is sent.",
+      "youDo": "Comment on the linked issue starting with approve to accept Rs 3,999 a month and say which channel to use, or approve with a different price, or reject to stop the lane on this niche. Nothing is ever sent without your yes on the exact message as well.",
+      "ifNo": "Prospects stay researched only, no drafts are written, and the lane earns nothing.",
+      "urgent": false,
+      "costINR": 0,
+      "status": "pending",
+      "createdAt": "2026-12-22T17:10:00.000Z",
+      "options": [
+        {
+          "option": "Do nothing for now: keep the offer as a draft and only research",
+          "realism": 5,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "No contact means no clients, so no honest profit figure."
+        },
+        {
+          "option": "Owner approves Rs 3,999 a month and one channel; agents draft each first message (under 70 words) for his approval before anything is sent",
+          "realism": 3,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "Indian entry price Rs 5,000 a month (https://squadcoders.com) and Rs 36,000 to Rs 99,000 a year (https://bloomagency.in), sources in agency/state.json. Realism 3 because sending needs the owner's identity. No client has paid yet, so no honest profit figure."
+        },
+        {
+          "option": "Agents contact the 15 businesses themselves without approval",
+          "realism": 1,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": false,
+          "basis": "CLAUDE.md forbids messages to people who did not contact us first without owner approval."
+        }
+      ],
+      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/33"
+    },
     {
       "id": "ap-company-10",
       "ventureId": null,
@@ -1753,15 +1794,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "No idea cleared the screen this cycle (bail bond, distillery, SPC, SOP, mobile DJ software all fail page one), pods stay empty; ap-company-6 still pending with the owner, no reject comments on decided issues",
-      "since": "2026-12-01T21:13:00.617Z",
+      "task": "Pods stay empty: 13 fresh niches screened, 0 passed (7 already served by free tools, 5 with page one held by vendors). Not staffing ideas that fail the screen; top unblock remains owner answer on #21",
+      "since": "2026-12-22T16:27:44.163Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T21:12:49.723Z",
-        "action": "No idea cleared the screen this cycle (bail bond, distillery, SPC, SOP, mobile DJ software all fail page one), pods stay empty; ap-company-6 still pending with the owner, no reject comments on decided issues"
+        "at": "2026-12-22T16:27:43.972Z",
+        "action": "Pods stay empty: 13 fresh niches screened, 0 passed (7 already served by free tools, 5 with page one held by vendors). Not staffing ideas that fail the screen; top unblock remains owner answer on #21"
       },
-      "actions": 227
+      "actions": 228
     },
     {
       "id": "ops",
@@ -1771,16 +1812,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup: platform blocked on Vercel fair use, filed ap-company-10; pipeline empty, CEO to refill ideas; agency lane to start",
-      "since": "2026-12-22T16:13:12.796Z",
+      "state": "idle",
+      "task": "Filed ap-company-11: owner to approve WordPress Care Plan price and channel (#33)",
+      "since": "2026-12-22T16:27:44.237Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:13:12.796Z",
-        "action": "Standup: platform blocked on Vercel fair use, filed ap-company-10; pipeline empty, CEO to refill ideas; agency lane to start"
+        "at": "2026-12-22T16:27:44.059Z",
+        "action": "Filed ap-company-11: owner to approve WordPress Care Plan price and channel (#33)"
       },
-      "actions": 347
+      "actions": 348
     },
     {
       "id": "research",
@@ -1790,9 +1831,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 13 fresh niches cheapest check first (ap-company-8; WebSearch page one, Firecrawl search India for India terms, 22 Dec 2026), 0 passed, so no paid price or volume lookups were needed and no venture was added. Deed plotter (US): a free web deed plotter does the job end to end on page one (mapscaping.com/deed-plotter), fails freeGap. Traffic control plan software (US): page one is Invarion (5 links), SourceForge (3), forconstructionpros (3), Sitemate, under 4 weak, fails ap-company-7. Form 10BD and 80G receipts (India NGOs): page one is incometax.gov.in, cleartax, indiafilings, taxtmi, 5paisa, and a free NGO tool already auto generates 80G receipts and 10BD statements (donate.eklavyaindia.org/features), fails. Exam seating arrangement generator: free no signup generator on page one (eklavvya.com/free-exam-seating-arrangement-generator), fails freeGap. PF ECR file generator (India): page one is weak (YouTube, citehr.com threads, caclubindia.com Excel macro) but a free EPF ECR 2.0 generator already turns a payroll sheet into the upload file with checks (epfecr.dublesh.com/epf-ecr-generator), fails freeGap. 43B(h) MSME payment tracker (India): page one is tallysolutions.com (3), zoho.com (3), ai.icai.org (2), plus calcguru.in and terra-insight.com, 2 of 10 weak, fails. 8D report template (US): asana.com (2), safetyculture.com (2), minitab, projectmanager, smartsheet, asq, azumuta, symestic, 2 of 10 weak, fails. Certified payroll WH-347 (US): page one is weak (state and DOL PDFs, 6 of 10 for wh-347 form, 4 of 10 for certified payroll form) but the DOL runs a free web WH-347 that does all wage, overtime and deduction math and prints a PDF (dol.gov/agencies/whd/forms/wh347-web), and constructionbids.ai has a free generator, fails freeGap. Form 16 Part B (India): page one is free Excel utilities that prepare Part B for 50 employees (tdstax.wordpress.com, apnataxplan.in, arthikdisha.com), fails freeGap. Rate confirmation template (US trucking): page one weak (scribd, etsy, spam PDFs) but free rate con generators exist (vektortms.com/tools/rate-con-generator, arktms.com/templates/rate-confirmation), fails freeGap. New labour code salary structure calculator (India): free calculators fill page one (labourcodecalc.in, salarybox.in, tbalaw.in, quikchex.in, blog.petpooja.com), fails. Antique mall software (US): Capterra, SourceForge, Slashdot, GetApp, Software Advice and vendors antiquesoft.com, simpleconsign.com, 0 of 10 weak, fails. Private investigator case management software (US): guideflow, SourceForge (4), Capterra (2), G2, fitgap, einvestigator.com, under 4 weak, fails. Pattern: in Dec 2026 nearly every form or file job with a weak page one already has a free single purpose web tool, and the recurring jobs are held by directories.",
-      "since": "2026-12-22T16:19:23.714Z",
+      "since": "2026-12-22T16:27:44.311Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1811,7 +1852,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "No live venture counts to read",
-      "since": "2026-12-01T19:13:28.012Z",
+      "since": "2026-12-22T16:27:44.380Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1830,7 +1871,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-01T19:13:28.085Z",
+      "since": "2026-12-22T16:27:44.452Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1849,7 +1890,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-01T19:13:28.168Z",
+      "since": "2026-12-22T16:27:44.527Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1868,7 +1909,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-12-01T19:13:28.241Z",
+      "since": "2026-12-22T16:27:44.597Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1885,9 +1926,9 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "done",
+      "state": "idle",
       "task": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added",
-      "since": "2026-12-22T16:26:08.007Z",
+      "since": "2026-12-22T16:27:44.659Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1906,7 +1947,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Seatwise live regression after Growth change: all product checks pass, 0 errors from our code, still 3 Cloudflare-injected console errors per page; waiting on ap-4",
-      "since": "2026-12-01T19:13:28.409Z",
+      "since": "2026-12-22T16:27:44.736Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1942,9 +1983,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan: no keys or tokens found in tracked files",
-      "since": "2026-12-22T16:13:26.948Z",
+      "since": "2026-12-22T16:27:44.834Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1963,7 +2004,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-12-01T20:13:22.320Z",
+      "since": "2026-12-22T16:27:44.909Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1980,9 +2021,9 @@
       "color": "#D99A1E",
       "trait": "Makes paying the easiest step on the page.",
       "charter": "agents/sales.md",
-      "state": "done",
+      "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-22T16:26:48.115Z",
+      "since": "2026-12-22T16:27:44.976Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2001,7 +2042,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "No live ventures, no customer messages to handle",
-      "since": "2026-12-01T19:13:28.817Z",
+      "since": "2026-12-22T16:27:45.044Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2018,16 +2059,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
-      "task": "Books checked: revenue Rs 0, costs Rs 0, no live products; no USD rate recorded today",
-      "since": "2026-12-22T16:13:26.993Z",
+      "state": "idle",
+      "task": "Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0",
+      "since": "2026-12-22T16:27:45.111Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:23:56.040Z",
-        "action": "Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target"
+        "at": "2026-12-22T16:27:44.015Z",
+        "action": "Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0"
       },
-      "actions": 67
+      "actions": 68
     },
     {
       "id": "legal",
@@ -2039,7 +2080,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "No idea passed the screen this cycle; nothing to clear",
-      "since": "2026-12-01T19:13:28.983Z",
+      "since": "2026-12-22T16:27:45.175Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2058,7 +2099,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-01T19:13:29.053Z",
+      "since": "2026-12-22T16:27:45.248Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -3176,6 +3217,27 @@
   },
   "log": [
     {
+      "at": "2026-12-22T16:27:44.059Z",
+      "agent": "ops",
+      "action": "Filed ap-company-11: owner to approve WordPress Care Plan price and channel (#33)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:27:44.015Z",
+      "agent": "finance",
+      "action": "Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:27:43.972Z",
+      "agent": "ceo",
+      "action": "Pods stay empty: 13 fresh niches screened, 0 passed (7 already served by free tools, 5 with page one held by vendors). Not staffing ideas that fail the screen; top unblock remains owner answer on #21",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-22T16:26:48.115Z",
       "agent": "sales",
       "action": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
@@ -3713,28 +3775,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T15:13:16.256Z",
-      "agent": "ops",
-      "action": "Closed the cycle: agents idle, check passing",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T15:13:02.388Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: none of 5 freshly screened ideas cleared ap-company-7 page one, no idea is staffed without the full screen",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T15:13:02.333Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 15:20 UTC), 0 passed, no volume lookups spent. Cable operator billing software (India): page one is CSG (csgi.com/capabilities/cable-billing), G2, wifitalents, Swipez vendor (swipez.in/billing-software-for-cable-operator), BuildOps, gitnux and SourceForge, 0 of 10 weak, fails ap-company-7. RO service management software (India): page one is RemOnline (roapp.io/service-business-software) in 4 languages, Capterra, Software Advice, GetApp, gitnux, 0 of 10 weak, fails. Property valuation report software (India): Capterra India (3), SourceForge, ICICI Bank, NoBroker blog, Square Yards, Valocity (2) and one issuu paper (capterra.in/software/1103143/InterVal-Property-Valuation), 1 of 10 weak, fails. Music school software (US): Capterra, Software Advice, GetApp, SourceForge, Slashdot directories and My Music Staff, Teachworks vendors (capterra.com/music-school-software), 0 of 10 weak, fails. Catering management software (India): Capterra India fills page one beside IndiaMART and a DineOpen vendor blog (capterra.in/directory/20023/catering/software), 1 of 10 weak, fails",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1440
+  "logTotal": 1443
 }

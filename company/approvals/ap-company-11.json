@@ -1,0 +1,41 @@
+{
+  "id": "ap-company-11",
+  "ventureId": null,
+  "type": "public-post",
+  "title": "Approve the WordPress Care Plan price and an outreach channel",
+  "ask": "Approve (or change) the draft service offer 'WordPress Care Plan' at Rs 3,999 a month for up to 15 Indian small-business WordPress sites, and name one channel (for example email from an address you choose) through which the agents may draft first messages for your review",
+  "why": "The service lane scored 10 niches on 22 Dec 2026 and selected the WordPress care plan (27 of 35, agency/state.json). Fifteen real Indian businesses whose homepages declare outdated WordPress versions are researched. agency/BOTS.md requires your approval of the exact price and of each outbound channel before any offer is shown or any message is sent.",
+  "youDo": "Comment on the linked issue starting with approve to accept Rs 3,999 a month and say which channel to use, or approve with a different price, or reject to stop the lane on this niche. Nothing is ever sent without your yes on the exact message as well.",
+  "ifNo": "Prospects stay researched only, no drafts are written, and the lane earns nothing.",
+  "urgent": false,
+  "costINR": 0,
+  "status": "pending",
+  "createdAt": "2026-12-22T17:10:00.000Z",
+  "options": [
+    {
+      "option": "Do nothing for now: keep the offer as a draft and only research",
+      "realism": 5,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "No contact means no clients, so no honest profit figure."
+    },
+    {
+      "option": "Owner approves Rs 3,999 a month and one channel; agents draft each first message (under 70 words) for his approval before anything is sent",
+      "realism": 3,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "Indian entry price Rs 5,000 a month (https://squadcoders.com) and Rs 36,000 to Rs 99,000 a year (https://bloomagency.in), sources in agency/state.json. Realism 3 because sending needs the owner's identity. No client has paid yet, so no honest profit figure."
+    },
+    {
+      "option": "Agents contact the 15 businesses themselves without approval",
+      "realism": 1,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": false,
+      "basis": "CLAUDE.md forbids messages to people who did not contact us first without owner approval."
+    }
+  ],
+  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/33"
+}
