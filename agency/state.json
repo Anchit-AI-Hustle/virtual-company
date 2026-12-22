@@ -1,28 +1,24 @@
 {
   "version": 1,
   "goal": {
-    "payingClients": 15,
-    "currency": "INR",
-    "targetIsForecast": false
-  },
-  "niche": {
-    "status": "research_pending",
-    "selected": null,
-    "country": "India",
-    "options": []
+    "payingClients": 15
   },
   "offer": {
-    "status": "not_defined",
-    "oneLinePromise": null,
-    "buyer": null,
-    "deliverables": [],
-    "exclusions": [],
-    "tiers": [],
-    "pricingApproval": null
+    "status": "not_defined"
   },
-  "prospects": [],
+  "prospects": [
+    {
+      "id": "acme",
+      "status": "researched",
+      "businessName": "Acme",
+      "website": "https://acme.example",
+      "sourceUrl": "https://acme.example/about",
+      "problem": "Observed need",
+      "contactRole": "Operations lead",
+      "fitScore": 4
+    }
+  ],
   "payments": [],
   "toolCosts": [],
-  "weeklyReviews": [],
-  "updatedAt": null
+  "updatedAt": "2026-12-22T16:11:57.020Z"
 }
