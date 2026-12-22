@@ -64,20 +64,34 @@ is left, `growth` and `sales` on live products). When every pod has reported, pu
 | qa to live | `devops` releases, `qa` re-tests and records the live URL |
 | live | the lead with `growth` and `sales`; decisions go to the CEO's decision desk |
 
-## 3A. Run the one-person service revenue engine
+## 3A. Do the business queue
 
-This lane runs in parallel with product pods. Follow `agency/README.md` and `agency/BOTS.md`; keep the state file single-writer (the coordinator only).
+The one-person service business runs from a task queue in the private database, not from files. HQ's
+scheduler decides what is due every five minutes, checks and applies finished work, and files
+approvals. This session does the research and writing it cannot do. Records of customers and
+prospects never go into the repo, a commit message, an issue or the digest.
 
-1. Market Scout: if no niche is selected, research and score 10 options; otherwise review the current niche against fresh evidence and recommend keep, pivot or stop.
-2. Offer Architect: maintain one clear offer with buyer, problem, monthly deliverables, exclusions, capacity and sourced price comparisons. File pricing for owner approval before presenting it as purchasable.
-3. Prospect Researcher: add up to 15 real businesses per batch, each with a public website, source URL, observed need, supported contact role and 1-5 fit score. Do not guess named people or contact details.
-4. Outreach Writer: create a tailored first message under 70 words and a follow-up due four days after an approved send. Keep all copy in draft state until the owner approves the exact text and channel.
-5. Client Success: prepare onboarding and delivery checklists for confirmed clients; do not access client systems without permission.
-6. Finance & Admin: update only evidence-backed replies, proposals, payment receipts and tool costs. Run `npm run agency:check` and include the funnel in the digest.
+1. With the Cloudflare tools, find the D1 database `virtual-company-business`. If it does not exist
+   or the tools are missing, `act.js ops blocked "business database not reachable"` and go on to
+   step 4. Do not fall back to files.
+2. Run the SQL from `node scripts/business-work.mjs claim`. No row back means nothing is due. Save
+   the row as `task.json` in a scratch folder outside the repo.
+3. Act as the agent the row names, following `input.instructions`. The required result for each
+   `kind` is its `output` schema in `business/agents.mjs`. Research uses live pages you opened
+   yourself, and every claim carries its link.
+4. Save the result as `work.json`, run `node scripts/business-work.mjs submit task.json work.json`,
+   fix what it refuses, then run the SQL it prints. After five minutes, run the SQL from
+   `node scripts/business-work.mjs result <submission id>` to see whether it was accepted.
+5. Repeat until nothing is due or the session is running short. A task left unfinished returns to
+   the queue by itself after three hours.
+
+Never write to any other table, never send anything, and never mark an approval. The owner approves
+offers, prices, proposals and each exact message at https://hq.anchit-tandon.com/business. The files
+in `agency/` are the record of the first research from 22 Dec 2026 and are not updated any more.
 
 **Owner's 30-minute routine:** 10 minutes to review niche/offer and evidence; 10 minutes to review the highest-fit prospects and approve or reject exact outbound drafts; 5 minutes to review delivery risks; 5 minutes to inspect confirmed payments, MRR, costs and next actions. The owner is not asked to do research or data entry.
 
-**Sequence:** after one stage is complete, hand the output to the next agent in the same cycle. If a stage is blocked, record the reason and continue unrelated work. Do not send messages, make calls, publish posts, charge money or create paid accounts without the existing approval gates.
+Do not send messages, make calls, publish posts, charge money or create paid accounts without the existing approval gates.
 
 ## 4. Close the day (`ops`, Kabir)
 

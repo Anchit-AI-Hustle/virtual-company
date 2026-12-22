@@ -6,7 +6,7 @@ A company run end to end by AI agents for Anchit Tandon, with no human step from
 - Rules every agent follows: [CLAUDE.md](CLAUDE.md)
 - Roles: [agents/](agents)
 - Cycle steps (hourly) and weekly review: [RUNBOOK-daily.md](RUNBOOK-daily.md), [RUNBOOK-weekly.md](RUNBOOK-weekly.md)
-- One-person service revenue engine: [agency/README.md](agency/README.md), [six-agent team](agency/BOTS.md)
+- One-person service business: [business/README.md](business/README.md), run from https://hq.anchit-tandon.com/business
 
 ## How the owner steers it
 
@@ -18,7 +18,6 @@ A company run end to end by AI agents for Anchit Tandon, with no human step from
 
 ```
 npm run check
-npm run agency:check
 ```
 
 Rebuilds the dashboard data, validates the company state and service-revenue tracker, and runs the tests. CI runs the same on every push.

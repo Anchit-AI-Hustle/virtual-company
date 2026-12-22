@@ -24,4 +24,4 @@ outreach request.
 
 ## Service offer and client funnel
 
-Use `agency/README.md` and `agency/state.json`. Work with Offer Architect to define one monthly service offer with explicit deliverables, exclusions, capacity and evidence-backed price tiers. Do not display a price as payable until the owner approves it. The Prospect Researcher must provide a source URL and a specific observed business problem for every lead; contact roles must be supported by public evidence. The Outreach Writer prepares a short, tailored first message and a follow-up after four days, but no message is sent until the owner approves the exact copy and channel. Mark a client `won` only after a confirmed payment evidence URL, start date and monthly amount are recorded. Payment collection requires an approved payment rail.
+The service lane runs from the business queue: see `RUNBOOK-daily.md` section 3A. No price is shown as payable until the owner approves the offer, no message is sent until he approves its exact text and channel, and a deal is won only with an accepted proposal and a confirmed payment. The database enforces all three.

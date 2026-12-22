@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { office, upTo, opportunities, offer, prospects, drafts, KEY } from './helpers/business.mjs';
+import { office, upTo, opportunities, offer, prospects, drafts, makeDb, KEY } from './helpers/business.mjs';
+import { migrate, forgetMigrated } from '../business/schema.mjs';
 import { checkWork, classifyReply, scoreOpportunity, words, isHttpUrl } from '../business/rules.mjs';
 import { nextRun, periodStart } from '../business/lib.mjs';
 import { AGENTS, CRITERIA, KINDS } from '../business/agents.mjs';
@@ -412,4 +413,34 @@ test('the Worker serves the business API, and only a signed-in owner can answer 
     assert.equal((await decide({ cookie: o.cookie, origin: 'https://evil.example' })).status, 401);
     assert.equal((await decide({ cookie: o.cookie, origin: 'https://hq.example' })).status, 200);
   } finally { globalThis.fetch = real; }
+});
+
+test('a Claude session can check and hand in work with SQL alone', async () => {
+  const { submitSql } = await import('../scripts/business-work.mjs');
+  const o = await office();
+  await o.tick(2);
+  const x = o.claim();
+  assert.ok(submitSql({ ...x, input: JSON.stringify(x.input) }, opportunities(9)).errors.length, 'bad work is stopped before it is sent');
+  const good = opportunities();
+  good.opportunities[0].summary += " It's quoted'); DROP TABLE tasks; --";
+  const out = submitSql({ ...x, input: JSON.stringify(x.input) }, good);
+  assert.equal(out.errors, undefined);
+  o.db.raw.exec(out.sql);
+  await o.tick();
+  assert.equal(o.rows('SELECT status FROM submissions')[0].status, 'applied');
+  assert.equal(o.rows('SELECT COUNT(*) n FROM opportunities')[0].n, 10);
+});
+
+test('a backup can be restored into an empty database with every record intact', async () => {
+  const { restoreSql } = await import('../scripts/business-work.mjs');
+  const { dump } = await import('../business/edge.mjs');
+  const o = await office(); await upTo(o, 'active');
+  const saved = JSON.parse(JSON.stringify(await dump(o.db)));
+  const db = makeDb(); forgetMigrated(); await migrate(db);
+  for (const sql of restoreSql(saved)) db.raw.exec(sql);
+  const back = await dump(db);
+  assert.throws(() => db.raw.exec("UPDATE messages SET status = 'sent' WHERE status = 'draft'; UPDATE payments SET amount_inr = 1"), /./, 'the safety rules are back on');
+  assert.equal(db.raw.prepare("SELECT COUNT(*) n FROM sqlite_master WHERE type = 'trigger'").get().n, o.rows("SELECT COUNT(*) n FROM sqlite_master WHERE type = 'trigger'")[0].n);
+  for (const t of Object.keys(saved)) if (!['meta', 'sessions'].includes(t)) for (const row of saved[t]) assert.ok(back[t].some((r) => JSON.stringify(r) === JSON.stringify(row)), `${t} lost a record: ${JSON.stringify(row).slice(0, 200)}`);
+  assert.throws(() => restoreSql({ users: [] }), /Not a business backup/);
 });

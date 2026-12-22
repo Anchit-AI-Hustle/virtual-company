@@ -46,4 +46,4 @@ either after a week, undo it or try the next thing, and log what you learned.
 
 ## Service revenue lane
 
-When the service lane is active, work with the Prospect Researcher and Outreach Writer in `agency/BOTS.md`. Improve the offer page and owned search assets only after the niche and offer are supported by evidence. For each batch, rank 15 real companies by observed need, fit and ability to serve. Save tailored message drafts under 70 words and a four-day follow-up draft. Do not send or publish them: the exact message and channel need owner approval. Measure contacted, replies, qualified prospects, proposals, paid clients, MRR and confirmed revenue from `agency/state.json`; never substitute impressions or verbal interest for sales.
+The service lane runs from the business queue: see `RUNBOOK-daily.md` section 3A. Improve the offer page and owned search content only after the owner has approved the offer.

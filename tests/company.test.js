@@ -671,6 +671,11 @@ test('watchdog flags a live HQ page that is behind the repo', () => {
   const ids = (body) => assess(Object.assign({}, base, { hq: { status: 200, body } })).problems.map((p) => p.id);
   assert.deepStrictEqual(ids(page), []);
   assert.deepStrictEqual(ids('<main id="stage">Office v1</main>'), ['hq-page-behind']);
+  const biz = (business) => assess(Object.assign({}, base, { hq: { status: 200, body: page }, business })).problems.map((p) => p.id);
+  assert.deepStrictEqual(biz(null), []);
+  assert.deepStrictEqual(biz({ ok: true, stuck: 0 }), []);
+  assert.deepStrictEqual(biz({ ok: false, last_tick: '2026-11-21T01:00:00Z' }), ['business-stopped']);
+  assert.deepStrictEqual(biz({ ok: true, stuck: 2 }), ['business-stuck']);
 });
 
 test('morning report counts read as plain English', () => {

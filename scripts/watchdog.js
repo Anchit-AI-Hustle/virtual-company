@@ -32,6 +32,10 @@ function assess(s) {
   if (!s.hq || s.hq.status !== 200) add('hq-down', `HQ did not load (${s.hq ? 'HTTP ' + s.hq.status : 'no answer'}).`);
   else if (!/id="stage"|class="plan"|Office/.test(s.hq.body || '')) add('hq-broken', 'HQ loaded but the office page is missing.');
   else if (s.pageInRepo && s.hq.body !== s.pageInRepo) add('hq-page-behind', 'The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running (agents/devops.md).');
+  // The five-minute business scheduler reports its own last run. No answer yet means that part is
+  // not deployed, which hq-page-behind already says.
+  if (s.business && s.business.ok === false) add('business-stopped', `The business scheduler has not run since ${s.business.last_tick ? s.business.last_tick.slice(0, 16) + ' UTC' : 'it was set up'}. It should run every 5 minutes.`);
+  else if (s.business && s.business.stuck > 0) add('business-stuck', `${s.business.stuck} business ${s.business.stuck === 1 ? 'task is' : 'tasks are'} stuck. See Workflow at hq.anchit-tandon.com/business.`);
   let redeploy = false;
   const servedAt = s.data && s.data.json && s.data.json.builtAt;
   const built = typeof servedAt === 'string' ? Date.parse(servedAt) : NaN;
@@ -89,6 +93,7 @@ async function gather(root, now) {
   const config = read('company/config.json');
   const hqUrl = `https://hq.${config.domain}`;
   const hq = await get(hqUrl + '/');
+  let business = null; try { business = JSON.parse((await get(hqUrl + '/api/biz/status')).body); } catch (e) { /* not deployed yet */ }
   let pageInRepo = null; try { pageInRepo = fs.readFileSync(path.join(root, 'hq/public/index.html'), 'utf8'); } catch (e) { /* no page */ }
   // The office reads its data from GitHub: check that copy is reachable, and judge freshness by
   // the committed file the page will read at the newest commit.
@@ -129,7 +134,7 @@ async function gather(root, now) {
   } catch (e) { ci = null; }
   const hf = path.join(root, 'company/health.json');
   const health = fs.existsSync(hf) ? read('company/health.json') : null;
-  return { now, hq, pageInRepo, data: { status: d.status, json }, products, unapproved, ci, cycles: (config.schedule || {}).cycles, lastWorkAt, booksChangedAt, dataChangedAt, expectedBuiltAt, health };
+  return { now, hq, business, pageInRepo, data: { status: d.status, json }, products, unapproved, ci, cycles: (config.schedule || {}).cycles, lastWorkAt, booksChangedAt, dataChangedAt, expectedBuiltAt, health };
 }
 
 module.exports = { assess, nextHealth, lastDueAt, LIMITS };

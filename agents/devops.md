@@ -29,10 +29,11 @@ Use the Vercel tools, team id `team_yC0I2xlKsitxFcfizef9EDQl`. Never guess ids.
 
 ## Every cycle
 
-HQ deploys only on request too. When a session changes HQ's page code (`hq/` other than
-`public/data.json`), or the watchdog reports `hq-page-behind`, deploy `venture-hq` the same way
-and confirm READY and that https://hq.anchit-tandon.com serves the new page. The books never need
-a deploy: HQ reads them from GitHub.
+HQ is a Cloudflare Worker (`virtual-company`) that Cloudflare builds on every push to main. After a
+change to `worker.js`, `wrangler.jsonc`, `business/` or `hq/public/`, confirm the commit's check
+named "Workers Builds: virtual-company" succeeded, then that https://hq.anchit-tandon.com serves the
+new page and `/api/biz/status` says `"ok":true`. If the build failed, read its log with the
+Cloudflare tools and fix it before other work. The books never need a deploy.
 
 Check every live and scaling venture's URL. Anything not 200 is today's first job: find the
 cause in the runtime or build logs and get it fixed. Log uptime results.

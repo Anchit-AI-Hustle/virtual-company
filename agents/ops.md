@@ -24,4 +24,4 @@ and move the rest of the company on.
 
 ## Service revenue lane
 
-Run the six service roles in parallel with product pods, following the dedicated section in `RUNBOOK-daily.md`. The service state has one writer: the coordinator (you). Agents return sourced, structured findings; you reconcile them into `agency/state.json`, run `npm run agency:check`, and report the 15-client target, funnel counts, MRR, confirmed revenue, costs and owner approvals. Keep the owner's review to 30 minutes. Never bypass the approval rules for outbound communication, pricing or payment rails.
+The service lane runs from the business queue: see `RUNBOOK-daily.md` section 3A. Only the scheduler writes its records.
