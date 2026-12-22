@@ -56,3 +56,38 @@ test('funnel rates and revenue are derived only from explicit records', () => {
   assert.equal(r.mrrINR, 12000);
   assert.equal(r.netRecordedINR, 11900);
 });
+
+const niche = (extra = {}) => ({ id: 'n1', name: 'Niche one', decision: 'selected', sources: ['https://example.com/pricing'], scores: { buyerUrgency: 3, abilityToPay: 4, repeatNeed: 5, proofOfDemand: 4, deliveryRepeatability: 5, searchReach: 3, deliveryRisk: 3 }, total: 27, ...extra });
+const market = (niches, extra = {}) => ({ niches, selectedNicheId: niches.find((n) => n.decision === 'selected')?.id || null, selectionReason: 'Highest sourced score', ...extra });
+const draftOffer = (extra = {}) => ({ status: 'draft', nicheId: 'n1', buyer: 'Small business owner', problem: 'Outdated site', cadence: 'Weekly updates, monthly report', capacity: '15 sites', deliverables: ['Updates'], exclusions: ['Redesigns'], competitorPrices: [{ name: 'Rival', price: 'Rs 5,000/month', sourceUrl: 'https://example.com/pricing' }], proposedPrice: { amountINR: 3999, period: 'month', requiresOwnerApproval: true }, purchasable: false, ...extra });
+
+test('niches need sourced 1 to 5 scores, a matching total and at most one selection', () => {
+  assert.deepEqual(validate({ ...base(), market: market([niche()]) }), []);
+  assert.ok(validate({ ...base(), market: market([niche({ sources: [] })]) }).some((x) => x.includes('HTTPS source')));
+  assert.ok(validate({ ...base(), market: market([niche({ total: 30 })]) }).some((x) => x.includes('total')));
+  assert.ok(validate({ ...base(), market: market([niche({ scores: { ...niche().scores, repeatNeed: 6 } })]) }).some((x) => x.includes('1 to 5')));
+  assert.ok(validate({ ...base(), market: market([niche(), niche({ id: 'n2' })]) }).some((x) => x.includes('at most one')));
+  const none = market([niche({ decision: 'rejected' })], { selectionReason: 'Evidence too thin' });
+  assert.deepEqual(validate({ ...base(), market: none }), []);
+  assert.ok(validate({ ...base(), market: { ...none, selectionReason: '' } }).some((x) => x.includes('selectionReason')));
+});
+
+test('a draft offer must cite competitor prices and stay unpurchasable until the owner approves the price', () => {
+  const m = market([niche()]);
+  assert.deepEqual(validate({ ...base(), market: m, offer: draftOffer() }), []);
+  assert.ok(validate({ ...base(), market: m, offer: draftOffer({ purchasable: true }) }).some((x) => x.includes('purchasable')));
+  assert.ok(validate({ ...base(), market: m, offer: draftOffer({ competitorPrices: [{ name: 'Rival', price: 'Rs 1', sourceUrl: 'nope' }] }) }).some((x) => x.includes('competitorPrices')));
+  assert.ok(validate({ ...base(), market: m, offer: draftOffer({ nicheId: 'other' }) }).some((x) => x.includes('selected niche')));
+  assert.equal(report({ ...base(), market: m, offer: draftOffer() }).offerStatus, 'draft');
+});
+
+test('running the tests never overwrites the real agency/state.json', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const file = path.join(__dirname, '..', 'agency', 'state.json');
+  const before = fs.readFileSync(file, 'utf8');
+  const s = base();
+  addProspect(s, { businessName: 'Probe Co', website: 'https://probe.example', sourceUrl: 'https://probe.example/a', problem: 'x', contactRole: 'Owner', fitScore: 3 });
+  updateProspect(s, 'probe-co', { fitScore: 4 });
+  assert.equal(fs.readFileSync(file, 'utf8'), before);
+});

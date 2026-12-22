@@ -453,5 +453,19 @@
     "action": "Books checked: revenue Rs 0, costs Rs 0, no live products; no USD rate recorded today",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-22T16:23:55.854Z",
+    "agent": "finance",
+    "action": "Started: Agency funnel check: npm run agency:check",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-22T16:23:56.040Z",
+    "agent": "finance",
+    "action": "Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

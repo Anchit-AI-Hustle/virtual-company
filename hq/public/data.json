@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T16:19:39.986Z",
+  "builtAt": "2026-12-22T16:26:10.721Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1796,10 +1796,10 @@
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:19:23.714Z",
-        "action": "Screened 13 fresh niches cheapest check first (ap-company-8; WebSearch page one, Firecrawl search India for India terms, 22 Dec 2026), 0 passed, so no paid price or volume lookups were needed and no venture was added. Deed plotter (US): a free web deed plotter does the job end to end on page one (mapscaping.com/deed-plotter), fails freeGap. Traffic control plan software (US): page one is Invarion (5 links), SourceForge (3), forconstructionpros (3), Sitemate, under 4 weak, fails ap-company-7. Form 10BD and 80G receipts (India NGOs): page one is incometax.gov.in, cleartax, indiafilings, taxtmi, 5paisa, and a free NGO tool already auto generates 80G receipts and 10BD statements (donate.eklavyaindia.org/features), fails. Exam seating arrangement generator: free no signup generator on page one (eklavvya.com/free-exam-seating-arrangement-generator), fails freeGap. PF ECR file generator (India): page one is weak (YouTube, citehr.com threads, caclubindia.com Excel macro) but a free EPF ECR 2.0 generator already turns a payroll sheet into the upload file with checks (epfecr.dublesh.com/epf-ecr-generator), fails freeGap. 43B(h) MSME payment tracker (India): page one is tallysolutions.com (3), zoho.com (3), ai.icai.org (2), plus calcguru.in and terra-insight.com, 2 of 10 weak, fails. 8D report template (US): asana.com (2), safetyculture.com (2), minitab, projectmanager, smartsheet, asq, azumuta, symestic, 2 of 10 weak, fails. Certified payroll WH-347 (US): page one is weak (state and DOL PDFs, 6 of 10 for wh-347 form, 4 of 10 for certified payroll form) but the DOL runs a free web WH-347 that does all wage, overtime and deduction math and prints a PDF (dol.gov/agencies/whd/forms/wh347-web), and constructionbids.ai has a free generator, fails freeGap. Form 16 Part B (India): page one is free Excel utilities that prepare Part B for 50 employees (tdstax.wordpress.com, apnataxplan.in, arthikdisha.com), fails freeGap. Rate confirmation template (US trucking): page one weak (scribd, etsy, spam PDFs) but free rate con generators exist (vektortms.com/tools/rate-con-generator, arktms.com/templates/rate-confirmation), fails freeGap. New labour code salary structure calculator (India): free calculators fill page one (labourcodecalc.in, salarybox.in, tbalaw.in, quikchex.in, blog.petpooja.com), fails. Antique mall software (US): Capterra, SourceForge, Slashdot, GetApp, Software Advice and vendors antiquesoft.com, simpleconsign.com, 0 of 10 weak, fails. Private investigator case management software (US): guideflow, SourceForge (4), Capterra (2), G2, fitgap, einvestigator.com, under 4 weak, fails. Pattern: in Dec 2026 nearly every form or file job with a weak page one already has a free single purpose web tool, and the recurring jobs are held by directories."
+        "at": "2026-12-22T16:23:55.657Z",
+        "action": "Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24, Shopify catalog 24); selected wp-care-plan; rejected 9 with disconfirming evidence in agency/state.json. Removed seed placeholder prospect Acme (acme.example), which was not a real business. Search volumes not measured, recorded as such"
       },
-      "actions": 287
+      "actions": 289
     },
     {
       "id": "data",
@@ -1885,16 +1885,16 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "idle",
-      "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
-      "since": "2026-12-01T19:13:28.331Z",
+      "state": "done",
+      "task": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added",
+      "since": "2026-12-22T16:26:08.007Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-14T07:06:57.326Z",
-        "action": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build"
+        "at": "2026-12-22T16:26:08.007Z",
+        "action": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added"
       },
-      "actions": 5
+      "actions": 6
     },
     {
       "id": "qa",
@@ -1924,15 +1924,15 @@
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
       "state": "blocked",
-      "task": "Vercel blocked new deploys for fair use (402 on venture-hq). HQ loads 200 with current data; owner asked to clear it in issue ap-company-10",
-      "since": "2026-12-22T16:13:12.759Z",
+      "task": "Vercel fair use block (402) stops all deploys; waiting on owner, issue #32",
+      "since": "2026-12-22T16:13:27.071Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:13:12.759Z",
-        "action": "Blocked: Vercel blocked new deploys for fair use (402 on venture-hq). HQ loads 200 with current data; owner asked to clear it in issue ap-company-10"
+        "at": "2026-12-22T16:13:27.071Z",
+        "action": "Blocked: Vercel fair use block (402) stops all deploys; waiting on owner, issue #32"
       },
-      "actions": 119
+      "actions": 121
     },
     {
       "id": "security",
@@ -1942,16 +1942,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan clean",
-      "since": "2026-12-01T21:13:00.540Z",
+      "state": "done",
+      "task": "Secret scan: no keys or tokens found in tracked files",
+      "since": "2026-12-22T16:13:26.948Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T21:12:27.458Z",
-        "action": "Secret scan clean"
+        "at": "2026-12-22T16:13:26.948Z",
+        "action": "Secret scan: no keys or tokens found in tracked files"
       },
-      "actions": 151
+      "actions": 153
     },
     {
       "id": "growth",
@@ -1980,16 +1980,16 @@
       "color": "#D99A1E",
       "trait": "Makes paying the easiest step on the page.",
       "charter": "agents/sales.md",
-      "state": "idle",
-      "task": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then",
-      "since": "2026-12-01T19:13:28.746Z",
+      "state": "done",
+      "task": "Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases; contact roles only where the site supports them, no names, emails or phones stored. No outreach drafts written: Outreach Writer needs an owner-approved offer and channel first",
+      "since": "2026-12-22T16:23:55.816Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-14T07:05:04.139Z",
-        "action": "Seatwise price INR 799 and payment rail still awaiting owner (issues 1 and 2). Nothing to sell until then"
+        "at": "2026-12-22T16:23:55.816Z",
+        "action": "Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases; contact roles only where the site supports them, no names, emails or phones stored. No outreach drafts written: Outreach Writer needs an owner-approved offer and channel first"
       },
-      "actions": 3
+      "actions": 7
     },
     {
       "id": "support",
@@ -2018,16 +2018,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "No revenue recorded: no live product, Rs 0 so far",
-      "since": "2026-12-01T21:13:00.654Z",
+      "state": "done",
+      "task": "Books checked: revenue Rs 0, costs Rs 0, no live products; no USD rate recorded today",
+      "since": "2026-12-22T16:13:26.993Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T21:12:49.769Z",
-        "action": "No revenue recorded: no live product, Rs 0 so far"
+        "at": "2026-12-22T16:23:56.040Z",
+        "action": "Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target"
       },
-      "actions": 64
+      "actions": 67
     },
     {
       "id": "legal",
@@ -3176,6 +3176,62 @@
   },
   "log": [
     {
+      "at": "2026-12-22T16:26:08.007Z",
+      "agent": "engineer",
+      "action": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:23:56.040Z",
+      "agent": "finance",
+      "action": "Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:23:55.854Z",
+      "agent": "finance",
+      "action": "Started: Agency funnel check: npm run agency:check",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-22T16:23:55.816Z",
+      "agent": "sales",
+      "action": "Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases; contact roles only where the site supports them, no names, emails or phones stored. No outreach drafts written: Outreach Writer needs an owner-approved offer and channel first",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:23:55.778Z",
+      "agent": "sales",
+      "action": "Started: Agency Prospect Researcher: finding Indian small businesses whose public site source shows outdated WordPress core",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-22T16:23:55.737Z",
+      "agent": "sales",
+      "action": "Agency Offer Architect: draft WordPress Care Plan offer recorded (weekly updates with backups, post-update checks, monthly report, capacity 15 sites); proposed Rs 3,999 a month needs owner approval, purchasable false",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:23:55.698Z",
+      "agent": "sales",
+      "action": "Started: Agency Offer Architect: drafting one monthly WordPress Care Plan offer with sourced competitor prices",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-22T16:23:55.657Z",
+      "agent": "research",
+      "action": "Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24, Shopify catalog 24); selected wp-care-plan; rejected 9 with disconfirming evidence in agency/state.json. Removed seed placeholder prospect Acme (acme.example), which was not a real business. Search volumes not measured, recorded as such",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-22T16:19:23.714Z",
       "agent": "research",
       "action": "Screened 13 fresh niches cheapest check first (ap-company-8; WebSearch page one, Firecrawl search India for India terms, 22 Dec 2026), 0 passed, so no paid price or volume lookups were needed and no venture was added. Deed plotter (US): a free web deed plotter does the job end to end on page one (mapscaping.com/deed-plotter), fails freeGap. Traffic control plan software (US): page one is Invarion (5 links), SourceForge (3), forconstructionpros (3), Sitemate, under 4 weak, fails ap-company-7. Form 10BD and 80G receipts (India NGOs): page one is incometax.gov.in, cleartax, indiafilings, taxtmi, 5paisa, and a free NGO tool already auto generates 80G receipts and 10BD statements (donate.eklavyaindia.org/features), fails. Exam seating arrangement generator: free no signup generator on page one (eklavvya.com/free-exam-seating-arrangement-generator), fails freeGap. PF ECR file generator (India): page one is weak (YouTube, citehr.com threads, caclubindia.com Excel macro) but a free EPF ECR 2.0 generator already turns a payroll sheet into the upload file with checks (epfecr.dublesh.com/epf-ecr-generator), fails freeGap. 43B(h) MSME payment tracker (India): page one is tallysolutions.com (3), zoho.com (3), ai.icai.org (2), plus calcguru.in and terra-insight.com, 2 of 10 weak, fails. 8D report template (US): asana.com (2), safetyculture.com (2), minitab, projectmanager, smartsheet, asq, azumuta, symestic, 2 of 10 weak, fails. Certified payroll WH-347 (US): page one is weak (state and DOL PDFs, 6 of 10 for wh-347 form, 4 of 10 for certified payroll form) but the DOL runs a free web WH-347 that does all wage, overtime and deduction math and prints a PDF (dol.gov/agencies/whd/forms/wh347-web), and constructionbids.ai has a free generator, fails freeGap. Form 16 Part B (India): page one is free Excel utilities that prepare Part B for 50 employees (tdstax.wordpress.com, apnataxplan.in, arthikdisha.com), fails freeGap. Rate confirmation template (US trucking): page one weak (scribd, etsy, spam PDFs) but free rate con generators exist (vektortms.com/tools/rate-con-generator, arktms.com/templates/rate-confirmation), fails freeGap. New labour code salary structure calculator (India): free calculators fill page one (labourcodecalc.in, salarybox.in, tbalaw.in, quikchex.in, blog.petpooja.com), fails. Antique mall software (US): Capterra, SourceForge, Slashdot, GetApp, Software Advice and vendors antiquesoft.com, simpleconsign.com, 0 of 10 weak, fails. Private investigator case management software (US): guideflow, SourceForge (4), Capterra (2), G2, fitgap, einvestigator.com, under 4 weak, fails. Pattern: in Dec 2026 nearly every form or file job with a weak page one already has a free single purpose web tool, and the recurring jobs are held by directories.",
@@ -3186,6 +3242,48 @@
       "at": "2026-12-22T16:16:02.370Z",
       "agent": "research",
       "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): deed plotter (US), traffic control plan software (US), Form 10BD and 80G receipts (India NGOs), PF ECR file generator (India), exam seating arrangement (India), 43B(h) MSME payment tracker (India), knitting pattern maker (US), 8D report software (US)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-22T16:14:09.632Z",
+      "agent": "research",
+      "action": "Started: Agency Market Scout: researching 10 one-person AI-assisted service niches with sourced evidence; removing seed placeholder prospect Acme (acme.example), which was not a real business",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-22T16:13:27.071Z",
+      "agent": "devops",
+      "action": "Blocked: Vercel fair use block (402) stops all deploys; waiting on owner, issue #32",
+      "ventureId": null,
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-22T16:13:27.032Z",
+      "agent": "devops",
+      "action": "Uptime: no live or scaling ventures to check; HQ returns 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:13:26.993Z",
+      "agent": "finance",
+      "action": "Books checked: revenue Rs 0, costs Rs 0, no live products; no USD rate recorded today",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:13:26.948Z",
+      "agent": "security",
+      "action": "Secret scan: no keys or tokens found in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-22T16:13:22.264Z",
+      "agent": "security",
+      "action": "Started: Secret scan of the repo",
       "ventureId": null,
       "kind": "start"
     },
@@ -3636,105 +3734,7 @@
       "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): cable operator billing software (India), RO service management software (India), property valuation report software (India), music school software (US), catering management software (India)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T15:12:15.573Z",
-      "agent": "ops",
-      "action": "Standup 15:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 15:09 UTC, check passing, pods empty; Research screens fresh ideas",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T15:12:15.523Z",
-      "agent": "finance",
-      "action": "Books 15:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T15:12:15.478Z",
-      "agent": "devops",
-      "action": "No live products to check: all ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T15:12:15.432Z",
-      "agent": "security",
-      "action": "Secret scan 15:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T15:12:00.403Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T15:12:00.354Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T14:14:30.616Z",
-      "agent": "ops",
-      "action": "Closed the cycle 14:25 UTC: check passing, agents idle, pods empty, issue 21 still with the owner; no ideas carried",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T14:14:17.263Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: both carried India ideas fail the free tool check (government free register software and FSSAI FSMS templates); no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T14:14:17.216Z",
-      "agent": "research",
-      "action": "Price and free tool check on the 2 carried ideas (14:20 UTC), both fail, no volume lookups spent. Factories Act registers (India): paid price exists (greytHR Essential Rs 2,495 a month with Factory Act muster rolls and overtime registers, greythr.com/blog/greythr-vs-factohr/; factoHR Core Rs 4,999 a month, factohr.com/pricing) but freeGap fails: the Labour Ministry gives free downloadable register software (labour.gov.in/sites/default/files/downloadable_software_for_maintenance_of_registers_under_central_labour_laws.pdf, labour.gov.in/eRegister), and the four labour codes in force since 21 Nov 2025 fold the Factories Act into the OSH Code (business-standard.com/amp/india-news/labour-codes-labour-laws-ministry-of-labour-central-govt-125112100754_1.html), so the buyer term is shrinking. FSSAI FSMS plan (India): freeGap fails, FSSAI publishes sector FSMS guidance documents with templates, forms and sample HACCP plans for 6 sectors (foodregulatory.fssai.gov.in/fsms-manuals); no paid INR price found on indiafilings.com or cleartax.in pages. Firecrawl credits ran out again mid check (reset 22:14 UTC); fetches finished with WebFetch. Next screen candidate: combined registers under the new labour codes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T14:12:34.448Z",
-      "agent": "research",
-      "action": "Started: Price and volume check for carried ideas: Factories Act registers software, FSSAI FSMS plan (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T14:12:24.515Z",
-      "agent": "ops",
-      "action": "Standup 14:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 14:09 UTC, check passing, pods empty; Research prices Factories Act registers and FSSAI FSMS plan",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T14:12:24.470Z",
-      "agent": "finance",
-      "action": "Books 14:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T14:12:24.424Z",
-      "agent": "devops",
-      "action": "No live products to check: all ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T14:12:24.378Z",
-      "agent": "security",
-      "action": "Secret scan 14:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1425
+  "logTotal": 1439
 }

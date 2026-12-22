@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "No build work: Seatwise code passes QA; only an owner-side Cloudflare change remains. WIP limit blocks a second build",
+  "state": "done",
+  "task": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added",
   "ventureId": null,
-  "since": "2026-12-01T19:13:28.331Z"
+  "since": "2026-12-22T16:26:08.007Z"
 }
