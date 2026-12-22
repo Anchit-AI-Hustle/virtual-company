@@ -782,5 +782,19 @@
     "action": "Blocked: Vercel blocked new deploys for fair use (402 on venture-hq). HQ loads 200 with current data; owner asked to clear it in issue ap-company-10",
     "ventureId": null,
     "kind": "blocked"
+  },
+  {
+    "at": "2026-12-22T16:13:27.032Z",
+    "agent": "devops",
+    "action": "Uptime: no live or scaling ventures to check; HQ returns 200",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-22T16:13:27.071Z",
+    "agent": "devops",
+    "action": "Blocked: Vercel fair use block (402) stops all deploys; waiting on owner, issue #32",
+    "ventureId": null,
+    "kind": "blocked"
   }
 ]
