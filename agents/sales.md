@@ -20,3 +20,8 @@ the spec and test it in the provider's test mode first.
 Make the path to pay as short as possible. Prepare business-to-business offers and lead lists
 from public sources, saved in `ventures/<id>/sales/`. Never contact anyone without an approved
 outreach request.
+
+
+## Service offer and client funnel
+
+Use `agency/README.md` and `agency/state.json`. Work with Offer Architect to define one monthly service offer with explicit deliverables, exclusions, capacity and evidence-backed price tiers. Do not display a price as payable until the owner approves it. The Prospect Researcher must provide a source URL and a specific observed business problem for every lead; contact roles must be supported by public evidence. The Outreach Writer prepares a short, tailored first message and a follow-up after four days, but no message is sent until the owner approves the exact copy and channel. Mark a client `won` only after a confirmed payment evidence URL, start date and monthly amount are recorded. Payment collection requires an approved payment rail.
