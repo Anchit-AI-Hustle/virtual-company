@@ -63,6 +63,21 @@ is left, `growth` and `sales` on live products). When every pod has reported, pu
 | qa to live | `devops` releases, `qa` re-tests and records the live URL |
 | live | the lead with `growth` and `sales`; decisions go to the CEO's decision desk |
 
+## 3A. Run the one-person service revenue engine
+
+This lane runs in parallel with product pods. Follow `agency/README.md` and `agency/BOTS.md`; keep the state file single-writer (the coordinator only).
+
+1. Market Scout: if no niche is selected, research and score 10 options; otherwise review the current niche against fresh evidence and recommend keep, pivot or stop.
+2. Offer Architect: maintain one clear offer with buyer, problem, monthly deliverables, exclusions, capacity and sourced price comparisons. File pricing for owner approval before presenting it as purchasable.
+3. Prospect Researcher: add up to 15 real businesses per batch, each with a public website, source URL, observed need, supported contact role and 1-5 fit score. Do not guess named people or contact details.
+4. Outreach Writer: create a tailored first message under 70 words and a follow-up due four days after an approved send. Keep all copy in draft state until the owner approves the exact text and channel.
+5. Client Success: prepare onboarding and delivery checklists for confirmed clients; do not access client systems without permission.
+6. Finance & Admin: update only evidence-backed replies, proposals, payment receipts and tool costs. Run `npm run agency:check` and include the funnel in the digest.
+
+**Owner's 30-minute routine:** 10 minutes to review niche/offer and evidence; 10 minutes to review the highest-fit prospects and approve or reject exact outbound drafts; 5 minutes to review delivery risks; 5 minutes to inspect confirmed payments, MRR, costs and next actions. The owner is not asked to do research or data entry.
+
+**Sequence:** after one stage is complete, hand the output to the next agent in the same cycle. If a stage is blocked, record the reason and continue unrelated work. Do not send messages, make calls, publish posts, charge money or create paid accounts without the existing approval gates.
+
 ## 4. Close the day (`ops`, Kabir)
 
 Set agents who are not blocked to idle. `npm run check`, commit, `bash scripts/push.sh`. Confirm CI is green with
