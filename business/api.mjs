@@ -32,7 +32,8 @@ export const tooManyForms = async (db, request, t) => limited(db, 'form:' + (awa
 // A new device makes its own random key, sends only the hash, and gets a number to show. When the
 // owner types that number on a signed-in device (actions.mjs pair_device) the hash becomes an access
 // key, and the device signs in with the key only it knows. A number works once, for ten minutes.
-const deviceOf = (ua) => (/iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad' : /Android/.test(ua) ? 'Android phone' : /Windows/.test(ua) ? 'Windows computer' : /Macintosh/.test(ua) ? 'Mac' : 'New device');
+// An iPad calls itself a Mac, so our own app's name in the text is what gives it away.
+const deviceOf = (ua) => (/iPhone/.test(ua) ? 'iPhone' : /iPad|Macintosh.*VentureHQApp/.test(ua) ? 'iPad' : /Android/.test(ua) ? 'Android phone' : /Windows/.test(ua) ? 'Windows computer' : /Macintosh/.test(ua) ? 'Mac' : 'New device');
 async function pairing(request, env, t) {
   const db = env.DB, ip = (await sha256(request.headers.get('cf-connecting-ip') || 'local')).slice(0, 24);
   const { hash } = await request.json().catch(() => ({}));

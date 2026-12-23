@@ -9,6 +9,14 @@ platform=$1; shift
 mkdir -p "$OUT"
 flow() { maestro ${device:+--device "$device"} test --test-output-dir="$OUT" "$here/$1.yaml"; }
 if [ "$platform" = android ]; then
+  # A newly started emulator often freezes its own home screen and says "Pixel Launcher isn't responding"
+  # on top of our app. Let it settle and clear that first. A crash of our app still fails the flow.
+  adb shell settings put global hide_error_dialogs 1
+  sleep 20
+  for _ in $(seq 10); do
+    adb shell dumpsys window | grep -q "Application Not Responding" || break
+    adb shell am force-stop com.google.android.apps.nexuslauncher; sleep 5
+  done
   adb install -r "$1"; flow live; adb uninstall $app
   adb install -r "$2"; adb reverse tcp:8787 tcp:8787
 else

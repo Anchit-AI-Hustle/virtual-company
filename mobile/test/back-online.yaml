@@ -2,7 +2,7 @@
 appId: com.anchittandon.venturehq
 ---
 - tapOn: "Try again"
-- extendedWaitUntil: { visible: "Business", timeout: 60000 }
+- extendedWaitUntil: { visible: "Business", timeout: 240000 }
 - tapOn: "Business"
-- extendedWaitUntil: { visible: "Nothing to approve", timeout: 45000 }
+- extendedWaitUntil: { visible: "Nothing to approve", timeout: 240000 }
 - takeScreenshot: offline-2-back

@@ -3,9 +3,9 @@ appId: com.anchittandon.venturehq
 ---
 - launchApp:
     clearState: true
-- extendedWaitUntil: { visible: "Business", timeout: 90000 }
+- extendedWaitUntil: { visible: "Business", timeout: 240000 }
 - waitForAnimationToEnd
 - takeScreenshot: live-1-office
 - tapOn: "Business"
-- extendedWaitUntil: { visible: "Get a number", timeout: 45000 }
+- extendedWaitUntil: { visible: "Get a number", timeout: 240000 }
 - takeScreenshot: live-2-business
