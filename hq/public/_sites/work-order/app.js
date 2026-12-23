@@ -95,7 +95,7 @@
       pen.fillText(job.typed, pad.width * 0.05, pad.height / 2);
     }
     var has = job.strokes.length > 0 || !!job.typed;
-    form.classList.toggle('signed', has); $('hint').hidden = has;
+    form.classList.toggle('signed', has); $('hint').hidden = has; $('next').hidden = !(has && job.signedAt);
     $('signedAt').textContent = has && job.signedAt ? new Date(job.signedAt).toLocaleString() + (job.editedAfter ? '. Edited after signing' : '') : 'Not signed';
   }
   var stroke = null;

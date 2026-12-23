@@ -47,6 +47,19 @@ output { display: block; min-height: 44px; line-height: 44px; }
 .enquiry { padding: 20px 16px; background: #fff; } .enquiry input:not([type="checkbox"]), .enquiry textarea { min-height: 48px; padding: 10px 12px; border: 1.5px solid #5A6CA6; border-radius: 3px; } .enquiry p { margin: 0; max-width: none; }
 .error, .result.bad { color: var(--bad); } .result { font-weight: 600; }
 .prose { padding: 20px 0 40px; } .prose h1 { font-size: 2.5rem; }
+.guide .lead { font-size: 1.125rem; } .guide strong { color: var(--ink); }
+.cta { display: inline-block; min-height: 48px; padding: 10px 18px; margin-top: 6px; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none; border-radius: 3px; line-height: 28px; } .cta:hover { background: #122A69; }
+.parts, .sources { padding-left: 1.4em; } .parts li { margin-top: 12px; } .sources li { margin-top: 8px; overflow-wrap: anywhere; }
+.ref { display: inline-block; min-width: 24px; margin-left: 2px; font-size: 0.8125rem; font-weight: 700; text-align: center; vertical-align: super; line-height: 1.2; }
+.tip { padding: 12px 14px; background: var(--yellow); border-left: 4px solid var(--blue); }
+.blank-sheet { display: grid; gap: 14px; margin-top: 14px; padding: 18px 16px 22px; background: #fff; border-top: 8px solid var(--blue); font-size: 0.875rem; color: var(--blue); }
+.bs-top { display: grid; gap: 14px; grid-template-columns: 1.5fr 1fr; } .bs-top > div, .bs-row { display: grid; gap: 14px; } .bs-row > * { min-width: 0; }
+.bs-big { font: 800 1.25rem/1.2 var(--head); }
+.bs-line { display: block; padding-top: 18px; border-bottom: 1.5px solid var(--rule); font-weight: 600; } .bs-tall { padding-top: 54px; }
+.bs-items, .bs-sum { display: grid; grid-template-columns: 1fr 48px 64px 72px; gap: 8px; } .bs-head span { font-weight: 600; } .bs-empty span { height: 26px; border-bottom: 1px solid var(--rule); }
+.bs-sum { grid-template-columns: 1fr; justify-items: end; gap: 4px; } .bs-agree { margin: 0; color: var(--ink); } .bs-sign { padding-top: 40px; }
+#next { margin-top: 12px; padding: 12px 14px; background: #EEF2FF; border-left: 4px solid var(--blue); } #next a { font-weight: 700; }
+@media (min-width: 700px) { .bs-row { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); } .blank-sheet { padding: 24px 28px 28px; } }
 .foot { padding: 40px 0; margin-top: 56px; border-top: 3px solid var(--blue); } .foot h2 { font-size: 1.25rem; margin-top: 16px; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 0 24px; } .foot nav a, .foot li a { line-height: 44px; } .foot ul { list-style: none; padding: 0; } .foot li span { display: block; }
 @media (min-width: 700px) {
