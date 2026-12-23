@@ -8,7 +8,8 @@ https://hq.anchit-tandon.com, so an HQ release reaches the apps without a new ap
   what is ours from `native/`. The generated folders are never committed.
 - Business uses the same sign-in cookie as the web. It stays in the app and is left out of phone backups.
 - `.github/workflows/mobile.yml` builds both, runs them on a phone and a tablet of each kind, and from main
-  publishes them to the `mobile-latest` release. A pull request builds and tests but does not publish.
+  publishes each to the `mobile-latest` release once its own tests pass. A pull request builds and tests but
+  does not publish. The iPhone tests take about 40 minutes, because only GitHub's older Macs are free quickly.
 - Tests: `test/live.yaml` runs the shipped app on live HQ and signs in to nothing. The others use a private
   copy of HQ (`test/server.sh`) with an empty database.
 

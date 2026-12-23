@@ -1,6 +1,6 @@
 name: mobile apps
 # Builds the Android and iPhone apps in mobile/, runs them on a phone and a tablet of each kind, and
-# from main publishes them to the "mobile-latest" release that hq.anchit-tandon.com/get links to.
+# from main (or when started by hand) publishes them to the "mobile-latest" release that hq.anchit-tandon.com/get links to.
 on:
   workflow_dispatch:
   push:
@@ -116,12 +116,13 @@ jobs:
         if: always()
         with: { name: 'shots-android-${{ matrix.device }}', path: shots }
   ios:
-    runs-on: ${{ matrix.runner }}
-    timeout-minutes: 75
+    # The newer Macs are often all taken for longer than GitHub keeps a job waiting. These are slow but free.
+    runs-on: macos-15-intel
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        runner: [macos-latest, macos-15-intel]
+        device: [phone, tablet]
     env:
       WORK: ${{ github.workspace }}/work
     steps:
@@ -140,7 +141,8 @@ jobs:
           mkdir -p Payload && cp -R "$RUNNER_TEMP/device/Build/Products/Release-iphoneos/App.app" Payload/
           zip -qry out/venture-hq.ipa Payload && unzip -tq out/venture-hq.ipa
       - uses: actions/upload-artifact@v7
-        with: { name: 'venture-hq-iphone-${{ matrix.runner }}', path: mobile/out/venture-hq.ipa, if-no-files-found: error }
+        if: matrix.device == 'phone'
+        with: { name: venture-hq-iphone, path: mobile/out/venture-hq.ipa, if-no-files-found: error }
       - name: The same app for the simulator, and a copy pointed at a private HQ
         working-directory: mobile
         run: |
@@ -159,44 +161,36 @@ jobs:
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
           echo "MAESTRO_DRIVER_STARTUP_TIMEOUT=240000" >> "$GITHUB_ENV"
       - run: bash mobile/test/server.sh "$WORK"
-      - name: iPhone and iPad
+      - name: Run it
         run: |
-          python3 - > devices.txt <<'PY'
-          import json, subprocess
+          python3 - "${{ matrix.device }}" > id.txt <<'PY'
+          import json, subprocess, sys
           runs = json.loads(subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"]))["devices"]
           newest = [d for k in sorted((k for k in runs if "iOS" in k), key=lambda k: [int(n) for n in k.split("iOS-")[1].split("-")], reverse=True) for d in runs[k]]
-          pick = lambda *words: next(d for w in words for d in newest if w in d["name"])
-          print("phone", pick("iPhone 17", "iPhone 16", "iPhone")["udid"])
-          print("tablet", pick("iPad Air 11", "iPad (", "iPad")["udid"])
+          words = {"phone": ["iPhone 17", "iPhone 16", "iPhone"], "tablet": ["iPad Air 11", "iPad (", "iPad"]}[sys.argv[1]]
+          print(next(d for w in words for d in newest if w in d["name"])["udid"])
           PY
-          cat devices.txt; bad=0
-          while read -r kind id <&3; do
-            xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
-            OUT="$PWD/shots/ios-$kind" bash mobile/test/run.sh ios "$id" apps/live/App.app apps/test/App.app || { bad=1; xcrun simctl io "$id" screenshot "shots/ios-$kind/failed.png" || true; }
-            curl -fs --cacert "$WORK/ca.pem" https://localhost:8787/api/biz/status >/dev/null || bash mobile/test/server.sh "$WORK"
-            xcrun simctl shutdown "$id"
-          done 3< devices.txt
-          exit $bad
+          id=$(cat id.txt)
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
+          export OUT="$PWD/shots/ios-${{ matrix.device }}"
+          bash mobile/test/run.sh ios "$id" apps/live/App.app apps/test/App.app || { xcrun simctl io "$id" screenshot "$OUT/failed.png" || true; exit 1; }
       - if: always()
         timeout-minutes: 3
         continue-on-error: true
         run: mkdir -p shots; cp "$WORK/server.log" shots/ || true; bash mobile/test/pictures.sh shots
       - uses: actions/upload-artifact@v7
         if: always()
-        with: { name: 'shots-ios-${{ matrix.runner }}', path: shots }
-  publish:
-    needs: [android-test, ios]
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v7
-        with: { pattern: 'venture-hq-*', merge-multiple: true, path: release }
-      - run: cd release && sha256sum venture-hq.apk venture-hq.ipa | tee SHA256SUMS.txt
-      - env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          gh release view mobile-latest >/dev/null 2>&1 || gh release create mobile-latest --target "$GITHUB_SHA" --prerelease --title "Venture HQ apps" --notes "Android: open venture-hq.apk on the phone. iPhone: venture-hq.ipa is unsigned and needs your own Apple ID. Steps: https://hq.anchit-tandon.com/get"
-          gh release upload mobile-latest release/* --clobber
+        with: { name: 'shots-ios-${{ matrix.device }}', path: shots }
+  # Each platform is published once its own tests pass. A pull request never publishes.
+  publish-android:
+    needs: android-test
+    if: github.event_name != 'pull_request'
+    uses: ./.github/workflows/mobile-publish.yml
+    permissions: { contents: write }
+    with: { artifact: venture-hq-android, file: venture-hq.apk }
+  publish-iphone:
+    needs: ios
+    if: github.event_name != 'pull_request'
+    uses: ./.github/workflows/mobile-publish.yml
+    permissions: { contents: write }
+    with: { artifact: venture-hq-iphone, file: venture-hq.ipa }

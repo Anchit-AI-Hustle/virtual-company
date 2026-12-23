@@ -25,7 +25,7 @@ function number() {
 }
 
 cookie = (await post('signin', { key: fs.readFileSync(path.join(work, 'key.txt'), 'utf8') })).res.headers['set-cookie'][0].split(';')[0];
-for (let i = 0; i < 300; i++) {
+for (let i = 0; i < 900; i++) {
   const code = number();
   if (code) { console.log('Connected', (await post('do/pair_device', { code })).body.device); process.exit(0); }
   await new Promise((r) => setTimeout(r, 1000));

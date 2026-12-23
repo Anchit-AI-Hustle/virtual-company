@@ -1,0 +1,23 @@
+name: publish an app
+# Called by mobile.yml: puts one tested app file, and its checksum, on the "mobile-latest" release.
+on:
+  workflow_call:
+    inputs:
+      artifact: { type: string, required: true }
+      file: { type: string, required: true }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with: { name: '${{ inputs.artifact }}', path: release }
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FILE: ${{ inputs.file }}
+        run: |
+          cd release && sha256sum "$FILE" | tee "$FILE.sha256"
+          gh release view mobile-latest >/dev/null 2>&1 || gh release create mobile-latest --target "$GITHUB_SHA" --prerelease --title "Venture HQ apps" --notes "Android: open venture-hq.apk on the phone. iPhone: venture-hq.ipa is unsigned and needs your own Apple ID. Steps: https://hq.anchit-tandon.com/get" || gh release view mobile-latest >/dev/null
+          gh release upload mobile-latest "$FILE" "$FILE.sha256" --clobber
