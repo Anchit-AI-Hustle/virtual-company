@@ -39,7 +39,9 @@ the registry and `routes` in the same cycle unless the CEO moved it on. Enquirie
 
 ## Every cycle
 
-HQ is a Cloudflare Worker (`virtual-company`) that Cloudflare builds on every push to main. After a
+HQ is a Cloudflare Worker (`virtual-company`) that Cloudflare builds on pushes to main, except a push that
+only changes logs (`company/log`, `company/activity`, `company/reports`, `company/health.json`,
+`hq/public/data.json`, `hq/public/history.json`): those are skipped to save free build minutes. After a
 change to `worker.js`, `wrangler.jsonc`, `business/` or `hq/public/`, confirm the commit's check
 named "Workers Builds: virtual-company" succeeded, then that https://hq.anchit-tandon.com serves the
 new page and `/api/biz/status` says `"ok":true`. If the build failed, read its log with the

@@ -136,7 +136,7 @@ Publishing a product page on a subdomain of anchit-tandon.com is allowed once it
 - HQ runs on Cloudflare, not Vercel: the Worker `virtual-company` (`worker.js`, `wrangler.jsonc`)
   serves the pages in `hq/public`, the owner's answers, and the business system in `business/`
   with its private D1 database `virtual-company-business`. Cloudflare builds it on every push to
-  main; a push whose Cloudflare build fails is not live, whatever the tests say.
+  main that changes more than logs; a push whose Cloudflare build fails is not live, whatever the tests say.
 - The office page reads its data from GitHub: every `bash scripts/push.sh` rebuilds and commits
   `hq/public/data.json`, and the page loads that file from the newest commit. The watchdog flags a
   live page that is behind the repo and a business scheduler that has stopped.
