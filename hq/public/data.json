@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T17:40:01.828Z",
+  "builtAt": "2026-12-23T17:40:55.517Z",
   "report": {
     "date": "2026-12-23",
     "text": "# Morning report, 2026-12-23\n\nBuilt from the company's books at 12:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Launching independent reviewers for the work-order demand test from the main session (ap-company-3); Arya: Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12; Arya (blocked): Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is...\n- Strategy and Data: Meera: Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests...; Anaya: Books checked: no live venture, so no counts to read; Meera: Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24,...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel (blocked): Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner...; Dev: Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes...\n- Growth, Sales and Support: Priya: No live product, no customer messages to handle; Arjun: Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources,...; Arjun: Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases;...\n- Finance, Legal and People: Nikhil: Revenue confirmed: Rs 0, no payments recorded in company/ledger.json; Nikhil: Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0; Nikhil: Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target\n- Venture leads: Riya on work-order: Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3); Riya on work-order: Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF);...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 validated, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: validated, Work Order Maker: validated.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running... No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "The free test runs until 6 January 2027 at https://tech-pack.anchit-tandon.com. Then count the people who left their details: 20 or more moves it to a spec, fewer stops it.",
+      "nextAction": "Free test running until 2027-01-06: Growth adds helper pages buyers search for; the watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-23T17:21:45.687Z",
+      "updatedAt": "2026-12-23T17:40:41.114Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "The free test runs until 6 January 2027 at https://work-order.anchit-tandon.com. Then count the people who left their details: 20 or more moves it to a spec, fewer stops it.",
+      "nextAction": "Free test running until 2027-01-06: Growth adds helper pages buyers search for; the watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-23T17:21:45.683Z",
+      "updatedAt": "2026-12-23T17:40:41.114Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session",
-      "since": "2026-12-01T17:13:53.501Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
+      "since": "2026-12-23T17:40:41.142Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-11-28T07:24:33.624Z",
-        "action": "Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session"
+        "at": "2026-12-23T17:40:41.142Z",
+        "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
       },
-      "actions": 3
+      "actions": 4
     },
     {
       "id": "lead-work-order",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
-      "since": "2026-12-23T02:22:23.579Z",
+      "state": "done",
+      "task": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
+      "since": "2026-12-23T17:40:41.221Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-23T02:22:23.579Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)"
+        "at": "2026-12-23T17:40:41.221Z",
+        "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
       },
-      "actions": 6
+      "actions": 7
     }
   ],
   "ventureTrail": {
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-23T17:40:41.142Z",
+        "agent": "lead-tech-pack",
+        "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
+      },
+      {
         "at": "2026-12-23T17:20:15.189Z",
         "agent": "qa",
         "action": "Passed the qa review: Independent QA by Ishaan (qa), live https://tech-pack.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment, waitlist or user-count claims, no dashes. Core flow at 390 px: empty state, T-shirt example fills 8 rows, grading correct (grade 3 from M=53 gives 47/50/53/56/59, negative grade grades down, typed size override stays fixed), letters in grade fall back to 0 safely, sizes list capped at 14, empty sizes keeps previous sizes, cm to inches converts, sketch upload shown and kept after reload, non-image file gives a clear error, style list persists, New style and two-tap delete work, Save as PDF calls print and the print layout gives a clean A4 landscape pack with sketch and the full graded table. Enquiry form: empty submit and bad email blocked by browser validation; simulated network failure (request intercepted, nothing sent) shows 'Not sent: you seem to be offline' and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: at 390 px the size columns sit in a horizontal scroll region (labelled, keyboard focusable) with no visible scroll hint; footer text links are 17 px tall."
@@ -3178,6 +3183,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-23T17:40:41.221Z",
+        "agent": "lead-work-order",
+        "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
+      },
+      {
         "at": "2026-12-23T17:20:15.250Z",
         "agent": "qa",
         "action": "Passed the qa review: Independent QA by Ishaan (qa), live https://work-order.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment or fake claims, no dashes, signature FAQ is honest (does not verify who signed). Core flow at 390 px: empty state shows 'Not signed', line totals and tax correct (2x500 + 3x12.5 = 1,037.50, 18% tax 186.75, total 1,224.25), currency switch to INR formats correctly, letters in quantity ignored, negative tax treated as 0, add and remove lines work, drawn signature records time, editing after signing is flagged 'Edited after signing', Clear works, typed signature without a name asks for the name first, job and signature persist after reload, New work order numbers WO-002, Save as PDF calls print and the print layout gives a clean one page PDF with the drawn signature and signed time. Enquiry form: empty submit and bad email blocked; simulated network failure (intercepted, nothing sent) shows a clear offline message and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: negative quantity is accepted (could be a discount line); footer text links are 20 px tall."
@@ -3285,6 +3295,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-23T17:40:41.221Z",
+      "agent": "lead-work-order",
+      "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T17:40:41.142Z",
+      "agent": "lead-tech-pack",
+      "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-23T17:39:36.608Z",
       "agent": "research",
@@ -3830,21 +3854,7 @@
       "action": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T20:13:07.348Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 20:20 UTC), 0 passed, no volume lookups spent. Flex printing job software (India): page one is Capterra India x9 (capterra.in/directory/32235/print-management/software), SourceForge, softwareconnect roundups, goclixy and designnbuy vendor pages, under 4 weak, fails ap-company-7. Furniture quotation software (India): free tools on page one (vyaparapp.in/quotation-formats/furniture, api1.vyaparapp.in/free/inventory-management-software/furniture, mybillbook.in/s/interior-design-quotation-format) beside Odoo, Capterra, SourceForge, Slashdot, IndiaMART, fails freeGap and ap-company-7. Sports academy management software (India): openeducat.org in 7 languages, free App Store apps (apps.apple.com/us/app/trackmyacademy/id1603192043), Capterra x4, Slashdot, kibisports vendor blog, fails. Shrimp farm management software (India): page one is funded startup news (inc42.com/startups/aquaconnect-shrimp-farmers-app), free company apps (skretting.com/en-in/skretting-360), ICAR and FAO pages, no buyer search intent our pages could serve, fails. Photography studio software (India): Capterra India x17 (capterra.in/directory/30594/photography-studio/software) and goclixy vendor page, 0 of 10 weak, fails ap-company-7",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T20:12:58.198Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): flex printing job software (India), furniture quotation software (India), sports academy management software (India), shrimp farm management software (India), photography studio software (India)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1486
+  "logTotal": 1488
 }

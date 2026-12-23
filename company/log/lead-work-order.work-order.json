@@ -40,5 +40,12 @@
     "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
     "ventureId": "work-order",
     "kind": "blocked"
+  },
+  {
+    "at": "2026-12-23T17:40:41.221Z",
+    "agent": "lead-work-order",
+    "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]
