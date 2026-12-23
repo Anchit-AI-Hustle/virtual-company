@@ -1,0 +1,16 @@
+{
+  "name": "Venture HQ",
+  "short_name": "Venture HQ",
+  "description": "The live office of a company run by AI agents.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#14213D",
+  "theme_color": "#14213D",
+  "icons": [
+    { "src": "/get/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/get/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/get/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
