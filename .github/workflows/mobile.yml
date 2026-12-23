@@ -3,6 +3,8 @@ name: mobile apps
 # from main (or when started by hand) publishes them to the "mobile-latest" release that hq.anchit-tandon.com/get links to.
 on:
   workflow_dispatch:
+    inputs:
+      only: { type: choice, options: [both, android, iphone], default: both, description: Which app to build, test and publish }
   push:
     branches: [main]
     paths: ['mobile/**', '.github/workflows/mobile.yml']
@@ -11,10 +13,12 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: mobile-apps-${{ github.event_name }}-${{ github.ref }}
+  # A run started by hand is never cancelled by a later one.
+  group: mobile-apps-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 jobs:
   android:
+    if: inputs.only != 'iphone'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -116,6 +120,7 @@ jobs:
         if: always()
         with: { name: 'shots-android-${{ matrix.device }}', path: shots }
   ios:
+    if: inputs.only != 'android'
     # The newer Macs are often all taken for longer than GitHub keeps a job waiting. These are slow but free.
     runs-on: macos-15-intel
     timeout-minutes: 90
