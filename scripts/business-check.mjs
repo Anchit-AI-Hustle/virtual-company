@@ -8,7 +8,8 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { handle } from '../business/api.mjs';
+import { handle, tooManyForms } from '../business/api.mjs';
+import { planPage } from '../business/page.mjs';
 import { sha256 } from '../business/lib.mjs';
 import { office, upTo, KEY } from '../tests/helpers/business.mjs';
 
@@ -22,9 +23,10 @@ async function serve(o) {
   const firstHash = await sha256(KEY);
   const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, `http://${req.headers.host}`);
-    if (url.pathname.startsWith('/api/biz')) {
+    if (url.pathname.startsWith('/api/biz') || url.pathname.startsWith('/plans/')) {
       const chunks = []; for await (const c of req) chunks.push(c);
-      const r = await handle(new Request(url, { method: req.method, headers: Object.fromEntries(Object.entries(req.headers).filter(([k]) => !['host', 'connection', 'content-length'].includes(k))), ...(req.method === 'POST' ? { body: Buffer.concat(chunks) } : {}) }), o.env, { waitUntil() {} }, { t: o.t, firstHash });
+      const incoming = new Request(url, { method: req.method, headers: Object.fromEntries(Object.entries(req.headers).filter(([k]) => !['host', 'connection', 'content-length'].includes(k))), ...(req.method === 'POST' ? { body: Buffer.concat(chunks) } : {}) });
+      const r = url.pathname.startsWith('/plans/') ? await planPage(incoming, o.env, tooManyForms, o.t) : await handle(incoming, o.env, { waitUntil() {} }, { t: o.t, firstHash });
       res.writeHead(r.status, Object.fromEntries(r.headers)); return res.end(Buffer.from(await r.arrayBuffer()));
     }
     const file = path.join(pub, url.pathname === '/business' ? 'business.html' : url.pathname);
@@ -87,9 +89,23 @@ async function journey() {
   await page.getByLabel('Sign-in link').fill(`${s.url}/business#key=${link.data.key}`); await press('Sign in');
   need(await page.locator('nav').isVisible(), 'the pasted link signs in');
   await go('approvals');
+  const waiting = (sql) => o.rows(`SELECT COUNT(*) n FROM approvals WHERE status = 'pending' AND ${sql}`)[0].n;
   const before = o.rows("SELECT COUNT(*) n FROM approvals WHERE status = 'pending'")[0].n;
   await press('Approve'); need(o.rows("SELECT status FROM offers ORDER BY created_at DESC")[0].status === 'approved', 'approving the offer approves it');
-  need(o.rows("SELECT COUNT(*) n FROM approvals WHERE status = 'pending'")[0].n === before - 1, 'the answered decision left the waiting list');
+  need(waiting("kind <> 'public_content'") === before - 1 && await page.getByText('Offer and prices:').count() === 1, 'the answered decision left the waiting list and shows as decided');
+  await press('Approve'); await go('offer');
+  const link2 = await page.getByRole('link', { name: 'Public page is online' }).getAttribute('href');
+  const visitor = await (await browser.newContext()).newPage(); watch(visitor, 'plan page');
+  for (const [w, hgt] of sizes) {
+    await visitor.setViewportSize({ width: w, height: hgt }); await visitor.goto(link2); await settle(visitor);
+    const v = await visitor.evaluate(() => ({ over: document.documentElement.scrollWidth - innerWidth, h1: document.querySelectorAll('h1').length, small: [...document.querySelectorAll('.btn, button, input:not([type=checkbox]):not([tabindex]), textarea')].filter((x) => x.getBoundingClientRect().height < 43.5).length }));
+    if (v.over > 0 || v.h1 !== 1 || v.small) problems.push(`plan page ${w}: ${JSON.stringify(v)}`);
+    await visitor.screenshot({ path: path.join(shots, `biz-plan-${w}.png`), fullPage: true });
+  }
+  await visitor.getByLabel('Your name').fill('Asha'); await visitor.getByRole('textbox', { name: 'Email' }).fill('asha@shop.co.in'); await visitor.getByLabel('What do you need?').fill('Do you cover two sites?');
+  await visitor.getByLabel('You may reply').check(); await visitor.getByRole('button', { name: 'Send' }).click(); await settle(visitor);
+  need(await visitor.getByRole('heading', { name: 'Thank you' }).isVisible() && o.rows("SELECT COUNT(*) n FROM deals WHERE acquisition_channel = 'website'")[0].n === 1, 'the approved public page takes an enquiry into the pipeline');
+  await go('approvals');
   const card = page.locator('section.you').first();
   await press('Edit', card.locator('[data-message]').first()); const msg = await page.locator('dialog').getByLabel('Message').inputValue();
   await fill('Message', msg + ' Thank you.'); await press('Save', page.locator('dialog'));
@@ -110,6 +126,10 @@ async function journey() {
     for (const el of await page.locator('dialog textarea').all()) await el.fill('Given by the client');
     await page.locator('dialog').getByLabel('How they agreed to share this').fill('Agreed by email'); await press('Save', page.locator('dialog'));
     await o.tick(3); need(o.rows('SELECT COUNT(*) n FROM deliverables')[0].n > 0, 'the first month of work is planned');
+    const plan = () => o.rows('SELECT status, renews_on FROM subscriptions')[0], until = plan().renews_on;
+    await go('company/' + cu.company_id); await press('Pause'); need(plan().status === 'paused', 'a plan can be paused'); await press('Go on'); need(plan().status === 'active', 'and go on');
+    await press('Renew'); await fill('How did they agree?', 'Email on 5 Jan'); await press('Renew', page.locator('dialog')); need(plan().renews_on > until, 'a plan can be renewed');
+    await press('Change plan'); await page.locator('dialog [name=tier]').selectOption('premium'); await press('Prepare', page.locator('dialog')); await o.tick(2); need(o.rows("SELECT COUNT(*) n FROM proposals WHERE status = 'draft'")[0].n === 1, 'a plan change prepares a new proposal');
   }
   await go('crm'); await press('Add'); await page.locator('dialog').getByLabel('Title').count();
   await page.keyboard.press('Escape');

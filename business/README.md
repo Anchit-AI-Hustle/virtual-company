@@ -20,13 +20,30 @@ One Cloudflare Worker, one private D1 database, six agents and one queue.
 
 ## Rules the database refuses to break
 
-Approvals only from a signed-in owner. No message, offer or proposal moves on unless the approved text
+Approvals only from an owner's sign-in. No message, offer or proposal moves on unless the approved text
 is identical. No send after an opt-out, and at most 20 sends a day. Won needs an accepted proposal and
 a confirmed payment. Delivered needs a passed check and evidence. The log cannot be edited.
+
+These rules stop every screen, agent task and mistake. They do not stop someone with direct SQL access
+to the database, because that person could write a sign-in row or drop a rule. A Claude session that uses the
+Cloudflare D1 tool has that access, so runbook 3A allows it only the claim and submit statements, and
+the daily records check looks for anything approved, sent or won without its proof. A session that can reach
+HQ should use `/api/biz/agent/claim` and `/submit` with an agent key instead: that door can do nothing else.
 
 Nothing is sent by the system: an approved message opens in the owner's own Gmail or LinkedIn, and
 he marks it sent. Payments are recorded by hand with the bank or UPI reference. No email, LinkedIn
 or payment service is connected.
+
+## Public pages and enquiries
+
+An approved offer gets a page at `/plans/<offer id>` once the owner also approves its exact words. Its form, and
+anything a product site leaves in KV as `leads/<product>/<time>-<random>` (product, name, email, message, consent,
+page, at), becomes a lead with a reminder to answer. The original is kept for 90 days under `leads-done/`.
+
+## If the owner loses every signed-in device
+
+A device stays signed in while it is used at least once in 90 days. If none is left: make a new key, put its SHA-256
+in `bootstrap.mjs`, push, and open the new link once.
 
 ## Changing the tables
 
@@ -37,8 +54,8 @@ the owner.
 ## Recovery
 
 - Last 7 days: D1 Time Travel, `wrangler d1 time-travel restore virtual-company-business --timestamp <time>`.
-- Older: a daily copy is kept for 30 days in the Worker's KV under `backup/<date>.json`.
-  `node scripts/business-work.mjs restore backup.json` prints the SQL for a new, empty database.
+- Older: a daily copy is kept for 30 days in the Worker's KV as `backup/<date>.<part>-of-4.json`, written a few
+  tables at a time. `node scripts/business-work.mjs restore <all four files>` prints the SQL for a new, empty database.
 
 ## Tests
 

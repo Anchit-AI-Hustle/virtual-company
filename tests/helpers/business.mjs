@@ -37,7 +37,8 @@ export async function office({ fetch: f, at = Date.parse('2027-01-04T03:00:00Z')
   const kv = new Map();
   const env = {
     DB: makeDb(), FETCH: f || (async () => new Response('ok')),
-    ANSWERS: { put: async (k, v) => void kv.set(k, v), get: async (k) => kv.get(k) ?? null, delete: async (k) => void kv.delete(k) }
+    ANSWERS: { put: async (k, v) => void kv.set(k, v), get: async (k) => kv.get(k) ?? null, delete: async (k) => void kv.delete(k),
+      list: async ({ prefix, limit = 1000 }) => ({ keys: [...kv.keys()].filter((k) => k.startsWith(prefix)).sort().slice(0, limit).map((name) => ({ name })) }) }
   };
   const o = { env, db: env.DB, kv, t: at, cookie: null };
   await migrate(env.DB);

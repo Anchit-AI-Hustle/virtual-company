@@ -1,8 +1,8 @@
 // The records: one registry drives create, read, update, delete, search, import and export for
 // every kind of record, so the checks are the same everywhere.
 
-import { all, one, stmt, insert, audit, newId, nowIso } from './lib.mjs';
-import { isHttpUrl, isEmail, isDate, domainOf } from './rules.mjs';
+import { all, one, stmt, insert, audit, newId, nowIso, istDate, stopContact } from './lib.mjs';
+import { isHttpUrl, isEmail, isDate, domainOf, plainName as plain } from './rules.mjs';
 import { STAGES } from './schema.mjs';
 
 const text = (max = 500, required = false) => ({ t: 'text', max, required });
@@ -18,13 +18,13 @@ export const ENTITIES = {
   contacts: { label: 'Contacts', prefix: 'ct', write: 'operator', search: ['name', 'role', 'email', 'phone'], fields: { company_id: ref('companies', true), name: text(200), role: text(200), email: { t: 'email' }, phone: text(40), linkedin: { t: 'url' }, source_url: { t: 'url' }, notes: long() } },
   deals: { label: 'Pipeline', prefix: 'dl', write: 'operator', search: ['title', 'problem', 'service'], fields: { company_id: ref('companies', true), contact_id: ref('contacts'), title: text(200, true), stage: pick(STAGES), problem: long(1000), evidence: long(1500), source_url: { t: 'url' }, decision_role: text(200), channel: text(400), fit_score: num(1, 5), pay_score: num(1, 5), reach_score: num(1, 5), service: text(200), value_prop: long(1000), monthly_value_inr: num(0, 1e8), acquisition_channel: pick(['outreach', 'website', 'referral', 'other']), follow_up_on: date(), lost_reason: text(300) } },
   proposals: { label: 'Proposals', prefix: 'pr', write: 'none', search: ['title'], fields: {} },
-  customers: { label: 'Customers', prefix: 'cu', write: 'operator', noCreate: true, search: ['notes'], fields: { status: pick(['onboarding', 'active', 'paused', 'churned']), health: pick(['good', 'watch', 'at risk']), notes: long() } },
+  customers: { label: 'Customers', prefix: 'cu', write: 'operator', noCreate: true, search: ['notes'], fields: { health: pick(['good', 'watch', 'at risk']), notes: long() } },
   services: { label: 'Services', prefix: 'sv', write: 'none', search: ['name'], fields: {} },
   subscriptions: { label: 'Subscriptions', prefix: 'su', write: 'none', search: [], fields: {} },
   invoices: { label: 'Invoices', prefix: 'iv', write: 'none', search: ['number'], fields: {} },
   payments: { label: 'Payments', prefix: 'pa', write: 'none', search: ['reference'], fields: {} },
   expenses: { label: 'Costs', prefix: 'ex', write: 'owner', search: ['description'], fields: { spent_on: date(true), category: pick(['tools', 'delivery', 'acquisition', 'operations'], true), description: text(300, true), amount_inr: num(1, 1e8, true), company_id: ref('companies') } },
-  todos: { label: 'Tasks', prefix: 'td', write: 'operator', search: ['title'], fields: { title: text(300, true), company_id: ref('companies'), deal_id: ref('deals'), due_on: date(), status: pick(['open', 'done']), notes: long() } },
+  todos: { label: 'Tasks', prefix: 'td', write: 'operator', search: ['title'], fields: { title: text(300, true), company_id: ref('companies'), deal_id: ref('deals'), assignee: text(80), due_on: date(), status: pick(['open', 'done']), notes: long() } },
   interactions: { label: 'Interactions', prefix: 'in', write: 'operator', search: ['body'], fields: { company_id: ref('companies', true), deal_id: ref('deals'), kind: pick(['note', 'call', 'meeting'], true), body: long(8000, true) } },
   consents: { label: 'Consent records', prefix: 'cs', write: 'operator', noDelete: true, noEdit: true, search: ['basis'], fields: { company_id: ref('companies', true), channel: pick(['all', 'email', 'linkedin', 'whatsapp', 'phone'], true), status: pick(['opted_in', 'opted_out'], true), basis: text(500, true) } }
 };
@@ -57,7 +57,17 @@ export function cleanRow(entity, body, { partial = false } = {}) {
   return out;
 }
 
-const like = (q) => '%' + q.replace(/[%_\\]/g, (c) => '\\' + c).slice(0, 40) + '%';
+// D1 takes patterns up to 50 bytes, and a cut may not land inside a letter or an escape.
+export function like(q) {
+  let out = '', bytes = 0;
+  for (const c of String(q)) {
+    const x = /[%_\\]/.test(c) ? '\\' + c : c;
+    bytes += new TextEncoder().encode(x).length;
+    if (bytes > 48) break;
+    out += x;
+  }
+  return '%' + out + '%';
+}
 
 export async function listRows(db, entity, { q = '', stage = '', sort = '', limit = 200, offset = 0 } = {}) {
   const def = ENTITIES[VIEWS[entity] || entity];
@@ -109,7 +119,8 @@ export async function saveRow(db, actor, entity, id, body) {
     if (def.noCreate) throw new UserError('This record is created by winning a deal', 403);
     if (row.stage && !['New', 'Researched', 'Qualified'].includes(row.stage)) throw new UserError('A new deal starts at New, Researched or Qualified');
     const nid = newId(def.prefix);
-    await db.batch([insert(db, entity, { id: nid, ...row }), audit(db, actor, 'created', entity, nid, row)]);
+    const quiet = entity === 'consents' && row.status === 'opted_out' ? stopContact(db, 'company_id', row.company_id).map((x) => x[1]) : [];
+    await db.batch([insert(db, entity, { id: nid, ...row }), ...quiet, audit(db, actor, 'created', entity, nid, row)]);
     return nid;
   }
   if (def.noEdit) throw new UserError('Consent records are kept as they were. Add a new one instead', 403);
@@ -120,9 +131,10 @@ export async function saveRow(db, actor, entity, id, body) {
     if (old.stage === 'Won') throw new UserError('A won deal stays won. Change the customer record instead');
   }
   if (entity === 'interactions' && !['note', 'call', 'meeting'].includes(old.kind)) throw new UserError('Sent messages and replies are kept as they were', 403);
+  const lost = entity === 'deals' && row.stage === 'Lost' && old.stage !== 'Lost' ? stopContact(db, 'id', id).map((x) => x[1]) : [];
   const keys = Object.keys(row);
   const changed = Object.fromEntries(keys.filter((k) => row[k] !== old[k]).map((k) => [k, [old[k], row[k]]]));
-  await db.batch([stmt(db, `UPDATE ${entity} SET ${keys.map((k) => k + ' = ?').join(', ')}, updated_at = ? WHERE id = ?`, ...keys.map((k) => row[k]), nowIso(), id), audit(db, actor, 'updated', entity, id, changed)]);
+  await db.batch([stmt(db, `UPDATE ${entity} SET ${keys.map((k) => k + ' = ?').join(', ')}, updated_at = ? WHERE id = ?`, ...keys.map((k) => row[k]), nowIso(), id), ...lost, audit(db, actor, 'updated', entity, id, changed)]);
   return id;
 }
 
@@ -159,16 +171,18 @@ export async function customer360(db, id) {
   if (!c.length) throw new UserError('This company is not in the records', 404);
   const paid = payments.filter((p) => p.status === 'confirmed').reduce((a, p) => a + p.amount_inr, 0);
   return { company: c[0], contacts, deals, messages, interactions, proposals, invoices, payments, customer: customer[0] || null, subscriptions: subs, deliverables, documents: docs, intake, consents, todos, history,
-    totals: { paid, outstanding: invoices.filter((i) => i.status === 'issued').reduce((a, i) => a + Math.max(0, i.amount_inr - i.paid_inr), 0), mrr: subs.filter((s) => s.status === 'active').reduce((a, s) => a + s.monthly_inr, 0) } };
+    totals: { paid, outstanding: invoices.filter((i) => i.status === 'issued').reduce((a, i) => a + Math.max(0, i.amount_inr - i.paid_inr), 0), mrr: subs.filter((s) => s.status === 'active' && s.renews_on > istDate()).reduce((a, s) => a + s.monthly_inr, 0) } };
 }
 
-const plain = (s) => String(s || '').toLowerCase().replace(/\b(private|pvt|limited|ltd|llp|inc|co|company|the|india)\b/g, '').replace(/[^a-z0-9]/g, '');
+// "Sharma Clinic" and "Sharma Clinic Pune" are worth a look, not proof.
+const firstWords = (s) => { const w = (String(s || '').toLowerCase().match(/[a-z0-9]+/g) || []).filter((x) => !['the', 'dr', 'shri', 'sri', 'new'].includes(x)); return w.length > 1 && (w[0] + w[1]).length > 7 ? w[0] + ' ' + w[1] : null; };
 export async function duplicates(db) {
   const rows = await all(db, 'SELECT c.id, c.name, c.website, c.domain, (SELECT group_concat(lower(email)) FROM contacts t WHERE t.company_id = c.id) emails, (SELECT group_concat(phone) FROM contacts t WHERE t.company_id = c.id) phones FROM companies c ORDER BY c.created_at LIMIT 2000');
   const seen = new Map(), pairs = [];
   for (const r of rows) {
     const keys = [];
     if (plain(r.name).length > 2) keys.push(['same name', 'n' + plain(r.name)]);
+    if (firstWords(r.name)) keys.push(['similar name', 's' + firstWords(r.name)]);
     for (const e of (r.emails || '').split(',').filter(Boolean)) keys.push(['same email', 'e' + e]);
     for (const p of (r.phones || '').split(',').map((x) => x.replace(/\D/g, '').slice(-10)).filter((x) => x.length === 10)) keys.push(['same phone', 'p' + p]);
     for (const [why, k] of keys) {

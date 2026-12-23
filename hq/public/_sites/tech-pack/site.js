@@ -4,6 +4,29 @@
   window.countAction = function (name) {
     fetch('/api/event', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: name }), keepalive: true }).catch(function () {});
   };
+  // Saved work, kept in this browser. Every write starts from what is stored now and changes only
+  // the one item being edited, so two open tabs never erase each other's work.
+  window.savedWork = function (key, repair) {
+    function read() {
+      var raw = null, v = null;
+      try { raw = localStorage.getItem(key); v = JSON.parse(raw); } catch (e) { v = null; }
+      if (raw && !(v && Array.isArray(v.items))) { try { localStorage.setItem(key + '-unreadable', raw); } catch (e) { /* no room for a copy */ } }
+      var items = v && Array.isArray(v.items) ? v.items.filter(function (i) { return i && typeof i === 'object' && typeof i.id === 'string'; }) : [];
+      return { items: items.map(repair), current: v ? v.current : null };
+    }
+    function change(id, item) {
+      var v = read(), at = v.items.findIndex(function (i) { return i.id === id; });
+      if (!item) { if (at >= 0) v.items.splice(at, 1); } else if (at >= 0) v.items[at] = item; else v.items.push(item);
+      v.current = item ? id : v.current;
+      try { localStorage.setItem(key, JSON.stringify(v)); return true; } catch (e) { return false; }
+    }
+    return {
+      read: read,
+      put: function (item) { return change(item.id, item); },
+      drop: function (id) { return change(id, null); },
+      onOtherTab: function (run) { window.addEventListener('storage', function (ev) { if (ev.key === key || ev.key === null) run(); }); }
+    };
+  };
   // Form boxes cut long text off on paper. Before printing, each value is copied into plain text
   // that wraps, and everything left empty is marked so it stays off the page.
   window.preparePrint = function (sheet) {

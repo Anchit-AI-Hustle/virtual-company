@@ -152,11 +152,35 @@ test('a batch is exactly 15 new businesses with sources; known and opted-out one
   const twin = prospects(); twin.prospects[1].website = twin.prospects[0].website;
   assert.match(checkWork('research_prospects', twin).join(), /already in the records/);
 });
-test('a prospect whose website does not load is held back and the rest are ranked', async () => {
+test('a prospect whose website stays down leaves with a reason and the rest are ranked', async () => {
   const o = await office({ fetch: async (u) => { if (u.includes('firm-a-4.')) throw new Error('dns'); return new Response(''); } });
-  await upTo(o, 'prospects');
+  await upTo(o, 'prospects'); await o.tick(30);
   assert.equal(o.rows("SELECT COUNT(*) n FROM deals WHERE stage = 'Qualified'")[0].n, 14);
-  assert.equal(o.rows("SELECT website_status FROM companies WHERE domain = 'firm-a-4.co.in'")[0].website_status, 'unreachable');
+  assert.deepEqual(o.rows("SELECT stage, lost_reason FROM deals d JOIN companies c ON c.id = d.company_id WHERE domain = 'firm-a-4.co.in'"), [{ stage: 'Lost', lost_reason: 'Held back: website unreachable' }]);
+});
+test('a website that is down for a moment is looked at again and kept', async () => {
+  let tries = 0;
+  const o = await office({ fetch: async (u) => { if (u.includes('firm-a-4.') && tries++ < 2) throw new Error('dns'); return new Response(''); } });
+  await upTo(o, 'prospects'); await o.tick(30);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM deals WHERE stage = 'Qualified'")[0].n, 15);
+});
+test('a whole batch without a working website does not stop the company: the next batch starts by itself', async () => {
+  const o = await office({ fetch: async (u) => { if (/firm-a-/.test(u)) throw new Error('dns'); return new Response(''); } });
+  await upTo(o, 'offer');
+  ok(await o.do('decide', { ids: [o.rows('SELECT id FROM approvals')[0].id], answer: 'approved' }));
+  await o.tick();
+  await o.submit(o.claim(), prospects());
+  await o.tick(300);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM deals WHERE stage = 'Lost'")[0].n, 15);
+  const x = o.claim();
+  assert.deepEqual([x.kind, x.input.batch], ['research_prospects', 2]);
+});
+test('a page on a shared site is its own company, and a known name is refused', () => {
+  const p = prospects();
+  p.prospects[0].website = 'https://www.facebook.com/firstshop'; p.prospects[1].website = 'https://m.facebook.com/secondshop/';
+  assert.deepEqual(checkWork('research_prospects', p), []);
+  assert.match(checkWork('research_prospects', p, { domains: ['facebook.com/firstshop'] }).join(), /already in the records/);
+  assert.match(checkWork('research_prospects', prospects(), { names: ['firma3traders'] }).join(), /same name/);
 });
 
 // Outreach
@@ -169,10 +193,10 @@ test('messages over the limit, impersonal, hyped or with placeholders are refuse
   assert.match(bad((d) => { d.linkedin += ' Act now.'; }), /marketing language/);
   assert.match(bad((d) => { d.email += ' [Your name]'; }), /placeholder/);
 });
-test('four messages per business, follow-ups at 4 and 10 days, and nothing leaves without approval', async () => {
+test('five messages per business, follow-ups at 4 and 10 days, and nothing leaves without approval', async () => {
   const o = await office();
   await upTo(o, 'drafts');
-  assert.equal(o.rows('SELECT COUNT(*) n FROM messages')[0].n, 60);
+  assert.equal(o.rows('SELECT COUNT(*) n FROM messages')[0].n, 75);
   for (const m of o.rows('SELECT body FROM messages')) assert.ok(words(m.body) < 70);
   const m = o.rows("SELECT * FROM messages WHERE step = 1 AND channel = 'email' LIMIT 1")[0];
   no(await o.do('send_message', { id: m.id }), 409, /Approve/);
@@ -184,8 +208,8 @@ test('four messages per business, follow-ups at 4 and 10 days, and nothing leave
   ok(await o.do('decide', { ids: o.rows("SELECT id FROM approvals WHERE kind = 'offer'").map((r) => r.id), answer: 'approved' }));
   assert.throws(() => o.db.raw.prepare('UPDATE messages SET body = ? WHERE id = ?').run('Something else', m.id), /exact message/);
   ok(await o.do('send_message', { id: m.id }));
-  assert.deepEqual(o.rows("SELECT step, due_on FROM messages WHERE deal_id = ? AND step > 1 ORDER BY step", m.deal_id), [{ step: 2, due_on: '2027-01-08' }, { step: 3, due_on: '2027-01-14' }]);
-  const second = o.rows('SELECT id FROM messages WHERE deal_id = ? AND step = 2', m.deal_id)[0].id;
+  assert.deepEqual(o.rows("SELECT step, due_on FROM messages WHERE deal_id = ? AND channel = 'email' AND step > 1 ORDER BY step", m.deal_id), [{ step: 2, due_on: '2027-01-08' }, { step: 3, due_on: '2027-01-14' }]);
+  const second = o.rows('SELECT id FROM messages WHERE deal_id = ? AND channel = \'email\' AND step = 2', m.deal_id)[0].id;
   no(await o.do('send_message', { id: second }), 409, /due on/);
   o.t += 4 * 86400000;
   ok(await o.do('send_message', { id: second }));
@@ -215,7 +239,7 @@ test('no more than 20 messages a day', async () => {
   no(await o.do('send_message', { id: all[20].id }), 409, /daily limit/);
 });
 test('replies are sorted', () => {
-  for (const [text, label] of [['Not interested, thanks', 'not_interested'], ['How much does it cost?', 'question'], ['Sounds good, call me', 'interested'], ['I am out of office until Monday', 'auto_reply'], ['Do not contact us again', 'opt_out'], ['ok', 'unclear']]) assert.equal(classifyReply(text).label, label, text);
+  for (const [text, label] of [['Not interested, thanks', 'not_interested'], ['How much does it cost?', 'question'], ['Sounds good, call me', 'interested'], ['I am out of office until Monday', 'auto_reply'], ['Do not contact us again', 'opt_out'], ['ok', 'unclear'], ['Yes, interested. What does it cost?', 'interested'], ['Stop sending these', 'opt_out'], ['Take us off your list please', 'opt_out'], ['Can you take us through it? How does it work', 'question']]) assert.equal(classifyReply(text).label, label, text);
 });
 
 // CRM
@@ -380,7 +404,9 @@ test('state survives a restart, the backup is complete and readable, and the rec
   forgetMigrated();
   ok(await o.get('view/workflow'));
   await o.tick(300);
-  const b = JSON.parse([...o.kv.entries()].filter(([k]) => k.startsWith('backup/')).at(-1)[1]);
+  const files = [...o.kv.keys()].filter((k) => k.startsWith('backup/2027-01-05'));
+  assert.equal(files.length, 4, 'all parts are there');
+  const b = Object.assign({}, ...files.map((k) => JSON.parse(o.kv.get(k))));
   assert.equal(b.payments.length, 1); assert.equal(b.deals.length, 15); assert.ok(!('access_keys' in b));
   const check = JSON.parse(o.rows("SELECT body FROM reports WHERE kind = 'integrity' ORDER BY created_at DESC")[0].body);
   assert.deepEqual(Object.values(check).filter((v) => v !== 0), []);
@@ -443,4 +469,276 @@ test('a backup can be restored into an empty database with every record intact',
   assert.equal(db.raw.prepare("SELECT COUNT(*) n FROM sqlite_master WHERE type = 'trigger'").get().n, o.rows("SELECT COUNT(*) n FROM sqlite_master WHERE type = 'trigger'")[0].n);
   for (const t of Object.keys(saved)) if (!['meta', 'sessions'].includes(t)) for (const row of saved[t]) assert.ok(back[t].some((r) => JSON.stringify(r) === JSON.stringify(row)), `${t} lost a record: ${JSON.stringify(row).slice(0, 200)}`);
   assert.throws(() => restoreSql({ users: [] }), /Not a business backup/);
+});
+
+// What the independent review found, one test for each
+const pend = (o, where) => o.rows(`SELECT a.id FROM approvals a WHERE a.status = 'pending' AND ${where}`).map((r) => r.id);
+const queue = (o, kind) => { for (let i = 0; i < 9; i++) { const x = o.claim(); if (!x) return null; if (x.kind === kind) return x; } return null; };
+const mail1 = (o) => o.rows("SELECT m.* FROM messages m JOIN deals d ON d.id = m.deal_id WHERE m.step = 1 AND m.channel = 'email' ORDER BY d.rank_score DESC, d.id")[0];
+
+test('review 1: after a rejected first version, deals follow the approved second version and can be contacted', async () => {
+  const o = await office(); await upTo(o, 'drafts');
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'offers'"), answer: 'rejected', note: 'Lower the price' }));
+  await o.tick();
+  const v2 = offer(); v2.tiers.standard.price_inr = 9000;
+  await o.submit(queue(o, 'create_offer'), v2);
+  ok(await o.do('decide', { ids: pend(o, "ref_table IN ('offers','messages')"), answer: 'approved' }));
+  const m = mail1(o);
+  ok(await o.do('send_message', { id: m.id }));
+  assert.equal(o.rows('SELECT o.version v, d.monthly_value_inr p FROM deals d JOIN offers o ON o.id = d.offer_id WHERE d.id = ?', m.deal_id)[0].v, 2);
+  assert.equal(o.rows('SELECT monthly_value_inr p FROM deals WHERE id = ?', m.deal_id)[0].p, 9000);
+});
+test('review 2: turning down every message frees the pipeline, and a reason brings a rewrite of only those', async () => {
+  const o = await office(); await upTo(o, 'drafts');
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'offers'"), answer: 'approved' }));
+  const deal = mail1(o).deal_id;
+  const li = o.rows("SELECT id FROM messages WHERE deal_id = ? AND channel = 'linkedin'", deal).map((r) => r.id);
+  ok(await o.do('decide', { ids: pend(o, `ref_id IN ('${li.join("','")}')`), answer: 'rejected', note: 'Shorter please' }));
+  await o.tick();
+  const x = queue(o, 'draft_outreach');
+  assert.equal(x.input.change_request, 'Shorter please');
+  assert.equal(x.input.rejected.length, 2);
+  await o.submit(x, drafts(x.input.check));
+  assert.equal(pend(o, `ref_id IN ('${li.join("','")}')`).length, 2);
+  assert.equal(o.rows('SELECT COUNT(*) n FROM messages')[0].n, 75);
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'messages'"), answer: 'rejected' }));
+  assert.equal(o.rows("SELECT COUNT(*) n FROM deals WHERE stage = 'Lost'")[0].n, 15);
+  await o.tick(300);
+  assert.equal(queue(o, 'research_prospects').input.batch, 2);
+});
+test('review 3: failed work can be cancelled with everything behind it', async () => {
+  const o = await office(); await upTo(o, 'offer');
+  for (let i = 0; i < 3; i++) { const x = o.claim(); await o.submit(x, { prospects: [] }); await o.tick(30); }
+  const f = o.rows("SELECT id FROM tasks WHERE status = 'failed'")[0];
+  ok(await o.do('cancel_task', { id: f.id }));
+  assert.deepEqual(o.rows("SELECT DISTINCT status FROM tasks WHERE idem_key LIKE 'cycle-1:b1:%'"), [{ status: 'cancelled' }]);
+  no(await o.do('cancel_task', { id: f.id }), 409, /waiting or failed/);
+});
+test('review 4: a lead added by hand gets messages, a reply and a proposal', async () => {
+  const o = await office(); await upTo(o, 'approved');
+  ok(await o.do('import_leads', { rows: [{ name: 'Handmade Lead', email: 'a@handmade.co.in', website: 'https://handmade.co.in', problem: 'Their site shows a broken map on the contact page' }] }));
+  const d = o.rows("SELECT * FROM deals WHERE title = 'Handmade Lead'")[0];
+  ok(await o.do('draft_messages', { deal_id: d.id }));
+  await o.tick();
+  const x = queue(o, 'draft_outreach');
+  await o.submit(x, drafts(x.input.check));
+  assert.equal(o.rows('SELECT COUNT(*) n FROM messages WHERE deal_id = ?', d.id)[0].n, 5);
+  ok(await o.do('record_reply', { deal_id: d.id, body: 'Interested, what does it cost?' }));
+  await o.tick(3);
+  assert.equal(o.rows('SELECT stage FROM deals WHERE id = ?', d.id)[0].stage, 'Interested');
+  assert.equal(o.rows('SELECT COUNT(*) n FROM proposals WHERE deal_id = ?', d.id)[0].n, 1);
+  assert.match(o.rows('SELECT title FROM todos WHERE deal_id = ?', d.id)[0].title, /asked a question/);
+});
+test('review 5: a rejected proposal can be followed by one with another plan, price and term', async () => {
+  const o = await office(); const { deal } = await upTo(o, 'interested');
+  no(await o.do('create_proposal', { deal_id: deal, tier: 'starter' }), 409, /open proposal/);
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'proposals'"), answer: 'rejected', note: 'Offer the small plan' }));
+  no(await o.do('create_proposal', { deal_id: deal, tier: 'gold' }), 400);
+  ok(await o.do('create_proposal', { deal_id: deal, tier: 'starter', term_months: '6', monthly_inr: '5500', setup_inr: '0' }));
+  await o.tick(2);
+  const p = o.rows("SELECT * FROM proposals WHERE status = 'draft'")[0];
+  assert.deepEqual([p.monthly_inr, p.setup_inr, p.term_months], [5500, 0, 6]);
+  assert.match(p.body, /Rs 5,500 a month for 6 months\./);
+});
+test('review 7: a due follow-up is always shown and the sent count is right', async () => {
+  const o = await office({ at: Date.now() }); await upTo(o, 'contacted');
+  assert.equal(ok(await o.get('view/outreach')).sent_today, 1);
+  o.t += 4 * 86400000 + 3600000;
+  const v = ok(await o.get('view/outreach'));
+  assert.equal(v.sent_today, 0);
+  assert.ok(v.rows.slice(0, 40).some((m) => m.step === 2 && m.due_on && m.due_on <= v.today));
+});
+test('review 8: the badge is one small count and the reply lookup has its index', async () => {
+  const o = await office(); await upTo(o, 'drafts');
+  assert.equal(ok(await o.get('view/badge')).n, 76);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM sqlite_master WHERE name = 'interactions_deal'")[0].n, 1);
+});
+test('review 10: status is not free text; pausing stops billing and work, and it can go on', async () => {
+  const o = await office(); await upTo(o, 'active');
+  const cu = o.rows('SELECT * FROM customers')[0], su = o.rows('SELECT * FROM subscriptions')[0];
+  no(await o.do('save', { entity: 'customers', id: cu.id, row: { status: 'churned' } }), 400);
+  ok(await o.do('pause_plan', { id: su.id }));
+  assert.equal((await numbers(o.db, { t: o.t })).mrr, 0);
+  o.t += 32 * 86400000; await o.tick(8);
+  assert.equal(o.rows('SELECT COUNT(*) n FROM invoices')[0].n, 1);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM todos WHERE title LIKE 'Late delivery%'")[0].n, 0);
+  ok(await o.do('pause_plan', { id: su.id, resume: true }));
+  o.t += 86400000; await o.tick(8);
+  assert.equal(o.rows('SELECT COUNT(*) n FROM invoices')[0].n, 2);
+});
+test('review 11: when the term ends billing waits, and a renewal carries on', async () => {
+  const o = await office(); await upTo(o, 'active');
+  const su = o.rows('SELECT * FROM subscriptions')[0];
+  assert.equal(su.renews_on, '2027-04-04');
+  o.t = Date.parse('2027-03-01T03:00:00Z'); assert.ok(ok(await o.get('me')).role, 'using HQ keeps the device signed in');
+  o.t = Date.parse('2027-04-05T03:00:00Z'); await o.tick(12);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM invoices WHERE period = '2027-04-04'")[0].n, 0);
+  assert.equal((await numbers(o.db, { t: o.t })).mrr, 0);
+  assert.ok(o.rows("SELECT 1 FROM todos WHERE title LIKE '%term ended%' AND status = 'open'").length);
+  no(await o.do('renew_plan', { id: su.id, term_months: 3, evidence: '' }), 400);
+  assert.equal(ok(await o.do('renew_plan', { id: su.id, term_months: 3, evidence: 'Email on 5 April' })).until, '2027-07-04');
+  o.t += 86400000; await o.tick(12);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM invoices WHERE period = '2027-04-04'")[0].n, 1);
+  assert.ok((await numbers(o.db, { t: o.t })).mrr > 0);
+});
+test('review 12: only money for the deal own proposal wins it', async () => {
+  const o = await office(); const { deal } = await upTo(o, 'accepted');
+  const co = o.rows('SELECT company_id c FROM deals WHERE id = ?', deal)[0].c;
+  o.db.raw.prepare("INSERT INTO invoices (id, company_id, number, period, amount_inr, status, issued_on, due_on) VALUES ('iv_other', ?, 'OTHER-1', '2027-01-01', 500, 'issued', '2027-01-01', '2027-01-08')").run(co);
+  assert.equal(ok(await o.do('record_payment', { invoice_id: 'iv_other', amount_inr: 500, reference: 'OTHER-REF-1' })).won, false);
+  assert.equal(o.rows('SELECT stage FROM deals WHERE id = ?', deal)[0].stage, 'Negotiation');
+  assert.throws(() => o.db.raw.prepare("UPDATE deals SET stage = 'Won' WHERE id = ?").run(deal), /confirmed payment for it/);
+});
+test('review 13 and 14: an opt-out stops proposals too, and Lost calls off what was waiting', async () => {
+  const o = await office(); const { deal } = await upTo(o, 'interested');
+  const co = o.rows('SELECT company_id c FROM deals WHERE id = ?', deal)[0].c;
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'proposals'"), answer: 'approved' }));
+  ok(await o.do('save', { entity: 'consents', row: { company_id: co, channel: 'all', status: 'opted_out', basis: 'Phone call' } }));
+  const p = o.rows('SELECT id FROM proposals')[0].id;
+  no(await o.do('proposal_sent', { id: p }), 409, /asked not to be contacted/);
+  assert.throws(() => o.db.raw.prepare("UPDATE proposals SET status = 'sent' WHERE id = ?").run(p), /asked not to be contacted/);
+  const other = o.rows("SELECT deal_id d FROM messages WHERE status = 'approved' LIMIT 1")[0].d;
+  ok(await o.do('save', { entity: 'deals', id: other, row: { stage: 'Lost' } }));
+  assert.equal(o.rows("SELECT COUNT(*) n FROM messages WHERE deal_id = ? AND status IN ('draft','approved')", other)[0].n, 0);
+});
+test('review 15: unfinished work of a cancelled client is not late', async () => {
+  const o = await office(); await upTo(o, 'active');
+  ok(await o.do('cancel_subscription', { id: o.rows('SELECT id FROM subscriptions')[0].id }));
+  o.t += 40 * 86400000; await o.tick(12);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM todos WHERE title LIKE 'Late delivery%'")[0].n, 0);
+  assert.deepEqual(JSON.parse(o.rows("SELECT body FROM reports WHERE kind = 'morning' ORDER BY created_at DESC")[0].body).delivery_exceptions, []);
+});
+test('review 16: a wrong invoice is cancelled and replaced, a paid one is not', async () => {
+  const o = await office(); await upTo(o, 'accepted');
+  const i = o.rows('SELECT * FROM invoices')[0];
+  const r = ok(await o.do('void_invoice', { id: i.id, reason: 'Wrong setup fee', new_amount_inr: 12000 }));
+  assert.equal((await numbers(o.db, { t: o.t })).outstanding, 12000);
+  assert.equal(ok(await o.do('record_payment', { invoice_id: r.id, amount_inr: 12000, reference: 'REPLACED-1' })).won, true);
+  no(await o.do('void_invoice', { id: r.id, reason: 'Changed my mind' }), 409, /Money was received/);
+});
+test('review 17: reversing the winning payment undoes the win and holds the plan; paying again restores it once', async () => {
+  const o = await office(); const { deal } = await upTo(o, 'active');
+  ok(await o.do('reverse_payment', { id: o.rows('SELECT id FROM payments')[0].id }));
+  assert.equal(o.rows('SELECT stage FROM deals WHERE id = ?', deal)[0].stage, 'Negotiation');
+  assert.deepEqual([(await numbers(o.db, { t: o.t })).mrr, (await numbers(o.db, { t: o.t })).collected], [0, 0]);
+  const i = o.rows('SELECT * FROM invoices')[0];
+  assert.equal(ok(await o.do('record_payment', { invoice_id: i.id, amount_inr: i.amount_inr, reference: 'SECOND-TRY-1' })).won, true);
+  await o.tick(2);
+  assert.deepEqual(o.rows('SELECT status FROM subscriptions'), [{ status: 'active' }]);
+  assert.equal(o.rows('SELECT status FROM customers')[0].status, 'active');
+});
+test('review 18: after a restore old sign-ins are dead and the records check stays clean', async () => {
+  const { restoreSql } = await import('../scripts/business-work.mjs');
+  const { dump } = await import('../business/edge.mjs');
+  const o = await office(); await upTo(o, 'active');
+  const saved = await dump(o.db);
+  const n = await office(); n.db.raw.exec('DELETE FROM tasks; DELETE FROM cycles');
+  for (const sql of restoreSql(JSON.parse(JSON.stringify(saved)))) n.db.raw.exec(sql);
+  assert.equal((await n.call('GET', 'me', undefined, { cookie: o.cookie })).data.role, null);
+  ok(await n.do('run_schedule', { id: 'integrity_check' })).task; await n.tick(3);
+  const b = n.rows("SELECT body FROM reports WHERE kind = 'integrity'");
+  assert.equal(b.length, 1); assert.deepEqual(Object.values(JSON.parse(b[0].body)).filter(Boolean), []);
+});
+test('review 19: any search text stays inside the database pattern limit', async () => {
+  const { like } = await import('../business/crm.mjs');
+  for (const q of ['%'.repeat(60), '\u0928\u092e\u0938\u094d\u0924\u0947'.repeat(12), 'a'.repeat(200), '\\'.repeat(33)]) {
+    const p = like(q); assert.ok(Buffer.byteLength(p) <= 50, p); assert.ok(!/(^|[^\\])(\\\\)*\\%$/.test(p), 'the last wildcard still works: ' + p);
+  }
+});
+test('review 21: open work is never hidden by a long history', async () => {
+  const o = await office(); await o.tick(2);
+  const add = o.db.raw.prepare("INSERT INTO tasks (id, idem_key, kind, agent, executor, title, status, finished_at, created_at) VALUES (?, ?, 'backup', 'orchestrator', 'edge', 'Old', 'done', ?, ?)");
+  for (let i = 0; i < 400; i++) add.run('old' + i, 'old' + i, new Date(o.t).toISOString(), '2027-01-01T00:00:00.000Z');
+  const v = ok(await o.get('view/workflow'));
+  assert.ok(v.tasks.some((x) => x.kind === 'discover_opportunities' && x.status === 'ready'));
+});
+test('review 22: monthly scouting ends in a comparison for the owner, not a launch', async () => {
+  const o = await office(); await upTo(o, 'approved');
+  o.t += 31 * 86400000; await o.tick(4);
+  const x = queue(o, 'discover_opportunities');
+  const more = opportunities(10, 100); for (const k of Object.keys(CRITERIA)) more.opportunities[0].scores[k] = 5;
+  await o.submit(x, more); await o.tick(10);
+  assert.ok(o.rows("SELECT 1 FROM todos WHERE title LIKE 'Test niche 100 scores 100 of 100, above%'").length);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM opportunities WHERE status = 'selected'")[0].n, 1);
+  assert.equal(o.rows('SELECT COUNT(*) n FROM cycles')[0].n, 1);
+});
+test('review 23: near-identical names are offered as possible duplicates', async () => {
+  const o = await office();
+  for (const n of ['Sharma Clinic', 'Sharma Clinic Pune']) ok(await o.do('save', { entity: 'companies', row: { name: n } }));
+  assert.deepEqual(ok(await o.get('view/duplicates')).pairs.map((p) => p.why), ['similar name']);
+});
+test('LinkedIn has its own follow-up when no email went out, and it stands down when one does', async () => {
+  const o = await office(); await upTo(o, 'approved');
+  const deal = mail1(o).deal_id, id = (ch, step) => o.rows('SELECT id FROM messages WHERE deal_id = ? AND channel = ? AND step = ?', deal, ch, step)[0].id;
+  const due = () => o.rows("SELECT due_on FROM messages WHERE id = ?", id('linkedin', 2))[0].due_on;
+  no(await o.do('send_message', { id: id('linkedin', 2) }), 409, /no date yet/);
+  ok(await o.do('send_message', { id: id('linkedin', 1) }));
+  assert.equal(due(), '2027-01-08');
+  ok(await o.do('send_message', { id: id('email', 1) }));
+  assert.equal(due(), null);
+});
+test('changing plan replaces the old one without counting a lost client', async () => {
+  const o = await office(); const { deal } = await upTo(o, 'active');
+  o.t += 10 * 86400000;
+  ok(await o.do('create_proposal', { deal_id: deal, tier: 'premium', term_months: 3 })); await o.tick(2);
+  const p = o.rows("SELECT id FROM proposals WHERE status = 'draft'")[0].id;
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'proposals'"), answer: 'approved' }));
+  ok(await o.do('proposal_sent', { id: p })); ok(await o.do('proposal_answer', { id: p, answer: 'accepted', evidence: 'Email on 14 Jan' }));
+  const i = o.rows('SELECT * FROM invoices WHERE proposal_id = ?', p)[0];
+  ok(await o.do('record_payment', { invoice_id: i.id, amount_inr: i.amount_inr, reference: 'UPGRADE-1' })); await o.tick(8);
+  assert.deepEqual(o.rows('SELECT monthly_inr, status FROM subscriptions ORDER BY created_at, monthly_inr').map((r) => r.monthly_inr + r.status).sort(), ['12000cancelled', '20000active']);
+  const n = await numbers(o.db, { from: '2027-01-10', to: '2027-01-31', t: o.t });
+  assert.deepEqual([n.mrr, n.customers, n.churn], [20000, 1, 0]);
+  assert.equal(ok(await o.get('view/clients')).rows.length, 1);
+});
+test('accepting a price idea brings a price change to approve, and lessons add up', async () => {
+  const o = await office(); await upTo(o, 'approved');
+  const add = (id, kind) => o.db.raw.prepare("INSERT INTO insights (id, kind, title, detail, week) VALUES (?, ?, ?, 'Raise the standard price', '2027-01-04')").run(id, kind, 'Idea ' + id);
+  add('is_one111', 'price'); add('is_two222', 'message'); add('is_three3', 'message');
+  for (const id of ['is_one111', 'is_two222', 'is_three3']) ok(await o.do('insight', { id, answer: 'accepted' }));
+  assert.equal(o.rows("SELECT COUNT(*) n FROM agent_memory WHERE agent = 'outreach-writer'")[0].n, 2);
+  await o.tick();
+  const up = offer(); up.tiers.standard.price_inr = 13000;
+  await o.submit(queue(o, 'create_offer'), up);
+  assert.deepEqual(o.rows("SELECT kind FROM approvals WHERE status = 'pending' AND ref_table = 'offers'"), [{ kind: 'price_change' }]);
+});
+test('a request for money or a connection waits for the owner and then becomes a task', async () => {
+  const o = await office();
+  ok(await o.do('ask_owner', { kind: 'financial', title: 'Buy a domain', detail: 'Rs 800 a year for the client site' }));
+  no(await o.do('ask_owner', { kind: 'offer', title: 'Sneaky', detail: 'Approve an offer this way' }), 400);
+  ok(await o.do('decide', { ids: pend(o, '1'), answer: 'approved' }));
+  assert.equal(o.rows('SELECT title FROM todos')[0].title, 'Approved: Buy a domain');
+  assert.equal((await numbers(o.db, { t: o.t })).total_cost, 0, 'an approval is not a cost until it is spent');
+});
+test('the public plan page needs its own yes, shows only the approved words, and its form reaches the pipeline once', async () => {
+  const worker = (await import('../worker.js')).default;
+  const o = await office({ at: Date.now() }); await upTo(o, 'offer');
+  const id = o.rows('SELECT id FROM offers')[0].id;
+  const go = (method = 'GET', form, headers = {}) => worker.fetch(new Request('https://hq.example/plans/' + id, { method, headers, body: form && new URLSearchParams(form) }), o.env, {});
+  assert.equal((await go()).status, 404);
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'offers'"), answer: 'approved' }));
+  assert.equal((await go()).status, 404, 'an approved offer alone is not a public page');
+  ok(await o.do('decide', { ids: pend(o, "ref_table = 'pages'"), answer: 'approved' }));
+  const html = await (await go()).text();
+  assert.match(html, /Rs 12,000 a month/); assert.match(html, /<form method="post"/);
+  const form = { name: '<b>Asha</b>', email: 'asha@shop.co.in', message: 'Do you cover two sites?', consent: 'yes' };
+  assert.equal((await go('POST', { ...form, consent: '' })).status, 400);
+  assert.equal((await go('POST', form, { origin: 'https://evil.co' })).status, 403);
+  assert.equal((await go('POST', form)).status, 200); assert.equal((await go('POST', form)).status, 200);
+  assert.deepEqual(o.rows("SELECT stage, acquisition_channel FROM deals WHERE acquisition_channel = 'website'"), [{ stage: 'New', acquisition_channel: 'website' }]);
+  assert.equal(o.rows('SELECT status FROM consents')[0].status, 'opted_in');
+  for (let i = 0; i < 6; i++) await go('POST', form);
+  assert.equal((await go('POST', form)).status, 429);
+  ok(await o.do('take_page_down', { id }));
+  assert.equal((await go()).status, 404);
+});
+test('enquiries left by the product sites are moved into the pipeline once, bad ones are set aside', async () => {
+  const o = await office();
+  const lead = JSON.stringify({ product: 'workorder', name: 'Ravi', email: 'ravi@gmail.com', message: 'Need a Hindi version', consent: true, page: 'https://workorder.example.net/', at: '2027-01-04T02:00:00Z' });
+  o.kv.set('leads/workorder/1', lead); o.kv.set('leads/workorder/2', '{broken'); o.kv.set('leads/workorder/3', JSON.stringify({ email: 'no' }));
+  await o.tick(2);
+  assert.equal(o.rows("SELECT COUNT(*) n FROM deals WHERE acquisition_channel = 'website'")[0].n, 1);
+  assert.match(o.rows('SELECT title FROM todos')[0].title, /Ravi/);
+  assert.equal([...o.kv.keys()].filter((k) => k.startsWith('leads/')).length, 0);
+  assert.equal([...o.kv.keys()].filter((k) => k.startsWith('leads-unreadable/')).length, 2);
 });

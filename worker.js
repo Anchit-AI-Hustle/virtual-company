@@ -11,7 +11,8 @@
 // is pending right now (per the page's own data.json), the optional OWNER_PASSCODE is honoured,
 // and only signed WhatsApp deliveries from the owner's own number are stored.
 
-import { handle, ownerMayDecide } from './business/api.mjs';
+import { handle, ownerMayDecide, tooManyForms } from './business/api.mjs';
+import { planPage } from './business/page.mjs';
 import { migrate } from './business/schema.mjs';
 import { tick } from './business/engine.mjs';
 import { siteForHost } from './sites/registry.mjs';
@@ -275,6 +276,8 @@ export default {
     if (path === '/api/answers') return answers(request, env);
     if (path === '/api/whatsapp') return whatsapp(request, env);
     if (path.startsWith('/answers/') || path.startsWith('/whatsapp/')) return serveStored(request, env);
+
+    if (/^\/plans\/[^/]+$/.test(path)) { if (env.DB) await migrate(env.DB); return planPage(request, env, tooManyForms); }
 
     return env.ASSETS.fetch(request);
   }

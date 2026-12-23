@@ -34,7 +34,8 @@ function assess(s) {
   else if (s.pageInRepo && s.hq.body !== s.pageInRepo) add('hq-page-behind', 'The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running (agents/devops.md).');
   // The five-minute business scheduler reports its own last run. No answer yet means that part is
   // not deployed, which hq-page-behind already says.
-  if (s.business && s.business.ok === false) add('business-stopped', `The business scheduler has not run since ${s.business.last_tick ? s.business.last_tick.slice(0, 16) + ' UTC' : 'it was set up'}. It should run every 5 minutes.`);
+  if (s.business && s.business.error) add('business-stopped', `The business system answers with an error: ${String(s.business.error).slice(0, 200)}`);
+  else if (s.business && s.business.ok !== true) add('business-stopped', `The business scheduler has not run since ${s.business.last_tick ? s.business.last_tick.slice(0, 16) + ' UTC' : 'it was set up'}. It should run every 5 minutes.`);
   else if (s.business && s.business.stuck > 0) add('business-stuck', `${s.business.stuck} business ${s.business.stuck === 1 ? 'task is' : 'tasks are'} stuck. See Workflow at hq.anchit-tandon.com/business.`);
   let redeploy = false;
   const servedAt = s.data && s.data.json && s.data.json.builtAt;

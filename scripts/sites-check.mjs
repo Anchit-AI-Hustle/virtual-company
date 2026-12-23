@@ -92,6 +92,35 @@ for (const [width, height] of WIDTHS) {
   await p.pdf({ path: path.join(shots, `tech-pack-${width}.pdf`), preferCSSPageSize: true });
   await ctx.close();
 }
+// Two tabs of the same tool, damaged saved data, and the measurement rules.
+{
+  const ctx = await browser.newContext({ viewport: { width: 1000, height: 900 } }), u = at('work-order.anchit-tandon.com');
+  const a = await open(ctx, u, 'two tabs A'); await a.fill('#customer', 'First'); await a.waitForTimeout(400);
+  const b = await open(ctx, u, 'two tabs B'); await b.click('#new'); await b.fill('#customer', 'Second'); await b.waitForTimeout(400);
+  await a.fill('#work', 'Edited in A'); await a.waitForTimeout(400); await a.goto(at('work-order.anchit-tandon.com', '/privacy/')); await b.close(); await a.goto(u);
+  const names = await a.locator('#jobs option').allTextContents();
+  ok(names.length === 2 && names.some((n) => /First/.test(n)) && names.some((n) => /Second/.test(n)), `work order: two tabs keep both jobs (${names.join(' | ')})`);
+  await a.click('#new'); await a.click('#typed'); ok(/Type the name/.test(await a.textContent('#typedHelp')), 'work order: signing without a name is explained');
+  await a.fill('#signer', 'A Person'); await a.click('#typed'); ok(!/Not signed|Edited/.test(await a.textContent('#signedAt')), 'work order: can be signed from the keyboard');
+  await a.fill('#signer', 'Someone Else'); ok(/Edited after signing/.test(await a.textContent('#signedAt')), 'work order: changing the signer after signing is declared');
+  await a.fill('#qty0', '0.5'); await a.fill('#rate0', '2.01'); await a.fill('#tax', '150');
+  ok(/1\.01/.test(await a.textContent('#subtotal')) && (await a.inputValue('#tax')) === '100', 'work order: half a cent rounds up, and tax stops at 100');
+  for (const bad of ['{"items":[null,{"id":"x","number":"WO-007"}]}', '{"items":[{"id":"y"', '7']) { await a.evaluate((v) => localStorage.setItem('work-orders-v1', v), bad); await a.goto(at('work-order.anchit-tandon.com', '/privacy/')); await a.evaluate((v) => localStorage.setItem('work-orders-v1', v), bad); await a.goto(u); ok(/^WO-\d+$/.test(await a.inputValue('#number')), `work order: opens with damaged saved data ${bad.slice(0, 14)}`); }
+  ok((await a.evaluate(() => localStorage.getItem('work-orders-v1-unreadable'))) !== null, 'work order: unreadable data is kept, not thrown away');
+  await ctx.close();
+}
+{
+  const ctx = await browser.newContext({ viewport: { width: 1200, height: 900 } }), p = await open(ctx, at('tech-pack.anchit-tandon.com'), 'tech pack rules');
+  const row = () => p.locator('#spec tbody tr').first(), get = async () => Object.fromEntries(await row().locator('input').evaluateAll((l) => l.map((i) => [i.getAttribute('aria-label').split(',')[0], i.value])));
+  await p.click('#useStarter'); const start = await get();
+  await p.selectOption('#unit', 'in'); await p.selectOption('#unit', 'cm'); ok(JSON.stringify(await get()) === JSON.stringify(start), 'tech pack: inches and back changes nothing');
+  await p.fill('#sizes', 'S, L, XL'); await p.locator('#sizes').blur(); let v = await get();
+  ok(v['Size S'] === start['Size S'] && v['Size L'] === start['Size L'] && v['Size XL'] === start['Size XL'], `tech pack: removing the sample size keeps every other number (${v['Size S']}, ${v['Size L']}, ${v['Size XL']})`);
+  await p.fill('#sizes', '8, 10, 12'); await p.locator('#sizes').blur(); v = await get();
+  ok(v['Size 8'] === start['Size S'] && v['Size 12'] === start['Size XL'], 'tech pack: renamed sizes keep their numbers');
+  await p.fill('#sizes', Array.from({ length: 16 }, (_, i) => i + 1).join(',')); await p.locator('#sizes').blur(); ok((await p.inputValue('#sizes')).split(',').length === 14, 'tech pack: a 15th size is visibly dropped');
+  await ctx.close();
+}
 // WordPress Care Plan: bad address is explained; the form explains, then sends.
 {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }), p = await open(ctx, at('wp-care.anchit-tandon.com'), 'wp-care use');

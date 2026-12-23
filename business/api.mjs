@@ -17,11 +17,15 @@ const HEAD = { 'content-type': 'application/json; charset=utf-8', 'cache-control
 const json = (status, body, extra = {}) => new Response(JSON.stringify(body), { status, headers: { ...HEAD, ...extra } });
 const COOKIE = '__Host-hq';
 const DAYS = 90;
+const cookie = (token) => `${COOKIE}=${token}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${DAYS * 86400}`;
 
 async function limited(db, bucket, max, seconds, t) {
   const r = await one(db, 'INSERT INTO rate_limits (bucket, hits, reset_at) VALUES (?1, 1, ?2) ON CONFLICT (bucket) DO UPDATE SET hits = CASE WHEN reset_at < ?3 THEN 1 ELSE hits + 1 END, reset_at = CASE WHEN reset_at < ?3 THEN ?2 ELSE reset_at END RETURNING hits', bucket, nowIso(t + seconds * 1000), nowIso(t));
   return r.hits > max;
 }
+
+// Five forms an hour from one address is plenty for a person.
+export const tooManyForms = async (db, request, t) => limited(db, 'form:' + (await sha256(request.headers.get('cf-connecting-ip') || 'local')).slice(0, 24), 5, 3600, t);
 
 async function signIn(request, env, t, firstHash) {
   const db = env.DB;
@@ -41,7 +45,7 @@ async function signIn(request, env, t, firstHash) {
   if (!took) throw new UserError('This sign-in link was already used. Make a new one from a signed-in device', 401);
   const token = Array.from(crypto.getRandomValues(new Uint8Array(32)), (x) => x.toString(16).padStart(2, '0')).join('');
   await db.batch([insert(db, 'sessions', { id: await sha256(token), key_id: k.id, role: k.role, expires_at: nowIso(t + DAYS * 86400000) }), audit(db, `${k.role}:${k.label}`, 'signed_in', 'access_keys', k.id)]);
-  return json(200, { ok: true, role: k.role }, { 'set-cookie': `${COOKIE}=${token}; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=${DAYS * 86400}` });
+  return json(200, { ok: true, role: k.role }, { 'set-cookie': cookie(token) });
 }
 
 async function session(request, db, t) {
@@ -64,6 +68,7 @@ export async function ownerMayDecide(request, env, t = Date.now()) {
 }
 
 const views = {
+  async badge({ db }) { return one(db, "SELECT COUNT(*) n FROM approvals WHERE status = 'pending'"); },
   async today({ db, t }) {
     const day = istDate(t);
     const [reports, todos, sends, tests] = (await db.batch([
@@ -72,7 +77,7 @@ const views = {
       stmt(db, "SELECT COUNT(*) n FROM messages m WHERE m.status = 'approved' AND (m.step = 1 OR (m.due_on IS NOT NULL AND m.due_on <= ?))", day),
       stmt(db, "SELECT kind, COUNT(*) n FROM approvals WHERE status = 'pending' GROUP BY kind")
     ])).map((r) => r.results);
-    return { day, month: await numbers(db, { from: day.slice(0, 8) + '01', to: day }), reports: Object.fromEntries(reports.map((r) => [r.kind, { ...r, body: parse(r.body, {}) }])), todos, to_send: sends[0].n, approvals: tests };
+    return { day, month: await numbers(db, { from: day.slice(0, 8) + '01', to: day, t }), reports: Object.fromEntries(reports.map((r) => [r.kind, { ...r, body: parse(r.body, {}) }])), todos, to_send: sends[0].n, approvals: tests };
   },
   async approvals({ db }) {
     const rows = await all(db, `SELECT a.id, a.kind, a.ref_table, a.ref_id, a.title, a.snapshot, a.created_at, m.channel, m.step, m.recipient, m.subject, m.body, m.deal_id, m.due_on, d.problem, d.evidence, d.source_url, d.rank_score, d.company_id, c.name company, c.website
@@ -83,25 +88,27 @@ const views = {
   async workflow({ db, t }) {
     const [cycles, tasks, deps, schedules, runs, meta, subs] = (await db.batch([
       stmt(db, 'SELECT c.*, o.name opportunity, f.name offer, f.status offer_status FROM cycles c LEFT JOIN opportunities o ON o.id = c.opportunity_id LEFT JOIN offers f ON f.id = c.offer_id ORDER BY c.rowid DESC LIMIT 5'),
-      stmt(db, "SELECT id, cycle_id, kind, agent, executor, title, status, error, attempts, max_attempts, run_after, ready_at, started_at, finished_at, escalated_at, substr(output,1,300) output FROM tasks WHERE status NOT IN ('done','cancelled') OR finished_at > ? OR cycle_id = (SELECT id FROM cycles ORDER BY rowid DESC LIMIT 1) ORDER BY created_at, rowid LIMIT 200", nowIso(t - 7 * 86400000)),
+      stmt(db, "SELECT id, cycle_id, kind, agent, executor, title, status, error, attempts, max_attempts, run_after, ready_at, started_at, finished_at, escalated_at, substr(output,1,300) output FROM tasks WHERE status NOT IN ('done','cancelled') OR finished_at > ? OR cycle_id = (SELECT id FROM cycles ORDER BY rowid DESC LIMIT 1) ORDER BY status IN ('done','cancelled'), created_at DESC, rowid DESC LIMIT 200", nowIso(t - 7 * 86400000)),
       stmt(db, 'SELECT x.* FROM task_deps x JOIN tasks p ON p.id = x.task_id WHERE p.status NOT IN (\'cancelled\') LIMIT 400'), stmt(db, 'SELECT * FROM schedules ORDER BY next_at'),
       stmt(db, 'SELECT r.*, k.title FROM task_runs r LEFT JOIN tasks k ON k.id = r.task_id ORDER BY r.id DESC LIMIT 60'), stmt(db, "SELECT v FROM meta WHERE k = 'last_tick'"),
       stmt(db, "SELECT MAX(started_at) v FROM task_runs WHERE kind IN ('discover_opportunities','create_offer','research_prospects','draft_outreach','deliver_work')")
     ])).map((r) => r.results);
+    tasks.reverse(); // the newest 200 with open work kept first, shown in the order it was planned
     return { cycles, tasks, deps, schedules, runs, stages: WORKFLOW, last_tick: meta[0] ? meta[0].v : null, last_claude: subs[0].v };
   },
   async opportunities({ db }) {
     return { criteria: CRITERIA, rows: (await all(db, "SELECT * FROM opportunities ORDER BY status = 'selected' DESC, total DESC, slug LIMIT 300")).map((r) => ({ ...r, scores: parse(r.scores, {}), reasons: parse(r.reasons, {}), evidence: parse(r.evidence, []), competitors: parse(r.competitors, []) })) };
   },
   async offer({ db }) {
-    return { rows: (await all(db, 'SELECT o.*, p.name opportunity FROM offers o JOIN opportunities p ON p.id = o.opportunity_id ORDER BY o.created_at DESC LIMIT 20')).map((r) => ({ ...r, content: parse(r.content, {}) })) };
+    return { rows: (await all(db, 'SELECT o.*, p.name opportunity, (SELECT decided_at FROM approvals a WHERE a.ref_table = \'pages\' AND a.ref_id = o.id AND a.status = \'approved\' ORDER BY decided_at DESC LIMIT 1) page_on, (SELECT v FROM meta WHERE k = \'page_off_\' || o.id) page_off FROM offers o JOIN opportunities p ON p.id = o.opportunity_id ORDER BY o.created_at DESC LIMIT 20')).map((r) => ({ ...r, content: parse(r.content, {}) })) };
   },
   async outreach({ db, t }) {
-    const [rows, stats] = (await db.batch([
-      stmt(db, 'SELECT m.*, c.name company, c.website, d.stage, d.problem, o.status offer_status FROM messages m JOIN deals d ON d.id = m.deal_id JOIN companies c ON c.id = m.company_id LEFT JOIN offers o ON o.id = d.offer_id ORDER BY d.rank_score DESC, m.step, m.channel LIMIT 600'),
-      stmt(db, "SELECT channel, step, SUM(status = 'sent') sent, SUM(status = 'approved') approved, SUM(status = 'draft') draft, SUM(outcome = 'replied') replied FROM messages GROUP BY 1, 2 ORDER BY 1, 2")
+    const [rows, stats, sent] = (await db.batch([
+      stmt(db, "SELECT m.*, c.name company, c.website, d.stage, d.problem, o.status offer_status FROM messages m JOIN deals d ON d.id = m.deal_id JOIN companies c ON c.id = m.company_id LEFT JOIN offers o ON o.id = d.offer_id ORDER BY m.status = 'approved' AND (m.step = 1 OR coalesce(m.due_on, '9') <= ?) DESC, m.status = 'sent' DESC, d.rank_score DESC, d.id, m.step, m.channel LIMIT 600", istDate(t)),
+      stmt(db, "SELECT channel, step, SUM(status = 'sent') sent, SUM(status = 'approved') approved, SUM(status = 'draft') draft, SUM(outcome = 'replied') replied FROM messages GROUP BY 1, 2 ORDER BY 1, 2"),
+      stmt(db, "SELECT COUNT(*) n FROM messages WHERE status = 'sent' AND sent_at > ?", nowIso(t - 86400000))
     ])).map((r) => r.results);
-    return { rows, stats, today: istDate(t), daily_cap: 20, sent_today: rows.filter((r) => r.sent_at && r.sent_at > nowIso(t - 86400000)).length,
+    return { rows, stats, today: istDate(t), daily_cap: 20, sent_today: sent[0].n,
       channels: [
         { name: 'Email', state: 'ready', how: 'Opens in your own Gmail with everything filled in. You press send there.' }, { name: 'LinkedIn', state: 'ready', how: 'Copies the text and opens their page. You paste and send.' },
         { name: 'Automatic email sending', state: 'not connected', how: 'Needs a sending service and your permission. Nothing goes out by itself.' }, { name: 'WhatsApp Business', state: 'not connected', how: 'Needs a verified WhatsApp Business number.' }
@@ -109,7 +116,7 @@ const views = {
   },
   async clients({ db }) {
     const [rows, work] = (await db.batch([
-      stmt(db, "SELECT u.*, c.name company, c.website, s.id subscription_id, s.monthly_inr, s.renews_on, s.status plan_status, v.tier, (SELECT COUNT(*) FROM intake i WHERE i.customer_id = u.id AND i.answer IS NULL) waiting FROM customers u JOIN companies c ON c.id = u.company_id LEFT JOIN subscriptions s ON s.customer_id = u.id LEFT JOIN services v ON v.id = s.service_id ORDER BY u.created_at DESC"),
+      stmt(db, "SELECT u.*, c.name company, c.website, s.id subscription_id, s.monthly_inr, s.renews_on, s.status plan_status, v.tier, (SELECT COUNT(*) FROM intake i WHERE i.customer_id = u.id AND i.answer IS NULL) waiting FROM customers u JOIN companies c ON c.id = u.company_id LEFT JOIN subscriptions s ON s.id = (SELECT id FROM subscriptions x WHERE x.customer_id = u.id ORDER BY x.status = 'cancelled', x.created_at DESC LIMIT 1) LEFT JOIN services v ON v.id = s.service_id ORDER BY u.created_at DESC"),
       stmt(db, "SELECT d.*, c.name company FROM deliverables d JOIN customers u ON u.id = d.customer_id JOIN companies c ON c.id = u.company_id ORDER BY d.status = 'delivered', d.due_on LIMIT 300")
     ])).map((r) => r.results);
     return { rows, work };
@@ -122,7 +129,7 @@ const views = {
       stmt(db, 'SELECT p.*, c.name company, i.number FROM payments p JOIN companies c ON c.id = p.company_id LEFT JOIN invoices i ON i.id = p.invoice_id ORDER BY p.received_on DESC LIMIT 200'),
       stmt(db, 'SELECT * FROM expenses ORDER BY spent_on DESC LIMIT 200'), stmt(db, 'SELECT p.*, c.name company FROM proposals p JOIN companies c ON c.id = p.company_id ORDER BY p.created_at DESC LIMIT 200')
     ])).map((r) => r.results);
-    return { now: await numbers(db, range), invoices, payments, costs, proposals, today: day };
+    return { now: await numbers(db, { ...range, t }), invoices, payments, costs, proposals, today: day };
   },
   async growth({ db }) { return { insights: await all(db, "SELECT * FROM insights ORDER BY status = 'open' DESC, created_at DESC LIMIT 60"), tables: await comparisons(db), min_sample: MIN_SAMPLE }; },
   async agents({ db }) {
@@ -194,7 +201,12 @@ export async function handle(request, env, ctx, { t = Date.now(), firstHash = FI
       return json(200, { ok: true, ...(await act(path.replace(/^do\//, ''), { db: env.DB, env, s, t }, body)) });
     }
     if (request.method !== 'GET') throw new UserError('Not allowed', 405);
-    if (path === 'me') return json(200, { role: s.role, label: s.label, stages: STAGES, entities: ENTITIES });
+    if (path === 'me') {
+      // A device in use stays signed in: opening HQ starts the 90 days again, at most once a day.
+      const more = Date.parse(s.expires_at) - t < (DAYS - 1) * 86400000;
+      if (more) await stmt(env.DB, 'UPDATE sessions SET expires_at = ? WHERE id = ?', nowIso(t + DAYS * 86400000), s.id).run();
+      return json(200, { role: s.role, label: s.label, stages: STAGES, entities: ENTITIES }, more ? { 'set-cookie': cookie(request.headers.get('cookie').match(/__Host-hq=([a-f0-9]{64})/)[1]) } : {});
+    }
     const [kind, name, id] = path.split('/');
     if (kind === 'view' && Object.hasOwn(views, name)) {
       if (OWNER_VIEWS.has(name) && s.role !== 'owner') throw new UserError('Only the owner can see this', 403);

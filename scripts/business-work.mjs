@@ -6,7 +6,7 @@
 //   node scripts/business-work.mjs claim                      SQL that takes the next task
 //   node scripts/business-work.mjs submit task.json work.json checks the work, then prints SQL
 //   node scripts/business-work.mjs result <submission id>     SQL that shows if it was accepted
-//   node scripts/business-work.mjs restore backup.json        SQL that fills a new, empty database
+//   node scripts/business-work.mjs restore backup.json ...    SQL that fills a new, empty database (all parts of one day)
 //
 // task.json is the row "claim" returned. The engine checks everything again within 5 minutes;
 // checking here first saves a wasted attempt.
@@ -37,8 +37,11 @@ export function submitSql(task, payload) {
 export function restoreSql(backup) {
   const unknown = Object.keys(backup).filter((t) => !BACKUP_TABLES.includes(t));
   if (unknown.length) throw new Error('Not a business backup: ' + unknown.join(', '));
-  const triggers = MIGRATIONS.flat().map((sql) => [(sql.match(/^CREATE TRIGGER (\w+)/) || [])[1], sql]).filter(([name]) => name);
-  const rows = BACKUP_TABLES.filter((t) => t !== 'sessions' && t !== 'meta').flatMap((t) => (backup[t] || []).map((row) => {
+  // A later migration can replace a rule, so the last version of each name counts.
+  const triggers = [...new Map(MIGRATIONS.flat().map((sql) => [(sql.match(/^CREATE TRIGGER (\w+)/) || [])[1], sql]).filter(([name]) => name))];
+  const rows = BACKUP_TABLES.filter((t) => t !== 'meta').flatMap((t) => (backup[t] || []).map((raw) => {
+    // Old sign-ins come back only as the record of who approved what. None of them can be used again.
+    const row = t === 'sessions' ? { ...raw, revoked_at: raw.revoked_at || raw.created_at } : raw;
     const cols = Object.keys(row);
     if (cols.some((c) => !/^[a-z0-9_]+$/.test(c))) throw new Error('Not a business backup: bad column in ' + t);
     return `INSERT OR IGNORE INTO ${t} (${cols.join(', ')}) VALUES (${cols.map((c) => quote(row[c])).join(', ')})`;
@@ -47,15 +50,15 @@ export function restoreSql(backup) {
 }
 
 const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-function main([cmd, a, b]) {
+function main([cmd, a, b, ...more]) {
   if (cmd === 'claim') return console.log(CLAIM_SQL);
   if (cmd === 'result' && /^[\w-]+$/.test(a || '')) return console.log(`SELECT status, error FROM submissions WHERE id = '${a}'`);
-  if (cmd === 'restore' && a) return console.log(restoreSql(read(a)).join(';\n') + ';');
+  if (cmd === 'restore' && a) return console.log(restoreSql(Object.assign({}, ...[a, b, ...more].filter(Boolean).map(read))).join(';\n') + ';');
   if (cmd === 'submit' && a && b) {
     const out = submitSql(read(a), read(b));
     if (out.errors) { console.error('Fix these first:\n- ' + out.errors.join('\n- ')); process.exit(1); }
     console.error('Submission ' + out.id); return console.log(out.sql);
   }
-  console.error('Usage: claim | submit task.json work.json | result <id> | restore backup.json'); process.exit(2);
+  console.error('Usage: claim | submit task.json work.json | result <id> | restore backup.json ...'); process.exit(2);
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main(process.argv.slice(2));

@@ -6,8 +6,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { SITES, HQ_HOST, urlOf, hostOf, siteForHost } from '../sites/registry.mjs';
-import { publicUrl, readHomepage, compareVersions, readEnquiry } from '../sites/router.mjs';
-import { buildSites } from '../scripts/build-sites.mjs';
+import { publicUrl, readHomepage, compareVersions, readEnquiry, sourceOf, testOver } from '../sites/router.mjs';
+import { WINDOWS } from '../sites/windows.mjs';
+import { buildSites, testWindows } from '../scripts/build-sites.mjs';
 import { buildIdeas, ideaList } from '../scripts/build-ideas.mjs';
 import worker from '../worker.js';
 

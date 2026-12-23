@@ -62,9 +62,9 @@
 <fieldset><legend>Notes and terms</legend><label class="noprint" for="notes">Shown on the PDF</label><textarea id="notes" name="notes" rows="3" maxlength="2000"></textarea></fieldset>
 <fieldset class="signing"><legend>Customer signature</legend>
 <p class="agree">I agree to the work described above.</p>
-<div class="pad"><canvas id="pad" tabindex="0" role="img" aria-label="Signature box. Draw with a finger, pen or mouse, or type the name below."></canvas><span id="hint">Sign here</span></div>
+<div class="pad"><canvas id="pad" tabindex="0" role="img" aria-label="Signature box. Draw with a finger, pen or mouse. To sign without drawing, type the name below and use Sign with the typed name."></canvas><span id="hint">Sign here</span></div>
 <div class="two"><div><label for="signer">Name of the person signing</label><input id="signer" name="signer" maxlength="100"></div><div><span class="lbl">Signed on</span><output id="signedAt">Not signed</output></div></div>
-<p class="noprint"><button type="button" id="clear">Clear signature</button></p>
+<p class="noprint"><button type="button" id="typed">Sign with the typed name</button> <button type="button" id="clear">Clear signature</button></p><p class="noprint" id="typedHelp" role="status"></p>
 </fieldset>
 </form>
 <section class="about">

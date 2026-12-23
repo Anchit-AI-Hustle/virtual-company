@@ -6,10 +6,11 @@
 // Free plan limits shape this: few queries per tick (a batch counts as one) and small steps.
 
 import { KINDS, SCHEDULES, AGENTS } from './agents.mjs';
-import { checkWork } from './rules.mjs';
+import { checkWork, plainName } from './rules.mjs';
 import { all, one, stmt, insert, audit, nowIso, nextRun, istDate, parse } from './lib.mjs';
 import { applyWork } from './apply.mjs';
 import { runEdge } from './edge.mjs';
+import { importEnquiries } from './enquiries.mjs';
 
 const EDGE_PER_TICK = 3;
 const STUCK_HOURS = 26; // the Claude session is hourly; a full day without pickup means it is down
@@ -68,8 +69,8 @@ export async function workContext(db, task) {
   const input = parse(task.input, {});
   if (task.kind === 'discover_opportunities') return { slugs: (await all(db, 'SELECT slug FROM opportunities')).map((r) => r.slug) };
   if (task.kind === 'research_prospects') {
-    const rows = await all(db, "SELECT domain, (SELECT status FROM consents c WHERE c.company_id = companies.id ORDER BY at DESC LIMIT 1) consent FROM companies WHERE domain IS NOT NULL");
-    return { domains: rows.map((r) => r.domain), optedOut: rows.filter((r) => r.consent === 'opted_out').map((r) => r.domain) };
+    const rows = await all(db, "SELECT name, domain, (SELECT status FROM consents c WHERE c.company_id = companies.id ORDER BY at DESC LIMIT 1) consent FROM companies");
+    return { names: rows.map((r) => plainName(r.name)), domains: rows.map((r) => r.domain).filter(Boolean), optedOut: rows.filter((r) => r.consent === 'opted_out').map((r) => r.domain) };
   }
   if (task.kind === 'draft_outreach') {
     const rows = await all(db, "SELECT d.id, d.problem, d.evidence, d.source_url, d.decision_role, d.service, c.name company, c.website, c.industry, c.location, p.name contact, p.email FROM deals d JOIN companies c ON c.id = d.company_id LEFT JOIN contacts p ON p.id = d.contact_id WHERE d.id IN (SELECT value FROM json_each(?))", JSON.stringify(input.deal_ids || []));
@@ -93,6 +94,7 @@ async function brief(db, task) {
       out.offer = task.kind === 'create_offer' ? c : { name: c.name, one_liner: c.one_liner, ideal_customer: c.ideal_customer, buyers: c.buyers, problem: c.problem, tiers: c.tiers };
     }
   }
+  if (task.kind === 'draft_outreach' && input.change_request) out.rejected = await all(db, "SELECT deal_id, channel, step, subject, body FROM messages WHERE status = 'rejected' AND deal_id IN (SELECT value FROM json_each(?))", JSON.stringify(input.deal_ids || []));
   if (task.kind === 'discover_opportunities') out.hints = (await all(db, "SELECT title, detail FROM insights WHERE status = 'accepted' ORDER BY updated_at DESC LIMIT 10"));
   if (task.kind === 'deliver_work') out.work = await one(db, "SELECT v.*, c.name company, c.website, (SELECT json_group_array(json_object('q', question, 'a', answer)) FROM intake i WHERE i.customer_id = v.customer_id) intake FROM deliverables v JOIN customers u ON u.id = v.customer_id JOIN companies c ON c.id = u.company_id WHERE v.id = ?", input.deliverable_id);
   return out;
@@ -153,7 +155,7 @@ export async function runOneEdge(env, task, t = Date.now()) {
   try {
     const { writes = [], after = [], output, again } = await runEdge(env, got, t);
     const st = [...permitted(got.kind, writes), ...after];
-    if (again) st.push(stmt(db, "UPDATE tasks SET status = 'ready', attempts = 0, error = NULL, lease_until = NULL WHERE id = ?", got.id));
+    if (again) st.push(stmt(db, "UPDATE tasks SET status = 'ready', attempts = 0, error = NULL, lease_until = NULL, run_after = ? WHERE id = ?", again === true ? null : nowIso(t + again * 60000), got.id));
     else st.push(doneTask(db, got.id, output, t), audit(db, got.agent, 'work_applied', 'tasks', got.id, output));
     await db.batch(st);
     return { task: got.id, ok: true };
@@ -167,6 +169,9 @@ export async function tick(env, t = Date.now()) {
   const db = env.DB;
   const at = nowIso(t);
   const out = { at, ingested: [], ran: [], started: 0 };
+
+  // 0. Enquiries people left on the company's own sites.
+  try { out.enquiries = await importEnquiries(env, t); } catch (e) { console.error('enquiries', e.message); }
 
   // 1. Work handed in, before the time check so a result that just made it still counts.
   out.ingested = await ingest(db, t);
@@ -191,7 +196,7 @@ export async function tick(env, t = Date.now()) {
     stmt(db, `UPDATE tasks SET status = 'done', finished_at = ?1, updated_at = ?1 WHERE executor = 'owner' AND status = 'ready' AND (
       (kind = 'approve_offer' AND EXISTS (SELECT 1 FROM cycles c JOIN offers o ON o.id = c.offer_id WHERE c.id = tasks.cycle_id AND o.status = 'approved'))
       OR (kind = 'approve_messages' AND NOT EXISTS (SELECT 1 FROM messages m JOIN deals d ON d.id = m.deal_id WHERE d.cycle_id = tasks.cycle_id AND d.batch = json_extract(tasks.input, '$.batch') AND m.status = 'draft' AND m.step = 1))
-      OR (kind = 'send_messages' AND NOT EXISTS (SELECT 1 FROM messages m JOIN deals d ON d.id = m.deal_id WHERE d.cycle_id = tasks.cycle_id AND d.batch = json_extract(tasks.input, '$.batch') AND m.status IN ('draft','approved') AND m.step = 1)))`, at),
+      OR (kind = 'send_messages' AND NOT EXISTS (SELECT 1 FROM messages m JOIN deals d ON d.id = m.deal_id WHERE d.cycle_id = tasks.cycle_id AND d.batch = json_extract(tasks.input, '$.batch') AND m.status IN ('draft','approved') AND m.step = 1 AND NOT EXISTS (SELECT 1 FROM messages z WHERE z.deal_id = d.id AND z.status = 'sent'))))`, at),
     stmt(db, `UPDATE tasks SET status = 'ready', ready_at = ?1, updated_at = ?1 WHERE status = 'pending' AND executor <> 'claude' AND NOT EXISTS (SELECT 1 FROM task_deps x JOIN tasks p ON p.id = x.depends_on WHERE x.task_id = tasks.id AND p.status <> 'done')`, at)
   ]);
   const open = await all(db, "SELECT * FROM tasks WHERE status = 'pending' AND executor = 'claude' AND NOT EXISTS (SELECT 1 FROM task_deps x JOIN tasks p ON p.id = x.depends_on WHERE x.task_id = tasks.id AND p.status <> 'done') ORDER BY created_at LIMIT 2");
