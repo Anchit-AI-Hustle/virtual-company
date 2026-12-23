@@ -25,12 +25,13 @@ the live site still runs the copy from 11 Dec (see Deployment).
 
 ## Why nothing is live
 
-The build log of commit 8b8bd7e shows two wrong settings in the Cloudflare dashboard:
+Cloudflare's production branch is still `cf-api-handlers`, the branch used on 11 Dec. Every push to main is
+treated as a preview, and the preview commands write an old stub over `wrangler.jsonc` and stop with "missing a
+`previews` block". The production commands (`node scripts/build-hq.js`, then `wrangler deploy`) are already right.
 
-- The build command writes an old stub over `wrangler.jsonc`, so the Worker, database and scheduler are left out.
-- The deploy command is `npx wrangler preview`. It stops with "missing a previews block".
-
-They should be `node scripts/build-hq.js` and `npx wrangler deploy`. Changing them needs the owner.
+The fix is to set the production branch to `main` and turn off preview builds, which also saves the free build
+minutes. It needs the owner's yes. Never put a deploy command in the preview settings: every test branch would
+then go live. (The first version of this page blamed the commands. That was corrected after reading the settings.)
 
 ## Known limits
 

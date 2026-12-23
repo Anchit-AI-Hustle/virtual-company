@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T02:31:38.868Z",
+  "builtAt": "2026-12-23T02:32:10.049Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -485,10 +485,10 @@
       "id": "ap-company-12",
       "ventureId": null,
       "type": "account",
-      "title": "Fix two Cloudflare build settings so HQ and the business system deploy",
-      "ask": "In the Cloudflare dashboard for the Worker virtual-company, set the build command to node scripts/build-hq.js and the deploy command to npx wrangler deploy, then retry the latest build",
-      "why": "Every Cloudflare build of HQ has failed since 11 Dec 2026 (check Workers Builds: virtual-company on each commit since 7e9c995). The live HQ page is the 11 Dec copy, the business database virtual-company-business was never created (Cloudflare lists no D1 database), so the business queue, the WordPress Care Plan drafts you approved and the /business screens cannot run. The build log of 8b8bd7e shows the dashboard build command writes an old stub over wrangler.jsonc and the deploy command is wrangler preview, which stops with missing a previews block (docs/feature-audit.md).",
-      "youDo": "Whether you will change those two Cloudflare build settings (build command node scripts/build-hq.js, deploy command npx wrangler deploy) and retry the build. Approve once done; the agents then confirm HQ and the business system are live. Say no to keep HQ on its 11 Dec page.",
+      "title": "Publish HQ from the main branch on Cloudflare",
+      "ask": "In the Cloudflare dashboard for the Worker virtual-company, set the production branch to main and turn off builds for preview branches",
+      "why": "The live HQ page is the 11 Dec copy. Cloudflare's production branch is still cf-api-handlers, the branch used on 11 Dec, so every push to main is treated as a preview and fails. The production build and deploy commands are already right. Corrected on 23 Dec after reading the settings page: the first version of this ask named the wrong settings.",
+      "youDo": "Whether to set Production branch to main and turn off Builds for Preview branches (Worker virtual-company, Settings, Builds). Do not change the preview commands: with a deploy command there, every test branch would go live. This same question is on a card in the project chat, so one answer is enough.",
       "ifNo": "HQ stays on its 11 Dec page, the business system and its database never start, and the WordPress Care Plan lane cannot draft anything.",
       "urgent": true,
       "costINR": 0,
@@ -504,12 +504,12 @@
           "basis": "Nothing changes; the service lane cannot draft or deliver, so no honest profit number."
         },
         {
-          "option": "Owner changes the two build settings in the Cloudflare dashboard and retries the build",
+          "option": "Set the production branch to main and turn off preview builds",
           "realism": 3,
           "profitINR12m": null,
           "costINR": 0,
           "reversible": true,
-          "basis": "Fix named in docs/feature-audit.md from the build log of 8b8bd7e; wrangler deploy --dry-run passes on main. Realism 3 because build settings need his Cloudflare login. No client has paid yet, so no honest profit figure."
+          "basis": "Read from the Worker's build settings on 23 Dec 2026; wrangler deploy --dry-run passes on main. No client has paid yet, so no honest profit figure."
         },
         {
           "option": "Agents deploy the Worker themselves from the work session",
