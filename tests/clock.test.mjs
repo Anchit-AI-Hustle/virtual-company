@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { Clock, EVERY_MS } from '../business/clock.mjs';
+import { Clock, EVERY_MS, SOON_MS } from '../business/clock.mjs';
 import { handle } from '../business/api.mjs';
 import { office } from './helpers/business.mjs';
 
@@ -14,7 +14,9 @@ test('the clock starts once, runs the orchestrator, and sets its next alarm', as
   storage.at = null; // Cloudflare clears the alarm when it rings
   await c.alarm();
   assert.ok(o.rows("SELECT v FROM meta WHERE k = 'last_tick'")[0].v, 'the orchestrator ran');
-  assert.ok(Math.abs(storage.at - Date.now() - EVERY_MS) < 5000);
+  assert.ok(Math.abs(storage.at - Date.now() - SOON_MS) < 5000, 'work was done, so it looks again soon');
+  for (let i = 0; i < 6; i++) await c.alarm();
+  assert.ok(Math.abs(storage.at - Date.now() - EVERY_MS) < 5000, 'with nothing left to do it goes back to five minutes');
 });
 
 test('a failed run does not stop the clock', async () => {

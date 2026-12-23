@@ -14,7 +14,7 @@ One Cloudflare Worker, one private D1 database, six agents and one queue.
 
 ## Who runs what
 
-- `clock.mjs` sets its own alarm every 5 minutes. That needs no Claude session, browser or computer, and
+- `clock.mjs` sets its own alarm every 5 minutes, or 30 seconds after a pass that finished some work. That needs no Claude session, browser or computer, and
   no cron timer: the account's five free ones are taken. A clock that goes quiet is restarted by anyone
   opening HQ and by the watchdog every 15 minutes.
 - Research and writing wait in the queue for a Claude session (`RUNBOOK-daily.md` 3A). A session that

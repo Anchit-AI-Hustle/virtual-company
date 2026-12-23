@@ -5,6 +5,7 @@ import { migrate } from './schema.mjs';
 import { tick } from './engine.mjs';
 
 export const EVERY_MS = 5 * 60000;
+export const SOON_MS = 30000;
 
 export class Clock {
   constructor(state, env) { this.storage = state.storage; this.env = env; }
@@ -20,7 +21,10 @@ export class Clock {
     await this.storage.setAlarm(Date.now() + EVERY_MS);
     try {
       await migrate(this.env.DB);
-      console.log('tick', JSON.stringify(await tick(this.env)));
+      const out = await tick(this.env);
+      console.log('tick', JSON.stringify(out));
+      // Finished work usually unblocks the next step, so look again soon instead of in five minutes.
+      if (out.ingested.length || out.ran.length) await this.storage.setAlarm(Date.now() + SOON_MS);
     } catch (e) { console.error('tick failed', e && e.stack || String(e)); }
   }
 }
