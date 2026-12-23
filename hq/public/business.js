@@ -359,7 +359,7 @@ function signedOut(message) {
   me = null; $('nav').hidden = true; $('beat').textContent = '';
   const input = h('input', { type: 'password', autocomplete: 'off', required: true });
   const err = h('p', { class: 'err', role: 'alert' }, message || '');
-  const f = h('form', { class: 'card' }, h('h1', null, 'Sign in'), para('Open your private sign-in link on this device, or paste it here.'), h('label', null, 'Sign-in link', input), err, h('button', { class: 'btn main', type: 'submit' }, 'Sign in'));
+  const f = h('form', { class: 'card' }, h('h1', null, 'Sign in'), para('This is the private side of HQ, where the owner approves prices and messages and sees customers and money.'), para('Open the one-time sign-in link you were sent. It signs this browser in for 90 days, so you only need it once per device.'), para('For another device: on one that is signed in, open Access, then Add a device or person.'), h('label', null, 'Or paste the link here', input), err, h('button', { class: 'btn main', type: 'submit' }, 'Sign in'));
   f.addEventListener('submit', async (e) => { e.preventDefault(); err.textContent = ''; try { await signIn((input.value.match(/hq_[a-f0-9]{48}/) || [input.value])[0]); } catch (x) { err.textContent = x.message; } });
   main.replaceChildren(f);
 }

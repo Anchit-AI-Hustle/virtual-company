@@ -20,7 +20,10 @@
   "kv_namespaces": [{ "binding": "ANSWERS", "id": "37d118a65bda4b84ac4e264d722a3434" }],
   // The business database. Cloudflare creates it on the first deploy and keeps it linked by name.
   "d1_databases": [{ "binding": "DB", "database_name": "virtual-company-business" }],
-  "triggers": { "crons": ["*/5 * * * *"] },
+  // The five-minute clock (business/clock.mjs). Do not add a cron timer here: the account's free plan has
+  // five in total, other projects use them, and a sixth makes the whole release fail.
+  "durable_objects": { "bindings": [{ "name": "CLOCK", "class_name": "Clock" }] },
+  "exports": { "Clock": { "type": "durable-object", "storage": "sqlite" } },
   // Our own error messages are kept, but not a record of every request, which would hold visitor details.
   "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } }
 }

@@ -7,13 +7,16 @@ One Cloudflare Worker, one private D1 database, six agents and one queue.
 | `schema.mjs` | Tables, numbered migrations, and the rules the database enforces itself |
 | `agents.mjs` | The six agents, every kind of task with its required result, schedules, the 16 stage workflow |
 | `engine.mjs` | One pass of the orchestrator: apply finished work, retry, escalate, start what is ready |
+| `clock.mjs` | The five-minute alarm that runs the engine |
 | `edge.mjs` | Tasks the scheduler does alone: ranking, proposals, invoices, reports, growth review, backup |
 | `apply.mjs`, `rules.mjs` | Checks agent work, then turns it into records |
 | `actions.mjs`, `crm.mjs`, `finance.mjs`, `api.mjs` | What the owner can do and see, behind sign-in |
 
 ## Who runs what
 
-- Cloudflare calls the Worker every 5 minutes. That needs no Claude session, browser or computer.
+- `clock.mjs` sets its own alarm every 5 minutes. That needs no Claude session, browser or computer, and
+  no cron timer: the account's five free ones are taken. A clock that goes quiet is restarted by anyone
+  opening HQ and by the watchdog every 15 minutes.
 - Research and writing wait in the queue for a Claude session (`RUNBOOK-daily.md` 3A). A session that
   is cut off loses its claim after 3 hours and the task goes back in the queue.
 - `/api/biz/status` says when the scheduler last ran. The GitHub watchdog reads it every 15 minutes.

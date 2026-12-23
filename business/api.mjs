@@ -12,6 +12,8 @@ import { numbers } from './finance.mjs';
 import { comparisons, dump, MIN_SAMPLE } from './edge.mjs';
 import { all, one, stmt, insert, audit, newId, nowIso, istDate, addDays, parse, sha256 } from './lib.mjs';
 import { FIRST_KEY_HASH } from './bootstrap.mjs';
+import { wakeClock, EVERY_MS } from './clock.mjs';
+import { SITES, urlOf } from '../sites/registry.mjs';
 
 const HEAD = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' };
 const json = (status, body, extra = {}) => new Response(JSON.stringify(body), { status, headers: { ...HEAD, ...extra } });
@@ -176,8 +178,15 @@ export async function handle(request, env, ctx, { t = Date.now(), firstHash = FI
     if (!env.DB) throw new UserError('The business database is not connected yet', 503);
     await migrate(env.DB);
     if (path === 'status') {
-      const m = await one(env.DB, "SELECT (SELECT v FROM meta WHERE k = 'schema') version, (SELECT v FROM meta WHERE k = 'last_tick') last_tick, (SELECT COUNT(*) FROM tasks WHERE status = 'failed' OR (escalated_at IS NOT NULL AND status NOT IN ('done','cancelled'))) stuck, (SELECT MAX(finished_at) FROM tasks WHERE executor = 'claude' AND status = 'done') last_research");
-      return json(200, { ok: !!m.last_tick && t - Date.parse(m.last_tick) < 20 * 60000, ...m });
+      const m = await one(env.DB, "SELECT (SELECT v FROM meta WHERE k = 'schema') version, (SELECT v FROM meta WHERE k = 'last_tick') last_tick, (SELECT COUNT(*) FROM tasks WHERE status = 'failed' OR (escalated_at IS NOT NULL AND status NOT IN ('done','cancelled'))) stuck, (SELECT MAX(finished_at) FROM tasks WHERE executor = 'claude' AND status = 'done') last_research, (SELECT COUNT(*) FROM tasks WHERE executor = 'claude' AND status = 'ready') waiting");
+      const age = m.last_tick ? t - Date.parse(m.last_tick) : Infinity;
+      // The clock keeps itself going. If it has gone quiet, whoever asks for the status starts it again.
+      if (env.CLOCK && age > 2 * EVERY_MS) ctx.waitUntil(wakeClock(env));
+      // Public, so it names agents and kinds of work only, never a client or a prospect.
+      const work = await all(env.DB, "SELECT kind, agent, status, finished_at FROM tasks WHERE status = 'running' UNION ALL SELECT * FROM (SELECT kind, agent, status, finished_at FROM tasks WHERE status = 'done' AND executor <> 'owner' ORDER BY finished_at DESC LIMIT 1)");
+      const name = (x) => ({ agent: AGENTS[x.agent]?.name || x.agent, task: KINDS[x.kind]?.title || x.kind });
+      const last = work.find((x) => x.status === 'done');
+      return json(200, { ok: age < 20 * 60000, ...m, now: work.filter((x) => x.status === 'running').map(name), last: last ? { ...name(last), at: last.finished_at } : null, sites: SITES.map((s) => ({ name: s.name, kind: s.kind, url: urlOf(s) })) });
     }
     if (path.startsWith('agent/')) return await agentApi(request, env, path.slice(6), t);
     if (request.method === 'POST') {

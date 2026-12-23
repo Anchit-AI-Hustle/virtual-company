@@ -60,6 +60,7 @@ function serve() {
   const server = http.createServer((req, res) => {
     const url = req.url.split('?')[0];
     if (url === '/api/answers') { res.writeHead(200, { 'content-type': 'application/json' }); return res.end('{"answers":[]}'); }
+    if (url === '/api/biz/status') { res.writeHead(200, { 'content-type': 'application/json' }); return res.end(JSON.stringify({ ok: true, last_tick: new Date(Date.now() - 120000).toISOString(), now: [], last: { agent: 'Finance', task: 'Reconcile money and save the daily numbers', at: new Date(Date.now() - 3600000).toISOString() }, sites: [{}, {}, {}] })); }
     const file = path.join(pub, url === '/' ? 'index.html' : url);
     if (!file.startsWith(pub) || !fs.existsSync(file)) { res.writeHead(404); return res.end('not found'); }
     res.writeHead(200, { 'content-type': types[path.extname(file)] || 'text/plain' });
