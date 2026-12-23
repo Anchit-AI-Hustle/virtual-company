@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T02:17:53.189Z",
+  "builtAt": "2026-12-23T02:22:41.023Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1415,10 +1415,10 @@
       "stage": "validating",
       "score": 12,
       "url": null,
-      "nextAction": "Demand test (ap-company-6): build one free, labelled work order maker in ventures/work-order, pass engineer, qa, security and legal reviews, release on work-order.anchit-tandon.com when hosting allows, then measure visits for 14 days for a fresh business case.",
+      "nextAction": "Demand test (ap-company-6): free labelled work order maker is built in ventures/work-order and self-checked at 390, 820 and 1440 px with 0 console errors. Waiting on independent reviews: engineer, qa (local URL), design, security and legal, launched as separate subagents (the lead session could not launch subagents). After engineer, security, legal and local QA pass, devops releases vc-work-order (Vercel reported the team account blocked on 23 Dec 2026), then QA re-tests the live URL before demandTest.liveAt is set.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-23T02:17:14.936Z",
+      "updatedAt": "2026-12-23T02:22:23.551Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2066,16 +2066,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "needs reviewers: research, sizing, ceo",
-      "since": "2026-12-01T17:13:53.658Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "blocked",
+      "task": "needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
+      "since": "2026-12-23T02:22:23.579Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-11-27T21:31:32.929Z",
-        "action": "Blocked: needs reviewers: research, sizing, ceo"
+        "at": "2026-12-23T02:22:23.579Z",
+        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)"
       },
-      "actions": 3
+      "actions": 6
     }
   ],
   "ventureTrail": {
@@ -3148,6 +3148,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-23T02:22:23.579Z",
+        "agent": "lead-work-order",
+        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)"
+      },
+      {
+        "at": "2026-12-23T02:22:09.608Z",
+        "agent": "lead-work-order",
+        "action": "Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF); self-checked in Playwright at 390, 820, 1440 px: 0 console errors, no horizontal overflow, keyboard reaches print, signature prints"
+      },
+      {
+        "at": "2026-12-23T02:19:08.109Z",
+        "agent": "lead-work-order",
+        "action": "Started: Demand test: build free labelled work order maker in ventures/work-order"
+      },
+      {
         "at": "2026-12-23T02:17:52.384Z",
         "agent": "ceo",
         "action": "Carried out ap-company-6: added the 14 day demand test rule and restarted work-order as the first demand test with lead Riya"
@@ -3190,6 +3205,27 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-23T02:22:23.579Z",
+      "agent": "lead-work-order",
+      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
+      "ventureId": "work-order",
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-23T02:22:09.608Z",
+      "agent": "lead-work-order",
+      "action": "Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF); self-checked in Playwright at 390, 820, 1440 px: 0 console errors, no horizontal overflow, keyboard reaches print, signature prints",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:19:08.109Z",
+      "agent": "lead-work-order",
+      "action": "Started: Demand test: build free labelled work order maker in ventures/work-order",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
     {
       "at": "2026-12-23T02:17:52.476Z",
       "agent": "ceo",
@@ -3728,28 +3764,7 @@
       "action": "Started: Staff the pods: pods empty, Research screens a fresh batch of 5 (ap-company-8)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T17:12:55.168Z",
-      "agent": "ops",
-      "action": "Standup 17:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 17:09 UTC, check passing, pods empty; Research screens fresh ideas",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:12:55.108Z",
-      "agent": "devops",
-      "action": "Watchdog check 17:15 UTC: HQ 200, data 200, CI success, 0 live products to check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:12:55.062Z",
-      "agent": "security",
-      "action": "Secret scan 17:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1454
+  "logTotal": 1457
 }

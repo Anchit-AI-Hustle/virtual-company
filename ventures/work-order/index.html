@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free work order maker with customer signature</title>
+<meta name="description" content="Fill a work order on your phone, have the customer sign on screen, then print it or save it as a PDF. Free test version. No sign-up, and nothing you type leaves your device.">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://work-order.anchit-tandon.com/">
+<meta property="og:title" content="Free work order maker with customer signature">
+<meta property="og:description" content="Fill a work order on your phone, get an on-screen customer signature, print or save as PDF. Free test version, no sign-up.">
+<meta property="og:url" content="https://work-order.anchit-tandon.com/">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the form</a>
+
+<div class="screen-only">
+<header class="top">
+  <p class="brand">Work Order Maker</p>
+  <p class="badge">Free test version</p>
+</header>
+
+<main id="main">
+  <section class="intro">
+    <h1>Free work order maker with customer signature</h1>
+    <p class="lead">Fill the work order on your phone, let the customer sign on the screen, then print it or save it as a PDF.</p>
+    <p class="note" id="testNote"><strong>This is a free test version.</strong> We are testing whether this tool is useful to small service businesses. It is free, needs no sign-up and has no paid plan. Everything you type stays in this browser tab: nothing is sent to a server and nothing is saved, so print or save the PDF before you close the page.</p>
+  </section>
+
+  <form id="wo" novalidate>
+    <fieldset>
+      <legend>Your business</legend>
+      <div class="grid">
+        <label>Business name<input name="bizName" autocomplete="organization" maxlength="120"></label>
+        <label>Phone<input name="bizPhone" type="tel" autocomplete="tel" maxlength="40"></label>
+        <label>Email<input name="bizEmail" type="email" autocomplete="email" maxlength="120"></label>
+        <label>Address<input name="bizAddress" maxlength="200"></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Work order</legend>
+      <div class="grid">
+        <label>Work order number<input name="woNumber" id="woNumber" maxlength="40"></label>
+        <label>Date<input name="woDate" id="woDate" type="date"></label>
+        <label>Technician<input name="tech" maxlength="80"></label>
+        <label>Status
+          <select name="status">
+            <option>Completed</option>
+            <option>In progress</option>
+            <option>Not started</option>
+            <option>Needs follow-up</option>
+          </select>
+        </label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Customer</legend>
+      <div class="grid">
+        <label>Customer name<input name="custName" id="custName" maxlength="120"></label>
+        <label>Phone<input name="custPhone" type="tel" maxlength="40"></label>
+        <label>Email<input name="custEmail" type="email" maxlength="120"></label>
+        <label>Service address<input name="custAddress" maxlength="200"></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Job</legend>
+      <label>Work requested<textarea name="requested" rows="3" maxlength="2000"></textarea></label>
+      <label>Work performed<textarea name="performed" rows="4" maxlength="4000"></textarea></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Parts and labor</legend>
+      <p class="hint">Amounts in US dollars. Leave a row blank to skip it.</p>
+      <div id="lines" class="lines"></div>
+      <button type="button" class="btn" id="addLine">Add a line</button>
+      <div class="grid totals-in">
+        <label>Tax rate (%)<input name="taxRate" id="taxRate" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="0"></label>
+      </div>
+      <dl class="totals" aria-live="polite">
+        <div><dt>Subtotal</dt><dd id="subtotal">$0.00</dd></div>
+        <div><dt>Tax</dt><dd id="tax">$0.00</dd></div>
+        <div class="grand"><dt>Total</dt><dd id="total">$0.00</dd></div>
+      </dl>
+    </fieldset>
+
+    <fieldset>
+      <legend>Notes</legend>
+      <label>Notes for the customer<textarea name="notes" rows="3" maxlength="2000"></textarea></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Customer signature</legend>
+      <p class="hint" id="sigHelp">The customer signs in the box with a finger, stylus or mouse. If drawing does not work for them, they can type their full name instead.</p>
+      <p class="statement">By signing, the customer confirms the work described above.</p>
+      <div class="sigwrap">
+        <canvas id="sig" class="sig" role="img" aria-label="Signature pad. Draw with a finger, stylus or mouse, or use the typed name field below." aria-describedby="sigHelp"></canvas>
+        <p class="sigline" aria-hidden="true">Sign above</p>
+      </div>
+      <div class="row">
+        <button type="button" class="btn" id="clearSig">Clear signature</button>
+      </div>
+      <label>Or type the customer's full name as a signature<input name="typedSig" id="typedSig" maxlength="120" autocomplete="off"></label>
+      <p class="hint">This tool does not check who signs and makes no claim about the legal effect of an on-screen signature.</p>
+    </fieldset>
+
+    <div class="actions">
+      <button type="button" class="btn primary" id="printBtn">Print or save as PDF</button>
+      <button type="button" class="btn" id="resetBtn">Start a new work order</button>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <p class="hint">To save a PDF, press the button and choose "Save as PDF" (or "Microsoft Print to PDF") as the printer. On a phone, use the share or print menu that opens.</p>
+  </form>
+</main>
+
+<footer class="foot">
+  <p>Free test version. No accounts, no tracking scripts, no data sent anywhere by this page.</p>
+</footer>
+</div>
+
+<article id="sheet" class="sheet" aria-hidden="true"></article>
+
+<script src="app.js"></script>
+</body>
+</html>

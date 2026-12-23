@@ -53,7 +53,7 @@
       "foundAt": "2026-11-28"
     }
   ],
-  "nextAction": "Demand test (ap-company-6): build one free, labelled work order maker in ventures/work-order, pass engineer, qa, security and legal reviews, release on work-order.anchit-tandon.com when hosting allows, then measure visits for 14 days for a fresh business case.",
+  "nextAction": "Demand test (ap-company-6): free labelled work order maker is built in ventures/work-order and self-checked at 390, 820 and 1440 px with 0 console errors. Waiting on independent reviews: engineer, qa (local URL), design, security and legal, launched as separate subagents (the lead session could not launch subagents). After engineer, security, legal and local QA pass, devops releases vc-work-order (Vercel reported the team account blocked on 23 Dec 2026), then QA re-tests the live URL before demandTest.liveAt is set.",
   "lead": {
     "name": "Riya",
     "color": "#8C4A2F",
@@ -62,7 +62,7 @@
   "stage": "validating",
   "stageSince": "2026-12-23T02:17:14.936Z",
   "createdAt": "2026-11-21T17:20:02.768Z",
-  "updatedAt": "2026-12-23T02:17:14.936Z",
+  "updatedAt": "2026-12-23T02:22:23.551Z",
   "priceINR": null,
   "specPath": null,
   "url": null,
