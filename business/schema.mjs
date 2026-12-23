@@ -106,7 +106,17 @@ const v1 = [
   `CREATE VIEW prospects AS SELECT d.*, c.name AS company, c.website, c.industry, c.location FROM deals d JOIN companies c ON c.id = d.company_id WHERE d.stage NOT IN ('New','Researched','Won','Lost')`
 ];
 
-export const MIGRATIONS = [v1];
+const v2 = [
+  `CREATE INDEX interactions_deal ON interactions (deal_id, kind)`,
+  `CREATE INDEX messages_sent ON messages (sent_at)`,
+  `ALTER TABLE todos ADD COLUMN assignee TEXT`,
+  // Won needs money on this deal's own proposal, not on any invoice of the company.
+  `DROP TRIGGER deals_won`,
+  `CREATE TRIGGER deals_won BEFORE UPDATE OF stage ON deals WHEN NEW.stage = 'Won' AND OLD.stage <> 'Won' AND NOT EXISTS (SELECT 1 FROM payments y JOIN invoices i ON i.id = y.invoice_id JOIN proposals p ON p.id = i.proposal_id WHERE p.deal_id = NEW.id AND p.status = 'accepted' AND y.status = 'confirmed') BEGIN SELECT RAISE(ABORT, 'Won needs an accepted proposal and a confirmed payment for it'); END`,
+  `CREATE TRIGGER proposals_opt_out BEFORE UPDATE OF status ON proposals WHEN NEW.status = 'sent' AND OLD.status <> 'sent' AND (SELECT c.status FROM consents c WHERE c.company_id = NEW.company_id AND c.channel IN ('all', 'email') ORDER BY c.at DESC, c.rowid DESC LIMIT 1) = 'opted_out' BEGIN SELECT RAISE(ABORT, 'this company asked not to be contacted'); END`
+];
+
+export const MIGRATIONS = [v1, v2];
 
 let ready = false;
 export function forgetMigrated() { ready = false; }

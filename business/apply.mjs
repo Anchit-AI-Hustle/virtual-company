@@ -22,12 +22,14 @@ async function offer(db, task, p) {
   const version = (await one(db, 'SELECT coalesce(MAX(version),0) v FROM offers WHERE opportunity_id = ?', cycle.opportunity_id)).v + 1;
   const id = newId('of');
   const content = JSON.stringify(p);
+  const live = await one(db, "SELECT content FROM offers WHERE opportunity_id = ? AND status = 'approved' LIMIT 1", cycle.opportunity_id);
+  const kind = live && JSON.stringify(JSON.parse(live.content).tiers) !== JSON.stringify(p.tiers) ? 'price_change' : 'offer';
   return {
     writes: [
       w('offers', insert(db, 'offers', { id, opportunity_id: cycle.opportunity_id, version, name: p.name, one_liner: p.one_liner, content })),
       ...Object.entries(p.tiers).map(([tier, x]) => w('services', insert(db, 'services', { id: newId('sv'), offer_id: id, tier, name: `${p.name} (${tier})`, monthly_price_inr: x.price_inr, setup_fee_inr: x.setup_inr, deliverables: x.deliverables }))),
       w('cycles', stmt(db, 'UPDATE cycles SET offer_id = ?, updated_at = ? WHERE id = ?', id, nowIso(), task.cycle_id)),
-      w('approvals', approvalFor(db, 'offer', 'offers', id, `Offer and prices: ${p.name}`, content))
+      w('approvals', approvalFor(db, kind, 'offers', id, `${kind === 'offer' ? 'Offer and prices' : 'Price change'}: ${p.name}`, content))
     ],
     output: { offer_id: id, version }
   };
@@ -56,7 +58,9 @@ const findOnLinkedin = (name) => 'https://www.linkedin.com/search/results/compan
 async function outreach(db, task, p) {
   const rows = await all(db, 'SELECT d.id, d.company_id, d.channel, c.name, c.website, t.email, t.linkedin FROM deals d JOIN companies c ON c.id = d.company_id LEFT JOIN contacts t ON t.id = d.contact_id WHERE d.id IN (SELECT value FROM json_each(?))', JSON.stringify(p.drafts.map((d) => d.deal_id)));
   const by = Object.fromEntries(rows.map((r) => [r.id, r]));
+  const old = await all(db, 'SELECT id, deal_id, channel, step, status FROM messages WHERE deal_id IN (SELECT value FROM json_each(?))', JSON.stringify(rows.map((r) => r.id)));
   const writes = [];
+  let made = 0;
   for (const d of p.drafts) {
     const r = by[d.deal_id];
     // No published email: the owner sends the same text through the company's contact page.
@@ -64,15 +68,20 @@ async function outreach(db, task, p) {
     const li = r.linkedin || findOnLinkedin(r.name);
     for (const m of [
       { step: 1, channel: 'email', recipient: to, subject: d.subject, body: d.email }, { step: 1, channel: 'linkedin', recipient: li, subject: '', body: d.linkedin },
+      { step: 2, channel: 'linkedin', recipient: li, subject: '', body: d.follow_up_4_days },
       { step: 2, channel: 'email', recipient: to, subject: 'Re: ' + d.subject, body: d.follow_up_4_days }, { step: 3, channel: 'email', recipient: to, subject: 'Re: ' + d.subject, body: d.follow_up_10_days }
     ]) {
-      const id = newId('ms');
-      writes.push(w('messages', insert(db, 'messages', { id, deal_id: r.id, company_id: r.company_id, angle: d.angle, ...m })));
+      // On a rewrite only the messages the owner turned down change. The others keep their approval.
+      const was = old.find((x) => x.deal_id === r.id && x.channel === m.channel && x.step === m.step);
+      if (was && was.status !== 'rejected') continue;
+      const id = was ? was.id : newId('ms');
+      made++;
+      writes.push(w('messages', was ? stmt(db, "UPDATE messages SET status = 'draft', recipient = ?, subject = ?, body = ?, angle = ?, updated_at = ? WHERE id = ? AND status = 'rejected'", m.recipient, m.subject, m.body, d.angle, nowIso(), id) : insert(db, 'messages', { id, deal_id: r.id, company_id: r.company_id, angle: d.angle, ...m })));
       writes.push(w('approvals', approvalFor(db, 'message', 'messages', id, `${r.name}: ${m.channel === 'email' ? 'email' : 'LinkedIn'} ${m.step === 1 ? 'first message' : 'follow-up ' + (m.step - 1)}`, messageSnapshot(m))));
     }
     writes.push(w('deals', stmt(db, "UPDATE deals SET stage = 'Outreach Drafted', value_prop = ?, updated_at = ? WHERE id = ? AND stage = 'Qualified'", d.value_prop, nowIso(), r.id)));
   }
-  return { writes, output: { drafted: p.drafts.length, messages: p.drafts.length * 4 } };
+  return { writes, output: { drafted: p.drafts.length, messages: made } };
 }
 
 async function delivery(db, task, p) {

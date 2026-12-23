@@ -49,6 +49,16 @@ export function insert(db, table, row, { ignore = false } = {}) {
     .bind(...keys.map((k) => (row[k] !== null && typeof row[k] === 'object' ? JSON.stringify(row[k]) : typeof row[k] === 'boolean' ? Number(row[k]) : row[k])));
 }
 
+// Everything still waiting to go out for some deals is called off, with its place in the approval queue.
+export function stopContact(db, where, id, t) {
+  const at = nowIso(t), deals = `(SELECT id FROM deals WHERE ${where} = ?)`;
+  return [
+    ['approvals', stmt(db, `UPDATE approvals SET status = 'withdrawn', updated_at = ? WHERE status = 'pending' AND (ref_id IN (SELECT id FROM messages WHERE status IN ('draft','approved') AND deal_id IN ${deals}) OR ref_id IN (SELECT id FROM proposals WHERE status = 'draft' AND deal_id IN ${deals}))`, at, id, id)],
+    ['messages', stmt(db, `UPDATE messages SET status = 'cancelled', updated_at = ? WHERE status IN ('draft','approved') AND deal_id IN ${deals}`, at, id)],
+    ['proposals', stmt(db, `UPDATE proposals SET status = 'rejected', updated_at = ? WHERE status = 'draft' AND deal_id IN ${deals}`, at, id)]
+  ];
+}
+
 export const inr = (n) => 'Rs ' + Number(n || 0).toLocaleString('en-IN');
 export const messageSnapshot = (m) => [m.channel, m.recipient, m.subject, m.body].join('\n');
 export const proposalSnapshot = (p) => [p.title, p.monthly_inr, p.setup_inr, p.term_months, p.body].join('\n');

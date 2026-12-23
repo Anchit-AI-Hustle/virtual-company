@@ -44,7 +44,7 @@ export const KINDS = {
       }), 10, 25)
     })
   },
-  select_opportunity: { agent: 'market-scout', executor: 'edge', title: 'Check the evidence and pick the best opportunity', writes: ['opportunities', 'cycles'] },
+  select_opportunity: { agent: 'market-scout', executor: 'edge', title: 'Check the evidence and pick the best opportunity', writes: ['opportunities', 'cycles', 'todos'] },
   create_offer: {
     agent: 'offer-architect', executor: 'claude', title: 'Write the monthly offer with three price tiers',
     writes: ['offers', 'services', 'cycles', 'approvals'], approval: 'offer',
@@ -72,7 +72,7 @@ export const KINDS = {
       }, ['size', 'contact', 'channel', 'linkedin']), 15, 15)
     })
   },
-  qualify_prospects: { agent: 'prospect-researcher', executor: 'edge', title: 'Check websites and rank the batch', writes: ['companies', 'deals'] },
+  qualify_prospects: { agent: 'prospect-researcher', executor: 'edge', title: 'Check websites and rank the batch', writes: ['companies', 'deals', 'todos'] },
   draft_outreach: {
     agent: 'outreach-writer', executor: 'claude', title: 'Write personal first messages and follow-ups',
     writes: ['messages', 'deals', 'approvals'], approval: 'message',
@@ -83,9 +83,9 @@ export const KINDS = {
       }), 1, 20)
     })
   },
-  classify_reply: { agent: 'outreach-writer', executor: 'edge', title: 'Read a reply and move the deal', writes: ['interactions', 'deals', 'consents', 'messages', 'approvals', 'todos'] },
-  draft_proposal: { agent: 'offer-architect', executor: 'edge', title: 'Prepare a proposal from the approved offer', writes: ['proposals', 'approvals'], approval: 'proposal' },
-  onboard_customer: { agent: 'client-success', executor: 'edge', title: 'Open the client workspace and delivery plan', writes: ['customers', 'subscriptions', 'documents', 'intake', 'invoices'] },
+  classify_reply: { agent: 'outreach-writer', executor: 'edge', title: 'Read a reply and move the deal', writes: ['interactions', 'deals', 'consents', 'messages', 'proposals', 'approvals', 'todos'] },
+  draft_proposal: { agent: 'offer-architect', executor: 'edge', title: 'Prepare a proposal from the approved offer', writes: ['proposals', 'deals', 'approvals'], approval: 'proposal' },
+  onboard_customer: { agent: 'client-success', executor: 'edge', title: 'Open the client workspace and delivery plan', writes: ['customers', 'subscriptions', 'documents', 'intake', 'invoices', 'deliverables'] },
   plan_month: { agent: 'client-success', executor: 'edge', title: 'Plan the month for every active client', writes: ['deliverables'] },
   deliver_work: {
     agent: 'client-success', executor: 'claude', title: 'Produce a client deliverable with evidence', writes: ['deliverables'],

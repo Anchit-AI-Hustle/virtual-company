@@ -56,9 +56,17 @@ export function checkSchema(schema, value, path = 'result') {
 
 export const words = (t) => String(t || '').trim().split(/\s+/).filter(Boolean).length;
 export const slug = (t) => String(t || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
+// Many small firms have only a page on one of these. There the page is what tells them apart.
+const SHARED = /(^|\.)(facebook\.com|instagram\.com|linkedin\.com|indiamart\.com|justdial\.com|sites\.google\.com|linktr\.ee|wa\.me|youtube\.com|x\.com|twitter\.com)$/;
 export function domainOf(site) {
-  try { return new URL(/^https?:/.test(site) ? site : 'https://' + site).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; }
+  let u;
+  try { u = new URL(/^https?:/.test(site) ? site : 'https://' + site); } catch { return null; }
+  const host = u.hostname.toLowerCase().replace(/^(www|m)\./, '');
+  if (!SHARED.test(host)) return host;
+  const page = u.pathname.toLowerCase().replace(/^\/|\/$/g, '') + (u.searchParams.get('id') ? '?id=' + u.searchParams.get('id') : '');
+  return page ? host + '/' + page : host;
 }
+export const plainName = (s) => String(s || '').toLowerCase().replace(/\b(private|pvt|limited|ltd|llp|inc|co|company|the|india)\b/g, '').replace(/[^a-z0-9]/g, '');
 
 // Same inputs, same number, every time.
 export function scoreOpportunity(scores) {
@@ -131,11 +139,13 @@ export function checkWork(kind, payload, ctx = {}) {
   if (kind === 'research_prospects') {
     const seen = new Set(ctx.domains || []);
     const out = new Set(ctx.optedOut || []);
+    const names = new Set(ctx.names || []);
     payload.prospects.forEach((p, i) => {
       const d = domainOf(p.website);
-      if (seen.has(d)) errs.push(`prospects[${i}] ${p.name} is already in the records`);
       if (out.has(d)) errs.push(`prospects[${i}] ${p.name} asked not to be contacted`);
-      seen.add(d);
+      if (seen.has(d)) errs.push(`prospects[${i}] ${p.name} is already in the records`);
+      else if (names.has(plainName(p.name))) errs.push(`prospects[${i}] ${p.name} has the same name as a company already in the records`);
+      seen.add(d); names.add(plainName(p.name));
       if (p.channel && p.channel.type === 'email' && !isEmail(p.channel.value)) errs.push(`prospects[${i}] has an invalid email`);
       if (p.channel && ['contact_form', 'linkedin'].includes(p.channel.type) && !isHttpUrl(p.channel.value)) errs.push(`prospects[${i}] contact channel must be a link`);
     });
@@ -161,12 +171,12 @@ export function checkWork(kind, payload, ctx = {}) {
 }
 
 const REPLY_RULES = [
-  ['opt_out', 0.95, /\b(unsubscribe|opt.?out|remove (me|us)|stop (emailing|messaging|contacting)|do not (contact|email|message)|don'?t (contact|email|message)|not to be contacted)\b/i],
+  ['opt_out', 0.95, /\b(unsubscribe|opt.?out|remove (me|us|my|our)\b|take (me|us) off|delete (my|our)\b|off (your|the|this) (mailing )?list|stop (sending|emailing|messaging|mailing|contacting|writing|spamming|this)|no (more|further) (emails?|messages?|mails?)|(leave|let) (me|us) alone|this is spam|report(ed|ing)? (you |this )?(as|for) spam|do not (contact|email|message)|don'?t (contact|email|message)|not to be contacted)\b/i],
   ['auto_reply', 0.9, /\b(out of (the )?office|auto.?reply|automatic reply|on (annual )?leave|will be back)\b/i],
   ['not_interested', 0.85, /\b(not interested|no,? thank|no thanks|not looking|already have (an? )?(agency|team|vendor|partner)|no requirement|not required|pass on this)\b/i],
   ['wrong_person', 0.8, /\b(wrong person|not the right person|no longer (work|with)|please (contact|reach out to|write to))\b/i],
-  ['question', 0.7, /\b(how much|price|pricing|cost|charges?|what (is|does|do)|how (does|do|would)|can you (explain|share)|portfolio|case stud)/i],
-  ['interested', 0.85, /\b(interested|let'?s (talk|connect|discuss)|schedule|call me|share (a |the |your )?(proposal|details|quote)|sounds (good|great)|send (me |us )?(a |the |your )?(proposal|details|quote)|happy to (talk|chat|discuss)|yes,? please)\b/i]
+  ['interested', 0.85, /\b(interested|let'?s (talk|connect|discuss)|schedule|call me|share (a |the |your )?(proposal|details|quote)|sounds (good|great)|send (me |us )?(a |the |your )?(proposal|details|quote)|happy to (talk|chat|discuss)|yes,? please)\b/i],
+  ['question', 0.7, /\b(how much|price|pricing|cost|charges?|what (is|does|do)|how (does|do|would)|can you (explain|share)|portfolio|case stud)/i]
 ];
 export function classifyReply(text) {
   for (const [label, confidence, re] of REPLY_RULES) if (re.test(text)) return { label, confidence };
