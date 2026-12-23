@@ -41,7 +41,7 @@ or payment service is connected.
 
 An approved offer gets a page at `/plans/<offer id>` once the owner also approves its exact words. Its form, and
 anything a product site leaves in KV as `leads/<product>/<time>-<random>` (product, name, email, message, consent,
-page, at), becomes a lead with a reminder to answer. The original is kept for 90 days under `leads-done/`.
+page, at), becomes a lead with a reminder to answer. Nothing else is kept, so deleting the company in the CRM deletes the person. One that cannot be read is kept for 90 days under `leads-unreadable/`.
 
 ## If the owner loses every signed-in device
 

@@ -104,6 +104,11 @@ async function columns(db, entity) {
 // These stages are reached by doing the thing, not by dragging a card.
 const BY_ACTION = { Approved: 'approving the message', Contacted: 'marking a message as sent', 'Proposal Sent': 'marking the proposal as sent', Won: 'an accepted proposal and a recorded payment' };
 
+// The audit log can never be changed, so names, emails and messages must not enter it: a person who
+// asks to be deleted has to be really gone. Stages, dates, amounts and ids are kept, words are not.
+const PLAIN = /^(stage|status|kind|channel|tier|website_status)$|_(id|on|at|inr|score)$/;
+const noWords = (row) => Object.fromEntries(Object.entries(row).map(([k, v]) => [k, PLAIN.test(k) || typeof v === 'number' || v == null ? v : 'text']));
+
 export async function saveRow(db, actor, entity, id, body) {
   const def = ENTITIES[entity];
   if (!def || def.write === 'none') throw new UserError('This record changes only through its own action', 403);
@@ -120,7 +125,7 @@ export async function saveRow(db, actor, entity, id, body) {
     if (row.stage && !['New', 'Researched', 'Qualified'].includes(row.stage)) throw new UserError('A new deal starts at New, Researched or Qualified');
     const nid = newId(def.prefix);
     const quiet = entity === 'consents' && row.status === 'opted_out' ? stopContact(db, 'company_id', row.company_id).map((x) => x[1]) : [];
-    await db.batch([insert(db, entity, { id: nid, ...row }), ...quiet, audit(db, actor, 'created', entity, nid, row)]);
+    await db.batch([insert(db, entity, { id: nid, ...row }), ...quiet, audit(db, actor, 'created', entity, nid, noWords(row))]);
     return nid;
   }
   if (def.noEdit) throw new UserError('Consent records are kept as they were. Add a new one instead', 403);
@@ -134,7 +139,7 @@ export async function saveRow(db, actor, entity, id, body) {
   const lost = entity === 'deals' && row.stage === 'Lost' && old.stage !== 'Lost' ? stopContact(db, 'id', id).map((x) => x[1]) : [];
   const keys = Object.keys(row);
   const changed = Object.fromEntries(keys.filter((k) => row[k] !== old[k]).map((k) => [k, [old[k], row[k]]]));
-  await db.batch([stmt(db, `UPDATE ${entity} SET ${keys.map((k) => k + ' = ?').join(', ')}, updated_at = ? WHERE id = ?`, ...keys.map((k) => row[k]), nowIso(), id), ...lost, audit(db, actor, 'updated', entity, id, changed)]);
+  await db.batch([stmt(db, `UPDATE ${entity} SET ${keys.map((k) => k + ' = ?').join(', ')}, updated_at = ? WHERE id = ?`, ...keys.map((k) => row[k]), nowIso(), id), ...lost, audit(db, actor, 'updated', entity, id, noWords(changed))]);
   return id;
 }
 
@@ -154,7 +159,7 @@ export async function deleteRow(db, actor, entity, id) {
   }
   if (entity === 'contacts') s.push(stmt(db, 'UPDATE deals SET contact_id = NULL WHERE contact_id = ?', id));
   if (entity === 'interactions' && !['note', 'call', 'meeting'].includes(old.kind)) throw new UserError('Sent messages and replies are kept', 403);
-  await db.batch([...s, stmt(db, `DELETE FROM ${entity} WHERE id = ?`, id), audit(db, actor, 'deleted', entity, id, old)]);
+  await db.batch([...s, stmt(db, `DELETE FROM ${entity} WHERE id = ?`, id), audit(db, actor, 'deleted', entity, id)]);
 }
 
 export async function customer360(db, id) {
@@ -205,7 +210,7 @@ export async function mergeCompanies(db, actor, keep, other) {
     ...['contacts', 'deals', 'messages', 'interactions', 'todos', 'consents', 'proposals', 'invoices', 'expenses'].map((x) => stmt(db, `UPDATE ${x} SET company_id = ? WHERE company_id = ?`, keep, other)),
     stmt(db, 'DELETE FROM companies WHERE id = ?', other),
     stmt(db, 'UPDATE companies SET website = coalesce(website, ?), domain = ?, industry = coalesce(industry, ?), location = coalesce(location, ?), size = coalesce(size, ?), notes = trim(coalesce(notes, \'\') || char(10) || coalesce(?, \'\')), updated_at = ? WHERE id = ?', b.website, domain, b.industry, b.location, b.size, b.notes, nowIso(), keep),
-    audit(db, actor, 'merged', 'companies', keep, { from: b })
+    audit(db, actor, 'merged', 'companies', keep, { from: b.id })
   ]);
 }
 

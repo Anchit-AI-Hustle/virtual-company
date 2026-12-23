@@ -9,7 +9,7 @@ const FREE = /^(gmail|googlemail|yahoo|ymail|outlook|hotmail|live|icloud|rediffm
 const cut = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 
 export async function addEnquiry(db, raw, key, t = Date.now()) {
-  const e = { product: cut(raw.product, 80) || 'website', name: cut(raw.name, 120), email: cut(raw.email, 200).toLowerCase(), message: cut(raw.message, 3000), page: cut(raw.page, 400) };
+  const e = { product: cut(raw.product, 80) || 'website', name: cut(raw.name, 120), email: cut(raw.email, 200).toLowerCase(), message: cut(raw.message, 3000), page: cut(raw.page, 400), ref: cut(raw.ref, 20) };
   if (!isEmail(e.email)) return { ok: false, why: 'no valid email' };
   const h = (await sha256(key)).slice(0, 20);
   if (await one(db, 'SELECT 1 x FROM deals WHERE id = ?', 'dl_' + h)) return { ok: true, known: true };
@@ -19,7 +19,7 @@ export async function addEnquiry(db, raw, key, t = Date.now()) {
   await db.batch([
     ...(old ? [] : [insert(db, 'companies', { id: company, name: domain || e.name || e.email, domain, website: domain ? 'https://' + domain : null }, { ignore: true })]),
     ...(old && old.contact ? [] : [insert(db, 'contacts', { id: 'ct_' + h, company_id: company, name: e.name || null, email: e.email }, { ignore: true })]),
-    insert(db, 'deals', { id: 'dl_' + h, company_id: company, contact_id: contact, title: `${e.product} enquiry from ${e.name || e.email}`, stage: 'New', problem: e.message.slice(0, 1000) || null, service: e.product, source_url: /^https?:/.test(e.page) ? e.page : null, acquisition_channel: 'website' }, { ignore: true }),
+    insert(db, 'deals', { id: 'dl_' + h, company_id: company, contact_id: contact, title: `${e.product} enquiry from ${e.name || e.email}${e.ref ? ` (${e.ref})` : ''}`, stage: 'New', problem: e.message.slice(0, 1000) || null, service: e.product, source_url: /^https?:/.test(e.page) ? e.page : null, acquisition_channel: 'website' }, { ignore: true }),
     insert(db, 'interactions', { id: 'in_' + h, company_id: company, deal_id: 'dl_' + h, kind: 'note', body: `Enquiry on ${e.page || e.product}\n\n${e.message || 'No message'}`, at: nowIso(t) }, { ignore: true }),
     ...(raw.consent === true ? [insert(db, 'consents', { id: 'cs_' + h, company_id: company, channel: 'email', status: 'opted_in', basis: `Asked us to reply on ${e.page || e.product}`, at: nowIso(t) }, { ignore: true })] : []),
     insert(db, 'todos', { id: 'td_' + h, title: `Answer the enquiry from ${e.name || e.email} about ${e.product}`, company_id: company, deal_id: 'dl_' + h, due_on: day }, { ignore: true }),
@@ -37,8 +37,9 @@ export async function importEnquiries(env, t) {
     const raw = parse(text, null);
     const at = raw && Date.parse(raw.at);
     const r = raw && typeof raw === 'object' ? await addEnquiry(env.DB, raw, name, at && at <= t ? at : t) : { ok: false };
-    // Moved, not lost: the original is kept aside for 90 days.
-    await env.ANSWERS.put((r.ok ? 'leads-done/' : 'leads-unreadable/') + name.slice(6), text || '', { expirationTtl: 90 * 86400 });
+    // Once it is in the records there is no second copy to forget when someone asks to be deleted.
+    // One we could not read is kept aside for 90 days, so nobody is lost to a bug.
+    if (!r.ok) await env.ANSWERS.put('leads-unreadable/' + name.slice(6), text || '', { expirationTtl: 90 * 86400 });
     await env.ANSWERS.delete(name);
     if (r.ok && !r.known) n++;
   }
