@@ -4,6 +4,7 @@
 import { all, one, stmt, insert, audit, newId, nowIso, istDate, stopContact } from './lib.mjs';
 import { isHttpUrl, isEmail, isDate, domainOf, plainName as plain } from './rules.mjs';
 import { STAGES } from './schema.mjs';
+import { forgetCopies } from './forget.mjs';
 
 const text = (max = 500, required = false) => ({ t: 'text', max, required });
 const long = (max = 8000, required = false) => ({ t: 'long', max, required });
@@ -104,11 +105,6 @@ async function columns(db, entity) {
 // These stages are reached by doing the thing, not by dragging a card.
 const BY_ACTION = { Approved: 'approving the message', Contacted: 'marking a message as sent', 'Proposal Sent': 'marking the proposal as sent', Won: 'an accepted proposal and a recorded payment' };
 
-// The audit log can never be changed, so names, emails and messages must not enter it: a person who
-// asks to be deleted has to be really gone. Stages, dates, amounts and ids are kept, words are not.
-const PLAIN = /^(stage|status|kind|channel|tier|website_status)$|_(id|on|at|inr|score)$/;
-const noWords = (row) => Object.fromEntries(Object.entries(row).map(([k, v]) => [k, PLAIN.test(k) || typeof v === 'number' || v == null ? v : 'text']));
-
 export async function saveRow(db, actor, entity, id, body) {
   const def = ENTITIES[entity];
   if (!def || def.write === 'none') throw new UserError('This record changes only through its own action', 403);
@@ -125,7 +121,7 @@ export async function saveRow(db, actor, entity, id, body) {
     if (row.stage && !['New', 'Researched', 'Qualified'].includes(row.stage)) throw new UserError('A new deal starts at New, Researched or Qualified');
     const nid = newId(def.prefix);
     const quiet = entity === 'consents' && row.status === 'opted_out' ? stopContact(db, 'company_id', row.company_id).map((x) => x[1]) : [];
-    await db.batch([insert(db, entity, { id: nid, ...row }), ...quiet, audit(db, actor, 'created', entity, nid, noWords(row))]);
+    await db.batch([insert(db, entity, { id: nid, ...row }), ...quiet, audit(db, actor, 'created', entity, nid, row)]);
     return nid;
   }
   if (def.noEdit) throw new UserError('Consent records are kept as they were. Add a new one instead', 403);
@@ -139,7 +135,7 @@ export async function saveRow(db, actor, entity, id, body) {
   const lost = entity === 'deals' && row.stage === 'Lost' && old.stage !== 'Lost' ? stopContact(db, 'id', id).map((x) => x[1]) : [];
   const keys = Object.keys(row);
   const changed = Object.fromEntries(keys.filter((k) => row[k] !== old[k]).map((k) => [k, [old[k], row[k]]]));
-  await db.batch([stmt(db, `UPDATE ${entity} SET ${keys.map((k) => k + ' = ?').join(', ')}, updated_at = ? WHERE id = ?`, ...keys.map((k) => row[k]), nowIso(), id), ...lost, audit(db, actor, 'updated', entity, id, noWords(changed))]);
+  await db.batch([stmt(db, `UPDATE ${entity} SET ${keys.map((k) => k + ' = ?').join(', ')}, updated_at = ? WHERE id = ?`, ...keys.map((k) => row[k]), nowIso(), id), ...lost, audit(db, actor, 'updated', entity, id, changed)]);
   return id;
 }
 
@@ -151,9 +147,12 @@ export async function deleteRow(db, actor, entity, id) {
   const s = [];
   if (entity === 'companies' || entity === 'deals') {
     const col = entity === 'companies' ? 'company_id' : 'deal_id';
-    const kept = await one(db, `SELECT (SELECT COUNT(*) FROM messages WHERE ${col} = ?1 AND status = 'sent') + (SELECT COUNT(*) FROM proposals WHERE ${col} = ?1 AND status IN ('sent','accepted')) + ${entity === 'companies' ? "(SELECT COUNT(*) FROM payments WHERE company_id = ?1) + (SELECT COUNT(*) FROM consents WHERE company_id = ?1 AND status = 'opted_out')" : '0'} n`, id);
-    if (kept.n) throw new UserError('This one has sent messages, proposals, payments or an opt-out, so it is kept. Mark the deal Lost instead', 409);
-    s.push(stmt(db, `UPDATE approvals SET status = 'withdrawn' WHERE status = 'pending' AND ref_id IN (SELECT id FROM messages WHERE ${col} = ?1 UNION SELECT id FROM proposals WHERE ${col} = ?1)`, id));
+    // Someone who wrote to us can be deleted even after we answered. A business we approached first
+    // stays on record, so that it is not approached again. Clients and opt-outs always stay.
+    const kept = await one(db, `SELECT CASE WHEN EXISTS (SELECT 1 FROM deals WHERE ${entity === 'companies' ? 'company_id' : 'id'} = ?1 AND acquisition_channel = 'website') THEN 0 ELSE (SELECT COUNT(*) FROM messages WHERE ${col} = ?1 AND status = 'sent') + (SELECT COUNT(*) FROM proposals WHERE ${col} = ?1 AND status = 'sent') END
+      + (SELECT COUNT(*) FROM proposals WHERE ${col} = ?1 AND status = 'accepted') + ${entity === 'companies' ? "(SELECT COUNT(*) FROM payments WHERE company_id = ?1) + (SELECT COUNT(*) FROM invoices WHERE company_id = ?1) + (SELECT COUNT(*) FROM customers WHERE company_id = ?1) + (SELECT COUNT(*) FROM consents WHERE company_id = ?1 AND status = 'opted_out')" : '0'} n`, id);
+    if (kept.n) throw new UserError('This one is a client, asked not to be contacted, or was contacted by us first, so it is kept. Mark the deal Lost instead', 409);
+    s.push(...await forgetCopies(db, col, id));
     for (const x of ['messages', 'proposals', 'interactions', 'todos']) s.push(stmt(db, `DELETE FROM ${x} WHERE ${col} = ?`, id));
     if (entity === 'companies') for (const x of ['deals', 'contacts', 'consents']) s.push(stmt(db, `DELETE FROM ${x} WHERE company_id = ?`, id));
   }

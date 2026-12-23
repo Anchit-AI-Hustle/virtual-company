@@ -40,8 +40,15 @@ export function periodStart(started, today, offset = 0) {
 export const all = async (db, sql, ...b) => (await db.prepare(sql).bind(...b).all()).results;
 export const one = (db, sql, ...b) => db.prepare(sql).bind(...b).first();
 export const stmt = (db, sql, ...b) => db.prepare(sql).bind(...b);
+
+// The audit log can never be changed, so names, emails and messages must not enter it: a person who
+// asks to be deleted has to be really gone. Stages, dates, amounts and ids are kept, words are not.
+const PLAIN = /^(stage|status|kind|channel|tier|role|by|from|invoice|number|website_status|label)$|_(id|on|at|inr|score|months)$/;
+const CODE = /^[\w.:/-]{1,60}$/;
+const plainOnly = (d) => (typeof d === 'string' ? (CODE.test(d) ? d : 'text')
+  : Object.fromEntries(Object.entries(d).map(([k, v]) => [k, PLAIN.test(k) || typeof v === 'number' || typeof v === 'boolean' || v == null ? v : 'text'])));
 export const audit = (db, actor, action, entity = null, id = null, detail = null) =>
-  stmt(db, 'INSERT INTO audit_log (actor, action, entity, entity_id, detail) VALUES (?,?,?,?,?)', actor, action, entity, id, detail == null ? null : String(typeof detail === 'string' ? detail : JSON.stringify(detail)).slice(0, 2000));
+  stmt(db, 'INSERT INTO audit_log (actor, action, entity, entity_id, detail) VALUES (?,?,?,?,?)', actor, action, entity, id, detail == null ? null : typeof detail === 'string' ? plainOnly(detail) : JSON.stringify(plainOnly(detail)).slice(0, 2000));
 
 export function insert(db, table, row, { ignore = false } = {}) {
   const keys = Object.keys(row).filter((k) => row[k] !== undefined);
