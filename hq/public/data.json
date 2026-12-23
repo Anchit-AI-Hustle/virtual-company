@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T16:56:27.834Z",
+  "builtAt": "2026-12-23T17:14:06.777Z",
   "report": {
     "date": "2026-12-23",
     "text": "# Morning report, 2026-12-23\n\nBuilt from the company's books at 12:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Launching independent reviewers for the work-order demand test from the main session (ap-company-3); Arya: Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12; Arya (blocked): Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is...\n- Strategy and Data: Meera: Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests...; Anaya: Books checked: no live venture, so no counts to read; Meera: Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24,...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel (blocked): Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner...; Dev: Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes...\n- Growth, Sales and Support: Priya: No live product, no customer messages to handle; Arjun: Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources,...; Arjun: Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases;...\n- Finance, Legal and People: Nikhil: Revenue confirmed: Rs 0, no payments recorded in company/ledger.json; Nikhil: Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0; Nikhil: Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target\n- Venture leads: Riya on work-order: Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3); Riya on work-order: Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF);...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 validated, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: validated, Work Order Maker: validated.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running... No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1733,15 +1733,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)",
-      "since": "2026-12-23T02:31:33.098Z",
+      "task": "Standup: 30 ventures killed, 2 validated (tech-pack lead Mahi, work-order lead Riya) awaiting demand-test tools by 6 Jan; 0 live; Rs 0 revenue; HQ alert fixed (false positive); last session missed since 02:31 UTC",
+      "since": "2026-12-23T17:14:06.227Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-23T02:31:33.098Z",
-        "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)"
+        "at": "2026-12-23T17:14:06.227Z",
+        "action": "Standup: 30 ventures killed, 2 validated (tech-pack lead Mahi, work-order lead Riya) awaiting demand-test tools by 6 Jan; 0 live; Rs 0 revenue; HQ alert fixed (false positive); last session missed since 02:31 UTC"
       },
-      "actions": 351
+      "actions": 353
     },
     {
       "id": "research",
@@ -1884,16 +1884,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "blocked",
-      "task": "HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys.",
-      "since": "2026-12-23T02:17:52.083Z",
+      "state": "done",
+      "task": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo",
+      "since": "2026-12-23T17:14:06.170Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T02:17:52.083Z",
-        "action": "Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys."
+        "at": "2026-12-23T17:14:06.170Z",
+        "action": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo"
       },
-      "actions": 123
+      "actions": 125
     },
     {
       "id": "security",
@@ -3202,6 +3202,34 @@
   },
   "log": [
     {
+      "at": "2026-12-23T17:14:06.227Z",
+      "agent": "ops",
+      "action": "Standup: 30 ventures killed, 2 validated (tech-pack lead Mahi, work-order lead Riya) awaiting demand-test tools by 6 Jan; 0 live; Rs 0 revenue; HQ alert fixed (false positive); last session missed since 02:31 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T17:14:06.170Z",
+      "agent": "devops",
+      "action": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T17:13:52.775Z",
+      "agent": "devops",
+      "action": "Started: Fix false HQ page-behind alert from Cloudflare bot script",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-23T17:13:52.721Z",
+      "agent": "ops",
+      "action": "Started: Morning standup and platform check",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-23T02:31:33.098Z",
       "agent": "ops",
       "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)",
@@ -3732,35 +3760,7 @@
       "action": "Started: Secret scan",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T18:12:54.600Z",
-      "agent": "ops",
-      "action": "Standup 18:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 18:10 UTC, check passing (44 tests), pods empty; Research screens fresh ideas",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T18:12:54.558Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T17:13:54.506Z",
-      "agent": "ops",
-      "action": "Closed the cycle: agents idle, check passing",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:13:38.876Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: 0 of 5 ideas in the 17:15 UTC batch cleared the full screen; hostel mess management (India) carried for a free tool, paid price and volume check after Firecrawl credits refresh; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1460
+  "logTotal": 1464
 }
