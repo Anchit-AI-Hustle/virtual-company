@@ -3,4 +3,4 @@ appId: com.anchittandon.venturehq
 ---
 - launchApp
 - extendedWaitUntil: { visible: "HQ did not open", timeout: 90000 }
-- takeScreenshot: ${OUT}/offline-1
+- takeScreenshot: offline-1

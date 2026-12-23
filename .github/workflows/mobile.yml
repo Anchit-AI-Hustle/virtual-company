@@ -101,7 +101,7 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           script: bash mobile/test/run.sh android apk/venture-hq.apk work/test.apk
       - if: always()
-        run: mkdir -p "$OUT" && cp -R ~/.maestro/tests "$OUT/maestro" 2>/dev/null; cp "$WORK/server.log" "$OUT/" || true
+        run: mkdir -p shots; cp "$WORK/server.log" shots/ || true; bash mobile/test/pictures.sh shots
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: 'shots-android-${{ matrix.device }}', path: shots }
@@ -164,7 +164,7 @@ jobs:
           done 3< devices.txt
           exit $bad
       - if: always()
-        run: mkdir -p shots && cp -R ~/.maestro/tests shots/maestro 2>/dev/null; cp "$WORK/server.log" shots/ || true
+        run: mkdir -p shots; cp "$WORK/server.log" shots/ || true; bash mobile/test/pictures.sh shots
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: shots-ios, path: shots }
