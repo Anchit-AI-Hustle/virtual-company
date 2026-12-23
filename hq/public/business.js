@@ -341,7 +341,7 @@ const outline = (s) => (s.type === 'object' ? Object.fromEntries(Object.entries(
 V.settings = async () => {
   const d = await api('view/settings');
   return [head('Access and log', doing('Sign out', '', async () => { await api('signout', {}); signedOut(); return false; }), h('a', { class: 'btn', href: '/api/biz/export/backup' }, 'Download everything')),
-    h('h2', null, 'Who can get in'), asking('Add a device or person', 'main', 'New access', [{ name: 'label', label: 'Name', hint: 'for example: My laptop', required: true }, { name: 'role', type: 'pick', required: true, value: 'owner', options: [{ value: 'owner', label: 'Owner: everything' }, { value: 'operator', label: 'Helper: edit records, no approvals or money' }, { value: 'viewer', label: 'Viewer: read only' }, { value: 'agent', label: 'Agent: take and hand in tasks' }] }], async (v) => { const r = await act('new_key', v); setTimeout(() => showKey(r), 50); }, { button: 'Create' }),
+    h('h2', null, 'Who can get in'), h('div', { class: 'row' }, h('button', { class: 'btn main', type: 'button', onclick: connect }, 'Connect a phone'), asking('Add a device or person', '', 'New access', [{ name: 'label', label: 'Name', hint: 'for example: My laptop', required: true }, { name: 'role', type: 'pick', required: true, value: 'owner', options: [{ value: 'owner', label: 'Owner: everything' }, { value: 'operator', label: 'Helper: edit records, no approvals or money' }, { value: 'viewer', label: 'Viewer: read only' }, { value: 'agent', label: 'Agent: take and hand in tasks' }] }], async (v) => { const r = await act('new_key', v); setTimeout(() => showKey(r), 50); }, { button: 'Create' })),
     table([{ t: 'Name', f: (k) => k.label }, { t: 'Role', f: (k) => nice(k.role) }, { t: 'Used', f: (k) => (k.used_at ? when(k.used_at) : 'Not yet') }, { t: 'Status', f: (k) => tag(k.revoked_at ? 'cancelled' : 'active', k.revoked_at ? 'Removed' : 'Active') }, { t: '', f: (k) => !k.revoked_at && doing('Remove', 'no', () => act('revoke_key', { id: k.id }), 'Removed') }], d.access),
     h('h2', null, 'Log'), table([{ t: 'When', f: (l) => when(l.at) }, { t: 'Who', f: (l) => nice(l.actor) }, { t: 'Did', f: (l) => nice(l.action) }, { t: 'To', f: (l) => nice(l.entity) }, { t: 'Detail', f: (l) => h('span', { class: 'small' }, plain(l.detail)) }], d.log)];
 };
@@ -355,13 +355,49 @@ function showKey(r) {
 // Shell ---------------------------------------------------------------------------------------
 const NAV = [['today', 'Today'], ['approvals', 'Approvals'], ['outreach', 'Outreach'], ['crm', 'Records'], ['clients', 'Clients'], ['money', 'Money'], ['workflow', 'Workflow'], ['opportunities', 'Opportunities'], ['offer', 'Offer'], ['growth', 'Growth'], ['agents', 'Agents'], ['settings', 'Access']];
 
+// Signing in a phone, tablet or the HQ app: this device shows a number, the owner types it on a
+// device that is already signed in, and this one lets itself in. Kept for this tab, so switching
+// apps or reloading does not lose the number.
+let waiting = 0;
+const hex = (b) => Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+const kept = { get: () => { try { return sessionStorage.getItem('hq-pair'); } catch { return null; } }, set: (v) => { try { if (v) sessionStorage.setItem('hq-pair', v); else sessionStorage.removeItem('hq-pair'); } catch { /* private mode: the number still works until a reload */ } } };
+async function showNumber(box) {
+  const mine = ++waiting;
+  const key = kept.get() || 'hq_' + hex(crypto.getRandomValues(new Uint8Array(24)));
+  const hash = hex(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key))));
+  kept.set(key);
+  const number = h('p', { class: 'pair' }), note = h('p', { class: 'quiet', role: 'status' }, 'Waiting for you to type it. This page opens by itself.');
+  let shown = '';
+  while (mine === waiting) {
+    try {
+      const r = await api('pair', { hash });
+      if (mine !== waiting) return;
+      if (r.ready) { waiting++; kept.set(null); return await signIn(key); }
+      if (r.code !== shown) {
+        shown = r.code; number.textContent = r.code.slice(0, 4) + ' ' + r.code.slice(4); number.setAttribute('aria-label', r.code.split('').join(' '));
+        box.replaceChildren(number, h('ol', null, h('li', null, 'On a device where Business already opens, press Connect a phone at the top.'), h('li', null, 'Type this number there.')), note);
+      }
+      note.textContent = 'Waiting for you to type it. This page opens by itself.';
+    } catch (e) {
+      if (mine !== waiting) return;
+      if (e.status) { waiting++; box.replaceChildren(h('p', { class: 'err', role: 'alert' }, e.message), h('button', { class: 'btn main', type: 'button', onclick: () => showNumber(box) }, 'Get a number')); return; }
+      if (!shown) box.replaceChildren(number, note);
+      note.textContent = 'No connection. Trying again.';
+    }
+    do { await new Promise((r) => setTimeout(r, 3000)); } while (document.hidden && mine === waiting);
+  }
+}
+const connect = () => ask('Connect a phone', [{ name: 'code', label: 'Number on the phone', hint: '8 digits', required: true }], async (v) => { const r = await act('pair_device', v); toast(r.device + ' is connected. It opens in a few seconds'); }, { intro: 'On the phone, open hq.anchit-tandon.com, tap Business, then Get a number. Only type a number you can see on your own device: it gets full owner access.', button: 'Connect' });
+
 function signedOut(message) {
-  me = null; $('nav').hidden = true; $('beat').textContent = '';
+  me = null; waiting++; $('nav').hidden = true; $('beat').textContent = ''; $('connect').hidden = true;
   const input = h('input', { type: 'password', autocomplete: 'off', required: true });
   const err = h('p', { class: 'err', role: 'alert' }, message || '');
-  const f = h('form', { class: 'card' }, h('h1', null, 'Sign in'), para('This is the private side of HQ, where the owner approves prices and messages and sees customers and money.'), para('Open the one-time sign-in link you were sent. It signs this browser in for 90 days, so you only need it once per device.'), para('For another device: on one that is signed in, open Access, then Add a device or person.'), h('label', null, 'Or paste the link here', input), err, h('button', { class: 'btn main', type: 'submit' }, 'Sign in'));
-  f.addEventListener('submit', async (e) => { e.preventDefault(); err.textContent = ''; try { await signIn((input.value.match(/hq_[a-f0-9]{48}/) || [input.value])[0]); } catch (x) { err.textContent = x.message; } });
-  main.replaceChildren(f);
+  const box = h('div', null, h('button', { class: 'btn main', type: 'button', onclick: () => showNumber(box) }, 'Get a number'));
+  const f = h('form', null, h('label', null, 'Sign-in link', input), h('button', { class: 'btn', type: 'submit' }, 'Sign in'));
+  f.addEventListener('submit', async (e) => { e.preventDefault(); err.textContent = ''; try { await signIn((input.value.match(/hq_[a-f0-9]{48}/) || [input.value])[0]); waiting++; } catch (x) { err.textContent = x.message; } });
+  main.replaceChildren(h('section', { class: 'card' }, h('h1', null, 'Sign in on this device'), para('Business holds your customers, prices, messages and money, so each phone or computer signs in once. After that it stays signed in.'), err, box, h('details', null, h('summary', null, 'I have a sign-in link'), f)));
+  if (kept.get()) showNumber(box);
 }
 async function signIn(key) { await api('signin', { key }); me = await api('me'); if (location.hash.startsWith('#key=')) history.replaceState(null, '', '/business#today'); await render(); }
 
@@ -371,7 +407,7 @@ async function render() {
   const mine = ++turn;
   const [name, id] = location.hash.slice(1).split('/');
   const view = Object.hasOwn(V, name) && (name !== 'settings' || owner()) ? name : 'today';
-  $('nav').hidden = false;
+  $('nav').hidden = false; $('connect').hidden = !owner();
   try {
     const [body, status, ap] = await Promise.all([V[view](id), api('status').catch(() => null), api('view/badge').catch(() => null)]);
     if (mine !== turn) return;
@@ -391,6 +427,7 @@ async function render() {
   }
 }
 
+$('connect').addEventListener('click', connect);
 addEventListener('hashchange', () => { if (location.hash.startsWith('#key=')) return start(); render().then(() => { scrollTo(0, 0); main.focus({ preventScroll: true }); }); });
 async function start() {
   const key = (location.hash.match(/^#key=(hq_[a-f0-9]{48})$/) || [])[1];

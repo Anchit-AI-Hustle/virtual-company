@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { office, upTo, opportunities, offer, prospects, drafts, makeDb, KEY } from './helpers/business.mjs';
 import { migrate, forgetMigrated } from '../business/schema.mjs';
 import { checkWork, classifyReply, scoreOpportunity, words, isHttpUrl } from '../business/rules.mjs';
-import { nextRun, periodStart } from '../business/lib.mjs';
+import { nextRun, periodStart, sha256 } from '../business/lib.mjs';
 import { AGENTS, CRITERIA, KINDS } from '../business/agents.mjs';
 import { numbers } from '../business/finance.mjs';
 import { saveRow, deleteRow } from '../business/crm.mjs';
@@ -743,6 +743,27 @@ test('enquiries left by the product sites are moved into the pipeline once, bad 
   assert.match(o.rows('SELECT title FROM todos')[0].title, /Ravi/);
   assert.equal([...o.kv.keys()].filter((k) => k.startsWith('leads/')).length, 0);
   assert.equal([...o.kv.keys()].filter((k) => k.startsWith('leads-unreadable/')).length, 2);
+});
+
+test('a phone signs in only after the owner types its number, once, within ten minutes', async () => {
+  const o = await office(), key = 'hq_' + 'b'.repeat(48), hash = await sha256(key);
+  const ask = (h = hash) => o.call('POST', 'pair', { hash: h }, { cookie: null });
+  assert.equal((await ask('short')).status, 400);
+  const a = (await ask()).data;
+  assert.match(a.code, /^\d{8}$/); assert.equal((await ask()).data.code, a.code, 'asking again keeps the number');
+  assert.equal((await o.signIn(key)).status, 401, 'the number alone lets nobody in');
+  no(await o.call('POST', 'do/pair_device', { code: a.code }, { cookie: null }), 401);
+  const helper = (await o.do('new_key', { label: 'Helper', role: 'operator' })).data.key;
+  no(await o.call('POST', 'do/pair_device', { code: a.code }, { cookie: await o.signIn(helper) }), 403);
+  o.t += 11 * 60000; no(await o.do('pair_device', { code: a.code }), 404);
+  const b = (await ask()).data;
+  ok(await o.do('pair_device', { code: b.code.slice(0, 4) + ' ' + b.code.slice(4) }));
+  no(await o.do('pair_device', { code: b.code }), 404);
+  assert.equal((await ask()).data.ready, true);
+  const cookie = await o.signIn(key);
+  assert.equal((await o.get('me', { cookie })).data.role, 'owner');
+  assert.equal((await o.signIn(key)).status, 401, 'the key works once');
+  assert.equal(o.rows("SELECT COUNT(*) n FROM audit_log WHERE action = 'access_created'")[0].n, 2);
 });
 test('a person who asks to be deleted is really gone: records, storage copy and audit log', async () => {
   const o = await office();
