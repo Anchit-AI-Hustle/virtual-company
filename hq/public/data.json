@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T17:40:55.517Z",
+  "builtAt": "2026-12-23T17:41:33.130Z",
   "report": {
     "date": "2026-12-23",
     "text": "# Morning report, 2026-12-23\n\nBuilt from the company's books at 12:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Launching independent reviewers for the work-order demand test from the main session (ap-company-3); Arya: Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12; Arya (blocked): Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is...\n- Strategy and Data: Meera: Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests...; Anaya: Books checked: no live venture, so no counts to read; Meera: Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24,...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel (blocked): Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner...; Dev: Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes...\n- Growth, Sales and Support: Priya: No live product, no customer messages to handle; Arjun: Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources,...; Arjun: Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases;...\n- Finance, Legal and People: Nikhil: Revenue confirmed: Rs 0, no payments recorded in company/ledger.json; Nikhil: Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0; Nikhil: Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target\n- Venture leads: Riya on work-order: Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3); Riya on work-order: Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF);...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 validated, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: validated, Work Order Maker: validated.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running... No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
-      "task": "Pods: keep tech-pack (Mahi) and work-order (Riya) in validated, both tools are live at their subdomains, so run engineer, QA, security and legal on the live URLs to start the 14 day tests; 3rd pod stays empty until Research screens new ideas (only 2 open)",
-      "since": "2026-12-23T17:15:34.688Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "state": "idle",
+      "task": "Research screened about 30 niches, none passed (a free single-purpose tool already does each job); no new idea staffed, third pod stays empty rather than lower the screen",
+      "since": "2026-12-23T17:41:22.641Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T17:15:34.688Z",
-        "action": "Pods: keep tech-pack (Mahi) and work-order (Riya) in validated, both tools are live at their subdomains, so run engineer, QA, security and legal on the live URLs to start the 14 day tests; 3rd pod stays empty until Research screens new ideas (only 2 open)"
+        "at": "2026-12-23T17:41:12.481Z",
+        "action": "Research screened about 30 niches, none passed (a free single-purpose tool already does each job); no new idea staffed, third pod stays empty rather than lower the screen"
       },
-      "actions": 235
+      "actions": 236
     },
     {
       "id": "ops",
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "blocked",
-      "task": "Business queue: nothing due for this session (research_prospects already claimed by another session until 20:14 UTC; approve_offer waits for the owner)",
-      "since": "2026-12-23T17:15:34.739Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "state": "idle",
+      "task": "Business queue checked: nothing due for this session; offer waits for the owner at /business",
+      "since": "2026-12-23T17:41:22.997Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T17:15:34.739Z",
-        "action": "Blocked: Business queue: nothing due for this session (research_prospects already claimed by another session until 20:14 UTC; approve_offer waits for the owner)"
+        "at": "2026-12-23T17:41:22.593Z",
+        "action": "Business queue checked: nothing due for this session; offer waits for the owner at /business"
       },
-      "actions": 354
+      "actions": 355
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened about 30 fresh niches for 3 new ideas (23 Dec 2026; DataForSEO via Firecrawl Alexandria requests bc87cc0d-652c-4a1a-aa1e-a239dcdd7eb0, ceaaad8a-09c4-4fe3-8937-c60ed3cc3af1, 1c690f62-b3fb-4e79-9b3b-05cb8136ba1b, f04b54b3-8387-45b4-b3e7-ce1c25fe623c, beb69ce6-9acd-4e5a-875d-c355637cc301, 04c4fe93-cf9a-42ab-b856-b1a7cf961675 US and ade2cea4-aeca-438d-bf08-a549494cf4dd India; WebSearch and Firecrawl page one), 0 passed, no venture written. Run of show (run of show 4,400, template 1,300; Lasso Rundown USD 1,099 a year, lasso.io/rundown-pricing): page one looked weak today (4 to 6 of 10 on both sources) but the 28 and 29 Nov fail still applies, a free no-signup maker does the job end to end (rundown.pro/run-of-show-template) and remo.co/ai-run-of-show-generator is free. Board meeting minutes template (1,300): minutes page one weak, but board meeting agenda template (1,000) is 0 of 10 weak on WebSearch (Asana, Smartsheet, Nasdaq, HubSpot), and altftool.com/products/minutes/board-meeting-minutes is a free no-signup builder. MOM format India (minutes of meeting format 14,800, mom format 2,900): page one very weak but altftool.com/products/minutes/mom-format is free, no signup, exports PDF. Interior design quotation India (1,900 plus format 880): page one 8 of 10 weak, but InteriorBook sells it at Rs 99 a month or Rs 599 a year with a free plan (interiorbook.in/pricing) and DzynFlow has a free plan (dzynflow.com/quotation-maker); already logged as failed 21 Nov. Bar bending schedule India (4,400): free online BBS with stock-cut optimisation and Excel export on page one (quickboq.in/bar-bending-schedule). Stage plot (2,400 plus maker 1,600 plus tech rider 1,000): free web app petesimple.github.io/stageplot does it end to end. Silent auction bid sheet (4,400): 32auctions free for 20 items, Zeffy free. Dupont, Panama, Pitman schedules (17,400 combined): free generators (gridroster.com, teambridge.com/tools). End credits template (3,800): free generators (ende.app). Real estate CMA (2,900): Zillow, Chase, RPR, HAR hold page one. Punch list (6,600): Procore, Autodesk, Smartsheet. Commercial invoice, tour itinerary, call sheet, tattoo consent: big vendors or free builders. Electrical panel labels (2,900) and DTF gang sheet (6,000): buyers want physical prints. Survivor and office pools skipped as gambling. Pattern unchanged: where 1,000+ buyers search and someone charges Rs 500+, a free single purpose tool already exists.",
-      "since": "2026-12-23T17:39:36.608Z",
+      "since": "2026-12-23T17:41:23.106Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Books checked: no live venture, so no counts to read",
-      "since": "2026-12-23T02:17:52.245Z",
+      "since": "2026-12-23T17:41:22.684Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1840,11 +1840,11 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the engineer review: Code review 23 Dec 2026 at 46b17c3 of ventures/work-order (index.html, app.js, style.css, README.md) plus shared sites/_shared/site.js. Live https://work-order.anchit-tandon.com serves byte-identical HTML, privacy page, app.js, site.js, style.css and base.css to hq/public/_sites/work-order once Cloudflare's injected script is removed; npm run build:sites reproduces it with no diff. Flow run on the live URL with Playwright at 390 px: lines 2 x 450.10 and 1 x 0.1 with 18 percent tax give 900.30, 162.05, 1,062.35 (money summed in whole cents); tax above 100 is clamped; Sign with typed name without a name shows a plain prompt; a drawn signature inks the canvas and stamps the time; editing after signing marks it Edited after signing; all survives reload; Save as PDF calls print and the A4 output carries business, customer, job, lines, totals, the signature drawing, signer and time; New work order numbers WO-002 and carries the business details; two-tap delete works. localStorage failures are caught and shown. No secrets, no third-party requests or trackers from the code (CSP default-src self), plain HTML/CSS/JS, no em or en dashes, no price or waitlist claim, README says how to build and check. qa-check: 0 product console errors at 390, 820 and 1440, no overflow. Nits, not blocking: printed Tax line runs the percent and the amount together (18 $162.05); currency guesses from browser locale so an en-US browser starts in USD; Cloudflare zone injects its Web Analytics beacon, blocked by our CSP, which is hosting noise in the raw console.",
-      "since": "2026-12-23T17:19:29.617Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-23T17:41:22.775Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-23T17:19:29.617Z",
         "action": "Passed the engineer review: Code review 23 Dec 2026 at 46b17c3 of ventures/work-order (index.html, app.js, style.css, README.md) plus shared sites/_shared/site.js. Live https://work-order.anchit-tandon.com serves byte-identical HTML, privacy page, app.js, site.js, style.css and base.css to hq/public/_sites/work-order once Cloudflare's injected script is removed; npm run build:sites reproduces it with no diff. Flow run on the live URL with Playwright at 390 px: lines 2 x 450.10 and 1 x 0.1 with 18 percent tax give 900.30, 162.05, 1,062.35 (money summed in whole cents); tax above 100 is clamped; Sign with typed name without a name shows a plain prompt; a drawn signature inks the canvas and stamps the time; editing after signing marks it Edited after signing; all survives reload; Save as PDF calls print and the A4 output carries business, customer, job, lines, totals, the signature drawing, signer and time; New work order numbers WO-002 and carries the business details; two-tap delete works. localStorage failures are caught and shown. No secrets, no third-party requests or trackers from the code (CSP default-src self), plain HTML/CSS/JS, no em or en dashes, no price or waitlist claim, README says how to build and check. qa-check: 0 product console errors at 390, 820 and 1440, no overflow. Nits, not blocking: printed Tax line runs the percent and the amount together (18 $162.05); currency guesses from browser locale so an en-US browser starts in USD; Cloudflare zone injects its Web Analytics beacon, blocked by our CSP, which is hosting noise in the raw console."
@@ -1859,11 +1859,11 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the qa review: Independent QA by Ishaan (qa), live https://work-order.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment or fake claims, no dashes, signature FAQ is honest (does not verify who signed). Core flow at 390 px: empty state shows 'Not signed', line totals and tax correct (2x500 + 3x12.5 = 1,037.50, 18% tax 186.75, total 1,224.25), currency switch to INR formats correctly, letters in quantity ignored, negative tax treated as 0, add and remove lines work, drawn signature records time, editing after signing is flagged 'Edited after signing', Clear works, typed signature without a name asks for the name first, job and signature persist after reload, New work order numbers WO-002, Save as PDF calls print and the print layout gives a clean one page PDF with the drawn signature and signed time. Enquiry form: empty submit and bad email blocked; simulated network failure (intercepted, nothing sent) shows a clear offline message and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: negative quantity is accepted (could be a discount line); footer text links are 20 px tall.",
-      "since": "2026-12-23T17:20:15.250Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-23T17:41:23.056Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-23T17:20:15.250Z",
         "action": "Passed the qa review: Independent QA by Ishaan (qa), live https://work-order.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment or fake claims, no dashes, signature FAQ is honest (does not verify who signed). Core flow at 390 px: empty state shows 'Not signed', line totals and tax correct (2x500 + 3x12.5 = 1,037.50, 18% tax 186.75, total 1,224.25), currency switch to INR formats correctly, letters in quantity ignored, negative tax treated as 0, add and remove lines work, drawn signature records time, editing after signing is flagged 'Edited after signing', Clear works, typed signature without a name asks for the name first, job and signature persist after reload, New work order numbers WO-002, Save as PDF calls print and the print layout gives a clean one page PDF with the drawn signature and signed time. Enquiry form: empty submit and bad email blocked; simulated network failure (intercepted, nothing sent) shows a clear offline message and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: negative quantity is accepted (could be a discount line); footer text links are 20 px tall."
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo",
-      "since": "2026-12-23T17:14:06.170Z",
+      "since": "2026-12-23T17:41:22.729Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,11 +1897,11 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the security review: Tara, 23 Dec 2026, commit 46b17c3, live https://work-order.anchit-tandon.com read directly. Secrets: git grep of tracked files and git history for GitHub, Stripe, AWS, Slack, Google, Razorpay, Vercel keys, JWTs and private keys found none (only dummy keys in tests/orchestration-check.test.js); no .env or credential files tracked. Live headers on / and /privacy/: CSP default-src 'self' (no inline script allowed, object-src none, base-uri none, form-action self, frame-ancestors none), X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy. No third-party scripts or trackers: only /site.js and /app.js, both byte-identical to the repo. Data: customer names, contacts, addresses, prices and signature strokes stay in localStorage on this subdomain only; nothing in app.js sends them; network calls are only /api/event (fixed names saved_pdf and signed, no content) and /api/enquiry (only the enquiry form's fields). XSS: every user value goes through textContent, input.value or canvas fillText (typed signature); no innerHTML; preparePrint and document.title use textContent. Form endpoint tested live with bad input only: no or foreign Origin 403 (a tech-pack Origin is refused on work-order too), GET 405, bad JSON, array and oversize 400, bad email or no consent 400, honeypot dropped, unknown event 400; rate limited 20 a minute per IP plus 150 a day; leads kept privately under leads/ in KV (not served by the public route) and moved into the private D1, whose /business UI has a strict CSP and no innerHTML. hq/public/data.json holds no emails or phone numbers. The page states plainly that the signature does not verify who signed. Hardening ideas, not blockers: add Strict-Transport-Security; check content-length before reading the body; Cloudflare's injected bot-check inline script is blocked by the CSP and logs a CSP console message that is not from the product.",
-      "since": "2026-12-23T17:18:54.298Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-23T17:41:23.157Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-23T17:18:54.298Z",
         "action": "Passed the security review: Tara, 23 Dec 2026, commit 46b17c3, live https://work-order.anchit-tandon.com read directly. Secrets: git grep of tracked files and git history for GitHub, Stripe, AWS, Slack, Google, Razorpay, Vercel keys, JWTs and private keys found none (only dummy keys in tests/orchestration-check.test.js); no .env or credential files tracked. Live headers on / and /privacy/: CSP default-src 'self' (no inline script allowed, object-src none, base-uri none, form-action self, frame-ancestors none), X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy. No third-party scripts or trackers: only /site.js and /app.js, both byte-identical to the repo. Data: customer names, contacts, addresses, prices and signature strokes stay in localStorage on this subdomain only; nothing in app.js sends them; network calls are only /api/event (fixed names saved_pdf and signed, no content) and /api/enquiry (only the enquiry form's fields). XSS: every user value goes through textContent, input.value or canvas fillText (typed signature); no innerHTML; preparePrint and document.title use textContent. Form endpoint tested live with bad input only: no or foreign Origin 403 (a tech-pack Origin is refused on work-order too), GET 405, bad JSON, array and oversize 400, bad email or no consent 400, honeypot dropped, unknown event 400; rate limited 20 a minute per IP plus 150 a day; leads kept privately under leads/ in KV (not served by the public route) and moved into the private D1, whose /business UI has a strict CSP and no innerHTML. hq/public/data.json holds no emails or phone numbers. The page states plainly that the signature does not verify who signed. Hardening ideas, not blockers: add Strict-Transport-Security; check content-length before reading the body; Cloudflare's injected bot-check inline script is blocked by the CSP and logs a CSP console message that is not from the product."
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No live product, no customer messages to handle",
-      "since": "2026-12-23T02:17:52.336Z",
+      "since": "2026-12-23T17:41:23.199Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json",
-      "since": "2026-12-23T02:17:52.292Z",
+      "since": "2026-12-23T17:41:22.819Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1992,11 +1992,11 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law.",
-      "since": "2026-12-23T17:18:29.793Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-23T17:41:22.952Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-23T17:18:29.793Z",
         "action": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law."
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
-      "since": "2026-12-23T17:40:41.142Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-23T17:41:22.864Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-23T17:40:41.142Z",
         "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
-      "since": "2026-12-23T17:40:41.221Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-23T17:41:22.907Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-23T17:40:41.221Z",
         "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
@@ -3296,6 +3296,20 @@
   },
   "log": [
     {
+      "at": "2026-12-23T17:41:22.593Z",
+      "agent": "ops",
+      "action": "Business queue checked: nothing due for this session; offer waits for the owner at /business",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T17:41:12.481Z",
+      "agent": "ceo",
+      "action": "Research screened about 30 niches, none passed (a free single-purpose tool already does each job); no new idea staffed, third pod stays empty rather than lower the screen",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-23T17:40:41.221Z",
       "agent": "lead-work-order",
       "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
@@ -3840,21 +3854,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-01T20:13:23.416Z",
-      "agent": "ops",
-      "action": "Closed the cycle: agents idle, check passing",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T20:13:07.383Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: 0 of 5 ideas in the 20:15 UTC batch cleared ap-company-7 page one or the free tool check; hostel mess management (India) stays carried until Firecrawl credits refresh at 22:14 UTC; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1488
+  "logTotal": 1490
 }

@@ -2462,5 +2462,12 @@
     "action": "Blocked: Business queue: nothing due for this session (research_prospects already claimed by another session until 20:14 UTC; approve_offer waits for the owner)",
     "ventureId": null,
     "kind": "blocked"
+  },
+  {
+    "at": "2026-12-23T17:41:22.593Z",
+    "agent": "ops",
+    "action": "Business queue checked: nothing due for this session; offer waits for the owner at /business",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

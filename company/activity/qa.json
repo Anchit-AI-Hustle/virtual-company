@@ -1,6 +1,6 @@
 {
-  "state": "done",
+  "state": "idle",
   "task": "Passed the qa review: Independent QA by Ishaan (qa), live https://work-order.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment or fake claims, no dashes, signature FAQ is honest (does not verify who signed). Core flow at 390 px: empty state shows 'Not signed', line totals and tax correct (2x500 + 3x12.5 = 1,037.50, 18% tax 186.75, total 1,224.25), currency switch to INR formats correctly, letters in quantity ignored, negative tax treated as 0, add and remove lines work, drawn signature records time, editing after signing is flagged 'Edited after signing', Clear works, typed signature without a name asks for the name first, job and signature persist after reload, New work order numbers WO-002, Save as PDF calls print and the print layout gives a clean one page PDF with the drawn signature and signed time. Enquiry form: empty submit and bad email blocked; simulated network failure (intercepted, nothing sent) shows a clear offline message and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: negative quantity is accepted (could be a discount line); footer text links are 20 px tall.",
-  "ventureId": "work-order",
-  "since": "2026-12-23T17:20:15.250Z"
+  "ventureId": null,
+  "since": "2026-12-23T17:41:23.056Z"
 }
