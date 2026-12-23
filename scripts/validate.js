@@ -9,6 +9,8 @@ const { checkSizing, loadSizing } = require('./sizing.js');
 const isUrl = (s) => typeof s === 'string' && /^https?:\/\/[^\s]+\.[^\s]+/.test(s);
 const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']');
 const ACTIVE = ['validating', 'validated', 'spec', 'building', 'qa'];
+const DEMAND_TEST_MS = 14 * 24 * 3600e3;
+const DEMAND_TEST_REVIEWS = ['engineer', 'security', 'legal'];
 
 function textFiles(dir) {
   const out = [];
@@ -94,6 +96,30 @@ function validate(dir) {
       if (typeof v.killReason !== 'string' || !v.killReason.trim()) err('kill', `${tag}: killed without a reason`);
       continue;
     }
+    // Demand test (owner approval ap-company-6, 22 Dec 2026): one free, labelled test tool may go
+    // live on the venture's subdomain for at most 14 days before the business case, once the
+    // engineer, qa, security and legal reviews pass. Its measured search data then feeds the case.
+    if (v.demandTest) {
+      const dt = v.demandTest;
+      const ap = approvals.find((a) => a.id === dt.approval);
+      if (!ap || ap.status !== 'approved' || !ap.demandTestRule) err('demand-test', `${tag}: a demand test needs the owner's approved rule (approval ${dt.approval || 'missing'} with demandTestRule)`);
+      if (!['validating', 'validated'].includes(v.stage)) err('demand-test', `${tag}: a demand test runs only in validating or validated; later stages use the full gates`);
+      if (!v.screen) err('demand-test', `${tag}: a demand test needs the sourced idea screen first`);
+      const start = Date.parse(dt.startedAt), end = Date.parse(dt.endsAt);
+      if (!Number.isFinite(start) || !Number.isFinite(end) || end <= start || end - start > DEMAND_TEST_MS) err('demand-test', `${tag}: demandTest needs startedAt and endsAt at most 14 days apart`);
+      if (dt.liveAt) {
+        const liveUrl = `https://${v.id}.${config.domain}`;
+        if (dt.url !== liveUrl) err('demand-test', `${tag}: a demand test is served only at ${liveUrl}`);
+        for (const r of DEMAND_TEST_REVIEWS) {
+          const rv = (reviews[v.id] || {})[r];
+          const proof = rv && rv.passed === true && rv.at && log.some((e) => e.agent === r && e.ventureId === v.id && e.kind === 'done');
+          if (!proof) err('demand-test', `${tag}: a demand test cannot go live without a passing ${r} review, logged by ${r}`);
+        }
+        const q = (reviews[v.id] || {}).qa || {};
+        const sizes = Array.isArray(q.viewports) ? q.viewports : [];
+        if (!(q.passed === true && q.consoleErrors === 0 && [390, 820, 1440].every((w) => sizes.includes(w)) && q.url === liveUrl)) err('demand-test', `${tag}: a live demand test needs a passing QA review of ${liveUrl} at 390, 820 and 1440 px with zero console errors`);
+      }
+    }
     if (at(v.stage) >= at('validated')) {
       const ev = Array.isArray(v.evidence) ? v.evidence.filter((e) => e && e.claim && isUrl(e.url)) : [];
       if (ev.length < 3) err('evidence', `${tag}: needs 3 pieces of evidence with source links before it counts as validated`);
@@ -173,7 +199,7 @@ function validate(dir) {
     if (!fs.statSync(path.join(vdir, id)).isDirectory()) continue;
     const v = ventures.find((x) => x.id === id);
     if (!v) err('approved-only', `ventures/${id}/ has code but no venture file`);
-    else if (v.stage !== 'killed' && at(v.stage) < at('building')) err('approved-only', `ventures/${id}/ has code before the idea was approved for building (stage ${v.stage})`);
+    else if (v.stage !== 'killed' && at(v.stage) < at('building') && !v.demandTest) err('approved-only', `ventures/${id}/ has code before the idea was approved for building (stage ${v.stage})`);
   }
   // WhatsApp outbox: plain messages to the owner, sent by the whatsapp workflow.
   const odir = path.join(dir, 'company', 'outbox');

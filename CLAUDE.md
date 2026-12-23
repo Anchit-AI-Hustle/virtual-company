@@ -62,6 +62,16 @@ A venture moves one stage at a time, and only when the gate for that stage is me
 | scaling     | It met the survival numbers in `config.json` inside the live test window |
 | killed      | A written reason. Killing is a good outcome, not a failure |
 
+**Demand test (owner approval ap-company-6, 22 Dec 2026).** A screened idea in `validating` or
+`validated` may put one free, useful tool live on `https://<id>.anchit-tandon.com` for at most 14 days
+before its business case, clearly labelled as a free test (no payment, no waitlist claims, no
+personal data). It goes live only after independent `engineer`, `qa` (390, 820 and 1440 px, zero
+console errors), `security` and `legal` reviews pass. The venture records
+`demandTest: { approval, startedAt, endsAt, liveAt, url }`. The business case then scores
+distribution from the tool's measured impressions and visits, not a guess. When the 14 days end the
+case decides: go continues through the normal gates; no-go kills the venture and pauses the project.
+`node scripts/validate.js` enforces this, and the watchdog checks the test like a product.
+
 ## Decisions: the company decides for itself
 
 The owner wants the company to choose the best option on every decision itself, after

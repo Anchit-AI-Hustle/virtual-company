@@ -1,0 +1,41 @@
+{
+  "id": "ap-company-12",
+  "ventureId": null,
+  "type": "account",
+  "title": "Fix two Cloudflare build settings so HQ and the business system deploy",
+  "ask": "In the Cloudflare dashboard for the Worker virtual-company, set the build command to node scripts/build-hq.js and the deploy command to npx wrangler deploy, then retry the latest build",
+  "why": "Every Cloudflare build of HQ has failed since 11 Dec 2026 (check Workers Builds: virtual-company on each commit since 7e9c995). The live HQ page is the 11 Dec copy, the business database virtual-company-business was never created (Cloudflare lists no D1 database), so the business queue, the WordPress Care Plan drafts you approved and the /business screens cannot run. The build log of 8b8bd7e shows the dashboard build command writes an old stub over wrangler.jsonc and the deploy command is wrangler preview, which stops with missing a previews block (docs/feature-audit.md).",
+  "youDo": "Whether you will change those two Cloudflare build settings (build command node scripts/build-hq.js, deploy command npx wrangler deploy) and retry the build. Approve once done; the agents then confirm HQ and the business system are live. Say no to keep HQ on its 11 Dec page.",
+  "ifNo": "HQ stays on its 11 Dec page, the business system and its database never start, and the WordPress Care Plan lane cannot draft anything.",
+  "urgent": true,
+  "costINR": 0,
+  "status": "pending",
+  "createdAt": "2026-12-23T02:17:14.936Z",
+  "options": [
+    {
+      "option": "Do nothing for now: leave HQ on the 11 Dec page and the business system offline",
+      "realism": 5,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "Nothing changes; the service lane cannot draft or deliver, so no honest profit number."
+    },
+    {
+      "option": "Owner changes the two build settings in the Cloudflare dashboard and retries the build",
+      "realism": 3,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "Fix named in docs/feature-audit.md from the build log of 8b8bd7e; wrangler deploy --dry-run passes on main. Realism 3 because build settings need his Cloudflare login. No client has paid yet, so no honest profit figure."
+    },
+    {
+      "option": "Agents deploy the Worker themselves from the work session",
+      "realism": 1,
+      "profitINR12m": null,
+      "costINR": 0,
+      "reversible": true,
+      "basis": "The session has no Cloudflare API token or build-settings tool (the Cloudflare MCP here lists workers and D1 only), and creating a token needs his login."
+    }
+  ],
+  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/35"
+}

@@ -107,6 +107,9 @@ async function gather(root, now) {
   for (const f of fs.readdirSync(path.join(root, 'company/ventures')).filter((x) => x.endsWith('.json'))) {
     const v = read('company/ventures/' + f);
     if ((v.stage === 'live' || v.stage === 'scaling') && v.url) products.push(Object.assign({ id: v.id, title: v.title, url: v.url }, await get(v.url)));
+    // A live demand test (ap-company-6) is watched like a product until its 14 days end; after
+    // that it counts as unapproved until the business case passes or it is taken offline.
+    else if (v.demandTest && v.demandTest.liveAt && v.stage !== 'killed' && Date.now() <= Date.parse(v.demandTest.endsAt)) products.push(Object.assign({ id: v.id, title: v.title + ' (demand test)', url: v.demandTest.url }, await get(v.demandTest.url)));
     else if (v.stage !== 'qa') {
       const url = `https://${v.id}.${config.domain}/`;
       const r = await get(url, 'manual'); // a redirect to a sign-in page is not the product being online
