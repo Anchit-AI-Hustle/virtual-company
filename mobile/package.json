@@ -1,0 +1,13 @@
+{
+  "name": "venture-hq-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Venture HQ apps for Android and iPhone: a Capacitor shell around the live HQ.",
+  "scripts": { "android": "bash native.sh android", "ios": "bash native.sh ios" },
+  "dependencies": {
+    "@capacitor/android": "8.5.3",
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3"
+  },
+  "devDependencies": { "@capacitor/cli": "8.5.3" }
+}

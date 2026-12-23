@@ -1,0 +1,8 @@
+# HQ is back: Try again opens it, still signed in.
+appId: com.anchittandon.venturehq
+---
+- tapOn: "Try again"
+- extendedWaitUntil: { visible: "Business", timeout: 60000 }
+- tapOn: "Business"
+- extendedWaitUntil: { visible: "Nothing to approve", timeout: 45000 }
+- takeScreenshot: ${OUT}/offline-2-back

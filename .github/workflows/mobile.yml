@@ -1,0 +1,186 @@
+name: mobile apps
+# Builds the Android and iPhone apps in mobile/, runs them on a phone and a tablet of each kind, and
+# from main publishes them to the "mobile-latest" release that hq.anchit-tandon.com/get links to.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['mobile/**', '.github/workflows/mobile.yml']
+  pull_request:
+    paths: ['mobile/**', '.github/workflows/mobile.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mobile-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+      - name: Signing key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          ks="$RUNNER_TEMP/release.keystore"
+          if [ -n "$KEYSTORE" ]; then
+            printf %s "$KEYSTORE" | base64 -d > "$ks"
+          else
+            echo "::warning::No signing key is set, so this build is signed with a key made for it alone. Remove the old app before installing it. See docs/MOBILE-APPS.md."
+            PASSWORD=$(openssl rand -hex 16); KEY_PASSWORD=$PASSWORD; ALIAS=once
+            echo "::add-mask::$PASSWORD"
+            keytool -genkeypair -keystore "$ks" -alias once -keyalg RSA -keysize 2048 -validity 10000 -storepass "$PASSWORD" -keypass "$PASSWORD" -dname "CN=Venture HQ" 2>/dev/null
+          fi
+          { echo "ANDROID_KEYSTORE_PATH=$ks"; echo "ANDROID_KEYSTORE_PASSWORD=$PASSWORD"; echo "ANDROID_KEY_ALIAS=$ALIAS"; echo "ANDROID_KEY_PASSWORD=$KEY_PASSWORD"; } >> "$GITHUB_ENV"
+      - run: npm ci --no-audit --no-fund
+        working-directory: mobile
+      - name: The app
+        working-directory: mobile
+        run: |
+          mkdir -p out && bash native.sh android
+          (cd android && ./gradlew assembleRelease --no-daemon)
+          cp android/app/build/outputs/apk/release/app-release.apk out/venture-hq.apk
+          tools="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          "$tools/apksigner" verify --print-certs out/venture-hq.apk
+          "$tools/aapt2" dump badging out/venture-hq.apk | grep -E "^(package|minSdk|sdkVersion|targetSdk|uses-permission|application-label:)"
+      - name: The same app pointed at a private copy of HQ, for the tests
+        run: |
+          bash mobile/test/server.sh "$RUNNER_TEMP/hq"
+          cd mobile
+          HQ_SERVER_URL=https://localhost:8787/ HQ_TEST_CA="$RUNNER_TEMP/hq/ca.pem" bash native.sh android
+          (cd android && ./gradlew assembleDebug --no-daemon)
+          mkdir -p test-app && cp android/app/build/outputs/apk/debug/app-debug.apk test-app/test.apk
+          cp -R "$RUNNER_TEMP"/hq/{ca.pem,ca.key,tls.key,tls.pem} test-app/
+      - uses: actions/upload-artifact@v7
+        with: { name: venture-hq-android, path: mobile/out/venture-hq.apk, if-no-files-found: error }
+      - uses: actions/upload-artifact@v7
+        with: { name: android-test-app, path: mobile/test-app, retention-days: 3 }
+  android-test:
+    needs: android
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { device: phone, profile: pixel_7 }
+          - { device: tablet, profile: pixel_tablet }
+    env:
+      WORK: ${{ github.workspace }}/work
+      OUT: ${{ github.workspace }}/shots/android-${{ matrix.device }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v7
+        with: { name: venture-hq-android, path: apk }
+      - uses: actions/download-artifact@v7
+        with: { name: android-test-app, path: work }
+      - name: Tools
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - run: bash mobile/test/server.sh "$WORK"
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: ${{ matrix.profile }}
+          ram-size: 4096M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash mobile/test/run.sh android apk/venture-hq.apk work/test.apk
+      - if: always()
+        run: mkdir -p "$OUT" && cp -R ~/.maestro/tests "$OUT/maestro" 2>/dev/null; cp "$WORK/server.log" "$OUT/" || true
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: 'shots-android-${{ matrix.device }}', path: shots }
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 75
+    env:
+      WORK: ${{ github.workspace }}/work
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: npm ci --no-audit --no-fund
+        working-directory: mobile
+      - name: The app, unsigned
+        working-directory: mobile
+        run: |
+          set -o pipefail
+          mkdir -p out && bash native.sh ios
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/device" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | grep -E "error:|SceneDelegate.*warning:|BUILD"
+          mkdir -p Payload && cp -R "$RUNNER_TEMP/device/Build/Products/Release-iphoneos/App.app" Payload/
+          zip -qry out/venture-hq.ipa Payload && unzip -tq out/venture-hq.ipa
+      - uses: actions/upload-artifact@v7
+        with: { name: venture-hq-iphone, path: mobile/out/venture-hq.ipa, if-no-files-found: error }
+      - name: The same app for the simulator, and a copy pointed at a private HQ
+        working-directory: mobile
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" \
+            CODE_SIGNING_ALLOWED=NO build | grep -E "error:|BUILD"
+          mkdir -p ../apps/live ../apps/test
+          cp -R "$RUNNER_TEMP/sim/Build/Products/Release-iphonesimulator/App.app" ../apps/live/
+          cp -R ../apps/live/App.app ../apps/test/
+          sed -i '' 's#https:\([\\]*\)/\([\\]*\)/hq.anchit-tandon.com#https:\1/\2/localhost:8787#' ../apps/test/App.app/capacitor.config.json ../apps/test/App.app/public/index.html
+          grep -h localhost:8787 ../apps/test/App.app/capacitor.config.json ../apps/test/App.app/public/index.html
+      - name: Tools
+        run: |
+          echo "JAVA_HOME=${JAVA_HOME_21_arm64:-$JAVA_HOME_21_X64}" >> "$GITHUB_ENV"
+          curl -fsSL https://get.maestro.mobile.dev | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+          echo "MAESTRO_DRIVER_STARTUP_TIMEOUT=240000" >> "$GITHUB_ENV"
+      - run: bash mobile/test/server.sh "$WORK"
+      - name: iPhone and iPad
+        run: |
+          python3 - > devices.txt <<'PY'
+          import json, subprocess
+          runs = json.loads(subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"]))["devices"]
+          newest = [d for k in sorted((k for k in runs if "iOS" in k), key=lambda k: [int(n) for n in k.split("iOS-")[1].split("-")], reverse=True) for d in runs[k]]
+          pick = lambda *words: next(d for w in words for d in newest if w in d["name"])
+          print("phone", pick("iPhone 17", "iPhone 16", "iPhone")["udid"])
+          print("tablet", pick("iPad Air 11", "iPad (", "iPad")["udid"])
+          PY
+          cat devices.txt; bad=0
+          while read -r kind id <&3; do
+            xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
+            OUT="$PWD/shots/ios-$kind" bash mobile/test/run.sh ios "$id" apps/live/App.app apps/test/App.app || { bad=1; xcrun simctl io "$id" screenshot "shots/ios-$kind/failed.png" || true; }
+            curl -fs --cacert "$WORK/ca.pem" https://localhost:8787/api/biz/status >/dev/null || bash mobile/test/server.sh "$WORK"
+            xcrun simctl shutdown "$id"
+          done 3< devices.txt
+          exit $bad
+      - if: always()
+        run: mkdir -p shots && cp -R ~/.maestro/tests shots/maestro 2>/dev/null; cp "$WORK/server.log" shots/ || true
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: shots-ios, path: shots }
+  publish:
+    needs: [android-test, ios]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with: { pattern: 'venture-hq-*', merge-multiple: true, path: release }
+      - run: cd release && sha256sum venture-hq.apk venture-hq.ipa | tee SHA256SUMS.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view mobile-latest >/dev/null 2>&1 || gh release create mobile-latest --target "$GITHUB_SHA" --prerelease --title "Venture HQ apps" --notes "Android: open venture-hq.apk on the phone. iPhone: venture-hq.ipa is unsigned and needs your own Apple ID. Steps: https://hq.anchit-tandon.com/get"
+          gh release upload mobile-latest release/* --clobber
