@@ -1,10 +1,10 @@
 {
   "status": "problem",
-  "since": "2026-12-23T14:09:35.940Z",
+  "since": "2026-12-23T14:24:49.057Z",
   "problems": [
     {
-      "id": "hq-down",
-      "text": "HQ did not load (HTTP 0)."
+      "id": "hq-page-behind",
+      "text": "The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running (agents/devops.md)."
     },
     {
       "id": "cycle-missed",
