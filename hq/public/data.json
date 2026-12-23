@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T22:12:40.762Z",
+  "builtAt": "2026-12-23T22:13:31.309Z",
   "report": {
     "date": "2026-12-23",
     "text": "# Morning report, 2026-12-23\n\nBuilt from the company's books at 12:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Launching independent reviewers for the work-order demand test from the main session (ap-company-3); Arya: Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12; Arya (blocked): Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is...\n- Strategy and Data: Meera: Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests...; Anaya: Books checked: no live venture, so no counts to read; Meera: Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24,...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel (blocked): Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner...; Dev: Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes...\n- Growth, Sales and Support: Priya: No live product, no customer messages to handle; Arjun: Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources,...; Arjun: Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases;...\n- Finance, Legal and People: Nikhil: Revenue confirmed: Rs 0, no payments recorded in company/ledger.json; Nikhil: Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0; Nikhil: Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target\n- Venture leads: Riya on work-order: Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3); Riya on work-order: Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF);...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 validated, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: validated, Work Order Maker: validated.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running... No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -79,9 +79,9 @@
     "costUSD": 0,
     "netUSD": 0,
     "fx": {
-      "usdInr": 94.2754,
-      "asOf": "2026-11-14",
-      "source": "https://www.xflowpay.com/tools/currency-converter/usd-to-inr-rate?amount=26"
+      "usdInr": 92.8193,
+      "asOf": "2026-12-23",
+      "source": "https://open.er-api.com/v6/latest/USD"
     },
     "monthlyCapINR": 0
   },
@@ -1769,16 +1769,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Books checked: no live venture, so no counts to read",
-      "since": "2026-12-23T17:41:22.684Z",
+      "state": "done",
+      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 58 home views (6 from Google), 0 enquiries; work-order 84 home views (5 from Google), 5 signed events, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
+      "since": "2026-12-23T22:13:30.647Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T02:17:52.245Z",
-        "action": "Books checked: no live venture, so no counts to read"
+        "at": "2026-12-23T22:13:30.647Z",
+        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 58 home views (6 from Google), 0 enquiries; work-order 84 home views (5 from Google), 5 signed events, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal"
       },
-      "actions": 25
+      "actions": 26
     },
     {
       "id": "sizing",
@@ -1883,16 +1883,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo",
-      "since": "2026-12-23T17:41:22.729Z",
+      "state": "done",
+      "task": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+      "since": "2026-12-23T22:13:30.591Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T17:14:06.170Z",
-        "action": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo"
+        "at": "2026-12-23T22:13:30.591Z",
+        "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200"
       },
-      "actions": 125
+      "actions": 126
     },
     {
       "id": "security",
@@ -1902,16 +1902,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Passed the security review: Tara, 23 Dec 2026, commit 46b17c3, live https://work-order.anchit-tandon.com read directly. Secrets: git grep of tracked files and git history for GitHub, Stripe, AWS, Slack, Google, Razorpay, Vercel keys, JWTs and private keys found none (only dummy keys in tests/orchestration-check.test.js); no .env or credential files tracked. Live headers on / and /privacy/: CSP default-src 'self' (no inline script allowed, object-src none, base-uri none, form-action self, frame-ancestors none), X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy. No third-party scripts or trackers: only /site.js and /app.js, both byte-identical to the repo. Data: customer names, contacts, addresses, prices and signature strokes stay in localStorage on this subdomain only; nothing in app.js sends them; network calls are only /api/event (fixed names saved_pdf and signed, no content) and /api/enquiry (only the enquiry form's fields). XSS: every user value goes through textContent, input.value or canvas fillText (typed signature); no innerHTML; preparePrint and document.title use textContent. Form endpoint tested live with bad input only: no or foreign Origin 403 (a tech-pack Origin is refused on work-order too), GET 405, bad JSON, array and oversize 400, bad email or no consent 400, honeypot dropped, unknown event 400; rate limited 20 a minute per IP plus 150 a day; leads kept privately under leads/ in KV (not served by the public route) and moved into the private D1, whose /business UI has a strict CSP and no innerHTML. hq/public/data.json holds no emails or phone numbers. The page states plainly that the signature does not verify who signed. Hardening ideas, not blockers: add Strict-Transport-Security; check content-length before reading the body; Cloudflare's injected bot-check inline script is blocked by the CSP and logs a CSP console message that is not from the product.",
-      "since": "2026-12-23T17:41:23.157Z",
+      "state": "done",
+      "task": "Repo scanned for keys, tokens and private keys: none found, no .env files",
+      "since": "2026-12-23T22:13:30.619Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T17:18:54.298Z",
-        "action": "Passed the security review: Tara, 23 Dec 2026, commit 46b17c3, live https://work-order.anchit-tandon.com read directly. Secrets: git grep of tracked files and git history for GitHub, Stripe, AWS, Slack, Google, Razorpay, Vercel keys, JWTs and private keys found none (only dummy keys in tests/orchestration-check.test.js); no .env or credential files tracked. Live headers on / and /privacy/: CSP default-src 'self' (no inline script allowed, object-src none, base-uri none, form-action self, frame-ancestors none), X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy. No third-party scripts or trackers: only /site.js and /app.js, both byte-identical to the repo. Data: customer names, contacts, addresses, prices and signature strokes stay in localStorage on this subdomain only; nothing in app.js sends them; network calls are only /api/event (fixed names saved_pdf and signed, no content) and /api/enquiry (only the enquiry form's fields). XSS: every user value goes through textContent, input.value or canvas fillText (typed signature); no innerHTML; preparePrint and document.title use textContent. Form endpoint tested live with bad input only: no or foreign Origin 403 (a tech-pack Origin is refused on work-order too), GET 405, bad JSON, array and oversize 400, bad email or no consent 400, honeypot dropped, unknown event 400; rate limited 20 a minute per IP plus 150 a day; leads kept privately under leads/ in KV (not served by the public route) and moved into the private D1, whose /business UI has a strict CSP and no innerHTML. hq/public/data.json holds no emails or phone numbers. The page states plainly that the signature does not verify who signed. Hardening ideas, not blockers: add Strict-Transport-Security; check content-length before reading the body; Cloudflare's injected bot-check inline script is blocked by the CSP and logs a CSP console message that is not from the product."
+        "at": "2026-12-23T22:13:30.619Z",
+        "action": "Repo scanned for keys, tokens and private keys: none found, no .env files"
       },
-      "actions": 158
+      "actions": 159
     },
     {
       "id": "growth",
@@ -1959,16 +1959,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live product, no customer messages to handle",
-      "since": "2026-12-23T17:41:23.199Z",
+      "state": "done",
+      "task": "No customer messages: 0 enquiries stored for either demand test",
+      "since": "2026-12-23T22:13:30.704Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T02:17:52.336Z",
-        "action": "No live product, no customer messages to handle"
+        "at": "2026-12-23T22:13:30.704Z",
+        "action": "No customer messages: 0 enquiries stored for either demand test"
       },
-      "actions": 34
+      "actions": 35
     },
     {
       "id": "finance",
@@ -1978,16 +1978,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json",
-      "since": "2026-12-23T17:41:22.819Z",
+      "state": "done",
+      "task": "Revenue confirmed: Rs 0 (no payment source live). USD to INR 92.8193 recorded for 23 Dec from open.er-api.com",
+      "since": "2026-12-23T22:13:30.676Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T02:17:52.292Z",
-        "action": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json"
+        "at": "2026-12-23T22:13:30.676Z",
+        "action": "Revenue confirmed: Rs 0 (no payment source live). USD to INR 92.8193 recorded for 23 Dec from open.er-api.com"
       },
-      "actions": 69
+      "actions": 70
     },
     {
       "id": "legal",
@@ -3301,6 +3301,41 @@
   },
   "log": [
     {
+      "at": "2026-12-23T22:13:30.704Z",
+      "agent": "support",
+      "action": "No customer messages: 0 enquiries stored for either demand test",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T22:13:30.676Z",
+      "agent": "finance",
+      "action": "Revenue confirmed: Rs 0 (no payment source live). USD to INR 92.8193 recorded for 23 Dec from open.er-api.com",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T22:13:30.647Z",
+      "agent": "data",
+      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 58 home views (6 from Google), 0 enquiries; work-order 84 home views (5 from Google), 5 signed events, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T22:13:30.619Z",
+      "agent": "security",
+      "action": "Repo scanned for keys, tokens and private keys: none found, no .env files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T22:13:30.591Z",
+      "agent": "devops",
+      "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-23T22:12:40.158Z",
       "agent": "ops",
       "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027); 0 live; Rs 0 revenue; no idea in the pipeline, so the CEO and Research screen new ideas this cycle; platform alert #43 is the missed session, cleared by this run; npm run check passes (158 tests)",
@@ -3824,42 +3859,7 @@
       "action": "No revenue recorded: no live product, Rs 0 so far",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T21:12:49.723Z",
-      "agent": "ceo",
-      "action": "No idea cleared the screen this cycle (bail bond, distillery, SPC, SOP, mobile DJ software all fail page one), pods stay empty; ap-company-6 still pending with the owner, no reject comments on decided issues",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T21:12:49.676Z",
-      "agent": "research",
-      "action": "Screened 5 US ideas cheapest check first (WebSearch page one 21:15 UTC), 0 passed, no volume lookups spent. Bail bond software: top 10 is SourceForge (2), Slashdot (2), Capterra (2), Captira, plus weak guideflow.com/blog/bail-bonds-software, slideshare and gitnux.org/best/bail-bond-software, 3 of 10 weak (needs 4). Distillery software: SourceForge (2), Slashdot (2), Unleashed (2), Acctivate, Premier Systems, Sovos ShipCompliant, 1 of 10 weak. SPC software: JMP and Capterra directories (6), SourceForge, Advantive, Quality America, 0 of 10 weak. SOP software: Process Street (2), Whatfix (2), Zoho Learn, SafetyCulture (2), SourceForge, Capterra, G2, 0 of 10 weak. Mobile DJ software: HoneyBook (2), Check Cherry, DJ Intelligence, GetApp, SourceForge, Agiled, djtechtools.com blog, 1 of 10 weak.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T21:12:27.503Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): bail bond software (US), distillery software (US), SPC software (US), SOP software (US), mobile DJ software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T21:12:27.458Z",
-      "agent": "security",
-      "action": "Secret scan clean",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T21:12:27.407Z",
-      "agent": "security",
-      "action": "Started: Secret scan of the repo",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1492
+  "logTotal": 1497
 }

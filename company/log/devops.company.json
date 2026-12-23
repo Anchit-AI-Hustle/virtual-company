@@ -824,5 +824,12 @@
     "action": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-23T22:13:30.591Z",
+    "agent": "devops",
+    "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

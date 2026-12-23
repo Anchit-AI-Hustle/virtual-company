@@ -1062,5 +1062,12 @@
     "action": "Secret scan of the repo: no keys or tokens found",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-23T22:13:30.619Z",
+    "agent": "security",
+    "action": "Repo scanned for keys, tokens and private keys: none found, no .env files",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
