@@ -23,14 +23,14 @@ the live site still runs the copy from 11 Dec (see Deployment).
 | Persistence | IMPLEMENTED BUT NOT WORKING: answers were saved where the agents did not look | Private database, daily backup, tested restore | "state survives a restart", "a backup can be restored" | No |
 | Deployment | IMPLEMENTED BUT NOT WORKING: every Cloudflare build since 11 Dec failed | Code builds and runs in Cloudflare's own runtime locally | `wrangler deploy --dry-run`, `wrangler dev` | No |
 
-## Why nothing is live
+## Why nothing went live from 11 to 23 Dec
 
-Cloudflare's production branch is still `cf-api-handlers`, the branch used on 11 Dec. Every push to main is
+Cloudflare's production branch was still `cf-api-handlers`, the branch used on 11 Dec. Every push to main was
 treated as a preview, and the preview commands write an old stub over `wrangler.jsonc` and stop with "missing a
 `previews` block". The production commands (`node scripts/build-hq.js`, then `wrangler deploy`) are already right.
 
-The fix is to set the production branch to `main` and turn off preview builds, which also saves the free build
-minutes. It needs the owner's yes. Never put a deploy command in the preview settings: every test branch would
+The owner approved the fix on 23 Dec: the production branch is now `main` and preview builds are off, which also
+saves the free build minutes. Never put a deploy command in the preview settings: every test branch would
 then go live. (The first version of this page blamed the commands. That was corrected after reading the settings.)
 
 ## Known limits

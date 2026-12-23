@@ -1,20 +1,24 @@
 {
-  "builtAt": "2026-12-23T02:32:10.049Z",
+  "builtAt": "2026-12-23T07:55:03.910Z",
   "report": {
-    "date": "2026-12-22",
-    "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
+    "date": "2026-12-23",
+    "text": "# Morning report, 2026-12-23\n\nBuilt from the company's books at 12:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Launching independent reviewers for the work-order demand test from the main session (ap-company-3); Arya: Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12; Arya (blocked): Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is...\n- Strategy and Data: Meera: Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests...; Anaya: Books checked: no live venture, so no counts to read; Meera: Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24,...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel (blocked): Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner...; Dev: Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes...\n- Growth, Sales and Support: Priya: No live product, no customer messages to handle; Arjun: Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources,...; Arjun: Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases;...\n- Finance, Legal and People: Nikhil: Revenue confirmed: Rs 0, no payments recorded in company/ledger.json; Nikhil: Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0; Nikhil: Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target\n- Venture leads: Riya on work-order: Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3); Riya on work-order: Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF);...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 validated, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: validated, Work Order Maker: validated.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running... No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
   },
   "health": {
     "status": "problem",
-    "since": "2026-12-22T17:59:10.658Z",
+    "since": "2026-12-23T07:54:51.699Z",
     "problems": [
       {
         "id": "hq-page-behind",
         "text": "The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running (agents/devops.md)."
       },
       {
+        "id": "business-stopped",
+        "text": "The business scheduler has not run since it was set up. It should run every 5 minutes."
+      },
+      {
         "id": "cycle-missed",
-        "text": "No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached."
+        "text": "No agent has worked since 2026-12-23T02:31 UTC. A scheduled work session was missed, often because the plan's usage limit was reached."
       }
     ],
     "lastRedeployAt": "2026-12-05T03:50:42.828Z"
@@ -29,6 +33,7 @@
     "idea",
     "validating",
     "validated",
+    "testing",
     "spec",
     "building",
     "qa",
@@ -480,50 +485,20 @@
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/4"
     }
   ],
-  "approvals": [
+  "approvals": [],
+  "answered": [
     {
       "id": "ap-company-12",
-      "ventureId": null,
-      "type": "account",
       "title": "Publish HQ from the main branch on Cloudflare",
-      "ask": "In the Cloudflare dashboard for the Worker virtual-company, set the production branch to main and turn off builds for preview branches",
-      "why": "The live HQ page is the 11 Dec copy. Cloudflare's production branch is still cf-api-handlers, the branch used on 11 Dec, so every push to main is treated as a preview and fails. The production build and deploy commands are already right. Corrected on 23 Dec after reading the settings page: the first version of this ask named the wrong settings.",
-      "youDo": "Whether to set Production branch to main and turn off Builds for Preview branches (Worker virtual-company, Settings, Builds). Do not change the preview commands: with a deploy command there, every test branch would go live. This same question is on a card in the project chat, so one answer is enough.",
-      "ifNo": "HQ stays on its 11 Dec page, the business system and its database never start, and the WordPress Care Plan lane cannot draft anything.",
-      "urgent": true,
-      "costINR": 0,
-      "status": "pending",
-      "createdAt": "2026-12-23T02:17:14.936Z",
-      "options": [
-        {
-          "option": "Do nothing for now: leave HQ on the 11 Dec page and the business system offline",
-          "realism": 5,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "Nothing changes; the service lane cannot draft or deliver, so no honest profit number."
-        },
-        {
-          "option": "Set the production branch to main and turn off preview builds",
-          "realism": 3,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "Read from the Worker's build settings on 23 Dec 2026; wrangler deploy --dry-run passes on main. No client has paid yet, so no honest profit figure."
-        },
-        {
-          "option": "Agents deploy the Worker themselves from the work session",
-          "realism": 1,
-          "profitINR12m": null,
-          "costINR": 0,
-          "reversible": true,
-          "basis": "The session has no Cloudflare API token or build-settings tool (the Cloudflare MCP here lists workers and D1 only), and creating a token needs his login."
-        }
-      ],
+      "status": "approved",
+      "decidedAt": "2026-12-23T02:33:52.000Z",
+      "ownerNote": null,
+      "carriedOut": {
+        "at": "2026-12-23T06:54:42.000Z",
+        "result": "On Cloudflare the production branch of the Worker virtual-company is now main and preview builds are off. Both were saved and read back on the settings page. Whether the first build from main went live is checked separately."
+      },
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/35"
-    }
-  ],
-  "answered": [
+    },
     {
       "id": "ap-company-11",
       "title": "Approve the WordPress Care Plan price and an outreach channel",
@@ -547,43 +522,6 @@
     }
   ],
   "ventures": [
-    {
-      "id": "tech-pack",
-      "title": "Tech Pack Builder",
-      "oneLiner": "Free in-browser tech pack builder for small clothing brands: style info, flat sketch upload, measurement spec table with size grading, bill of materials, construction notes and colourways, exported as a factory-ready PDF with no signup",
-      "customer": "Independent and first-time apparel brands, freelance fashion designers and small private-label sellers (US, UK and India) who send tech packs to manufacturers",
-      "revenueModel": "Free: one complete tech pack printed to PDF, no account. Paid tier (price to be tested in the case, monthly against one-time or per pack): saved style library, auto-grading, BOM cost roll-up, templates, share link for factories",
-      "priceINR": null,
-      "stage": "killed",
-      "score": 15,
-      "url": null,
-      "nextAction": "None.",
-      "metrics": {},
-      "killReason": "No-go: case scores 18 of 35 against a bar of 24 (competitionGap 2, speedToRevenue 2, recurringRevenue 2). Spot checked 28 Nov 2026: Techpacker has no free plan, a 7 day trial and USD 35 a month billed yearly for collaboration features (techpacker.com/pricing); AI Tech Packs sells one-time credits at USD 1 each, 20 credits a standard pack, so about USD 20 a pack with no subscription (aitechpacks.com/pricing). Search buyers pay USD 8 to 12 once for a reusable template (etsy.com/listing/1698863971), far below Rs 500 a month; CLO-SET and template.net already give the free version; no payment rail; likely 90 day revenue about USD 24. A per-pack pivot clears the floor only at 4 or more packs a year and meets a USD 20 incumbent with no new buyer evidence, so no pivot.",
-      "updatedAt": "2026-11-28T07:29:27.846Z",
-      "evidenceCount": 7,
-      "specPath": null,
-      "lead": {
-        "id": "lead-tech-pack",
-        "name": "Mahi",
-        "color": "#946200"
-      },
-      "reviews": {
-        "product": null,
-        "engineer": null,
-        "design": null,
-        "security": null,
-        "legal": null
-      },
-      "qaPassed": null,
-      "goDecision": false,
-      "sizing": null,
-      "businessCase": {
-        "path": "cases/tech-pack.md",
-        "total": 18,
-        "recommendation": "no-go"
-      }
-    },
     {
       "id": "temp-log",
       "title": "Kitchen Temp Log",
@@ -618,6 +556,43 @@
       "businessCase": {
         "path": "cases/temp-log.md",
         "total": 16,
+        "recommendation": "no-go"
+      }
+    },
+    {
+      "id": "tech-pack",
+      "title": "Tech Pack Builder",
+      "oneLiner": "Free in-browser tech pack builder for small clothing brands: style info, flat sketch upload, measurement spec table with size grading, bill of materials, construction notes and colourways, exported as a factory-ready PDF with no signup",
+      "customer": "Independent and first-time apparel brands, freelance fashion designers and small private-label sellers (US, UK and India) who send tech packs to manufacturers",
+      "revenueModel": "Free: one complete tech pack printed to PDF, no account. Paid tier (price to be tested in the case, monthly against one-time or per pack): saved style library, auto-grading, BOM cost roll-up, templates, share link for factories",
+      "priceINR": null,
+      "stage": "validated",
+      "score": 15,
+      "url": null,
+      "nextAction": "Put the free test live at https://tech-pack.anchit-tandon.com, run QA, security and legal checks on the live URL, then start the 14 days.",
+      "metrics": {},
+      "killReason": null,
+      "updatedAt": "2026-12-23T01:51:59.769Z",
+      "evidenceCount": 7,
+      "specPath": null,
+      "lead": {
+        "id": "lead-tech-pack",
+        "name": "Mahi",
+        "color": "#946200"
+      },
+      "reviews": {
+        "product": null,
+        "engineer": null,
+        "design": null,
+        "security": null,
+        "legal": null
+      },
+      "qaPassed": null,
+      "goDecision": false,
+      "sizing": null,
+      "businessCase": {
+        "path": "cases/tech-pack.md",
+        "total": 18,
         "recommendation": "no-go"
       }
     },
@@ -1412,13 +1387,13 @@
       "customer": "Small US service businesses and contractors",
       "revenueModel": "Free single work order with PDF; paid tier for saved jobs, customer signature links and several technicians",
       "priceINR": null,
-      "stage": "validating",
+      "stage": "validated",
       "score": 12,
       "url": null,
-      "nextAction": "Demand test (ap-company-6): free labelled work order maker is built in ventures/work-order and self-checked at 390, 820 and 1440 px with 0 console errors. Waiting on independent reviews: engineer, qa (local URL), design, security and legal, launched as separate subagents (the lead session could not launch subagents). After engineer, security, legal and local QA pass, devops releases vc-work-order (Vercel reported the team account blocked on 23 Dec 2026), then QA re-tests the live URL before demandTest.liveAt is set.",
+      "nextAction": "Built and tested in ventures/work-order, served by the HQ Worker, not Vercel. When HQ deploys from main again: run engineer, QA, security and legal checks on https://work-order.anchit-tandon.com, then set the stage to testing and start the 14 days.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-23T02:22:23.551Z",
+      "updatedAt": "2026-12-23T01:51:59.769Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2056,6 +2031,26 @@
         "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8"
       },
       "actions": 39
+    },
+    {
+      "id": "lead-tech-pack",
+      "name": "Mahi",
+      "title": "Lead, Tech Pack Builder",
+      "department": "pods",
+      "color": "#946200",
+      "trait": "Prices with proof from the market.",
+      "charter": "agents/venture-lead.md",
+      "ventureOwned": "tech-pack",
+      "state": "idle",
+      "task": "needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session",
+      "since": "2026-12-01T17:13:53.501Z",
+      "ventureId": null,
+      "ventureTitle": null,
+      "last": {
+        "at": "2026-11-28T07:24:33.624Z",
+        "action": "Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session"
+      },
+      "actions": 3
     },
     {
       "id": "lead-work-order",

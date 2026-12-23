@@ -4,5 +4,6 @@ node_modules
 *.log
 shots/
 
-.claude/
+.claude/*
+!.claude/skills/
 .wrangler/
