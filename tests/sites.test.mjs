@@ -93,6 +93,11 @@ test('the checker reads versions honestly', () => {
   assert.equal(readHomepage(page('4.9.26'), '7.2').verdict, 'outdated');
   assert.equal(readHomepage(page('6.8'), null).verdict, 'unknown_latest');
   assert.equal(readHomepage('<link href="/wp-content/a.css">', '7.2').verdict, 'hidden');
+  assert.equal(readHomepage('<img src="https://www.shop.in/wp-content/a.png">', '7.2', 'shop.in').verdict, 'hidden');
+  assert.equal(readHomepage('<img src="https://other.com/wp-content/a.png"> we wrote about /wp-content/ folders', '7.2', 'shop.in').verdict, 'not_wordpress');
+  assert.equal(readHomepage('<!-- ' + page('4.1') + ' -->', '7.2').verdict, 'not_wordpress');
+  assert.equal(readHomepage(page('7.3-RC1'), '7.2').verdict, 'prerelease');
+  assert.equal(readHomepage('<meta name="generator" content="WordPress Download Manager 3.2">' + page('5.2'), '7.2').version, '5.2');
   assert.equal(readHomepage('<h1>Hi</h1>', '7.2').verdict, 'not_wordpress');
   assert.equal(readHomepage('<meta content="WordPress 6.1.1" name="generator">', '7.2').version, '6.1.1');
 });
@@ -225,4 +230,32 @@ test('a demand test needs the owner approval, and code for it is allowed only th
   put({ demandTest: { ...v.demandTest, days: 60 } }); assert.ok(rules().length, 'longer than 14 days');
   put({ stage: 'testing', url: null }); assert.ok(rules().length, 'testing without a live, reviewed URL');
   fs.rmSync(tmp, { recursive: true });
+});
+
+test('a page built to be slow cannot tie up the checker', () => {
+  for (const bit of ['<meta ', '<!--', '<meta name=generator content=', 'src="', '<meta name="generator" content="WordPress ', 'href="' + 'a'.repeat(400)]) {
+    const t = performance.now(); readHomepage(bit.repeat(Math.ceil(300000 / bit.length)), '7.2', 'a.in');
+    assert.ok(performance.now() - t < 500, `${bit.slice(0, 20)} took ${Math.round(performance.now() - t)} ms`);
+  }
+});
+
+test('visitors cannot fill the counts or the enquiry store', async () => {
+  const wo = SITES.find((s) => s.id === 'work-order');
+  assert.equal(sourceOf('https://www.google.co.in/search', wo), 'google');
+  assert.equal(sourceOf('https://' + HQ_HOST + '/ideas/', wo), HQ_HOST);
+  assert.equal(sourceOf('', wo), 'direct');
+  const seen = new Set(); for (let i = 0; i < 500; i++) seen.add(sourceOf(`https://forged${i}.example/`, wo));
+  assert.deepEqual([...seen], ['another site']);
+  const DB = { prepare: () => ({ bind: () => ({ first: async () => ({ n: 151 }) }) }) }, env = { ANSWERS: kv(), DB };
+  assert.equal((await post(care, good, env)).status, 429); assert.equal(env.ANSWERS.m.size, 0);
+});
+
+test('a test site closes itself when its time is up', () => {
+  for (const s of SITES.filter((x) => x.kind === 'test')) {
+    const w = WINDOWS[s.id]; assert.ok(w, s.id);
+    const end = Date.parse(w.startedOn ? w.endsOn : w.launchBy);
+    assert.equal(testOver(s, end - 1000), false); assert.equal(testOver(s, end), true);
+  }
+  assert.equal(testOver(care, Date.parse('2030-01-01')), false, 'the paid service has no end date');
+  assert.equal(read('sites/windows.mjs'), testWindows(root), 'sites/windows.mjs matches the venture files');
 });

@@ -21,5 +21,6 @@
   // The business database. Cloudflare creates it on the first deploy and keeps it linked by name.
   "d1_databases": [{ "binding": "DB", "database_name": "virtual-company-business" }],
   "triggers": { "crons": ["*/5 * * * *"] },
-  "observability": { "enabled": true }
+  // Our own error messages are kept, but not a record of every request, which would hold visitor details.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } }
 }

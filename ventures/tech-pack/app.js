@@ -1,8 +1,15 @@
 // Tech Pack Builder. Everything is kept in this browser's localStorage; nothing is uploaded.
 (function () {
   'use strict';
-  var KEY = 'tech-packs-v1', $ = function (id) { return document.getElementById(id); };
-  var form = $('tp'), store, pack;
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('tp'), pack, unsaved = false;
+  var store = window.savedWork('tech-packs-v1', function (p) {
+    ['pom', 'bom', 'build', 'colours'].forEach(function (t) { p[t] = Array.isArray(p[t]) ? p[t].filter(function (x) { return x && typeof x === 'object'; }) : []; if (!p[t].length) p[t].push(t === 'colours' ? { hex: '#1d1d1b' } : {}); });
+    if (!p.pics || typeof p.pics !== 'object') p.pics = {};
+    if (typeof p.sizes !== 'string' || !p.sizes.trim()) p.sizes = 'XS, S, M, L, XL';
+    if (p.unit !== 'in') p.unit = 'cm';
+    return p;
+  });
   // Example numbers in centimetres for size M: name, sample size, grade per size, tolerance.
   var EXAMPLES = {
     tee: [['Chest, 2.5 cm below armhole', 53, 2.5, 1], ['Body length from shoulder', 72, 2, 1], ['Shoulder to shoulder', 46, 1.5, 0.5], ['Sleeve length from shoulder', 21, 0.5, 0.5], ['Sleeve opening', 18, 0.5, 0.5], ['Neck width, seam to seam', 18, 0.5, 0.5], ['Front neck drop', 10, 0.5, 0.5], ['Bottom hem width', 52, 2.5, 1]],
@@ -16,31 +23,25 @@
   };
 
   function today() { var d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
-  function load() {
-    try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && Array.isArray(s.packs) && s.packs.length) return s; } catch (e) { /* start fresh */ }
-    return { packs: [], current: null };
-  }
   function blank() {
-    var last = store.packs[store.packs.length - 1] || {};
-    var p = { id: 'p' + Date.now() + Math.random().toString(36).slice(2, 6), brand: last.brand || '', contactLine: last.contactLine || '', version: '1', date: today(), sizes: 'XS, S, M, L, XL', base: 'M', unit: 'cm', pom: [{}], bom: [{}], build: [{}], colours: [{ hex: '#1d1d1b' }], pics: {} };
-    store.packs.push(p); store.current = p.id;
-    return p;
+    var packs = store.read().items, last = packs[packs.length - 1] || {};
+    return { id: 'p' + Date.now() + Math.random().toString(36).slice(2, 6), brand: last.brand || '', contactLine: last.contactLine || '', version: '1', date: today(), sizes: 'XS, S, M, L, XL', base: 'M', unit: 'cm', pom: [{}], bom: [{}], build: [{}], colours: [{ hex: '#1d1d1b' }], pics: {} };
   }
   var timer;
   function save(now) {
-    clearTimeout(timer);
+    clearTimeout(timer); unsaved = true;
     if (!now) { timer = setTimeout(function () { save(true); }, 300); return true; }
-    var ok = true;
-    try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { ok = false; }
+    var ok = store.put(pack); unsaved = !ok;
     $('saved').textContent = ok ? 'Saved on this device' : 'Not saved: this browser is out of space. Make the PDF now, then delete an old style or a picture.';
     $('saved').classList.toggle('bad', !ok); listPacks();
     return ok;
   }
   function listPacks() {
-    var sel = $('packs'); sel.textContent = '';
-    store.packs.slice().reverse().forEach(function (p) { var o = document.createElement('option'); o.value = p.id; o.selected = p === pack; o.textContent = [p.code, p.style].filter(Boolean).join(', ') || 'Unnamed style'; sel.appendChild(o); });
+    var sel = $('packs'), packs = store.read().items; sel.textContent = '';
+    if (!packs.some(function (p) { return p.id === pack.id; })) packs.push(pack);
+    packs.reverse().forEach(function (p) { var o = document.createElement('option'); o.value = p.id; o.selected = p.id === pack.id; o.textContent = [p.code, p.style].filter(Boolean).join(', ') || 'Unnamed style'; sel.appendChild(o); });
   }
-  function sizes() { var s = (pack.sizes || '').split(',').map(function (x) { return x.trim(); }).filter(Boolean); return s.filter(function (x, i) { return s.indexOf(x) === i; }).slice(0, 14); }
+  function sizes(from) { var s = (from === undefined ? pack.sizes : from).split(',').map(function (x) { return x.trim(); }).filter(Boolean); return s.filter(function (x, i) { return s.indexOf(x) === i; }).slice(0, 14); }
   var num = function (v) { var n = parseFloat(v); return isFinite(n) ? n : null; };
   var tidy = function (n) { return String(Math.round(n * 100) / 100); };
   // One size's value: typed over, or the sample size plus the grade for each step away from it.
@@ -131,6 +132,11 @@
       f.appendChild(under); box.appendChild(f);
     });
   }
+  function open(id) {
+    var v = store.read();
+    pack = v.items.find(function (p) { return p.id === (id || v.current); }) || v.items[v.items.length - 1] || blank();
+    unsaved = false; show();
+  }
   function show() {
     Array.prototype.forEach.call(form.elements, function (e) { if (e.name && e.name !== 'base') e.value = pack[e.name] || ''; });
     drawSpec(); Object.keys(TABLES).forEach(drawTable); drawSketches(); listPacks();
@@ -140,12 +146,34 @@
     var n = ev.target.name; if (['sizes', 'base', 'unit'].indexOf(n) < 0) return;
     if (n === 'sizes' && !ev.target.value.split(',').some(function (x) { return x.trim(); })) { ev.target.value = pack.sizes; return; }
     if (n === 'unit' && pack.unit !== ev.target.value) convert(ev.target.value);
-    if (n === 'base') rebase(ev.target.value); else pack[n] = ev.target.value;
+    if (n === 'sizes') { resize(ev.target.value); ev.target.value = pack.sizes; } else if (n === 'base') rebase(ev.target.value); else pack[n] = ev.target.value;
     drawSpec(); save();
   });
+  // Rounded numbers do not convert back exactly, so each row remembers what it was before.
   function convert(to) {
-    var k = to === 'in' ? 1 / 2.54 : 2.54, f = function (v) { return num(v) === null ? v : tidy(num(v) * k); };
-    pack.pom.forEach(function (r) { r.base = f(r.base); r.grade = f(r.grade); r.tol = f(r.tol); Object.keys(r.fixed || {}).forEach(function (s) { r.fixed[s] = f(r.fixed[s]); }); });
+    var k = to === 'in' ? 1 / 2.54 : 2.54, from = pack.unit, f = function (v) { return num(v) === null ? v : tidy(num(v) * k); };
+    var pick = function (r) { return { base: r.base, grade: r.grade, tol: r.tol, fixed: r.fixed || {} }; };
+    pack.pom.forEach(function (r) {
+      var now = pick(r), then = r.other, next;
+      if (then && then.unit === to && JSON.stringify(then.after) === JSON.stringify(now)) next = then.before;
+      else { next = { base: f(now.base), grade: f(now.grade), tol: f(now.tol), fixed: {} }; Object.keys(now.fixed).forEach(function (s) { next.fixed[s] = f(now.fixed[s]); }); }
+      Object.assign(r, JSON.parse(JSON.stringify(next))); r.other = JSON.parse(JSON.stringify({ unit: from, before: now, after: pick(r) }));
+    });
+  }
+  // Changing the size list never changes a number already in the table. A size that would now be
+  // worked out differently keeps its old number as a fixed one.
+  function resize(text) {
+    var before = sizes(), after = sizes(text), oldBase = pack.base, renamed = after.length === before.length && !after.some(function (s) { return before.indexOf(s) >= 0; });
+    var was = function (s) { return renamed ? before[after.indexOf(s)] : s; };
+    var kept = after.filter(function (s) { return before.indexOf(was(s)) >= 0; });
+    var base = kept.find(function (s) { return was(s) === oldBase; }) || kept.sort(function (a, b) { return Math.abs(before.indexOf(was(a)) - before.indexOf(oldBase)) - Math.abs(before.indexOf(was(b)) - before.indexOf(oldBase)); })[0] || after[Math.floor((after.length - 1) / 2)];
+    var values = pack.pom.map(function (r) { var v = {}; after.forEach(function (s) { if (before.indexOf(was(s)) >= 0) v[s] = was(s) === oldBase ? r.base : graded(r, was(s), before); }); return v; });
+    pack.sizes = after.join(', '); pack.base = base;
+    pack.pom.forEach(function (r, i) {
+      if (values[i][base] !== undefined) r.base = values[i][base];
+      r.fixed = {};
+      after.forEach(function (s) { var v = values[i][s]; if (s !== base && v !== undefined && v !== '' && graded(r, s, after) !== v) r.fixed[s] = v; });
+    });
   }
   // Changing the sample size keeps every number in the table where it was.
   function rebase(to) {
@@ -162,19 +190,20 @@
     pack.pom = own.concat(EXAMPLES[$('starter').value].map(function (e) { return { name: e[0], base: tidy(e[1] * k), grade: tidy(e[2] * k), tol: tidy(e[3] * k) }; }));
     drawSpec(); save();
   });
-  $('new').addEventListener('click', function () { pack = blank(); show(); save(true); $('style').focus(); });
-  $('packs').addEventListener('change', function (ev) { save(true); pack = store.packs.find(function (p) { return p.id === ev.target.value; }); store.current = pack.id; show(); save(true); });
+  $('new').addEventListener('click', function () { if (unsaved) save(true); pack = blank(); show(); save(true); $('style').focus(); });
+  $('packs').addEventListener('change', function (ev) { var id = ev.target.value; if (unsaved) save(true); open(id); });
   var armed = null;
   $('remove').addEventListener('click', function () {
     var b = $('remove');
     if (armed !== pack.id) { armed = pack.id; b.textContent = 'Tap again to delete ' + (pack.style || 'it'); setTimeout(function () { armed = null; b.textContent = 'Delete this one'; }, 5000); return; }
-    armed = null; b.textContent = 'Delete this one'; store.packs = store.packs.filter(function (p) { return p !== pack; });
-    pack = store.packs[store.packs.length - 1] || blank(); store.current = pack.id; show(); save(true);
+    armed = null; b.textContent = 'Delete this one'; clearTimeout(timer); store.drop(pack.id);
+    var left = store.read().items; open(left.length ? left[left.length - 1].id : null);
   });
   $('print').addEventListener('click', function () {
     save(true); window.preparePrint(form); window.countAction('saved_pdf'); var title = document.title; document.title = [pack.code, pack.style].filter(Boolean).join(' ') || 'Tech pack'; window.print(); document.title = title;
   });
   window.addEventListener('beforeprint', function () { window.preparePrint(form); });
-  store = load(); pack = store.packs.find(function (p) { return p.id === store.current; }) || store.packs[store.packs.length - 1] || blank();
-  show();
+  window.addEventListener('pagehide', function () { if (unsaved) save(true); });
+  store.onOtherTab(function () { if (unsaved) listPacks(); else open(pack.id); });
+  open();
 }());

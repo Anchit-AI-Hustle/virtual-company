@@ -2,8 +2,9 @@
 //   GET  /...            the site's static pages, from hq/public/_sites/<id>/
 //   POST /api/enquiry    stores one enquiry privately; nothing public ever reads it back
 //   POST /api/event      counts one named action, with no personal data
-//   GET  /api/check?url= WordPress Care Plan only: reads the version a public homepage declares
-import { DOMAIN, siteForHost, hostOf } from './registry.mjs';
+//   POST /api/check      WordPress Care Plan only: reads the version a public homepage declares
+import { DOMAIN, HQ_HOST, SITES, siteForHost, hostOf } from './registry.mjs';
+import { WINDOWS } from './windows.mjs';
 
 export { siteForHost };
 
@@ -23,16 +24,28 @@ function secure(res) {
 
 export async function handleSite(request, env, ctx, site) {
   const url = new URL(request.url);
+  if (testOver(site)) return ended(site);
   if (url.pathname === '/api/enquiry') return post(request, () => enquiry(request, env, site));
   if (url.pathname === '/api/event') return post(request, () => event(request, env, site));
   if (url.pathname === '/api/check' && site.id === 'wp-care') {
-    if (request.method !== 'GET') return json(405, { error: 'Use GET.' });
-    if (await limited(env, request, 'check')) return json(429, { error: 'Too many checks in a row. Wait a minute and try again.' });
-    return checkWordPress(url.searchParams.get('url'));
+    // The address travels in the body, so it never ends up in a request log.
+    return post(request, async () => {
+      if (await limited(env, request, 'check')) return json(429, { error: 'Too many checks in a row. Wait a minute and try again.' });
+      return checkWordPress((await readJson(request, 1000) || {}).url);
+    });
   }
   if (url.pathname.startsWith('/api/')) return json(404, { error: 'Not found.' });
   if (request.method !== 'GET' && request.method !== 'HEAD') return json(405, { error: 'Use GET.' });
   return page(request, env, ctx, site, url);
+}
+
+// The owner allowed a test 14 days. It closes itself when they are over, even if no agent is running.
+export function testOver(site, now = Date.now()) {
+  const w = WINDOWS[site.id];
+  return !!w && !(now < Date.parse(w.startedOn ? w.endsOn : w.launchBy)); // a missing date counts as over
+}
+function ended(site) {
+  return secure(new Response(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>${site.name} has closed</title></head><body style="max-width:34rem;margin:3rem auto;padding:0 1rem;font:1.0625rem/1.6 system-ui,sans-serif"><h1>${site.name} has closed</h1><p>This was a short free test and it is over. Any PDF you saved is still yours.</p><p><a href="https://${HQ_HOST}/ideas/${site.ideaId}/">What we were testing</a></p></body></html>`, { status: 410, headers: { 'content-type': 'text/html; charset=utf-8' } }));
 }
 
 function post(request, run) {
@@ -68,7 +81,7 @@ async function page(request, env, ctx, site, url) {
     return secure(new Response(page.ok ? page.body : 'Not found', { status: 404, headers: { 'content-type': 'text/html; charset=utf-8' } }));
   }
   if (request.method === 'GET' && res.status === 200 && /text\/html/.test(res.headers.get('content-type') || '') && !isBot(request.headers.get('user-agent'))) {
-    const count = visit(env, site, url.pathname, request.headers.get('referer'));
+    const count = visit(env, request, site, url.pathname);
     if (ctx && ctx.waitUntil) ctx.waitUntil(count); else await count;
   }
   return secure(res);
@@ -79,15 +92,27 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 // Daily totals only: no cookie, no IP address and no visitor id is stored.
 async function bump(env, site, name, source) {
-  if (!env.DB) return;
+  if (!env.DB) return 0;
   try {
-    await env.DB.prepare('INSERT INTO site_counts (day, site, name, source, n) VALUES (?1, ?2, ?3, ?4, 1) ON CONFLICT (day, site, name, source) DO UPDATE SET n = n + 1')
-      .bind(today(), site.id, name, source).run();
-  } catch (e) { console.error('site count not saved: ' + e.message); }
+    const row = await env.DB.prepare('INSERT INTO site_counts (day, site, name, source, n) VALUES (?1, ?2, ?3, ?4, 1) ON CONFLICT (day, site, name, source) DO UPDATE SET n = n + 1 RETURNING n')
+      .bind(today(), site.id, name, source).first();
+    return (row && row.n) || 0;
+  } catch (e) { console.error('site count not saved: ' + e.message); return 0; }
 }
-function visit(env, site, path, referer) {
+// Visitors can send any referrer they like, so only known names are written down.
+const SOURCES = ['google', 'bing', 'duckduckgo', 'yahoo', 'ecosia', 'brave', 'chatgpt', 'perplexity', 'claude', 'gemini', 'linkedin', 'facebook', 'instagram', 'reddit', 'youtube', 'whatsapp', 'producthunt'];
+export function sourceOf(referer, site) {
   const from = hostFrom(referer || '');
-  return bump(env, site, 'view ' + path.slice(0, 60), !from ? 'direct' : from === hostOf(site) ? 'same site' : from.slice(0, 80));
+  if (!from) return 'direct';
+  if (from === hostOf(site)) return 'same site';
+  if (from === HQ_HOST || SITES.some((s) => hostOf(s) === from)) return from;
+  if (from === 't.co' || from === 'x.com') return 'x';
+  const labels = from.split('.');
+  return SOURCES.find((s) => labels.includes(s)) || 'another site';
+}
+async function visit(env, request, site, path) {
+  if (await limited(env, request, 'view')) return;
+  await bump(env, site, 'view ' + path.slice(0, 60), sourceOf(request.headers.get('referer'), site));
 }
 
 const EVENTS = ['saved_pdf', 'signed', 'site_checked'];
@@ -127,6 +152,8 @@ async function enquiry(request, env, site) {
   if (error) return json(400, { error, field });
   if (await limited(env, request, 'enquiry')) return json(429, { error: 'Too many tries in a row. Wait a minute and send it again.' });
   if (!env.ANSWERS) return json(503, { error: 'We cannot take messages right now. Please try again later.' });
+  // The store has a daily write limit that the owner's HQ answers share, so a flood stops here.
+  if (await bump(env, site, 'enquiry', 'form') > 150) return json(429, { error: 'We have more messages than we can take today. Please try again tomorrow.' });
   const at = new Date().toISOString(), random = crypto.randomUUID();
   const ref = site.refPrefix + '-' + random.slice(0, 6).toUpperCase();
   // Private: the Worker's public store route only serves answers/ and whatsapp/. The business
@@ -182,7 +209,7 @@ async function openPage(start) {
       if (!next) return { blocked: true };
       u = next; continue;
     }
-    return { status: res.status, url: u, html: await readUpTo(res, 600000) };
+    return { status: res.status, url: u, html: await readUpTo(res, 300000) };
   }
   return { blocked: true };
 }
@@ -195,10 +222,33 @@ export function compareVersions(a, b) {
   return 0;
 }
 
-export function readHomepage(html, latest) {
-  const tags = html.match(/<meta\b[^>]*>/gi) || [];
-  const gen = tags.filter((t) => /name\s*=\s*["']?generator/i.test(t)).map((t) => t.match(/WordPress(?:\s+(\d+(?:\.\d+){1,2}))?/i)).find(Boolean);
-  const isWordPress = !!gen || /\/wp-(content|includes)\//i.test(html);
+// Cut by hand: a pattern for comments takes minutes on a page built to be slow.
+function withoutComments(html) {
+  let out = '', at = 0;
+  for (;;) {
+    const from = html.indexOf('<!--', at);
+    if (from < 0) return out + html.slice(at);
+    out += html.slice(at, from);
+    const to = html.indexOf('-->', from + 4);
+    if (to < 0) return out;
+    at = to + 3;
+  }
+}
+const bare = (h) => String(h || '').toLowerCase().replace(/^www\./, '');
+// A WordPress file served by this site itself. Another site's picture proves nothing.
+function ownWordPressFile(html, host) {
+  for (const m of html.matchAll(/\b(?:src|href)=["']([^"'<>\s]{1,500})/gi)) {
+    let u; try { u = new URL(m[1], 'https://' + host + '/'); } catch (e) { continue; }
+    if (bare(u.hostname) === bare(host) && /\/wp-(content|includes)\//.test(u.pathname)) return true;
+  }
+  return false;
+}
+export function readHomepage(page, latest, host = 'site.invalid') {
+  const html = withoutComments(page);
+  const tags = html.match(/<meta\s[^<>]{1,1000}>/gi) || [];
+  const gen = tags.filter((t) => /name=["']?generator/i.test(t)).map((t) => t.match(/content=["']\s*WordPress(?:\s+(\d+(?:\.\d+){1,2})(-[\w.-]+)?)?\s*["']/i)).find(Boolean);
+  const isWordPress = !!gen || ownWordPressFile(html, host);
+  if (gen && gen[2]) return { isWordPress, version: gen[1] + gen[2], latest, verdict: 'prerelease' };
   const version = (gen && gen[1]) || null;
   let verdict = 'not_wordpress';
   if (isWordPress && !version) verdict = 'hidden';
@@ -223,5 +273,5 @@ async function checkWordPress(input) {
   catch (e) { return json(502, { error: 'We could not open ' + u.hostname + '. Check the spelling, or the site may be down or blocking checks.' }); }
   if (got.blocked) return json(400, { error: 'That address sends visitors somewhere we cannot check.' });
   if (got.status >= 400) return json(502, { error: u.hostname + ' answered with error ' + got.status + ', so we could not read its version.' });
-  return json(200, Object.assign({ host: got.url.hostname, https: got.url.protocol === 'https:', checkedAt: new Date().toISOString() }, readHomepage(got.html, latest)));
+  return json(200, Object.assign({ host: got.url.hostname, https: got.url.protocol === 'https:', checkedAt: new Date().toISOString() }, readHomepage(got.html, latest, got.url.hostname)));
 }

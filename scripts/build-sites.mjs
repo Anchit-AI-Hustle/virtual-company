@@ -47,7 +47,7 @@ ${stays}
 <h2>If you send us a message</h2>
 <p>We store your name, email, ${site.form.phone ? 'phone, website address, ' : ''}message and the time you agreed, so we can reply. We do not sell it, share it for advertising or add you to a mailing list. It is stored on Cloudflare, which hosts this site.</p>
 <h2>Counting visits</h2>
-<p>We count how many times each page is opened, which site the visit came from and a few actions such as saving a PDF. These are daily totals. There are no cookies, no visitor profiles, and your IP address is not saved with them.</p>
+<p>We count how many times each page is opened, roughly where the visit came from (for example Google) and a few actions such as saving a PDF. These are daily totals. There are no cookies, no visitor profiles, and your IP address is not saved with them.</p>
 <h2>Seeing or deleting your details</h2>
 <p>Send a message through <a href="/#contact">the form</a> with the reference you were given and say what you want: a copy, a correction or deletion.</p>
 </article>`;
@@ -96,8 +96,20 @@ ${fs.existsSync(path.join(ctx.root, site.dir, 'app.js')) && page === '' ? '<scri
 `;
 }
 
+// When each test may be online, copied from the venture files so the Worker can close it on time.
+export function testWindows(root) {
+  const out = {};
+  for (const s of SITES.filter((x) => x.kind === 'test')) {
+    const v = JSON.parse(fs.readFileSync(path.join(root, 'company/ventures', s.id + '.json'), 'utf8')), t = v.demandTest || {};
+    const open = v.stage === 'testing' || v.stage === 'validated'; // once built for real, or stopped, the test rules no longer apply
+    if (open || v.stage === 'killed') out[s.id] = open ? { startedOn: t.startedOn || null, endsOn: t.endsOn || null, launchBy: t.launchBy || null } : { startedOn: null, endsOn: null, launchBy: v.updatedAt };
+  }
+  return `// Written by scripts/build-sites.mjs from company/ventures. Do not edit.\nexport const WINDOWS = ${JSON.stringify(out, null, 2)};\n`;
+}
+
 export function buildSites(root, out) {
   const offer = JSON.parse(fs.readFileSync(path.join(root, 'agency/state.json'), 'utf8')).offer;
+  if (offer.status !== 'approved') throw new Error('The WordPress plan page needs an offer and price the owner approved.');
   const list = (items) => '<ul>' + items.map((i) => `<li>${esc(i)}</li>`).join('') + '</ul>';
   fs.rmSync(out, { recursive: true, force: true });
   for (const site of SITES) {
@@ -127,5 +139,6 @@ export function buildSites(root, out) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+  fs.writeFileSync(path.join(root, 'sites/windows.mjs'), testWindows(root));
   console.log('Built ' + buildSites(root, path.join(root, 'hq/public/_sites')).join(', '));
 }

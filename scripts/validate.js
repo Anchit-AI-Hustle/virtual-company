@@ -103,6 +103,8 @@ function validate(dir) {
       const t = v.demandTest, rule = config.demandTest || {}, a = approvals.find((x) => x.id === t.approvalId);
       if (t.approvalId !== rule.approvalId || !a || a.status !== 'approved' || a.decidedBy !== 'owner') err('test', `${tag}: a demand test needs the owner approval ${rule.approvalId}`);
       if (!(Number.isInteger(t.days) && t.days >= 1 && t.days <= rule.maxDays)) err('test', `${tag}: a demand test runs at most ${rule.maxDays} days`);
+      if (!t.startedOn && !Number.isFinite(Date.parse(t.launchBy))) err('test', `${tag}: a test that has not started needs a launchBy date`);
+      if (t.startedOn && Date.parse(t.startedOn) > Date.now() + 36e5) err('test', `${tag}: startedOn is in the future`);
       if (t.startedOn && !(Date.parse(t.endsOn) - Date.parse(t.startedOn) === t.days * 864e5)) err('test', `${tag}: endsOn must be ${t.days} days after startedOn`);
     }
     if (v.stage === 'testing' && !(v.demandTest && v.demandTest.startedOn)) err('test', `${tag}: testing needs a demandTest with startedOn`);
@@ -136,6 +138,9 @@ function validate(dir) {
       if (!verdict('ceo')) err('review', `${tag}: no spec before the CEO's go decision on the business case, logged by ceo`);
     }
     if (v.stage === 'testing') {
+      // One day to move it on. The site itself closes at endsOn.
+      if (Date.now() > Date.parse((v.demandTest || {}).endsOn) + 864e5) err('test', `${tag}: the test ended on ${v.demandTest.endsOn}. Move it to spec or stop it`);
+      for (const r of ['qa', ...((config.demandTest || {}).reviews || [])]) { const x = verdict(r); if (x && Date.parse(x.at) < Date.parse((v.demandTest || {}).startedOn) - 3 * 864e5) err('test', `${tag}: the ${r} review is older than this launch`); }
       const liveUrl = `https://${v.id}.${config.domain}`, q = verdict('qa');
       if (v.url !== liveUrl) err('test', `${tag}: a running test needs its live url ${liveUrl}`);
       if (!q || q.consoleErrors !== 0 || q.url !== liveUrl || ![390, 820, 1440].every((w) => (q.viewports || []).includes(w))) err('test', `${tag}: a test runs only after QA passed ${liveUrl} at 390, 820 and 1440 px with zero console errors`);

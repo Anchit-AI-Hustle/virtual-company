@@ -103,16 +103,19 @@ async function gather(root, now) {
   let expectedBuiltAt = null;
   try { expectedBuiltAt = read('hq/public/data.json').builtAt; } catch (e) { /* no local copy */ }
   const products = [], unapproved = [];
-  const testOver = (v) => v.stage === 'testing' && Date.now() >= Date.parse(v.demandTest.endsOn) + 864e5;
+  const testOver = (v) => v.stage === 'testing' && Date.now() >= Date.parse(v.demandTest.endsOn);
+  const launching = (v) => v.demandTest && v.stage === 'validated' && Date.now() < Date.parse(v.demandTest.launchBy);
   for (const f of fs.readdirSync(path.join(root, 'company/ventures')).filter((x) => x.endsWith('.json'))) {
     const v = read('company/ventures/' + f);
     if (['live', 'scaling', 'testing'].includes(v.stage) && v.url && !testOver(v)) products.push(Object.assign({ id: v.id, title: v.title, url: v.url }, await get(v.url)));
-    else if (v.stage !== 'qa' && !(v.demandTest && v.stage === 'validated')) { // an approved test may be online while its live checks run
+    else if (v.stage !== 'qa' && !launching(v)) { // an approved test may be online while its live checks run
       const url = `https://${v.id}.${config.domain}/`;
       const r = await get(url, 'manual'); // a redirect to a sign-in page is not the product being online
       unapproved.push({ id: v.id, title: v.title, stage: v.stage, url, status: r.status });
     }
   }
+  const { SITES, urlOf } = await import('../sites/registry.mjs');
+  for (const s of SITES) if (s.kind === 'service' && s.liveSince) products.push(Object.assign({ id: s.id, title: s.name, url: urlOf(s) }, await get(urlOf(s))));
   let lastWorkAt = null;
   for (const f of fs.readdirSync(path.join(root, 'company/log')).filter((x) => x.endsWith('.json'))) {
     for (const e of read('company/log/' + f)) if (e.at && (!lastWorkAt || e.at > lastWorkAt)) lastWorkAt = e.at;
