@@ -53,21 +53,21 @@
       "foundAt": "2026-11-28"
     }
   ],
-  "nextAction": "None. Killed on the business case.",
+  "nextAction": "Put the free test live at https://work-order.anchit-tandon.com, run QA, security and legal checks on the live URL, then start the 14 days.",
   "lead": {
     "name": "Riya",
     "color": "#8C4A2F",
     "trait": "Reads every support message twice."
   },
-  "stage": "killed",
-  "stageSince": "2026-11-27T21:47:37.467Z",
+  "stage": "validated",
+  "stageSince": "2026-12-23T01:51:59.769Z",
   "createdAt": "2026-11-21T17:20:02.768Z",
-  "updatedAt": "2026-11-27T21:47:37.467Z",
+  "updatedAt": "2026-12-23T01:51:59.769Z",
   "priceINR": null,
   "specPath": null,
   "url": null,
   "metrics": null,
-  "killReason": "CEO no-go on the business case. Score 19 of 35 against a bar of 24: pain 3, willingnessToPay 3, marketSize 4, distribution 2, competitionGap 2, speedToRevenue 2, recurringRevenue 3. The paid tier we would sell (saved jobs, on-screen customer signature, several technicians) is already free in capped form on ServiceM8 Free (https://www.servicem8.com/pricing) and Zoho FSM Free (https://www.zoho.com/fsm/pricing.html), and free on Formester and MaintainX. The 4,900 monthly work order searches are template and form downloads, and page one is held by Adobe, HubSpot, SafetyCulture, DocuSign, Smartsheet, monday.com, Jobber, ClickUp and UpKeep (cases/work-order.md sources 13 and 14). No sizing was done; the case bar already fails.",
+  "killReason": null,
   "screen": {
     "paidPrice": {
       "product": "Joist Pro at USD 12.75 a month billed monthly (list USD 17), the first Joist plan that generates work orders; Joist has no free plan. About Rs 1,202 at 94.2754 INR per USD",
@@ -101,5 +101,17 @@
     },
     "total": 19,
     "recommendation": "no-go"
+  },
+  "stoppedBefore": {
+    "at": "2026-11-27T21:47:37.467Z",
+    "reason": "CEO no-go on the business case. Score 19 of 35 against a bar of 24: pain 3, willingnessToPay 3, marketSize 4, distribution 2, competitionGap 2, speedToRevenue 2, recurringRevenue 3. The paid tier we would sell (saved jobs, on-screen customer signature, several technicians) is already free in capped form on ServiceM8 Free (https://www.servicem8.com/pricing) and Zoho FSM Free (https://www.zoho.com/fsm/pricing.html), and free on Formester and MaintainX. The 4,900 monthly work order searches are template and form downloads, and page one is held by Adobe, HubSpot, SafetyCulture, DocuSign, Smartsheet, monday.com, Jobber, ClickUp and UpKeep (cases/work-order.md sources 13 and 14). No sizing was done; the case bar already fails."
+  },
+  "demandTest": {
+    "approvalId": "ap-company-6",
+    "days": 14,
+    "startedOn": null,
+    "endsOn": null,
+    "surviveIf": "at least 20 people leave their details through the form",
+    "why": "The owner approved letting a free, labelled tool go live for 14 days before the business case, and the approval names this idea as the strongest stopped one. The case failed on a guess that a new subdomain cannot reach buyers. The test replaces that guess with real visits. It needs no money upfront."
   }
 }

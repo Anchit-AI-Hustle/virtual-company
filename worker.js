@@ -14,6 +14,8 @@
 import { handle, ownerMayDecide } from './business/api.mjs';
 import { migrate } from './business/schema.mjs';
 import { tick } from './business/engine.mjs';
+import { siteForHost } from './sites/registry.mjs';
+import { handleSite } from './sites/router.mjs';
 
 const json = (status, obj) =>
   new Response(JSON.stringify(obj), {
@@ -258,6 +260,11 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname;
+
+    // Product sites share this Worker. Their files are never shown under the HQ address.
+    const site = siteForHost(url.hostname);
+    if (site) return handleSite(request, env, ctx, site);
+    if (path.startsWith('/_sites')) return new Response('Not found', { status: 404 });
 
     if (path === '/api/biz' || path.startsWith('/api/biz/')) return handle(request, env, ctx);
     if (path === '/api/health') return health(env, url.origin);

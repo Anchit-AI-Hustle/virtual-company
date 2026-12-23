@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T21:02:41.897Z",
+  "builtAt": "2026-12-23T01:53:06.289Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -29,6 +29,7 @@
     "idea",
     "validating",
     "validated",
+    "testing",
     "spec",
     "building",
     "qa",
@@ -503,43 +504,6 @@
   ],
   "ventures": [
     {
-      "id": "tech-pack",
-      "title": "Tech Pack Builder",
-      "oneLiner": "Free in-browser tech pack builder for small clothing brands: style info, flat sketch upload, measurement spec table with size grading, bill of materials, construction notes and colourways, exported as a factory-ready PDF with no signup",
-      "customer": "Independent and first-time apparel brands, freelance fashion designers and small private-label sellers (US, UK and India) who send tech packs to manufacturers",
-      "revenueModel": "Free: one complete tech pack printed to PDF, no account. Paid tier (price to be tested in the case, monthly against one-time or per pack): saved style library, auto-grading, BOM cost roll-up, templates, share link for factories",
-      "priceINR": null,
-      "stage": "killed",
-      "score": 15,
-      "url": null,
-      "nextAction": "None.",
-      "metrics": {},
-      "killReason": "No-go: case scores 18 of 35 against a bar of 24 (competitionGap 2, speedToRevenue 2, recurringRevenue 2). Spot checked 28 Nov 2026: Techpacker has no free plan, a 7 day trial and USD 35 a month billed yearly for collaboration features (techpacker.com/pricing); AI Tech Packs sells one-time credits at USD 1 each, 20 credits a standard pack, so about USD 20 a pack with no subscription (aitechpacks.com/pricing). Search buyers pay USD 8 to 12 once for a reusable template (etsy.com/listing/1698863971), far below Rs 500 a month; CLO-SET and template.net already give the free version; no payment rail; likely 90 day revenue about USD 24. A per-pack pivot clears the floor only at 4 or more packs a year and meets a USD 20 incumbent with no new buyer evidence, so no pivot.",
-      "updatedAt": "2026-11-28T07:29:27.846Z",
-      "evidenceCount": 7,
-      "specPath": null,
-      "lead": {
-        "id": "lead-tech-pack",
-        "name": "Mahi",
-        "color": "#946200"
-      },
-      "reviews": {
-        "product": null,
-        "engineer": null,
-        "design": null,
-        "security": null,
-        "legal": null
-      },
-      "qaPassed": null,
-      "goDecision": false,
-      "sizing": null,
-      "businessCase": {
-        "path": "cases/tech-pack.md",
-        "total": 18,
-        "recommendation": "no-go"
-      }
-    },
-    {
       "id": "temp-log",
       "title": "Kitchen Temp Log",
       "oneLiner": "Phone-first fridge, freezer and hot-holding temperature log: staff tap in each reading, out-of-range readings are flagged with a corrective action note, and the month prints as a clean sheet for the inspector. Free, no signup",
@@ -573,6 +537,43 @@
       "businessCase": {
         "path": "cases/temp-log.md",
         "total": 16,
+        "recommendation": "no-go"
+      }
+    },
+    {
+      "id": "tech-pack",
+      "title": "Tech Pack Builder",
+      "oneLiner": "Free in-browser tech pack builder for small clothing brands: style info, flat sketch upload, measurement spec table with size grading, bill of materials, construction notes and colourways, exported as a factory-ready PDF with no signup",
+      "customer": "Independent and first-time apparel brands, freelance fashion designers and small private-label sellers (US, UK and India) who send tech packs to manufacturers",
+      "revenueModel": "Free: one complete tech pack printed to PDF, no account. Paid tier (price to be tested in the case, monthly against one-time or per pack): saved style library, auto-grading, BOM cost roll-up, templates, share link for factories",
+      "priceINR": null,
+      "stage": "validated",
+      "score": 15,
+      "url": null,
+      "nextAction": "Put the free test live at https://tech-pack.anchit-tandon.com, run QA, security and legal checks on the live URL, then start the 14 days.",
+      "metrics": {},
+      "killReason": null,
+      "updatedAt": "2026-12-23T01:51:59.769Z",
+      "evidenceCount": 7,
+      "specPath": null,
+      "lead": {
+        "id": "lead-tech-pack",
+        "name": "Mahi",
+        "color": "#946200"
+      },
+      "reviews": {
+        "product": null,
+        "engineer": null,
+        "design": null,
+        "security": null,
+        "legal": null
+      },
+      "qaPassed": null,
+      "goDecision": false,
+      "sizing": null,
+      "businessCase": {
+        "path": "cases/tech-pack.md",
+        "total": 18,
         "recommendation": "no-go"
       }
     },
@@ -1367,13 +1368,13 @@
       "customer": "Small US service businesses and contractors",
       "revenueModel": "Free single work order with PDF; paid tier for saved jobs, customer signature links and several technicians",
       "priceINR": null,
-      "stage": "killed",
+      "stage": "validated",
       "score": 12,
       "url": null,
-      "nextAction": "None. Killed on the business case.",
+      "nextAction": "Put the free test live at https://work-order.anchit-tandon.com, run QA, security and legal checks on the live URL, then start the 14 days.",
       "metrics": null,
-      "killReason": "CEO no-go on the business case. Score 19 of 35 against a bar of 24: pain 3, willingnessToPay 3, marketSize 4, distribution 2, competitionGap 2, speedToRevenue 2, recurringRevenue 3. The paid tier we would sell (saved jobs, on-screen customer signature, several technicians) is already free in capped form on ServiceM8 Free (https://www.servicem8.com/pricing) and Zoho FSM Free (https://www.zoho.com/fsm/pricing.html), and free on Formester and MaintainX. The 4,900 monthly work order searches are template and form downloads, and page one is held by Adobe, HubSpot, SafetyCulture, DocuSign, Smartsheet, monday.com, Jobber, ClickUp and UpKeep (cases/work-order.md sources 13 and 14). No sizing was done; the case bar already fails.",
-      "updatedAt": "2026-11-27T21:47:37.467Z",
+      "killReason": null,
+      "updatedAt": "2026-12-23T01:51:59.769Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -1682,6 +1683,10 @@
     {
       "id": "business",
       "name": "Finance, Legal and People"
+    },
+    {
+      "id": "pods",
+      "name": "Venture pods"
     }
   ],
   "office": [
@@ -2007,6 +2012,46 @@
         "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8"
       },
       "actions": 39
+    },
+    {
+      "id": "lead-tech-pack",
+      "name": "Mahi",
+      "title": "Lead, Tech Pack Builder",
+      "department": "pods",
+      "color": "#946200",
+      "trait": "Prices with proof from the market.",
+      "charter": "agents/venture-lead.md",
+      "ventureOwned": "tech-pack",
+      "state": "idle",
+      "task": "needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session",
+      "since": "2026-12-01T17:13:53.501Z",
+      "ventureId": null,
+      "ventureTitle": null,
+      "last": {
+        "at": "2026-11-28T07:24:33.624Z",
+        "action": "Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session"
+      },
+      "actions": 3
+    },
+    {
+      "id": "lead-work-order",
+      "name": "Riya",
+      "title": "Lead, Work Order Maker",
+      "department": "pods",
+      "color": "#8C4A2F",
+      "trait": "Reads every support message twice.",
+      "charter": "agents/venture-lead.md",
+      "ventureOwned": "work-order",
+      "state": "idle",
+      "task": "needs reviewers: research, sizing, ceo",
+      "since": "2026-12-01T17:13:53.658Z",
+      "ventureId": null,
+      "ventureTitle": null,
+      "last": {
+        "at": "2026-11-27T21:31:32.929Z",
+        "action": "Blocked: needs reviewers: research, sizing, ceo"
+      },
+      "actions": 3
     }
   ],
   "ventureTrail": {

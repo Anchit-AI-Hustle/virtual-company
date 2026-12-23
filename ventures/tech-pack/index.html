@@ -1,0 +1,65 @@
+<!--{"title":"Tech Pack Builder: graded sizes, materials, PDF. Free","description":"Free tech pack builder for small clothing brands. Sketches, graded measurements, materials and construction notes, saved as a PDF. No signup."}-->
+<section class="intro">
+<h1>Give the factory one clear document</h1>
+<p>Enter one sample size and how much each measurement grows. The other sizes fill themselves in. Everything stays on this device.</p>
+</section>
+<div class="tools" role="group" aria-label="This tech pack">
+<button type="button" class="primary" id="print">Save as PDF or print</button>
+<button type="button" id="new">New style</button>
+<label class="packs"><span>Saved on this device</span><select id="packs"></select></label>
+<button type="button" id="remove">Delete this one</button>
+<p id="saved" role="status"></p>
+</div>
+<form id="tp" class="pack" autocomplete="off" novalidate>
+<fieldset class="page"><legend>Style</legend>
+<div class="grid">
+<div><label for="style">Style name</label><input id="style" name="style" maxlength="80"></div>
+<div><label for="code">Style number</label><input id="code" name="code" maxlength="40"></div>
+<div><label for="brand">Brand</label><input id="brand" name="brand" maxlength="80"></div>
+<div><label for="season">Season</label><input id="season" name="season" maxlength="40"></div>
+<div><label for="version">Version</label><input id="version" name="version" maxlength="20"></div>
+<div><label for="date">Date</label><input id="date" name="date" type="date"></div>
+<div class="wide"><label for="summary">What it is, in one or two sentences</label><textarea id="summary" name="summary" rows="2" maxlength="600"></textarea></div>
+<div class="wide"><label for="contact-line">Brand contact for questions</label><input id="contact-line" name="contactLine" maxlength="160"></div>
+</div>
+</fieldset>
+<fieldset class="page"><legend>Flat sketches</legend>
+<p class="noprint">Add a front and a back drawing or a photo of a sample. Pictures are shrunk and kept on this device.</p>
+<div class="sketches" id="sketches"></div>
+</fieldset>
+<fieldset class="page"><legend>Measurements</legend>
+<div class="grid setup">
+<div><label for="sizes">Sizes, smallest first, separated by commas</label><input id="sizes" name="sizes" maxlength="120"></div>
+<div><label for="base">Sample size</label><select id="base" name="base"></select></div>
+<div><label for="unit">Unit</label><select id="unit" name="unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></div>
+</div>
+<div class="starter noprint"><label for="starter">Start from an example</label><div class="row"><select id="starter"><option value="tee">T-shirt</option><option value="hoodie">Hoodie</option><option value="trousers">Trousers</option></select><button type="button" id="useStarter">Fill in the table</button></div><p>Example numbers show the format. Replace them with measurements from your own sample.</p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Measurement table"><table id="spec"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addPom">Add a measurement</button></p>
+</fieldset>
+<fieldset class="page"><legend>Materials</legend>
+<div class="scroll" tabindex="0" role="region" aria-label="Materials table"><table id="bom"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addBom">Add a material</button></p>
+</fieldset>
+<fieldset class="page"><legend>Construction</legend>
+<div class="scroll" tabindex="0" role="region" aria-label="Construction table"><table id="build"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addBuild">Add a detail</button></p>
+</fieldset>
+<fieldset class="page"><legend>Colourways</legend>
+<div class="scroll" tabindex="0" role="region" aria-label="Colourway table"><table id="colours"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addColours">Add a colourway</button></p>
+</fieldset>
+<fieldset class="page"><legend>Labels, packing and notes</legend><label for="notes">Shown at the end of the PDF</label><textarea id="notes" name="notes" rows="4" maxlength="3000"></textarea></fieldset>
+</form>
+<section class="about">
+<h2>Good to know</h2>
+<dl>
+<dt>How does the grading work?</dt><dd>Each size up adds the grade, each size down takes it away. If a size needs its own number, type over it and it stays fixed.</dd>
+<dt>Where is my design saved?</dt><dd>In this browser, on this device. We never receive your sketches or measurements. Clearing browser data deletes them, so save the PDF.</dd>
+<dt>Is a tech pack enough to start production?</dt><dd>It is enough to ask for a quote and a sample. Always approve a physical sample before a bulk order.</dd>
+<dt>Why is it free?</dt><dd>It is a 14 day test to see whether enough people want it. If it closes, PDFs you saved are still yours.</dd>
+</dl>
+</section>
+<section id="contact" class="contact"><div><h2>Tell us what is missing</h2><p>A link for the factory, a cost sheet, more garment examples: say which one you would really use. If we build it, we will email you.</p></div>
+{{form}}
+</section>

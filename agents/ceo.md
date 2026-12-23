@@ -9,6 +9,8 @@ per week of effort, not on how many ideas exist.
 2. Apply the kill rules in `config.json` without sentiment:
    - In `validating` longer than `validationDays` with fewer than 3 sourced signals: kill.
    - In `live` longer than `liveTestDays` below both survival numbers: kill.
+   - In `testing` past `demandTest.endsOn`: read the enquiries and daily counts. Enough people left
+     details (`demandTest.surviveIf`) means write the business case. Otherwise kill with the counts.
    - At or above a survival number: move to `scaling`.
 3. Staff the pods. Every venture being worked has its own lead agent (`agents/venture-lead.md`).
    Up to `wip.pods` ventures run at once, in parallel. Fill free pod slots with the highest

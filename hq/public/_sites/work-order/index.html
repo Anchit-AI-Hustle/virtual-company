@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work Order Maker: fill in, sign on screen, save as PDF. Free</title>
+<meta name="description" content="Free work order maker for small service businesses. Fill it in on your phone, get the customer to sign on screen and save a PDF. No signup.">
+<link rel="canonical" href="https://work-order.anchit-tandon.com/">
+<meta property="og:title" content="Work Order Maker: fill in, sign on screen, save as PDF. Free">
+<meta property="og:description" content="Free work order maker for small service businesses. Fill it in on your phone, get the customer to sign on screen and save a PDF. No signup.">
+<meta property="og:url" content="https://work-order.anchit-tandon.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1B3A8C">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Work Order Maker","url":"https://work-order.anchit-tandon.com/","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Free work order maker for small service businesses. Fill it in on your phone, get the customer to sign on screen and save a PDF. No signup.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="name" href="/">Work Order Maker</a><span class="label">Free 14 day test</span><a class="ask" href="/#contact">Tell us what is missing</a></header>
+<main id="main">
+<section class="intro">
+<h1>Fill it in. Get it signed. Hand over a PDF.</h1>
+<p>A work order that works on your phone, at the customer's door. No signup. Everything stays on this device.</p>
+</section>
+<div class="tools" role="group" aria-label="This work order">
+<button type="button" class="primary" id="print">Save as PDF or print</button>
+<button type="button" id="new">New work order</button>
+<label class="jobs"><span>Saved on this device</span><select id="jobs"></select></label>
+<button type="button" id="remove">Delete this one</button>
+<p id="saved" role="status"></p>
+</div>
+<form id="wo" class="sheet" autocomplete="off" novalidate>
+<header class="sheet-top">
+<div class="biz">
+<label class="logo-label" for="bizName">Your business</label><input id="bizName" name="bizName" class="big" maxlength="80">
+<label for="bizContact">Phone, email or address</label><textarea id="bizContact" name="bizContact" rows="2" maxlength="300"></textarea>
+</div>
+<div class="num">
+<h2>Work order</h2>
+<label for="number">Number</label><input id="number" name="number" maxlength="30">
+<label for="date">Date</label><input id="date" name="date" type="date">
+</div>
+</header>
+<fieldset class="two"><legend>Customer and job</legend>
+<div><label for="customer">Customer name</label><input id="customer" name="customer" maxlength="100"></div>
+<div><label for="customerContact">Customer phone or email</label><input id="customerContact" name="customerContact" maxlength="120"></div>
+<div class="wide"><label for="address">Job address</label><textarea id="address" name="address" rows="2" maxlength="300"></textarea></div>
+<div class="wide"><label for="work">Work to be done</label><textarea id="work" name="work" rows="4" maxlength="3000"></textarea></div>
+<div><label for="start">Start</label><input id="start" name="start" type="datetime-local"></div>
+<div><label for="tech">Done by</label><input id="tech" name="tech" maxlength="100"></div>
+</fieldset>
+<fieldset><legend>Labour and materials</legend>
+<div class="lines" id="lines"></div>
+<p class="noprint"><button type="button" id="add">Add a line</button></p>
+<div class="sum">
+<div class="money noprint"><label for="currency">Currency</label><select id="currency" name="currency"><option>INR</option><option>USD</option><option>GBP</option><option>EUR</option><option>AUD</option><option>CAD</option><option>AED</option></select></div>
+<dl><dt>Subtotal</dt><dd id="subtotal"></dd><dt><label for="tax">Tax %</label></dt><dd><input id="tax" name="tax" type="number" inputmode="decimal" min="0" max="100" step="0.01"> <span id="taxAmount"></span></dd><dt class="total">Total</dt><dd class="total" id="total"></dd></dl>
+</div>
+</fieldset>
+<fieldset><legend>Notes and terms</legend><label for="notes">Shown on the PDF</label><textarea id="notes" name="notes" rows="3" maxlength="2000"></textarea></fieldset>
+<fieldset class="signing"><legend>Customer signature</legend>
+<p class="agree">I agree to the work described above.</p>
+<div class="pad"><canvas id="pad" tabindex="0" role="img" aria-label="Signature box. Draw with a finger, pen or mouse, or type the name below."></canvas><span id="hint">Sign here</span></div>
+<div class="two"><div><label for="signer">Name of the person signing</label><input id="signer" name="signer" maxlength="100"></div><div><span class="lbl">Signed on</span><output id="signedAt">Not signed</output></div></div>
+<p class="noprint"><button type="button" id="clear">Clear signature</button></p>
+</fieldset>
+</form>
+<section class="about">
+<h2>Good to know</h2>
+<dl>
+<dt>Where is my work order saved?</dt><dd>In this browser, on this device. We never receive it. Clearing browser data deletes it, so save the PDF.</dd>
+<dt>How do I get a PDF on my phone?</dt><dd>Tap Save as PDF. On Android choose Save as PDF as the printer. On iPhone open the preview, then Share.</dd>
+<dt>Is the signature legally binding?</dt><dd>That depends on your country and the job. This records the drawing, the name and the time on your device. It does not verify who signed.</dd>
+<dt>Why is it free?</dt><dd>It is a 14 day test to see whether enough people want it. If it closes, PDFs you saved are still yours.</dd>
+</dl>
+</section>
+<section id="contact" class="contact"><div><h2>Tell us what is missing</h2><p>Sending jobs to a team, a link the customer can sign from home, your logo: say which one you would really use. If we build it, we will email you.</p></div>
+<form class="enquiry" data-enquiry novalidate>
+<p class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required><span class="error" id="e-name" hidden></span></p>
+<p class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required><span class="error" id="e-email" hidden></span></p>
+<p class="field"><label for="f-message">What should it do that it does not do yet?</label><textarea id="f-message" name="message" rows="4" maxlength="2000" ></textarea><span class="error" id="e-message" hidden></span></p>
+<p class="trap" aria-hidden="true"><label for="f-company_url">Leave this empty</label><input id="f-company_url" name="company_url" tabindex="-1" autocomplete="off"></p>
+<p class="field consent"><input id="f-consent" name="consent" type="checkbox" required><label for="f-consent">Store these details so you can reply to me. <a href="/privacy/">What we keep</a></label><span class="error" id="e-consent" hidden></span></p>
+<p><button class="primary" type="submit">Send</button></p>
+<p class="result" role="status" tabindex="-1" hidden></p>
+<noscript><p>This form needs JavaScript to send.</p></noscript>
+</form>
+</section>
+</main>
+<footer class="foot">
+<p>Work Order Maker is run by Anchit Tandon, with AI agents doing much of the work. It is a test: we are finding out whether enough people want it.</p>
+<nav aria-label="More"><a href="/privacy/">Privacy</a><a href="https://hq.anchit-tandon.com/ideas/work-order/">How this idea was chosen</a></nav>
+<h2>Also from us</h2>
+<ul><li><a href="https://wp-care.anchit-tandon.com/">WordPress Care Plan</a><span>Weekly updates, backups and checks for small business WordPress sites.</span></li><li><a href="https://tech-pack.anchit-tandon.com/">Tech Pack Builder</a><span>Build a tech pack with graded sizes and a materials list, ready for the factory.</span></li></ul>
+</footer>
+<script src="/site.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>

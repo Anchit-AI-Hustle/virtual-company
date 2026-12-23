@@ -6,7 +6,17 @@
   "compatibility_date": "2026-12-01",
   // Settings added in the Cloudflare dashboard (such as OWNER_PASSCODE) survive a deploy.
   "keep_vars": true,
-  "assets": { "directory": "./hq/public", "binding": "ASSETS" },
+  "assets": { "directory": "./hq/public", "binding": "ASSETS", "run_worker_first": true },
+  // Every address this Worker answers on. A deploy REPLACES the list on Cloudflare, so HQ must stay
+  // in it. Each product in sites/registry.mjs needs its own line. No other DNS record is touched.
+  "routes": [
+    { "pattern": "hq.anchit-tandon.com", "custom_domain": true },
+    { "pattern": "wp-care.anchit-tandon.com", "custom_domain": true },
+    { "pattern": "work-order.anchit-tandon.com", "custom_domain": true },
+    { "pattern": "tech-pack.anchit-tandon.com", "custom_domain": true }
+  ],
+  // At most 20 form posts or checks a minute from one visitor, per kind.
+  "ratelimits": [{ "name": "SITE_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }],
   "kv_namespaces": [{ "binding": "ANSWERS", "id": "37d118a65bda4b84ac4e264d722a3434" }],
   // The business database. Cloudflare creates it on the first deploy and keeps it linked by name.
   "d1_databases": [{ "binding": "DB", "database_name": "virtual-company-business" }],

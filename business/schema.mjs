@@ -106,7 +106,12 @@ const v1 = [
   `CREATE VIEW prospects AS SELECT d.*, c.name AS company, c.website, c.industry, c.location FROM deals d JOIN companies c ON c.id = d.company_id WHERE d.stage NOT IN ('New','Researched','Won','Lost')`
 ];
 
-export const MIGRATIONS = [v1];
+// Daily totals from the product sites. No personal data.
+const v2 = [
+  `CREATE TABLE IF NOT EXISTS site_counts (day TEXT NOT NULL, site TEXT NOT NULL, name TEXT NOT NULL, source TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, site, name, source))`
+];
+
+export const MIGRATIONS = [v1, v2];
 
 let ready = false;
 export function forgetMigrated() { ready = false; }

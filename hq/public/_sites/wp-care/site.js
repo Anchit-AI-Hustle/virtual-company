@@ -1,0 +1,40 @@
+// The enquiry form, and anonymous counts of a few actions. Shared by every product site.
+(function () {
+  'use strict';
+  window.countAction = function (name) {
+    fetch('/api/event', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: name }), keepalive: true }).catch(function () {});
+  };
+  var form = document.querySelector('[data-enquiry]');
+  if (!form) return;
+  var result = form.querySelector('.result'), button = form.querySelector('button[type="submit"]');
+  function showError(field, text) {
+    var input = form.elements[field], out = document.getElementById('e-' + field);
+    if (!input || !out) return false;
+    out.textContent = text; out.hidden = false;
+    input.setAttribute('aria-invalid', 'true'); input.setAttribute('aria-describedby', out.id); input.focus();
+    return true;
+  }
+  function clear() {
+    form.querySelectorAll('.error').forEach(function (e) { e.hidden = true; });
+    form.querySelectorAll('[aria-invalid]').forEach(function (e) { e.removeAttribute('aria-invalid'); e.removeAttribute('aria-describedby'); });
+    result.hidden = true;
+  }
+  function say(text, bad) { result.textContent = text; result.classList.toggle('bad', !!bad); result.hidden = false; }
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault(); clear();
+    var body = {};
+    Array.prototype.forEach.call(form.elements, function (i) { if (i.name) body[i.name] = i.type === 'checkbox' ? i.checked : i.value; });
+    if (!body.name.trim()) return showError('name', 'Enter your name.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email.trim())) return showError('email', 'Enter an email address like name@example.com.');
+    if (!body.consent) return showError('consent', 'Tick the box so we may store your details and reply.');
+    var label = button.textContent; button.disabled = true; button.textContent = 'Sending';
+    fetch('/api/enquiry', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (x.ok) { form.reset(); say('Sent. Your reference is ' + x.j.ref + '. We will reply by email.'); result.focus(); }
+        else if (!x.j.field || !showError(x.j.field, x.j.error)) say(x.j.error, true);
+      })
+      .catch(function () { say('Not sent: you seem to be offline. Your message is still here, so try again when you are connected.', true); })
+      .then(function () { button.disabled = false; button.textContent = label; });
+  });
+}());

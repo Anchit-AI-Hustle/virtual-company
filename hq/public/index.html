@@ -383,7 +383,7 @@
 (function () {
   var REPO = 'Anchit-AI-Hustle/virtual-company';
   var POLL_MS = 30000;
-  var STAGE_NAMES = { idea: 'Ideas', validating: 'Checking demand', validated: 'Demand proven', spec: 'Spec written', building: 'Building', qa: 'In testing', live: 'Live', scaling: 'Scaling', killed: 'Stopped' };
+  var STAGE_NAMES = { idea: 'Ideas', validating: 'Checking demand', validated: 'Demand proven', testing: '14 day test', spec: 'Spec written', building: 'Building', qa: 'In testing', live: 'Live', scaling: 'Scaling', killed: 'Stopped' };
   var STATE_WORDS = { working: 'Working on', done: 'Finished', blocked: 'Stuck on', idle: 'Idle' };
   var data = null, seen = {}, view = 'office', room = null, replaying = false;
 
@@ -810,9 +810,7 @@ if (res.status === 200) { given[n] = res.j.answer || { issue: n, answer: word, n
       p.appendChild(trail((data.ventureTrail || {})[v.id] || []));
       var links = el('p', 'links'), u = safeUrl(v.url);
       if (u) { var live = el('a', null, 'Open the live product'); live.href = u; live.rel = 'noopener'; live.target = '_blank'; links.appendChild(live); }
-      if (v.businessCase) { var bcl = el('a', null, 'Read the business case'); bcl.href = 'https://github.com/' + REPO + '/blob/main/' + v.businessCase.path; bcl.rel = 'noopener'; bcl.target = '_blank'; links.appendChild(bcl); }
-      if (v.sizing) { var szl = el('a', null, 'Read the sizing'); szl.href = 'https://github.com/' + REPO + '/blob/main/' + v.sizing.path; szl.rel = 'noopener'; szl.target = '_blank'; links.appendChild(szl); }
-      if (v.specPath) { var s = el('a', null, 'Read the spec'); s.href = 'https://github.com/' + REPO + '/blob/main/' + v.specPath; s.rel = 'noopener'; s.target = '_blank'; links.appendChild(s); }
+      [['Open the full page', ''], ['Read the case study', 'case-study/']].forEach(function (x) { var pg = el('a', null, x[0]); pg.href = '/ideas/' + v.id + '/' + x[1]; links.appendChild(pg); });
       p.appendChild(links);
     });
   }

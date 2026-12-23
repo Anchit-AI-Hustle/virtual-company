@@ -98,6 +98,14 @@ function validate(dir) {
       const ev = Array.isArray(v.evidence) ? v.evidence.filter((e) => e && e.claim && isUrl(e.url)) : [];
       if (ev.length < 3) err('evidence', `${tag}: needs 3 pieces of evidence with source links before it counts as validated`);
     }
+    // A free 14 day demand test before the business case: only with the owner's own approval.
+    if (v.demandTest) {
+      const t = v.demandTest, rule = config.demandTest || {}, a = approvals.find((x) => x.id === t.approvalId);
+      if (t.approvalId !== rule.approvalId || !a || a.status !== 'approved' || a.decidedBy !== 'owner') err('test', `${tag}: a demand test needs the owner approval ${rule.approvalId}`);
+      if (!(Number.isInteger(t.days) && t.days >= 1 && t.days <= rule.maxDays)) err('test', `${tag}: a demand test runs at most ${rule.maxDays} days`);
+      if (t.startedOn && !(Date.parse(t.endsOn) - Date.parse(t.startedOn) === t.days * 864e5)) err('test', `${tag}: endsOn must be ${t.days} days after startedOn`);
+    }
+    if (v.stage === 'testing' && !(v.demandTest && v.demandTest.startedOn)) err('test', `${tag}: testing needs a demandTest with startedOn`);
     if (at(v.stage) >= at('spec')) {
       if (!v.specPath || !fs.existsSync(path.join(dir, v.specPath))) err('spec', `${tag}: spec file missing`);
     }
@@ -127,6 +135,12 @@ function validate(dir) {
       if (!log.some((e) => e.agent === 'sizing' && e.ventureId === v.id && e.kind === 'done')) err('sizing', `${tag}: the sizing must be done and logged by the sizing agent`);
       if (!verdict('ceo')) err('review', `${tag}: no spec before the CEO's go decision on the business case, logged by ceo`);
     }
+    if (v.stage === 'testing') {
+      const liveUrl = `https://${v.id}.${config.domain}`, q = verdict('qa');
+      if (v.url !== liveUrl) err('test', `${tag}: a running test needs its live url ${liveUrl}`);
+      if (!q || q.consoleErrors !== 0 || q.url !== liveUrl || ![390, 820, 1440].every((w) => (q.viewports || []).includes(w))) err('test', `${tag}: a test runs only after QA passed ${liveUrl} at 390, 820 and 1440 px with zero console errors`);
+      for (const r of (config.demandTest || {}).reviews || []) if (!verdict(r)) err('test', `${tag}: a test runs only after the ${r} review passes`);
+    }
     if (at(v.stage) >= at('building') && !verdict('product')) err('review', `${tag}: cannot be built before the product review of its spec passes`);
     if (at(v.stage) >= at('live')) {
       const liveUrl = `https://${v.id}.${config.domain}`;
@@ -147,7 +161,7 @@ function validate(dir) {
 
   const active = ventures.filter((v) => ACTIVE.includes(v.stage)).length;
   if (active > config.wip.pods) err('wip', `${active} ventures being worked at once, limit is ${config.wip.pods} pods`);
-  const liveTests = ventures.filter((v) => v.stage === 'live').length;
+  const liveTests = ventures.filter((v) => v.stage === 'live' || v.stage === 'testing').length;
   if (liveTests > config.wip.liveTests) err('wip', `${liveTests} ventures in live test, limit is ${config.wip.liveTests}`);
   const openIdeas = ventures.filter((v) => v.stage === 'idea').length;
   if (openIdeas > config.wip.openIdeas) err('wip', `${openIdeas} open ideas, limit is ${config.wip.openIdeas}`);
@@ -173,7 +187,7 @@ function validate(dir) {
     if (!fs.statSync(path.join(vdir, id)).isDirectory()) continue;
     const v = ventures.find((x) => x.id === id);
     if (!v) err('approved-only', `ventures/${id}/ has code but no venture file`);
-    else if (v.stage !== 'killed' && at(v.stage) < at('building')) err('approved-only', `ventures/${id}/ has code before the idea was approved for building (stage ${v.stage})`);
+    else if (v.stage !== 'killed' && at(v.stage) < at('building') && !v.demandTest) err('approved-only', `ventures/${id}/ has code before the idea was approved for building (stage ${v.stage})`);
   }
   // WhatsApp outbox: plain messages to the owner, sent by the whatsapp workflow.
   const odir = path.join(dir, 'company', 'outbox');

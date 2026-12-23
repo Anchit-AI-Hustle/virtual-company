@@ -27,6 +27,15 @@ Use the Vercel tools, team id `team_yC0I2xlKsitxFcfizef9EDQl`. Never guess ids.
    `vercelProjectId` on the venture. Hand to QA for the live check, which must record the
    live URL in its review.
 
+## Demand tests and the service site
+
+These cost nothing to host: the HQ Worker serves them by address. To add one, put its pages in
+`ventures/<id>/`, add it to `sites/registry.mjs` and to `routes` in `wrangler.jsonc`, run
+`npm run build:sites` and push. The demand test needs `demandTest` on the venture with the owner
+approval named in `config.demandTest`. When the live URL passes QA, security and legal, set the stage to
+`testing`, the `url`, and `startedOn` and `endsOn` 14 days apart. When it ends, remove the site from
+the registry and `routes` in the same cycle unless the CEO moved it on. Enquiries are in the KV store under `leads/`.
+
 ## Every cycle
 
 HQ is a Cloudflare Worker (`virtual-company`) that Cloudflare builds on every push to main. After a
