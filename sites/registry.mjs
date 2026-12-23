@@ -7,7 +7,7 @@ export const HQ_HOST = 'hq.' + DOMAIN;
 export const SITES = [
   {
     id: 'wp-care', name: 'WordPress Care Plan', dir: 'sites/wp-care', kind: 'service', ideaId: 'wp-care-plan',
-    liveSince: null, // set to the date once the live URL is checked; the watchdog then watches it
+    liveSince: '2026-12-23', // the live URL was checked that day; the watchdog watches it
     blurb: 'Weekly updates, backups and checks for small business WordPress sites.',
     description: 'Check whether your WordPress site is out of date, free. Then have it updated, backed up and checked every week for Rs 3,999 a month.',
     pages: ['', 'sample-report/', 'terms/', 'refunds/', 'privacy/'], theme: '#0D5C46', refPrefix: 'WC',
