@@ -1,0 +1,16 @@
+[
+  {
+    "at": "2026-12-23T17:12:49.145Z",
+    "agent": "qa",
+    "action": "Passed the qa review: Real browser run against https://tech-pack.anchit-tandon.com at commit 40cd58c, GitHub Actions run 51390788399: the main task was completed at 390, 820 and 1440 px, with no console errors from the product. A test enquiry sent earlier the same day reached the customer records. Analytics scripts added by Cloudflare are left out of the error count.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-23T17:20:15.189Z",
+    "agent": "qa",
+    "action": "Passed the qa review: Independent QA by Ishaan (qa), live https://tech-pack.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment, waitlist or user-count claims, no dashes. Core flow at 390 px: empty state, T-shirt example fills 8 rows, grading correct (grade 3 from M=53 gives 47/50/53/56/59, negative grade grades down, typed size override stays fixed), letters in grade fall back to 0 safely, sizes list capped at 14, empty sizes keeps previous sizes, cm to inches converts, sketch upload shown and kept after reload, non-image file gives a clear error, style list persists, New style and two-tap delete work, Save as PDF calls print and the print layout gives a clean A4 landscape pack with sketch and the full graded table. Enquiry form: empty submit and bad email blocked by browser validation; simulated network failure (request intercepted, nothing sent) shows 'Not sent: you seem to be offline' and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: at 390 px the size columns sit in a horizontal scroll region (labelled, keyboard focusable) with no visible scroll hint; footer text links are 17 px tall.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  }
+]

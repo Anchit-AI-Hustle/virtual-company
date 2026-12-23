@@ -765,15 +765,105 @@ test('a phone signs in only after the owner types its number, once, within ten m
   assert.equal((await o.signIn(key)).status, 401, 'the key works once');
   assert.equal(o.rows("SELECT COUNT(*) n FROM audit_log WHERE action = 'access_created'")[0].n, 2);
 });
-test('a person who asks to be deleted is really gone: records, storage copy and audit log', async () => {
+// Every way a person's details get copied, then one deletion, then a search of the whole database.
+const PERSON = /zaphira|quibble|kumquat|xylofone|98765 ?00000/i;
+const person = (o, n = '1') => o.kv.set('leads/work-order/' + n, JSON.stringify({ ref: 'WO-ABC123', product: 'work-order', name: 'Zaphira Quibble', email: 'zaphira.quibble@gmail.com', message: 'Their site shows a kumquat xylofone broken today', consent: true, page: 'work-order.example.net', at: new Date(o.t).toISOString() }));
+const theirDeal = (o) => o.rows("SELECT * FROM deals WHERE title LIKE '%WO-ABC123%'")[0];
+const traces = (o) => {
+  const out = [];
+  for (const { name } of o.rows("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'"))
+    for (const r of o.rows('SELECT * FROM ' + name)) for (const [k, v] of Object.entries(r)) if (typeof v === 'string' && PERSON.test(v)) out.push(`${name}.${k}: ${v.slice(0, 120)}`);
+  for (const [k, v] of o.kv) if (!k.startsWith('backup/') && PERSON.test(k + v)) out.push('storage ' + k);
+  return out;
+};
+const done = async (p) => { const r = await p; assert.equal(r.status, 200, JSON.stringify(r.data)); return r.data; };
+
+test('deletion: the reference finds the record, and nothing is left after edits, a merge and weeks of reports', async () => {
   const o = await office();
-  o.kv.set('leads/wp-care/1', JSON.stringify({ ref: 'WC-ABC123', product: 'wp-care', name: 'Private Person', email: 'private.person@gmail.com', message: 'Call me', consent: true, page: 'wp-care.example.net', at: '2027-01-04T02:00:00Z' }));
-  await o.tick(2);
-  const deal = o.rows("SELECT * FROM deals WHERE title LIKE '%WC-ABC123%'")[0];
-  assert.ok(deal, 'the reference the visitor was given finds the record');
-  await saveRow(o.db, 'owner', 'contacts', deal.contact_id, { name: 'Private Person Renamed' });
-  await deleteRow(o.db, 'owner', 'companies', deal.company_id);
-  const left = JSON.stringify([await dump(o.db), [...o.kv.entries()].filter(([k]) => k.startsWith('leads'))]);
-  assert.doesNotMatch(left, /private\.?\s?person|Call me/i);
+  person(o); await o.tick(2);
+  const d = theirDeal(o);
+  assert.ok(d, 'the reference the visitor was given finds the record');
+  await o.tick(30, 60);
+  assert.ok(o.rows("SELECT 1 FROM reports WHERE body LIKE '%Zaphira%'").length, 'the test is only useful if a report quoted them');
+  await done(o.do('save', { entity: 'contacts', id: d.contact_id, row: { name: 'Someone Else', phone: '98765 00000' } }));
+  await done(o.do('save', { entity: 'deals', id: d.id, row: { title: 'Renamed' } }));
+  await done(o.do('save', { entity: 'interactions', row: { company_id: d.company_id, deal_id: d.id, kind: 'note', body: 'Zaphira called' } }));
+  const keep = (await done(o.do('save', { entity: 'companies', row: { name: 'Zaphira twin' } }))).id;
+  await done(o.do('merge', { keep, other: d.company_id }));
+  await done(o.do('remove', { entity: 'companies', id: keep }));
+  await o.tick(30, 60);
+  assert.deepEqual(traces(o), []);
   assert.ok(o.rows("SELECT 1 FROM audit_log WHERE action = 'deleted'").length, 'that it was deleted is still on record');
+});
+test('deletion: messages written, edited and sent, and a recorded reply, all go with the person', async () => {
+  const o = await office();
+  await upTo(o, 'approved');
+  person(o); await o.tick(3);
+  const d = theirDeal(o), before = o.rows('SELECT COUNT(*) n FROM messages')[0].n;
+  await done(o.do('draft_messages', { deal_id: d.id })); await o.tick(2);
+  let job; do { job = o.claim(); } while (job && job.kind !== 'draft_outreach');
+  assert.ok(job, 'the writing job was offered');
+  await o.submit(job, drafts(job.input.check)); await o.tick(2);
+  const m = o.rows("SELECT * FROM messages WHERE deal_id = ? AND step = 1 AND channel = 'email'", d.id)[0];
+  await done(o.do('edit_message', { id: m.id, body: m.body + ' Thank you Zaphira.' }));
+  const a = o.rows("SELECT id FROM approvals WHERE ref_id = ? AND status = 'pending'", m.id)[0];
+  await done(o.do('decide', { ids: [a.id], answer: 'approved' }));
+  await done(o.do('send_message', { id: m.id }));
+  await done(o.do('record_reply', { deal_id: d.id, body: 'Zaphira here, kumquat again, what is the price?' })); await o.tick(4);
+  await o.tick(30, 60);
+  await done(o.do('remove', { entity: 'companies', id: d.company_id }));
+  await o.tick(4, 60);
+  assert.deepEqual(traces(o), []);
+  assert.equal(o.rows('SELECT COUNT(*) n FROM messages')[0].n, before, 'nobody else lost a message');
+});
+test('deletion: other people keep their work, whatever words the deleted person used', async () => {
+  const o = await office();
+  await upTo(o, 'approved');
+  const lead = (n, ref, name, message) => o.kv.set('leads/work-order/' + n, JSON.stringify({ ref, product: 'work-order', name, email: `p${n}@gmail.com`, message, consent: true, page: 'work-order.example.net', at: new Date(o.t).toISOString() }));
+  lead('1', 'WO-AAAAA1', 'Asha', 'Hello'); lead('2', 'WO-BBBBB2', 'Asha Clinic', 'Our price page says hello and does not open'); lead('3', 'WO-CCCCC3', 'Care', 'Price');
+  await o.tick(3);
+  const deal = (ref) => o.rows('SELECT * FROM deals WHERE title LIKE ?', `%${ref}%`)[0];
+  const other = deal('WO-BBBBB2');
+  await done(o.do('draft_messages', { deal_id: other.id })); await o.tick(2);
+  const open = () => JSON.stringify(o.rows("SELECT id, title, status, input, output FROM tasks WHERE kind <> 'backup' ORDER BY id"));
+  const work = () => JSON.stringify([o.rows('SELECT id, payload FROM submissions ORDER BY id'), o.rows('SELECT * FROM opportunities ORDER BY id'), o.rows('SELECT id, subject, body FROM messages ORDER BY id')]);
+  const before = [open(), work()];
+  for (const ref of ['WO-AAAAA1', 'WO-CCCCC3']) await done(o.do('remove', { entity: 'companies', id: deal(ref).company_id }));
+  assert.deepEqual([open(), work()], before);
+  let job; do { job = o.claim(); } while (job && job.kind !== 'draft_outreach');
+  await o.submit(job, drafts(job.input.check)); await o.tick(2);
+  assert.ok(o.rows('SELECT 1 FROM messages WHERE deal_id = ?', other.id).length, 'the other person still gets an answer');
+});
+test('deletion: loose reminders and a note given with a shared "no" go too', async () => {
+  const o = await office();
+  await upTo(o, 'approved');
+  person(o);
+  o.kv.set('leads/work-order/2', JSON.stringify({ ref: 'WO-BBBBB2', product: 'work-order', name: 'Ravi Kumar', email: 'ravi@gmail.com', message: 'The contact form never sends anything', consent: true, page: 'work-order.example.net', at: new Date(o.t).toISOString() }));
+  await o.tick(3);
+  const d = theirDeal(o), r = o.rows("SELECT * FROM deals WHERE title LIKE '%WO-BBBBB2%'")[0];
+  for (const x of [d, r]) {
+    await done(o.do('draft_messages', { deal_id: x.id })); await o.tick(2);
+    let job; do { job = o.claim(); } while (job && job.kind !== 'draft_outreach');
+    await o.submit(job, drafts(job.input.check)); await o.tick(2);
+  }
+  const ids = o.rows("SELECT a.id FROM approvals a JOIN messages m ON m.id = a.ref_id WHERE a.status = 'pending' AND m.deal_id IN (?, ?)", d.id, r.id).map((x) => x.id);
+  await done(o.do('decide', { ids, answer: 'rejected', note: 'Zaphira wants a shorter, warmer note' })); await o.tick(1);
+  await done(o.do('save', { entity: 'todos', row: { title: 'Call Zaphira Quibble back' } }));
+  await done(o.do('remove', { entity: 'companies', id: d.company_id }));
+  await o.tick(4, 60);
+  assert.deepEqual(traces(o), []);
+  const again = o.rows("SELECT input FROM tasks WHERE idem_key LIKE 'redraft:%'").map((x) => x.input).join();
+  assert.match(again, /wants a shorter, warmer note/, 'the other person still gets the rewrite');
+  assert.ok(again.includes(r.id));
+  assert.equal(o.rows("SELECT COUNT(*) n FROM tasks WHERE status = 'ready' AND kind = 'draft_outreach' AND json_array_length(input, '$.deal_ids') = 0")[0].n, 0);
+});
+test('deletion: a client, an opt-out and a business we approached first are kept', async () => {
+  const o = await office();
+  await upTo(o, 'contacted');
+  const sent = o.rows("SELECT company_id FROM messages WHERE status = 'sent'")[0].company_id;
+  assert.equal((await o.do('remove', { entity: 'companies', id: sent })).status, 409);
+  person(o); await o.tick(2);
+  const d = theirDeal(o);
+  await done(o.do('save', { entity: 'consents', row: { company_id: d.company_id, channel: 'all', status: 'opted_out', basis: 'Asked by email' } }));
+  assert.equal((await o.do('remove', { entity: 'companies', id: d.company_id })).status, 409);
 });

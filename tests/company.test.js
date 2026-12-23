@@ -671,6 +671,8 @@ test('watchdog flags a live HQ page that is behind the repo', () => {
   const ids = (body) => assess(Object.assign({}, base, { hq: { status: 200, body } })).problems.map((p) => p.id);
   assert.deepStrictEqual(ids(page), []);
   assert.deepStrictEqual(ids('<main id="stage">Office v1</main>'), ['hq-page-behind']);
+  const edge = "<script>(function(){function c(){var b=1;d.innerHTML=\"window.__CF$cv$params={r:'a6'};\"}})();</script>";
+  assert.deepStrictEqual(ids(page + edge), [], 'Cloudflare bot script is not a stale page');
   const biz = (business) => assess(Object.assign({}, base, { hq: { status: 200, body: page }, business })).problems.map((p) => p.id);
   assert.deepStrictEqual(biz(null), []);
   assert.deepStrictEqual(biz({ ok: true, stuck: 0 }), []);

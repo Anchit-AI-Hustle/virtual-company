@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "No idea passed the screen this cycle; nothing to clear",
-  "ventureId": null,
-  "since": "2026-12-22T16:27:45.175Z"
+  "state": "done",
+  "task": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law.",
+  "ventureId": "work-order",
+  "since": "2026-12-23T17:18:29.793Z"
 }

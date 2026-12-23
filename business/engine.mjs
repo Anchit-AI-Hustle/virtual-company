@@ -123,7 +123,13 @@ export async function ingest(db, t = Date.now(), limit = 2) {
   for (const s of subs) {
     const task = await one(db, 'SELECT * FROM tasks WHERE id = ?', s.task_id);
     const refuse = async (msg, retry) => {
-      const st = [stmt(db, "UPDATE submissions SET status = 'rejected', error = ? WHERE id = ?", msg.slice(0, 2000), s.id), audit(db, s.agent, 'work_rejected', 'tasks', s.task_id, msg)];
+      const st = [stmt(db, "UPDATE submissions SET status = 'rejected', error = ? WHERE id = ?", msg.slice(0, 2000), s.id), audit(db, s.agent, 'work_rejected', 'tasks', s.task_id)];
+      // Messages written for someone who was deleted meanwhile are not kept either.
+      const late = parse(s.payload, null);
+      if (late && Array.isArray(late.drafts)) {
+        const known = new Set((await all(db, 'SELECT id FROM deals WHERE id IN (SELECT value FROM json_each(?))', JSON.stringify(late.drafts.map((d) => d && d.deal_id)))).map((r) => r.id));
+        if (late.drafts.some((d) => !d || !known.has(d.deal_id))) st.push(stmt(db, 'UPDATE submissions SET payload = ? WHERE id = ?', JSON.stringify({ ...late, drafts: late.drafts.filter((d) => d && known.has(d.deal_id)) }), s.id));
+      }
       if (retry) st.push(failTask(db, task, 'Result did not pass the checks: ' + msg, t));
       await db.batch(st);
       out.push({ task: s.task_id, ok: false, error: msg });
@@ -160,7 +166,7 @@ export async function runOneEdge(env, task, t = Date.now()) {
     await db.batch(st);
     return { task: got.id, ok: true };
   } catch (e) {
-    await db.batch([failTask(db, got, e.message, t), audit(db, got.agent, 'work_failed', 'tasks', got.id, e.message)]);
+    await db.batch([failTask(db, got, e.message, t), audit(db, got.agent, 'work_failed', 'tasks', got.id)]);
     return { task: got.id, ok: false, error: e.message };
   }
 }

@@ -810,5 +810,19 @@
     "action": "Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys.",
     "ventureId": null,
     "kind": "blocked"
+  },
+  {
+    "at": "2026-12-23T17:13:52.775Z",
+    "agent": "devops",
+    "action": "Started: Fix false HQ page-behind alert from Cloudflare bot script",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-23T17:14:06.170Z",
+    "agent": "devops",
+    "action": "HQ page-behind alert was a false positive: Cloudflare bot detection injects a script into the served page. Watchdog now strips it; live HQ matches repo",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
