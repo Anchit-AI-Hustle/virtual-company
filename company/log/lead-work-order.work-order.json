@@ -19,5 +19,26 @@
     "action": "Blocked: needs reviewers: research, sizing, ceo",
     "ventureId": "work-order",
     "kind": "blocked"
+  },
+  {
+    "at": "2026-12-23T02:19:08.109Z",
+    "agent": "lead-work-order",
+    "action": "Started: Demand test: build free labelled work order maker in ventures/work-order",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-23T02:22:09.608Z",
+    "agent": "lead-work-order",
+    "action": "Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF); self-checked in Playwright at 390, 820, 1440 px: 0 console errors, no horizontal overflow, keyboard reaches print, signature prints",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-23T02:22:23.579Z",
+    "agent": "lead-work-order",
+    "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
+    "ventureId": "work-order",
+    "kind": "blocked"
   }
 ]

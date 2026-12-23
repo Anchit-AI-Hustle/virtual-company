@@ -53,7 +53,7 @@
       "foundAt": "2026-11-28"
     }
   ],
-  "nextAction": "Put the free test live at https://work-order.anchit-tandon.com, run QA, security and legal checks on the live URL, then start the 14 days.",
+  "nextAction": "Built and tested in ventures/work-order, served by the HQ Worker, not Vercel. When HQ deploys from main again: run engineer, QA, security and legal checks on https://work-order.anchit-tandon.com, then set the stage to testing and start the 14 days.",
   "lead": {
     "name": "Riya",
     "color": "#8C4A2F",
