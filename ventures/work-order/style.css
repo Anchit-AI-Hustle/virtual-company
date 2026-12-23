@@ -61,5 +61,5 @@ output { display: block; min-height: 44px; line-height: 44px; }
   .sheet label, .lbl { margin-top: 4px; } .line .printed { margin: 0; }
   .line { grid-template-columns: 1fr 60px 90px 100px; padding: 3px 0; } .line .what { grid-column: auto; } .line .amount { min-height: 0; line-height: 1.6; } .line + .line label { position: absolute; left: -9999px; }
   .sum { display: block; } .sum dl { margin-left: auto; width: 270px; } .blank { display: none !important; }
-  fieldset { margin-top: 8px; padding-top: 8px; } .signing, .line, .sum { break-inside: avoid; } .pad { height: 90px; margin: 4px 0; border: 0; border-bottom: 1px solid var(--ink); } output { min-height: 0; line-height: 1.6; }
+  fieldset { margin-top: 8px; padding-top: 8px; } .signing, .line, .sum { break-inside: avoid; } .pad { height: 90px; margin: 4px 0; border: 0; border-bottom: 1px solid var(--ink); } .pad canvas { object-fit: contain; object-position: left center; } output { min-height: 0; line-height: 1.6; }
 }

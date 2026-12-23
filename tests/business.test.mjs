@@ -6,6 +6,8 @@ import { checkWork, classifyReply, scoreOpportunity, words, isHttpUrl } from '..
 import { nextRun, periodStart } from '../business/lib.mjs';
 import { AGENTS, CRITERIA, KINDS } from '../business/agents.mjs';
 import { numbers } from '../business/finance.mjs';
+import { saveRow, deleteRow } from '../business/crm.mjs';
+import { dump } from '../business/edge.mjs';
 
 const ok = (r) => { assert.equal(r.status, 200, JSON.stringify(r.data)); return r.data; };
 const no = (r, status, re) => { assert.equal(r.status, status, JSON.stringify(r.data)); if (re) assert.match(r.data.error, re); };
@@ -741,4 +743,16 @@ test('enquiries left by the product sites are moved into the pipeline once, bad 
   assert.match(o.rows('SELECT title FROM todos')[0].title, /Ravi/);
   assert.equal([...o.kv.keys()].filter((k) => k.startsWith('leads/')).length, 0);
   assert.equal([...o.kv.keys()].filter((k) => k.startsWith('leads-unreadable/')).length, 2);
+});
+test('a person who asks to be deleted is really gone: records, storage copy and audit log', async () => {
+  const o = await office();
+  o.kv.set('leads/wp-care/1', JSON.stringify({ ref: 'WC-ABC123', product: 'wp-care', name: 'Private Person', email: 'private.person@gmail.com', message: 'Call me', consent: true, page: 'wp-care.example.net', at: '2027-01-04T02:00:00Z' }));
+  await o.tick(2);
+  const deal = o.rows("SELECT * FROM deals WHERE title LIKE '%WC-ABC123%'")[0];
+  assert.ok(deal, 'the reference the visitor was given finds the record');
+  await saveRow(o.db, 'owner', 'contacts', deal.contact_id, { name: 'Private Person Renamed' });
+  await deleteRow(o.db, 'owner', 'companies', deal.company_id);
+  const left = JSON.stringify([await dump(o.db), [...o.kv.entries()].filter(([k]) => k.startsWith('leads'))]);
+  assert.doesNotMatch(left, /private\.?\s?person|Call me/i);
+  assert.ok(o.rows("SELECT 1 FROM audit_log WHERE action = 'deleted'").length, 'that it was deleted is still on record');
 });

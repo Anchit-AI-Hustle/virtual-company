@@ -120,7 +120,7 @@ async function event(request, env, site) {
   const body = await readJson(request, 500);
   if (!body || !EVENTS.includes(body.name)) return json(400, { error: 'Unknown event.' });
   if (await limited(env, request, 'event')) return json(429, { error: 'Too many.' });
-  await bump(env, site, body.name, 'page');
+  if (!isBot(request.headers.get('user-agent'))) await bump(env, site, body.name, 'page');
   return json(200, { ok: true });
 }
 

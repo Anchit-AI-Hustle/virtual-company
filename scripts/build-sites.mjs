@@ -37,7 +37,7 @@ ${field('message', f.message, 'textarea', '')}
 
 function privacy(site) {
   const stays = site.kind === 'test' ? `<h2>What stays on your device</h2>
-<p>Everything you type into the ${esc(site.name)}, including signatures and pictures, is saved in this browser only. It is never sent to us. Clearing your browser data deletes it, so save a PDF of anything you need to keep.</p>` : `<h2>The website check</h2>
+<p>Everything you type into the ${esc(site.name)}, including ${site.keeps}, is saved in this browser only. It is never sent to us. Clearing your browser data deletes it, so save a PDF of anything you need to keep.</p>` : `<h2>The website check</h2>
 <p>When you check a website address, our server opens that public homepage once and reads the WordPress version it declares. We do not store the address.</p>`;
   return `<!--${JSON.stringify({ title: 'Privacy, ' + site.name, description: `What ${site.name} keeps about you, why, and how to have it deleted.` })}-->
 <article class="prose">
@@ -46,10 +46,11 @@ function privacy(site) {
 ${stays}
 <h2>If you send us a message</h2>
 <p>We store your name, email, ${site.form.phone ? 'phone, website address, ' : ''}message and the time you agreed, so we can reply. We do not sell it, share it for advertising or add you to a mailing list. It is stored on Cloudflare, which hosts this site.</p>
+<p>We keep it until you ask us to delete it. A message our system cannot read is set aside and deleted after 90 days.</p>
 <h2>Counting visits</h2>
 <p>We count how many times each page is opened, roughly where the visit came from (for example Google) and a few actions such as saving a PDF. These are daily totals. There are no cookies, no visitor profiles, and your IP address is not saved with them.</p>
 <h2>Seeing or deleting your details</h2>
-<p>Send a message through <a href="/#contact">the form</a> with the reference you were given and say what you want: a copy, a correction or deletion.</p>
+<p>Send a message through <a href="/#contact">the form</a> with the reference you were given and say what you want: a copy, a correction or deletion. When we delete your details they leave our records, and they leave our backups 30 days later.${site.kind === 'service' ? ' If you became a client, we keep the proposal, invoice and payment records, because the accounts need them. If you asked us never to contact you, we keep that request so we can respect it.' : ''}</p>
 </article>`;
 }
 
@@ -85,7 +86,7 @@ ${body}
 </main>
 <footer class="foot">
 <p>${esc(site.name)} is run by Anchit Tandon, with AI agents doing much of the work.${ctx.label ? ' It is a test: we are finding out whether enough people want it.' : ''}</p>
-<nav aria-label="More"><a href="/privacy/">Privacy</a><a href="https://${HQ_HOST}/ideas/${site.ideaId}/">How this idea was chosen</a></nav>
+<nav aria-label="More">${site.pages.includes('terms/') ? '<a href="/terms/">Terms</a><a href="/refunds/">Cancellation and refunds</a><a href="/#contact">Contact</a>' : ''}<a href="/privacy/">Privacy</a><a href="https://${HQ_HOST}/ideas/${site.ideaId}/">How this idea was chosen</a></nav>
 <h2>Also from us</h2>
 <ul>${others.map((o) => `<li><a href="${urlOf(o)}">${esc(o.name)}</a><span>${esc(o.blurb)}</span></li>`).join('')}</ul>
 </footer>

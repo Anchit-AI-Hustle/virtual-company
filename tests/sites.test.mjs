@@ -260,3 +260,13 @@ test('a test site closes itself when its time is up', () => {
   assert.equal(testOver(care, Date.parse('2030-01-01')), false, 'the paid service has no end date');
   assert.equal(read('sites/windows.mjs'), testWindows(root), 'sites/windows.mjs matches the venture files');
 });
+
+test('the paid plan shows the terms and refund rules a buyer and Razorpay need', () => {
+  const read = (p) => fs.readFileSync(new URL('../hq/public/_sites/wp-care/' + p, import.meta.url), 'utf8');
+  for (const p of ['terms/index.html', 'refunds/index.html', 'privacy/index.html', 'index.html']) assert.match(read(p), /href="\/refunds\/"/, p + ' links to refunds');
+  assert.match(read('refunds/index.html'), /within 7 days of your first payment/);
+  assert.match(read('refunds/index.html'), /within 48 hours and settle it within one month/);
+  assert.match(read('terms/index.html'), /Rs 3,999 a month/);
+  assert.match(read('index.html'), /in full, within 7 days/);
+  assert.match(read('privacy/index.html'), /30 days later/);
+});
