@@ -9,7 +9,7 @@
   "ifNo": "HQ stays on its 11 Dec page, the business system and its database never start, and the WordPress Care Plan lane cannot draft anything.",
   "urgent": true,
   "costINR": 0,
-  "status": "pending",
+  "status": "approved",
   "createdAt": "2026-12-23T02:17:14.936Z",
   "options": [
     {
@@ -37,5 +37,12 @@
       "basis": "The session has no Cloudflare API token or build-settings tool (the Cloudflare MCP here lists workers and D1 only), and creating a token needs his login."
     }
   ],
-  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/35"
+  "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/35",
+  "decidedBy": "owner",
+  "decidedAt": "2026-12-23T02:33:52.000Z",
+  "answer": "Yes, switch to main, previews off (decision card in the project chat)",
+  "carriedOut": {
+    "at": "2026-12-23T06:54:42.000Z",
+    "result": "On Cloudflare the production branch of the Worker virtual-company is now main and preview builds are off. Both were saved and read back on the settings page. Whether the first build from main went live is checked separately."
+  }
 }
