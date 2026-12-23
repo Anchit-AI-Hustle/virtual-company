@@ -102,6 +102,7 @@ function validate(dir) {
     if (v.demandTest) {
       const t = v.demandTest, rule = config.demandTest || {}, a = approvals.find((x) => x.id === t.approvalId);
       if (t.approvalId !== rule.approvalId || !a || a.status !== 'approved' || a.decidedBy !== 'owner') err('test', `${tag}: a demand test needs the owner approval ${rule.approvalId}`);
+      if (!v.screen) err('test', `${tag}: a demand test needs the sourced idea screen first`);
       if (!(Number.isInteger(t.days) && t.days >= 1 && t.days <= rule.maxDays)) err('test', `${tag}: a demand test runs at most ${rule.maxDays} days`);
       if (!t.startedOn && !Number.isFinite(Date.parse(t.launchBy))) err('test', `${tag}: a test that has not started needs a launchBy date`);
       if (t.startedOn && Date.parse(t.startedOn) > Date.now() + 36e5) err('test', `${tag}: startedOn is in the future`);

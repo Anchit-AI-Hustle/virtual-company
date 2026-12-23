@@ -68,6 +68,8 @@ Demand alone is not a business. Before any spec is written, you, not the venture
 9. Options: proceed, pivot (to what exactly), or stop, one line each.
 10. Scorecard: 1 to 5 each for pain, willingnessToPay, marketSize, distribution,
     competitionGap, speedToRevenue, recurringRevenue, with one line of reasoning each.
+    After a demand test (ap-company-6), distribution is scored from its measured search
+    impressions, visits and uses, with where each number came from; with no source, write null.
 11. Recommendation: go, pivot or no-go.
 12. Sources.
 

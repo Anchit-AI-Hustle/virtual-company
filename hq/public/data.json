@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T02:08:43.907Z",
+  "builtAt": "2026-12-23T02:20:05.659Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -481,7 +481,49 @@
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/4"
     }
   ],
-  "approvals": [],
+  "approvals": [
+    {
+      "id": "ap-company-12",
+      "ventureId": null,
+      "type": "account",
+      "title": "Fix two Cloudflare build settings so HQ and the business system deploy",
+      "ask": "In the Cloudflare dashboard for the Worker virtual-company, set the build command to node scripts/build-hq.js and the deploy command to npx wrangler deploy, then retry the latest build",
+      "why": "Every Cloudflare build of HQ has failed since 11 Dec 2026 (check Workers Builds: virtual-company on each commit since 7e9c995). The live HQ page is the 11 Dec copy, the business database virtual-company-business was never created (Cloudflare lists no D1 database), so the business queue, the WordPress Care Plan drafts you approved and the /business screens cannot run. The build log of 8b8bd7e shows the dashboard build command writes an old stub over wrangler.jsonc and the deploy command is wrangler preview, which stops with missing a previews block (docs/feature-audit.md).",
+      "youDo": "Whether you will change those two Cloudflare build settings (build command node scripts/build-hq.js, deploy command npx wrangler deploy) and retry the build. Approve once done; the agents then confirm HQ and the business system are live. Say no to keep HQ on its 11 Dec page.",
+      "ifNo": "HQ stays on its 11 Dec page, the business system and its database never start, and the WordPress Care Plan lane cannot draft anything.",
+      "urgent": true,
+      "costINR": 0,
+      "status": "pending",
+      "createdAt": "2026-12-23T02:17:14.936Z",
+      "options": [
+        {
+          "option": "Do nothing for now: leave HQ on the 11 Dec page and the business system offline",
+          "realism": 5,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "Nothing changes; the service lane cannot draft or deliver, so no honest profit number."
+        },
+        {
+          "option": "Owner changes the two build settings in the Cloudflare dashboard and retries the build",
+          "realism": 3,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "Fix named in docs/feature-audit.md from the build log of 8b8bd7e; wrangler deploy --dry-run passes on main. Realism 3 because build settings need his Cloudflare login. No client has paid yet, so no honest profit figure."
+        },
+        {
+          "option": "Agents deploy the Worker themselves from the work session",
+          "realism": 1,
+          "profitINR12m": null,
+          "costINR": 0,
+          "reversible": true,
+          "basis": "The session has no Cloudflare API token or build-settings tool (the Cloudflare MCP here lists workers and D1 only), and creating a token needs his login."
+        }
+      ],
+      "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/35"
+    }
+  ],
   "answered": [
     {
       "id": "ap-company-11",
@@ -498,7 +540,10 @@
       "status": "approved",
       "decidedAt": "2026-12-22T16:35:24.987Z",
       "ownerNote": null,
-      "carriedOut": null,
+      "carriedOut": {
+        "at": "2026-12-23T02:17:14.936Z",
+        "result": "CLAUDE.md, agents/devops.md, agents/venture-lead.md and agents/research.md now allow one free, labelled demand-test tool live for at most 14 days before the business case after engineer, qa, security and legal reviews; scripts/validate.js enforces it with a test, the watchdog checks a live test like a product, and work-order was restarted as the first demand test with lead Riya. Its release waits on hosting: Vercel says the account is blocked and Cloudflare builds fail (ap-company-12)."
+      },
       "issueUrl": "https://github.com/Anchit-AI-Hustle/virtual-company/issues/21"
     }
   ],
@@ -1698,16 +1743,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods stay empty: 13 fresh niches screened, 0 passed (7 already served by free tools, 5 with page one held by vendors). Not staffing ideas that fail the screen; top unblock remains owner answer on #21",
-      "since": "2026-12-22T16:27:44.163Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12",
+      "since": "2026-12-23T02:17:52.476Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-22T16:27:43.972Z",
-        "action": "Pods stay empty: 13 fresh niches screened, 0 passed (7 already served by free tools, 5 with page one held by vendors). Not staffing ideas that fail the screen; top unblock remains owner answer on #21"
+        "at": "2026-12-23T02:17:52.476Z",
+        "action": "Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12"
       },
-      "actions": 228
+      "actions": 231
     },
     {
       "id": "ops",
@@ -1717,16 +1762,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Filed ap-company-11: owner to approve WordPress Care Plan price and channel (#33)",
-      "since": "2026-12-22T16:27:44.237Z",
+      "state": "done",
+      "task": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)",
+      "since": "2026-12-23T02:17:52.133Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:27:44.059Z",
-        "action": "Filed ap-company-11: owner to approve WordPress Care Plan price and channel (#33)"
+        "at": "2026-12-23T02:17:52.133Z",
+        "action": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)"
       },
-      "actions": 348
+      "actions": 350
     },
     {
       "id": "research",
@@ -1755,16 +1800,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "No live venture counts to read",
-      "since": "2026-12-22T16:27:44.380Z",
+      "state": "done",
+      "task": "Books checked: no live venture, so no counts to read",
+      "since": "2026-12-23T02:17:52.245Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-11-30T13:12:15.834Z",
-        "action": "No live venture counts to read"
+        "at": "2026-12-23T02:17:52.245Z",
+        "action": "Books checked: no live venture, so no counts to read"
       },
-      "actions": 24
+      "actions": 25
     },
     {
       "id": "sizing",
@@ -1870,15 +1915,15 @@
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
       "state": "blocked",
-      "task": "Vercel fair use block (402) stops all deploys; waiting on owner, issue #32",
-      "since": "2026-12-22T16:13:27.071Z",
+      "task": "HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys.",
+      "since": "2026-12-23T02:17:52.083Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:13:27.071Z",
-        "action": "Blocked: Vercel fair use block (402) stops all deploys; waiting on owner, issue #32"
+        "at": "2026-12-23T02:17:52.083Z",
+        "action": "Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys."
       },
-      "actions": 121
+      "actions": 123
     },
     {
       "id": "security",
@@ -1888,16 +1933,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan: no keys or tokens found in tracked files",
-      "since": "2026-12-22T16:27:44.834Z",
+      "state": "done",
+      "task": "Secret scan of the repo: no keys or tokens found",
+      "since": "2026-12-23T02:17:52.195Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:13:26.948Z",
-        "action": "Secret scan: no keys or tokens found in tracked files"
+        "at": "2026-12-23T02:17:52.195Z",
+        "action": "Secret scan of the repo: no keys or tokens found"
       },
-      "actions": 153
+      "actions": 154
     },
     {
       "id": "growth",
@@ -1945,16 +1990,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No live ventures, no customer messages to handle",
-      "since": "2026-12-22T16:27:45.044Z",
+      "state": "done",
+      "task": "No live product, no customer messages to handle",
+      "since": "2026-12-23T02:17:52.336Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-01T09:12:22.753Z",
-        "action": "No live ventures, no customer messages to handle"
+        "at": "2026-12-23T02:17:52.336Z",
+        "action": "No live product, no customer messages to handle"
       },
-      "actions": 33
+      "actions": 34
     },
     {
       "id": "finance",
@@ -1964,16 +2009,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0",
-      "since": "2026-12-22T16:27:45.111Z",
+      "state": "done",
+      "task": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json",
+      "since": "2026-12-23T02:17:52.292Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:27:44.015Z",
-        "action": "Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0"
+        "at": "2026-12-23T02:17:52.292Z",
+        "action": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json"
       },
-      "actions": 68
+      "actions": 69
     },
     {
       "id": "legal",
@@ -3124,6 +3169,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-23T02:17:52.384Z",
+        "agent": "ceo",
+        "action": "Carried out ap-company-6: added the 14 day demand test rule and restarted work-order as the first demand test with lead Riya"
+      },
+      {
         "at": "2026-11-27T21:47:37.495Z",
         "agent": "ceo",
         "action": "No-go on work-order: case scores below the 24 of 35 bar with distribution 2; free tiers already cover the paid gap and page one is held by high authority vendors and template sites. Killed."
@@ -3161,6 +3211,83 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-23T02:17:52.476Z",
+      "agent": "ceo",
+      "action": "Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.435Z",
+      "agent": "ceo",
+      "action": "Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is fixed",
+      "ventureId": null,
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-23T02:17:52.384Z",
+      "agent": "ceo",
+      "action": "Carried out ap-company-6: added the 14 day demand test rule and restarted work-order as the first demand test with lead Riya",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.336Z",
+      "agent": "support",
+      "action": "No live product, no customer messages to handle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.292Z",
+      "agent": "finance",
+      "action": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.245Z",
+      "agent": "data",
+      "action": "Books checked: no live venture, so no counts to read",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.195Z",
+      "agent": "security",
+      "action": "Secret scan of the repo: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.133Z",
+      "agent": "ops",
+      "action": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:17:52.083Z",
+      "agent": "devops",
+      "action": "Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys.",
+      "ventureId": null,
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-23T02:12:22.664Z",
+      "agent": "devops",
+      "action": "Started: Platform health: HQ page behind, missed cycle",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-23T02:12:22.615Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
     {
       "at": "2026-12-22T16:27:44.059Z",
       "agent": "ops",
@@ -3643,84 +3770,7 @@
       "action": "Secret scan 17:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:12:36.846Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T16:13:48.764Z",
-      "agent": "ops",
-      "action": "Closed the cycle: agents idle, check passing",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:37.439Z",
-      "agent": "ceo",
-      "action": "Pods stay empty: none of 5 freshly screened ideas cleared ap-company-7 page one or the free tool check; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:37.385Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 16:20 UTC), 0 passed, no volume lookups spent. School report card software (India): school ERP vendors (schoolites.com/student-report-card-software, skolaro.com, openeducat.org, classonapp.com), Capterra India x4, IndiaMART x2, Slashdot, 2 of 10 weak, fails ap-company-7. Construction labour attendance app (India): free Play Store and App Store apps do the job end to end (play.google.com/store/apps/details?id=com.msm.WorkPe, apps.apple.com/in/app/the-hajiri-app/id1470437130) beside Powerplay (getpowerplay.in/labour-management/), fails freeGap. Electrical estimating software (US): Capterra, ServiceTitan, Software Advice, G2, SourceForge, Slashdot (capterra.com/electrical-estimating-software/), 0 of 10 weak, fails. Solar proposal software (India): SurgePV, SourceForge, Capterra India, G2 and installer vendor blogs (surgepv.com/best-solar-software/proposal-india), 0 of 10 weak, fails. Veterinary clinic software (India): Capterra India fills page one (capterra.in/directory/30617/veterinary/software), 0 of 10 weak, fails",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:37.332Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): school report card software (India), construction labour attendance app (India), electrical estimating software (US), solar proposal software (India), veterinary clinic software (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T16:13:05.753Z",
-      "agent": "ops",
-      "action": "Standup 16:15 UTC: health ok, no platform-alert or owner-chat issue, watchdog ran 16:09 UTC, check passing, pods empty; Research screens fresh ideas",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:05.706Z",
-      "agent": "finance",
-      "action": "Books 16:15 UTC: no live venture, confirmed revenue Rs 0, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:05.659Z",
-      "agent": "devops",
-      "action": "No live products to check: all ventures killed; watchdog.js all checks passed (HQ 200, data 200, CI success)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:05.606Z",
-      "agent": "security",
-      "action": "Secret scan 16:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files outside logs",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T16:13:01.839Z",
-      "agent": "security",
-      "action": "Started: Scan the repo for secrets",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T16:12:47.799Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1443
+  "logTotal": 1454
 }

@@ -796,5 +796,19 @@
     "action": "Blocked: Vercel fair use block (402) stops all deploys; waiting on owner, issue #32",
     "ventureId": null,
     "kind": "blocked"
+  },
+  {
+    "at": "2026-12-23T02:12:22.664Z",
+    "agent": "devops",
+    "action": "Started: Platform health: HQ page behind, missed cycle",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-23T02:17:52.083Z",
+    "agent": "devops",
+    "action": "Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys.",
+    "ventureId": null,
+    "kind": "blocked"
   }
 ]
