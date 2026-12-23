@@ -1,0 +1,6 @@
+{
+  "role": "security",
+  "passed": true,
+  "at": "2026-12-23T17:12:49.194Z",
+  "notes": "Independent review of https://tech-pack.anchit-tandon.com on 23 Dec 2026 (commit a85041a): nothing typed into the tool is sent, enquiries are checked, size limited and rate limited, and they are stored privately. Live response headers were not read directly."
+}

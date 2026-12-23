@@ -84,13 +84,13 @@
     "color": "#946200",
     "trait": "Prices with proof from the market."
   },
-  "stage": "validated",
-  "stageSince": "2026-12-23T01:51:59.769Z",
+  "stage": "testing",
+  "stageSince": "2026-12-23T17:12:49.307Z",
   "createdAt": "2026-11-28T07:22:31.615Z",
-  "updatedAt": "2026-12-23T01:51:59.769Z",
+  "updatedAt": "2026-12-23T17:12:49.307Z",
   "priceINR": null,
   "specPath": null,
-  "url": null,
+  "url": "https://tech-pack.anchit-tandon.com",
   "metrics": {},
   "evidenceAgainst": [
     "Etsy templates sell at USD 8 to 17 one-time, so many buyers expect a one-off price far below Rs 500 a month (https://www.etsy.com/listing/1698863971).",
@@ -119,8 +119,8 @@
   "demandTest": {
     "approvalId": "ap-company-6",
     "days": 14,
-    "startedOn": null,
-    "endsOn": null,
+    "startedOn": "2026-12-23T17:12:49.307Z",
+    "endsOn": "2027-01-06T17:12:49.307Z",
     "surviveIf": "at least 20 different people leave their details through the form",
     "why": "The owner approved letting a free, labelled tool go live for 14 days before the business case. People already pay USD 8 to 20 for one tech pack file or credit pack, so there is a direct sale to be made if enough brands use the free tool. It needs no money upfront.",
     "launchBy": "2027-01-06T00:00:00.000Z"

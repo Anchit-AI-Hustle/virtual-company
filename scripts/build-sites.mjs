@@ -10,7 +10,7 @@ import { SITES, HQ_HOST, urlOf, hostOf } from '../sites/registry.mjs';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const rupees = (n) => 'Rs ' + n.toLocaleString('en-IN');
-const longDate = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const longDate = (iso) => new Date(iso.length === 10 ? iso + 'T00:00:00Z' : iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
 
 // What the 14 day test label says. The dates are known only once the test is really online.
 export function testLabel(venture) {

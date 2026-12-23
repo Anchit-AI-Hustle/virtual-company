@@ -59,13 +59,13 @@
     "color": "#8C4A2F",
     "trait": "Reads every support message twice."
   },
-  "stage": "validated",
-  "stageSince": "2026-12-23T01:51:59.769Z",
+  "stage": "testing",
+  "stageSince": "2026-12-23T17:12:49.307Z",
   "createdAt": "2026-11-21T17:20:02.768Z",
-  "updatedAt": "2026-12-23T01:51:59.769Z",
+  "updatedAt": "2026-12-23T17:12:49.307Z",
   "priceINR": null,
   "specPath": null,
-  "url": null,
+  "url": "https://work-order.anchit-tandon.com",
   "metrics": null,
   "killReason": null,
   "screen": {
@@ -109,8 +109,8 @@
   "demandTest": {
     "approvalId": "ap-company-6",
     "days": 14,
-    "startedOn": null,
-    "endsOn": null,
+    "startedOn": "2026-12-23T17:12:49.307Z",
+    "endsOn": "2027-01-06T17:12:49.307Z",
     "surviveIf": "at least 20 different people leave their details through the form",
     "why": "The owner approved letting a free, labelled tool go live for 14 days before the business case, and the approval names this idea as the strongest stopped one. The case scored 19 of 35 against a bar of 24: free rivals, slow revenue and reaching buyers all counted against it. The test checks the part nobody had measured, which is whether real people find it and want more. It needs no money upfront.",
     "launchBy": "2027-01-06T00:00:00.000Z"

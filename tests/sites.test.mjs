@@ -270,3 +270,10 @@ test('the paid plan shows the terms and refund rules a buyer and Razorpay need',
   assert.match(read('index.html'), /in full, within 7 days/);
   assert.match(read('privacy/index.html'), /30 days later/);
 });
+
+test('no page shows a broken date, and a running test says when it ends', () => {
+  const pages = fs.readdirSync('hq/public', { recursive: true }).filter((f) => f.endsWith('.html'));
+  assert.ok(pages.length > 40);
+  for (const f of pages) assert.doesNotMatch(fs.readFileSync(path.join('hq/public', f), 'utf8'), /Invalid Date|\bNaN\b|>undefined</, f);
+  for (const [id, w] of Object.entries(WINDOWS)) if (w.startedOn) assert.match(fs.readFileSync(`hq/public/_sites/${id}/index.html`, 'utf8'), /Free 14 day test, until \d{1,2} [A-Z][a-z]+ \d{4}/);
+});
