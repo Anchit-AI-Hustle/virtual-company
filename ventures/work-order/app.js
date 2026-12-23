@@ -1,311 +1,149 @@
+// Work Order Maker. Everything is kept in this browser's localStorage; nothing is uploaded.
 (function () {
   'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('wo'), linesBox = $('lines'), pad = $('pad'), pen = pad.getContext('2d'), job, unsaved = false;
+  var store = window.savedWork('work-orders-v1', function (j) {
+    j.lines = Array.isArray(j.lines) ? j.lines.filter(function (l) { return l && typeof l === 'object'; }) : [];
+    if (!j.lines.length) j.lines.push({});
+    j.strokes = Array.isArray(j.strokes) ? j.strokes.filter(function (k) { return Array.isArray(k) && k.length && k.every(Array.isArray); }) : [];
+    if (!/^[A-Z]{3}$/.test(j.currency || '')) j.currency = 'INR';
+    return j;
+  });
 
-  var form = document.getElementById('wo');
-  var linesEl = document.getElementById('lines');
-  var statusEl = document.getElementById('status');
-  var sheet = document.getElementById('sheet');
-  var canvas = document.getElementById('sig');
-  var ctx = canvas.getContext('2d');
-  var strokes = [];
-  var current = null;
-  var lineCount = 0;
-  var signedAt = null;
-
-  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
-
-  function num(v) {
-    var n = parseFloat(String(v).replace(/[^0-9.\-]/g, ''));
-    return isFinite(n) ? n : 0;
+  function today() { var d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+  function blank() {
+    var jobs = store.read().items, last = jobs[jobs.length - 1] || {};
+    var next = jobs.reduce(function (n, j) { var m = /^WO-(\d+)$/.exec(j.number || ''); return m ? Math.max(n, +m[1]) : n; }, 0) + 1;
+    return { id: 'j' + Date.now() + Math.random().toString(36).slice(2, 6), number: 'WO-' + String(next).padStart(3, '0'), date: today(), bizName: last.bizName || '', bizContact: last.bizContact || '', notes: last.notes || '', tax: last.tax || '', currency: last.currency || guessCurrency(), lines: [{}, {}], strokes: [] };
   }
-  function pad(n) { return (n < 10 ? '0' : '') + n; }
-  function today() {
-    var d = new Date();
-    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  function guessCurrency() {
+    var region = (navigator.language || '').split('-')[1];
+    return { US: 'USD', GB: 'GBP', AU: 'AUD', CA: 'CAD', AE: 'AED', IE: 'EUR', DE: 'EUR', FR: 'EUR', ES: 'EUR', IT: 'EUR', NL: 'EUR' }[region] || 'INR';
   }
-  function newNumber() {
-    var d = new Date();
-    return 'WO-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes());
+  var timer;
+  function save(now) {
+    clearTimeout(timer); unsaved = true;
+    if (!now) { timer = setTimeout(function () { save(true); }, 300); return; }
+    var ok = store.put(job); unsaved = !ok;
+    $('saved').textContent = ok ? 'Saved on this device' : 'This browser is not letting us save. Make the PDF before you close the page.';
+    $('saved').classList.toggle('bad', !ok);
+    listJobs();
   }
-  function say(msg) { statusEl.textContent = msg; }
-
-  // ---------- Parts and labor lines ----------
-  function field(labelText, cls, input) {
-    var l = document.createElement('label');
-    l.className = cls;
-    l.appendChild(document.createTextNode(labelText));
-    l.appendChild(input);
-    return l;
-  }
-  function addLine() {
-    lineCount += 1;
-    var n = lineCount;
-    var row = document.createElement('div');
-    row.className = 'line';
-    row.setAttribute('role', 'group');
-    row.setAttribute('aria-label', 'Line ' + n);
-
-    var desc = document.createElement('input');
-    desc.className = 'l-desc'; desc.maxLength = 200;
-    var qty = document.createElement('input');
-    qty.className = 'l-qty'; qty.type = 'number'; qty.inputMode = 'decimal'; qty.min = '0'; qty.step = 'any'; qty.value = '1';
-    var price = document.createElement('input');
-    price.className = 'l-price'; price.type = 'number'; price.inputMode = 'decimal'; price.min = '0'; price.step = '0.01';
-
-    var amt = document.createElement('p');
-    amt.className = 'amt'; amt.textContent = money.format(0);
-    amt.setAttribute('aria-label', 'Line ' + n + ' amount');
-
-    var rm = document.createElement('button');
-    rm.type = 'button'; rm.className = 'btn small remove'; rm.textContent = 'Remove';
-    rm.setAttribute('aria-label', 'Remove line ' + n);
-    rm.addEventListener('click', function () {
-      row.remove();
-      recalc();
-      var first = linesEl.querySelector('.l-desc');
-      (first || document.getElementById('addLine')).focus();
-    });
-
-    row.appendChild(field('Part or labor', 'desc', desc));
-    row.appendChild(field('Qty or hours', '', qty));
-    row.appendChild(field('Unit price ($)', '', price));
-    row.appendChild(amt);
-    row.appendChild(rm);
-    linesEl.appendChild(row);
-    return desc;
-  }
-  function readLines() {
-    var out = [];
-    linesEl.querySelectorAll('.line').forEach(function (row) {
-      var d = row.querySelector('.l-desc').value.trim();
-      var q = num(row.querySelector('.l-qty').value);
-      var p = num(row.querySelector('.l-price').value);
-      var a = Math.round(q * p * 100) / 100;
-      row.querySelector('.amt').textContent = money.format(a);
-      if (d || p) out.push({ desc: d, qty: q, price: p, amount: a });
-    });
-    return out;
-  }
-  function recalc() {
-    var lines = readLines();
-    var sub = lines.reduce(function (s, l) { return s + l.amount; }, 0);
-    var rate = Math.min(Math.max(num(document.getElementById('taxRate').value), 0), 100);
-    var tax = Math.round(sub * rate) / 100;
-    document.getElementById('subtotal').textContent = money.format(sub);
-    document.getElementById('tax').textContent = money.format(tax);
-    document.getElementById('total').textContent = money.format(sub + tax);
-    return { lines: lines, sub: sub, rate: rate, tax: tax, total: sub + tax };
-  }
-
-  // ---------- Signature pad ----------
-  function sizeCanvas() {
-    var r = canvas.getBoundingClientRect();
-    if (!r.width) return;
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(r.width * dpr);
-    canvas.height = Math.round(r.height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    redraw();
-  }
-  function redraw() {
-    var r = canvas.getBoundingClientRect();
-    ctx.clearRect(0, 0, r.width, r.height);
-    ctx.lineWidth = 2.5; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
-    strokes.forEach(function (s) {
-      ctx.beginPath();
-      s.forEach(function (p, i) {
-        var x = p[0] * r.width, y = p[1] * r.height;
-        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-      });
-      if (s.length === 1) ctx.lineTo(s[0][0] * r.width + 0.1, s[0][1] * r.height);
-      ctx.stroke();
+  function listJobs() {
+    var sel = $('jobs'), jobs = store.read().items; sel.textContent = '';
+    if (!jobs.some(function (j) { return j.id === job.id; })) jobs.push(job);
+    jobs.reverse().forEach(function (j) {
+      var o = document.createElement('option'); o.value = j.id; o.selected = j.id === job.id;
+      o.textContent = (j.number || 'No number') + (j.customer ? ', ' + j.customer : ''); sel.appendChild(o);
     });
   }
-  function point(e) {
-    var r = canvas.getBoundingClientRect();
-    return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height];
+  function open(id) {
+    var v = store.read(), last = v.items[v.items.length - 1];
+    job = v.items.find(function (j) { return j.id === (id || v.current); }) || last || blank();
+    unsaved = false; show();
   }
-  canvas.addEventListener('pointerdown', function (e) {
-    e.preventDefault();
-    if (canvas.setPointerCapture) { try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ } }
-    current = [point(e)];
-    strokes.push(current);
-    redraw();
-  });
-  canvas.addEventListener('pointermove', function (e) {
-    if (!current) return;
-    e.preventDefault();
-    current.push(point(e));
-    redraw();
-  });
-  function endStroke() { if (current) signedAt = new Date(); current = null; }
-  canvas.addEventListener('pointerup', endStroke);
-  canvas.addEventListener('pointercancel', endStroke);
-  canvas.addEventListener('lostpointercapture', endStroke);
-
-  document.getElementById('clearSig').addEventListener('click', function () {
-    strokes = []; current = null; signedAt = null; redraw();
-    say('Signature cleared.');
-  });
-
-  function signatureImage() {
-    if (!strokes.length) return null;
-    try { return canvas.toDataURL('image/png'); } catch (err) { return null; }
+  // A signature covers what was on the sheet when it was given, so later edits are declared.
+  function touched() { if (job.signedAt && !job.editedAfter) { job.editedAfter = true; drawPad(); } }
+  function money(n) {
+    try { return new Intl.NumberFormat(job.currency === 'INR' ? 'en-IN' : undefined, { style: 'currency', currency: job.currency }).format(n); } catch (e) { return job.currency + ' ' + n.toFixed(2); }
   }
-
-  // ---------- Printable sheet ----------
-  function el(tag, cls, text) {
-    var e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text != null) e.textContent = text;
-    return e;
+  // Money is added up in whole paise or cents, so the total always matches the lines.
+  function cents(l) { return Math.round(Number(((parseFloat(l.qty) || 0) * (parseFloat(l.rate) || 0) * 100).toPrecision(12))); }
+  function totals() {
+    var sub = job.lines.reduce(function (t, l) { return t + cents(l); }, 0);
+    var tax = Math.round(Number((sub * (parseFloat(job.tax) || 0) / 100).toPrecision(12)));
+    $('subtotal').textContent = money(sub / 100); $('taxAmount').textContent = money(tax / 100); $('total').textContent = money((sub + tax) / 100);
+    linesBox.querySelectorAll('.line').forEach(function (row, i) {
+      var l = job.lines[i]; row.querySelector('.amount').textContent = money(cents(l) / 100);
+      row.classList.toggle('blank', !l.what && !l.qty && !l.rate);
+    });
   }
-  function val(name) {
-    var f = form.elements[name];
-    return f ? String(f.value).trim() : '';
-  }
-  function niceDate(iso) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return iso;
-    var p = iso.split('-');
-    return p[1] + '/' + p[2] + '/' + p[0];
-  }
-  function block(title, rows) {
-    var d = el('div');
-    d.appendChild(el('h3', null, title));
-    var any = false;
-    rows.forEach(function (t) { if (t) { d.appendChild(el('p', null, t)); any = true; } });
-    if (!any) d.appendChild(el('p', null, ' '));
-    return d;
-  }
-  function buildSheet() {
-    var t = recalc();
-    sheet.textContent = '';
-
-    var head = el('div', 'head');
-    var left = el('div');
-    left.appendChild(el('h2', null, val('bizName') || 'Work order'));
-    [val('bizAddress'), val('bizPhone'), val('bizEmail')].forEach(function (x) { if (x) left.appendChild(el('p', null, x)); });
-    var meta = el('div', 'meta');
-    meta.appendChild(el('p', null, 'WORK ORDER'));
-    if (val('woNumber')) meta.appendChild(el('p', null, 'No. ' + val('woNumber')));
-    if (val('woDate')) meta.appendChild(el('p', null, 'Date: ' + niceDate(val('woDate'))));
-    meta.appendChild(el('p', null, 'Status: ' + val('status')));
-    if (val('tech')) meta.appendChild(el('p', null, 'Technician: ' + val('tech')));
-    head.appendChild(left); head.appendChild(meta);
-    sheet.appendChild(head);
-
-    var two = el('div', 'two');
-    two.appendChild(block('Customer', [val('custName'), val('custPhone'), val('custEmail')]));
-    two.appendChild(block('Service address', [val('custAddress')]));
-    sheet.appendChild(two);
-
-    sheet.appendChild(el('h3', null, 'Work requested'));
-    sheet.appendChild(el('p', 'pre', val('requested') || ' '));
-    sheet.appendChild(el('h3', null, 'Work performed'));
-    sheet.appendChild(el('p', 'pre', val('performed') || ' '));
-
-    if (t.lines.length) {
-      sheet.appendChild(el('h3', null, 'Parts and labor'));
-      var tbl = el('table');
-      var thead = el('thead'); var hr = el('tr');
-      hr.appendChild(el('th', null, 'Description'));
-      hr.appendChild(el('th', 'n', 'Qty'));
-      hr.appendChild(el('th', 'n', 'Unit price'));
-      hr.appendChild(el('th', 'n', 'Amount'));
-      thead.appendChild(hr); tbl.appendChild(thead);
-      var tb = el('tbody');
-      t.lines.forEach(function (l) {
-        var r = el('tr');
-        r.appendChild(el('td', null, l.desc));
-        r.appendChild(el('td', 'n', String(l.qty)));
-        r.appendChild(el('td', 'n', money.format(l.price)));
-        r.appendChild(el('td', 'n', money.format(l.amount)));
-        tb.appendChild(r);
+  function drawLines() {
+    linesBox.textContent = '';
+    job.lines.forEach(function (l, i) {
+      var row = document.createElement('div'); row.className = 'line';
+      [['what', 'Item', 'text'], ['qty', 'Quantity', 'number'], ['rate', 'Rate', 'number']].forEach(function (f) {
+        var box = document.createElement('div'), label = document.createElement('label'), input = document.createElement('input');
+        box.className = f[0]; input.id = f[0] + i; label.htmlFor = input.id; label.textContent = f[1];
+        input.type = f[2]; input.value = l[f[0]] || ''; if (f[2] === 'number') { input.inputMode = 'decimal'; input.step = 'any'; } else input.maxLength = 200;
+        input.addEventListener('input', function () { l[f[0]] = input.value; totals(); touched(); save(); });
+        box.append(label, input); row.appendChild(box);
       });
-      tbl.appendChild(tb);
-      sheet.appendChild(tbl);
-
-      var sum = el('table', 'sum');
-      [['Subtotal', money.format(t.sub)], ['Tax (' + t.rate + '%)', money.format(t.tax)], ['Total', money.format(t.total)]].forEach(function (p, i) {
-        var r = el('tr', i === 2 ? 'g' : null);
-        r.appendChild(el('td', null, p[0]));
-        r.appendChild(el('td', 'n', p[1]));
-        sum.appendChild(r);
-      });
-      sheet.appendChild(sum);
-    }
-
-    if (val('notes')) {
-      sheet.appendChild(el('h3', null, 'Notes'));
-      sheet.appendChild(el('p', 'pre', val('notes')));
-    }
-
-    sheet.appendChild(el('h3', null, 'Customer signature'));
-    var sb = el('div', 'sigbox');
-    sb.appendChild(el('p', null, 'By signing, the customer confirms the work described above.'));
-    var img = signatureImage();
-    var typed = val('typedSig');
-    if (img) {
-      var i = el('img', 'sigimg');
-      i.src = img; i.alt = 'Customer signature';
-      sb.appendChild(i);
-    } else if (typed) {
-      sb.appendChild(el('p', 'typed', typed));
-    } else {
-      sb.appendChild(el('div', 'empty'));
-    }
-    var who = typed || val('custName');
-    sb.appendChild(el('p', 'sigrule', (who ? who + ', ' : '') + (img || typed ? 'signed on screen' + (signedAt ? ' ' + signedAt.toLocaleString('en-US') : '') : 'signature')));
-    sheet.appendChild(sb);
-    return { signed: !!(img || typed) };
+      var amt = document.createElement('div'); amt.className = 'amount'; row.appendChild(amt);
+      var drop = document.createElement('button'); drop.type = 'button'; drop.className = 'drop'; drop.textContent = 'Remove'; drop.setAttribute('aria-label', 'Remove line ' + (i + 1));
+      drop.addEventListener('click', function () { job.lines.splice(i, 1); touched(); if (!job.lines.length) job.lines.push({}); drawLines(); save(); $('add').focus(); });
+      row.appendChild(drop); linesBox.appendChild(row);
+    });
+    totals();
   }
 
-  // ---------- Wiring ----------
-  form.addEventListener('input', function (e) {
-    if (e.target.id === 'typedSig' && !strokes.length) signedAt = e.target.value.trim() ? new Date() : null;
-    if (e.target.closest('.line') || e.target.id === 'taxRate') recalc();
-  });
-  document.getElementById('addLine').addEventListener('click', function () {
-    addLine().focus();
-  });
-  document.getElementById('printBtn').addEventListener('click', function () {
-    var r = buildSheet();
-    say(r.signed ? 'Opening the print dialog.' : 'No signature yet. Printing an unsigned work order.');
-    if (typeof window.print === 'function') {
-      try { window.print(); } catch (err) { say('Your browser could not open printing. Use its own Print or Share menu.'); }
-    } else {
-      say('Your browser has no print option here. Use its own Print or Share menu.');
+  // Signature: strokes are kept as fractions of the box, so they survive rotation and print sharply.
+  function drawPad() {
+    var box = pad.getBoundingClientRect(), dpr = Math.max(window.devicePixelRatio || 1, 2);
+    if (!box.width) return;
+    pad.width = box.width * dpr; pad.height = box.height * dpr;
+    pen.lineWidth = 2.4 * dpr; pen.lineCap = pen.lineJoin = 'round'; pen.strokeStyle = pen.fillStyle = '#14204A';
+    job.strokes.forEach(function (s) {
+      pen.beginPath();
+      s.forEach(function (p, i) { pen[i ? 'lineTo' : 'moveTo'](p[0] * pad.width, p[1] * pad.height); });
+      if (s.length === 1) { pen.arc(s[0][0] * pad.width, s[0][1] * pad.height, pen.lineWidth / 2, 0, 7); pen.fill(); } else pen.stroke();
+    });
+    if (job.typed) {
+      var size = pad.height * 0.4; pen.textBaseline = 'middle';
+      do { pen.font = 'italic ' + size + 'px "Snell Roundhand", "Segoe Script", "Brush Script MT", cursive'; size *= 0.9; } while (pen.measureText(job.typed).width > pad.width * 0.9 && size > 8);
+      pen.fillText(job.typed, pad.width * 0.05, pad.height / 2);
     }
-  });
-  window.addEventListener('beforeprint', buildSheet);
-  document.getElementById('resetBtn').addEventListener('click', function () {
-    if (!window.confirm('Clear everything and start a new work order? Anything not printed or saved is lost.')) return;
-    form.reset();
-    linesEl.textContent = '';
-    lineCount = 0;
-    addLine(); addLine();
-    strokes = []; signedAt = null; redraw();
-    init();
-    say('New work order started.');
-    document.getElementById('custName').focus();
-  });
-  window.addEventListener('beforeunload', function (e) {
-    if (strokes.length || val('custName') || val('performed')) { e.preventDefault(); e.returnValue = ''; }
-  });
-
-  var resizeTimer = null;
-  window.addEventListener('resize', function () {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(sizeCanvas, 100);
-  });
-
-  function init() {
-    document.getElementById('woNumber').value = newNumber();
-    document.getElementById('woDate').value = today();
-    recalc();
+    var has = job.strokes.length > 0 || !!job.typed;
+    form.classList.toggle('signed', has); $('hint').hidden = has;
+    $('signedAt').textContent = has && job.signedAt ? new Date(job.signedAt).toLocaleString() + (job.editedAfter ? '. Edited after signing' : '') : 'Not signed';
   }
+  var stroke = null;
+  function point(ev) { var b = pad.getBoundingClientRect(); return [(ev.clientX - b.left) / b.width, (ev.clientY - b.top) / b.height].map(function (n) { return Math.round(n * 1e4) / 1e4; }); }
+  pad.addEventListener('pointerdown', function (ev) { ev.preventDefault(); job.typed = ''; pad.setPointerCapture(ev.pointerId); stroke = [point(ev)]; job.strokes.push(stroke); drawPad(); });
+  pad.addEventListener('pointermove', function (ev) { if (stroke) { stroke.push(point(ev)); drawPad(); } });
+  function signed() {
+    var first = !job.signedAt; job.signedAt = new Date().toISOString(); job.signerThen = job.signer || ''; drawPad(); save();
+    if (first) window.countAction('signed');
+  }
+  function lift() { if (stroke) { stroke = null; signed(); } }
+  pad.addEventListener('pointerup', lift); pad.addEventListener('pointercancel', lift);
+  // For anyone who cannot draw: the typed name becomes the signature.
+  $('typed').addEventListener('click', function () {
+    if (!(job.signer || '').trim()) { $('typedHelp').textContent = 'Type the name first, then use this button.'; $('signer').focus(); return; }
+    $('typedHelp').textContent = ''; job.strokes = []; job.typed = job.signer.trim(); job.editedAfter = false; signed();
+  });
+  $('signer').addEventListener('change', function () { if (job.signedAt && !job.signerThen) job.signerThen = job.signer; });
+  $('clear').addEventListener('click', function () { job.strokes = []; job.typed = ''; job.signedAt = null; job.signerThen = ''; job.editedAfter = false; drawPad(); save(); });
+  window.addEventListener('resize', drawPad); window.addEventListener('beforeprint', function () { window.preparePrint(form); drawPad(); }); window.addEventListener('afterprint', drawPad);
 
-  addLine(); addLine();
-  init();
-  sizeCanvas();
-})();
+  function fields() { return Array.prototype.filter.call(form.elements, function (e) { return e.name; }); }
+  function show() { fields().forEach(function (e) { e.value = job[e.name] || ''; }); drawLines(); drawPad(); listJobs(); }
+  form.addEventListener('input', function (ev) {
+    if (!ev.target.name) return;
+    if (ev.target.name === 'tax' && !(ev.target.value >= 0 && ev.target.value <= 100)) ev.target.value = ev.target.value > 100 ? 100 : 0;
+    job[ev.target.name] = ev.target.value;
+    if (ev.target.name === 'currency' || ev.target.name === 'tax') totals();
+    if (ev.target.name !== 'signer' || job.signerThen) touched();
+    save();
+  });
+  form.addEventListener('submit', function (ev) { ev.preventDefault(); });
+  $('add').addEventListener('click', function () { job.lines.push({}); drawLines(); save(); $('what' + (job.lines.length - 1)).focus(); });
+  $('new').addEventListener('click', function () { if (unsaved) save(true); job = blank(); show(); save(true); $('customer').focus(); });
+  $('jobs').addEventListener('change', function (ev) { var id = ev.target.value; if (unsaved) save(true); open(id); });
+  var armed = null;
+  $('remove').addEventListener('click', function () {
+    var b = $('remove');
+    if (armed !== job.id) { armed = job.id; b.textContent = 'Tap again to delete ' + (job.number || 'it'); setTimeout(function () { armed = null; b.textContent = 'Delete this one'; }, 5000); return; }
+    armed = null; b.textContent = 'Delete this one';
+    clearTimeout(timer); store.drop(job.id); var left = store.read().items; open(left.length ? left[left.length - 1].id : null);
+  });
+  $('print').addEventListener('click', function () {
+    save(true); window.preparePrint(form); window.countAction('saved_pdf');
+    var title = document.title; document.title = [job.number, job.customer].filter(Boolean).join(' ') || 'Work order';
+    window.print(); document.title = title;
+  });
+  window.addEventListener('pagehide', function () { if (unsaved) save(true); });
+  store.onOtherTab(function () { if (unsaved || stroke) listJobs(); else open(job.id); });
+  open(); if (window.document.fonts) document.fonts.ready.then(drawPad);
+}());

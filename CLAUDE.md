@@ -46,7 +46,7 @@ Every session starts cold: read the brain, do the work, write the brain.
 
 ## The pipeline
 
-idea -> validating -> validated -> spec -> building -> qa -> live -> scaling, or killed at any point.
+idea -> validating -> validated -> (testing, 14 days) -> spec -> building -> qa -> live -> scaling, or killed at any point.
 
 A venture moves one stage at a time, and only when the gate for that stage is met.
 `node scripts/validate.js` enforces the gates. A cycle that leaves it failing is a failed cycle.
@@ -55,6 +55,7 @@ A venture moves one stage at a time, and only when the gate for that stage is me
 |-------------|------|
 | validating  | CEO picked it from the scored ideas |
 | validated   | 3 or more pieces of demand evidence, each with a source link |
+| testing     | Optional, before the business case. The owner approved this on 22 Dec 2026 (`ap-company-6`): one free, clearly labelled tool per screened idea, live for at most 14 days, only after engineer, QA, security and legal pass on the live URL. No price is shown. It then moves to spec or is killed |
 | spec        | Research wrote a business case (`cases/<id>.md`) that clears `config.businessCase`; the sizing agent counted users by cohort, likelihood and 12 month earnings (`cases/<id>.sizing.json`) and it clears `config.sizing`; the CEO gave a go decision; a spec file with acceptance tests exists |
 | building    | The spec passed the product review. At most `wip.pods` ventures are worked at once |
 | qa          | The lead says every acceptance test passes locally |
@@ -62,15 +63,16 @@ A venture moves one stage at a time, and only when the gate for that stage is me
 | scaling     | It met the survival numbers in `config.json` inside the live test window |
 | killed      | A written reason. Killing is a good outcome, not a failure |
 
-**Demand test (owner approval ap-company-6, 22 Dec 2026).** A screened idea in `validating` or
-`validated` may put one free, useful tool live on `https://<id>.anchit-tandon.com` for at most 14 days
-before its business case, clearly labelled as a free test (no payment, no waitlist claims, no
-personal data). It goes live only after independent `engineer`, `qa` (390, 820 and 1440 px, zero
-console errors), `security` and `legal` reviews pass. The venture records
-`demandTest: { approval, startedAt, endsAt, liveAt, url }`. The business case then scores
-distribution from the tool's measured impressions and visits, not a guess. When the 14 days end the
-case decides: go continues through the normal gates; no-go kills the venture and pauses the project.
-`node scripts/validate.js` enforces this, and the watchdog checks the test like a product.
+**Demand test (owner approval ap-company-6, 22 Dec 2026).** A screened idea in `validated` may put
+one free, useful tool live on `https://<id>.anchit-tandon.com` before its business case, clearly
+labelled as a free test: no price, no payment, no claims about a waitlist, and no personal data
+beyond what a visitor chooses to leave in the enquiry form. The venture records
+`demandTest: { approvalId, days, launchBy, startedOn, endsOn, surviveIf, why }`. The 14 days start
+when the live URL has passed its reviews, not before, and a test not started by `launchBy` closes
+itself, as does one past `endsOn`. The business case then scores distribution from the tool's
+measured visits and search impressions, not a guess. Go continues through the normal gates; no-go
+kills the venture. `node scripts/validate.js` enforces this, and the watchdog checks a running test
+like a product.
 
 ## Decisions: the company decides for itself
 
@@ -128,6 +130,9 @@ Publishing a product page on a subdomain of anchit-tandon.com is allowed once it
 - Vercel is the primary host, team `anchit-ai-hustle` (team id `team_yC0I2xlKsitxFcfizef9EDQl`).
   One Vercel project per venture, named `vc-<id>`, linked to this repo with the root directory
   `ventures/<id>`, on the domain `<id>.anchit-tandon.com`. See `agents/devops.md`.
+- Demand tests and the service site also run on the HQ Worker, not Vercel. `sites/registry.mjs` lists them,
+  `sites/router.mjs` serves each by its own address, and `npm run build:sites` builds them and the idea
+  pages at `/ideas/`. Every address must stay in `routes` in `wrangler.jsonc`, HQ included.
 - HQ runs on Cloudflare, not Vercel: the Worker `virtual-company` (`worker.js`, `wrangler.jsonc`)
   serves the pages in `hq/public`, the owner's answers, and the business system in `business/`
   with its private D1 database `virtual-company-business`. Cloudflare builds it on every push to

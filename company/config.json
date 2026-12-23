@@ -29,6 +29,7 @@
     "idea",
     "validating",
     "validated",
+    "testing",
     "spec",
     "building",
     "qa",
@@ -298,5 +299,15 @@
     "minSearchesMonthly": 1000,
     "freeVersionLiveHours": 48,
     "note": "Set by the owner on 21 Nov 2026: bigger ideas, ship faster. Every idea staffed after `since` must carry a sourced screen before it enters validating."
+  },
+  "demandTest": {
+    "approvalId": "ap-company-6",
+    "maxDays": 14,
+    "reviews": [
+      "engineer",
+      "security",
+      "legal"
+    ],
+    "note": "Approved by the owner on 22 Dec 2026: one free, clearly labelled test tool per screened idea, live for at most 14 days after engineer, QA, security and legal pass."
   }
 }

@@ -711,20 +711,25 @@ test('watchdog checks the actual served snapshot and permits pre-commit build ti
 
 test('demand test (ap-company-6): one labelled free tool may go live for 14 days before the case, only after its reviews', () => {
   const screen = { paidPrice: { product: 'X', inrMonthly: 1000, source: 'https://example.com/p' }, searches: { terms: { a: 2000 }, monthly: 2000, source: 'https://example.com/s' } };
-  const rule = { id: 'ap-company-6', type: 'public-post', title: 'Demand test', ask: 'a', why: 'b', status: 'approved', decidedBy: 'owner', decidedAt: '2026-12-22T16:35:24Z', answer: 'approve', demandTestRule: true, carriedOut: { at: '2026-12-23T02:30:00Z', result: 'rule added' } };
+  const rule = { id: 'ap-company-6', type: 'public-post', title: 'Demand test', ask: 'a', why: 'b', status: 'approved', decidedBy: 'owner', decidedAt: '2026-12-22T16:35:24Z', answer: 'approve', carriedOut: { at: '2026-12-23T02:30:00Z', result: 'rule added' } };
   const code = { 'ventures/invoice-buddy/index.html': '<p>hi</p>' };
-  const dt = { approval: 'ap-company-6', startedAt: '2026-12-23T03:00:00Z', endsAt: '2026-01-06T03:00:00Z' };
-  const base = { stage: 'validating', lead: lead(0), screen, stageSince: '2026-12-23T03:00:00Z' };
-  const ok = { approval: 'ap-company-6', startedAt: '2026-12-23T03:00:00Z', endsAt: '2027-01-06T03:00:00Z' };
-  // Code is allowed before the case for a demand test, and only with the owner's rule.
-  assert.ok(!rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: ok }))], approvals: [rule], files: code })).includes('approved-only'));
-  assert.ok(!rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: ok }))], approvals: [rule], files: code })).includes('demand-test'));
-  assert.ok(rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: ok }))], approvals: [], files: code })).includes('demand-test'), 'needs the approved rule');
-  assert.ok(rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: dt }))], approvals: [rule] })).includes('demand-test'), 'end before start');
-  assert.ok(rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: Object.assign({}, ok, { endsAt: '2027-01-08T03:00:00Z' }) }))], approvals: [rule] })).includes('demand-test'), 'longer than 14 days');
-  // Going live needs engineer, security, legal and a live QA pass at all three sizes.
-  const live = Object.assign({}, ok, { liveAt: '2026-12-23T06:00:00Z', url: 'https://invoice-buddy.anchit-tandon.com' });
-  assert.ok(rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: live }))], approvals: [rule] })).includes('demand-test'), 'no live test without reviews');
-  const revs = { 'invoice-buddy': { engineer: passed, security: passed, legal: passed, qa: goodQa } };
-  assert.ok(!rules(fixture({ ventures: [venture(Object.assign({}, base, { demandTest: live }))], approvals: [rule], reviews: revs })).includes('demand-test'));
+  const day = 864e5, iso = (ms) => new Date(Date.now() + ms).toISOString(), start = iso(-day);
+  const waiting = { approvalId: 'ap-company-6', days: 14, startedOn: null, endsOn: null, launchBy: iso(7 * day) };
+  const running = Object.assign({}, waiting, { startedOn: start, endsOn: new Date(Date.parse(start) + 14 * day).toISOString() });
+  const check = (v, opt) => rules(fixture(Object.assign({ approvals: [rule], files: code, ventures: [venture(Object.assign({ stage: 'validated', lead: lead(0), screen, stageSince: start, demandTest: waiting }, v))] }, opt)));
+  const ready = check({});
+  assert.ok(!ready.includes('approved-only') && !ready.includes('test'), 'an approved test may have code before the case');
+  assert.ok(check({}, { approvals: [] }).includes('test'), 'needs the approved rule');
+  assert.ok(check({ screen: null }).includes('test'), 'needs the sourced screen');
+  assert.ok(check({ demandTest: Object.assign({}, waiting, { launchBy: null }) }).includes('test'), 'needs a launch deadline');
+  assert.ok(check({ demandTest: Object.assign({}, running, { endsOn: iso(20 * day) }) }).includes('test'), 'longer than 14 days');
+  // Running needs engineer, security, legal and a live QA pass at all three sizes.
+  const live = { stage: 'testing', demandTest: running, url: 'https://invoice-buddy.anchit-tandon.com' };
+  const at = (r) => Object.assign({}, r, { at: iso(-day) });
+  const revs = { engineer: at(passed), security: at(passed), legal: at(passed), qa: at(goodQa) };
+  assert.ok(!check(live, { reviews: { 'invoice-buddy': revs } }).includes('test'), JSON.stringify(check(live, { reviews: { 'invoice-buddy': revs } })));
+  for (const r of Object.keys(revs)) {
+    const missing = Object.assign({}, revs); delete missing[r];
+    assert.ok(check(live, { reviews: { 'invoice-buddy': missing } }).includes('test'), 'no running test without ' + r);
+  }
 });

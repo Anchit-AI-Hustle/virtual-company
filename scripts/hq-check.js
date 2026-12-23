@@ -138,7 +138,7 @@ function serve() {
       if (!vf.shown) problems.push(v + ' did not open');
       if (vf.scroll > 1) problems.push(v + ' makes the page scroll');
       if (v === 'decisions' && (vf.asks !== want.approvals.length || vf.done !== (want.decisions || []).length)) problems.push(`decisions shows ${vf.asks} of ${want.approvals.length} waiting and ${vf.done} of ${(want.decisions || []).length} decided`);
-      if (v === 'pipeline' && vf.stations !== 9) problems.push('pipeline shows ' + vf.stations + ' stages');
+      if (v === 'pipeline' && vf.stations !== 10) problems.push('pipeline shows ' + vf.stations + ' stages');
       if (v === 'activity' && !vf.feed) problems.push('activity is empty');
       await page.screenshot({ path: path.join(shots, `${tag}-${v}.png`) });
     }

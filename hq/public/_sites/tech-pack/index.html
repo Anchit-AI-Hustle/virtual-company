@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech Pack Builder: graded sizes, materials, PDF. Free</title>
+<meta name="description" content="Free tech pack builder for small clothing brands. Sketches, graded measurements, materials and construction notes, saved as a PDF. No signup.">
+<link rel="canonical" href="https://tech-pack.anchit-tandon.com/">
+<meta property="og:title" content="Tech Pack Builder: graded sizes, materials, PDF. Free">
+<meta property="og:description" content="Free tech pack builder for small clothing brands. Sketches, graded measurements, materials and construction notes, saved as a PDF. No signup.">
+<meta property="og:url" content="https://tech-pack.anchit-tandon.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#B4371F">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tech Pack Builder","url":"https://tech-pack.anchit-tandon.com/","applicationCategory":"BusinessApplication","operatingSystem":"Any","description":"Free tech pack builder for small clothing brands. Sketches, graded measurements, materials and construction notes, saved as a PDF. No signup.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="name" href="/">Tech Pack Builder</a><span class="label">Free 14 day test</span><a class="ask" href="/#contact">Tell us what is missing</a></header>
+<main id="main">
+<section class="intro">
+<h1>Give the factory one clear document</h1>
+<p>Enter one sample size and how much each measurement grows. The other sizes fill themselves in. Everything stays on this device.</p>
+</section>
+<div class="tools" role="group" aria-label="This tech pack">
+<button type="button" class="primary" id="print">Save as PDF or print</button>
+<button type="button" id="new">New style</button>
+<label class="packs"><span>Saved on this device</span><select id="packs"></select></label>
+<button type="button" id="remove">Delete this one</button>
+<p id="saved" role="status"></p>
+</div>
+<form id="tp" class="pack" autocomplete="off" novalidate>
+<fieldset class="page"><legend>Style</legend>
+<div class="grid">
+<div><label for="style">Style name</label><input id="style" name="style" maxlength="80"></div>
+<div><label for="code">Style number</label><input id="code" name="code" maxlength="40"></div>
+<div><label for="brand">Brand</label><input id="brand" name="brand" maxlength="80"></div>
+<div><label for="season">Season</label><input id="season" name="season" maxlength="40"></div>
+<div><label for="version">Version</label><input id="version" name="version" maxlength="20"></div>
+<div><label for="date">Date</label><input id="date" name="date" type="date"></div>
+<div class="wide"><label for="summary">What it is, in one or two sentences</label><textarea id="summary" name="summary" rows="2" maxlength="600"></textarea></div>
+<div class="wide"><label for="contact-line">Brand contact for questions</label><input id="contact-line" name="contactLine" maxlength="160"></div>
+</div>
+</fieldset>
+<fieldset class="page"><legend>Flat sketches</legend>
+<p class="noprint">Add a front and a back drawing or a photo of a sample. Pictures are shrunk and kept on this device.</p>
+<div class="sketches" id="sketches"></div>
+</fieldset>
+<fieldset class="page"><legend>Measurements</legend>
+<div class="grid setup">
+<div><label for="sizes">Sizes, smallest first, with commas between (up to 14)</label><input id="sizes" name="sizes" data-preset maxlength="120"></div>
+<div><label for="base">Sample size</label><select id="base" name="base"></select></div>
+<div><label for="unit">Unit</label><select id="unit" name="unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></div>
+</div>
+<div class="starter noprint"><label for="starter">Start from an example</label><div class="row"><select id="starter"><option value="tee">T-shirt</option><option value="hoodie">Hoodie</option><option value="trousers">Trousers</option></select><button type="button" id="useStarter">Fill in the table</button></div><p>Example numbers show the format. Replace them with measurements from your own sample.</p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Measurement table"><table id="spec"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addPom">Add a measurement</button></p>
+</fieldset>
+<fieldset class="page"><legend>Materials</legend>
+<div class="scroll" tabindex="0" role="region" aria-label="Materials table"><table id="bom"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addBom">Add a material</button></p>
+</fieldset>
+<fieldset class="page"><legend>Construction</legend>
+<div class="scroll" tabindex="0" role="region" aria-label="Construction table"><table id="build"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addBuild">Add a detail</button></p>
+</fieldset>
+<fieldset class="page"><legend>Colourways</legend>
+<div class="scroll" tabindex="0" role="region" aria-label="Colourway table"><table id="colours"><thead></thead><tbody></tbody></table></div>
+<p class="noprint"><button type="button" id="addColours">Add a colourway</button></p>
+</fieldset>
+<fieldset class="page"><legend>Labels, packing and notes</legend><label class="noprint" for="notes">Shown at the end of the PDF</label><textarea id="notes" name="notes" rows="4" maxlength="3000"></textarea></fieldset>
+</form>
+<section class="about">
+<h2>Good to know</h2>
+<dl>
+<dt>How does the grading work?</dt><dd>Each size up adds the grade, each size down takes it away. If a size needs its own number, type over it and it stays fixed.</dd>
+<dt>Where is my design saved?</dt><dd>In this browser, on this device. We never receive your sketches or measurements. Clearing browser data deletes them, so save the PDF.</dd>
+<dt>Is a tech pack enough to start production?</dt><dd>It is enough to ask for a quote and a sample. Always approve a physical sample before a bulk order.</dd>
+<dt>Why is it free?</dt><dd>It is a 14 day test to see whether enough people want it. If it closes, PDFs you saved are still yours.</dd>
+</dl>
+</section>
+<section id="contact" class="contact"><div><h2>Tell us what is missing</h2><p>A link for the factory, a cost sheet, more garment examples: say which one you would really use. If we build it, we will email you.</p></div>
+<form class="enquiry" data-enquiry novalidate>
+<p class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required><span class="error" id="e-name" hidden></span></p>
+<p class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required><span class="error" id="e-email" hidden></span></p>
+<p class="field"><label for="f-message">What should it do that it does not do yet?</label><textarea id="f-message" name="message" rows="4" maxlength="2000" ></textarea><span class="error" id="e-message" hidden></span></p>
+<p class="trap" aria-hidden="true"><label for="f-company_url">Leave this empty</label><input id="f-company_url" name="company_url" tabindex="-1" autocomplete="off"></p>
+<p class="field consent"><input id="f-consent" name="consent" type="checkbox" required><label for="f-consent">Store these details so you can reply to me. <a href="/privacy/">What we keep</a></label><span class="error" id="e-consent" hidden></span></p>
+<p><button class="primary" type="submit">Send</button></p>
+<p class="result" role="status" tabindex="-1" hidden></p>
+<noscript><p>This form needs JavaScript to send.</p></noscript>
+</form>
+</section>
+</main>
+<footer class="foot">
+<p>Tech Pack Builder is run by Anchit Tandon, with AI agents doing much of the work. It is a test: we are finding out whether enough people want it.</p>
+<nav aria-label="More"><a href="/privacy/">Privacy</a><a href="https://hq.anchit-tandon.com/ideas/tech-pack/">How this idea was chosen</a></nav>
+<h2>Also from us</h2>
+<ul><li><a href="https://wp-care.anchit-tandon.com/">WordPress Care Plan</a><span>Weekly updates, backups and checks for small business WordPress sites.</span></li><li><a href="https://work-order.anchit-tandon.com/">Work Order Maker</a><span>Fill in a work order on your phone, get it signed on screen, save it as a PDF.</span></li></ul>
+</footer>
+<script src="/site.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>

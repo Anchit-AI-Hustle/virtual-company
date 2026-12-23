@@ -296,7 +296,7 @@
       '<path d="M12 12 L12 4" stroke="#2B3654" stroke-width="1.4" stroke-linecap="round" transform="rotate(' + ma + ' 12 12)"/><circle cx="12" cy="12" r="1.2" fill="#B8324A"/></svg>';
   }
   function kanbanSvg(d) {
-    var cols = [['Ideas', ['idea']], ['Doing', ['validating', 'validated', 'spec', 'building', 'qa']], ['Live', ['live', 'scaling']]];
+    var cols = [['Ideas', ['idea']], ['Doing', ['validating', 'validated', 'spec', 'building', 'qa']], ['Live', ['testing', 'live', 'scaling']]];
     var colors = ['#FFE58A', '#A8E6CF', '#A9D1F7'];
     var out = '<rect width="150" height="58" rx="3" fill="#FAFBFD" stroke="#9AA6BD" stroke-width="2"/>';
     cols.forEach(function (c, i) {
@@ -428,7 +428,7 @@
   // The back wall of a room: a whiteboard with one sticky note per venture in each column of the
   // real pipeline, a framed print and a shelf, so the room reads as a working office.
   function wallArt(d, depId) {
-    var cols = [['Ideas', ['idea']], ['Doing', ['validating', 'validated', 'spec', 'building', 'qa']], ['Live', ['live', 'scaling']]];
+    var cols = [['Ideas', ['idea']], ['Doing', ['validating', 'validated', 'spec', 'building', 'qa']], ['Live', ['testing', 'live', 'scaling']]];
     var colors = ['#FFE58A', '#A8E6CF', '#A9D1F7'], notes = '';
     cols.forEach(function (c, i) {
       var n = d.ventures.filter(function (v) { return c[1].indexOf(v.stage) > -1; }).length, x = 14 + i * 78;

@@ -1,129 +1,60 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free work order maker with customer signature</title>
-<meta name="description" content="Fill a work order on your phone, have the customer sign on screen, then print it or save it as a PDF. Free test version. No sign-up, and nothing you type leaves your device.">
-<link rel="icon" href="data:,">
-<link rel="canonical" href="https://work-order.anchit-tandon.com/">
-<meta property="og:title" content="Free work order maker with customer signature">
-<meta property="og:description" content="Fill a work order on your phone, get an on-screen customer signature, print or save as PDF. Free test version, no sign-up.">
-<meta property="og:url" content="https://work-order.anchit-tandon.com/">
-<meta property="og:type" content="website">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to the form</a>
-
-<div class="screen-only">
-<header class="top">
-  <p class="brand">Work Order Maker</p>
-  <p class="badge">Free test version</p>
-</header>
-
-<main id="main">
-  <section class="intro">
-    <h1>Free work order maker with customer signature</h1>
-    <p class="lead">Fill the work order on your phone, let the customer sign on the screen, then print it or save it as a PDF.</p>
-    <p class="note" id="testNote"><strong>This is a free test version.</strong> We are testing whether this tool is useful to small service businesses. It is free, needs no sign-up and has no paid plan. Everything you type stays in this browser tab: nothing is sent to a server and nothing is saved, so print or save the PDF before you close the page.</p>
-  </section>
-
-  <form id="wo" novalidate>
-    <fieldset>
-      <legend>Your business</legend>
-      <div class="grid">
-        <label>Business name<input name="bizName" autocomplete="organization" maxlength="120"></label>
-        <label>Phone<input name="bizPhone" type="tel" autocomplete="tel" maxlength="40"></label>
-        <label>Email<input name="bizEmail" type="email" autocomplete="email" maxlength="120"></label>
-        <label>Address<input name="bizAddress" maxlength="200"></label>
-      </div>
-    </fieldset>
-
-    <fieldset>
-      <legend>Work order</legend>
-      <div class="grid">
-        <label>Work order number<input name="woNumber" id="woNumber" maxlength="40"></label>
-        <label>Date<input name="woDate" id="woDate" type="date"></label>
-        <label>Technician<input name="tech" maxlength="80"></label>
-        <label>Status
-          <select name="status">
-            <option>Completed</option>
-            <option>In progress</option>
-            <option>Not started</option>
-            <option>Needs follow-up</option>
-          </select>
-        </label>
-      </div>
-    </fieldset>
-
-    <fieldset>
-      <legend>Customer</legend>
-      <div class="grid">
-        <label>Customer name<input name="custName" id="custName" maxlength="120"></label>
-        <label>Phone<input name="custPhone" type="tel" maxlength="40"></label>
-        <label>Email<input name="custEmail" type="email" maxlength="120"></label>
-        <label>Service address<input name="custAddress" maxlength="200"></label>
-      </div>
-    </fieldset>
-
-    <fieldset>
-      <legend>Job</legend>
-      <label>Work requested<textarea name="requested" rows="3" maxlength="2000"></textarea></label>
-      <label>Work performed<textarea name="performed" rows="4" maxlength="4000"></textarea></label>
-    </fieldset>
-
-    <fieldset>
-      <legend>Parts and labor</legend>
-      <p class="hint">Amounts in US dollars. Leave a row blank to skip it.</p>
-      <div id="lines" class="lines"></div>
-      <button type="button" class="btn" id="addLine">Add a line</button>
-      <div class="grid totals-in">
-        <label>Tax rate (%)<input name="taxRate" id="taxRate" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="0"></label>
-      </div>
-      <dl class="totals" aria-live="polite">
-        <div><dt>Subtotal</dt><dd id="subtotal">$0.00</dd></div>
-        <div><dt>Tax</dt><dd id="tax">$0.00</dd></div>
-        <div class="grand"><dt>Total</dt><dd id="total">$0.00</dd></div>
-      </dl>
-    </fieldset>
-
-    <fieldset>
-      <legend>Notes</legend>
-      <label>Notes for the customer<textarea name="notes" rows="3" maxlength="2000"></textarea></label>
-    </fieldset>
-
-    <fieldset>
-      <legend>Customer signature</legend>
-      <p class="hint" id="sigHelp">The customer signs in the box with a finger, stylus or mouse. If drawing does not work for them, they can type their full name instead.</p>
-      <p class="statement">By signing, the customer confirms the work described above.</p>
-      <div class="sigwrap">
-        <canvas id="sig" class="sig" role="img" aria-label="Signature pad. Draw with a finger, stylus or mouse, or use the typed name field below." aria-describedby="sigHelp"></canvas>
-        <p class="sigline" aria-hidden="true">Sign above</p>
-      </div>
-      <div class="row">
-        <button type="button" class="btn" id="clearSig">Clear signature</button>
-      </div>
-      <label>Or type the customer's full name as a signature<input name="typedSig" id="typedSig" maxlength="120" autocomplete="off"></label>
-      <p class="hint">This tool does not check who signs and makes no claim about the legal effect of an on-screen signature.</p>
-    </fieldset>
-
-    <div class="actions">
-      <button type="button" class="btn primary" id="printBtn">Print or save as PDF</button>
-      <button type="button" class="btn" id="resetBtn">Start a new work order</button>
-    </div>
-    <p class="status" id="status" role="status" aria-live="polite"></p>
-    <p class="hint">To save a PDF, press the button and choose "Save as PDF" (or "Microsoft Print to PDF") as the printer. On a phone, use the share or print menu that opens.</p>
-  </form>
-</main>
-
-<footer class="foot">
-  <p>Free test version. No accounts, no tracking scripts, no data sent anywhere by this page.</p>
-</footer>
+<!--{"title":"Work Order Maker: fill in, sign on screen, save as PDF. Free","description":"Free work order maker for small service businesses. Fill it in on your phone, get the customer to sign on screen and save a PDF. No signup."}-->
+<section class="intro">
+<h1>Fill it in. Get it signed. Hand over a PDF.</h1>
+<p>A work order that works on your phone, at the customer's door. No signup. Everything stays on this device.</p>
+</section>
+<div class="tools" role="group" aria-label="This work order">
+<button type="button" class="primary" id="print">Save as PDF or print</button>
+<button type="button" id="new">New work order</button>
+<label class="jobs"><span>Saved on this device</span><select id="jobs"></select></label>
+<button type="button" id="remove">Delete this one</button>
+<p id="saved" role="status"></p>
 </div>
-
-<article id="sheet" class="sheet" aria-hidden="true"></article>
-
-<script src="app.js"></script>
-</body>
-</html>
+<form id="wo" class="sheet" autocomplete="off" novalidate>
+<header class="sheet-top">
+<div class="biz">
+<label class="logo-label" for="bizName">Your business</label><input id="bizName" name="bizName" class="big" maxlength="80">
+<label for="bizContact">Phone, email or address</label><textarea id="bizContact" name="bizContact" rows="2" maxlength="300"></textarea>
+</div>
+<div class="num">
+<h2>Work order</h2>
+<label for="number">Number</label><input id="number" name="number" maxlength="30">
+<label for="date">Date</label><input id="date" name="date" type="date">
+</div>
+</header>
+<fieldset class="two"><legend>Customer and job</legend>
+<div><label for="customer">Customer name</label><input id="customer" name="customer" maxlength="100"></div>
+<div><label for="customerContact">Customer phone or email</label><input id="customerContact" name="customerContact" maxlength="120"></div>
+<div class="wide"><label for="address">Job address</label><textarea id="address" name="address" rows="2" maxlength="300"></textarea></div>
+<div class="wide"><label for="work">Work to be done</label><textarea id="work" name="work" rows="4" maxlength="3000"></textarea></div>
+<div><label for="start">Start</label><input id="start" name="start" type="datetime-local"></div>
+<div><label for="tech">Done by</label><input id="tech" name="tech" maxlength="100"></div>
+</fieldset>
+<fieldset><legend>Labour and materials</legend>
+<div class="lines" id="lines"></div>
+<p class="noprint"><button type="button" id="add">Add a line</button></p>
+<div class="sum">
+<div class="money noprint"><label for="currency">Currency</label><select id="currency" name="currency"><option>INR</option><option>USD</option><option>GBP</option><option>EUR</option><option>AUD</option><option>CAD</option><option>AED</option></select></div>
+<dl><dt>Subtotal</dt><dd id="subtotal"></dd><dt><label for="tax">Tax %</label></dt><dd><input id="tax" name="tax" type="number" inputmode="decimal" min="0" max="100" step="0.01"> <span id="taxAmount"></span></dd><dt class="total">Total</dt><dd class="total" id="total"></dd></dl>
+</div>
+</fieldset>
+<fieldset><legend>Notes and terms</legend><label class="noprint" for="notes">Shown on the PDF</label><textarea id="notes" name="notes" rows="3" maxlength="2000"></textarea></fieldset>
+<fieldset class="signing"><legend>Customer signature</legend>
+<p class="agree">I agree to the work described above.</p>
+<div class="pad"><canvas id="pad" tabindex="0" role="img" aria-label="Signature box. Draw with a finger, pen or mouse. To sign without drawing, type the name below and use Sign with the typed name."></canvas><span id="hint">Sign here</span></div>
+<div class="two"><div><label for="signer">Name of the person signing</label><input id="signer" name="signer" maxlength="100"></div><div><span class="lbl">Signed on</span><output id="signedAt">Not signed</output></div></div>
+<p class="noprint"><button type="button" id="typed">Sign with the typed name</button> <button type="button" id="clear">Clear signature</button></p><p class="noprint" id="typedHelp" role="status"></p>
+</fieldset>
+</form>
+<section class="about">
+<h2>Good to know</h2>
+<dl>
+<dt>Where is my work order saved?</dt><dd>In this browser, on this device. We never receive it. Clearing browser data deletes it, so save the PDF.</dd>
+<dt>How do I get a PDF on my phone?</dt><dd>Tap Save as PDF. On Android choose Save as PDF as the printer. On iPhone open the preview, then Share.</dd>
+<dt>Is the signature legally binding?</dt><dd>That depends on your country and the job. This records the drawing, the name and the time on your device. It does not verify who signed.</dd>
+<dt>Why is it free?</dt><dd>It is a 14 day test to see whether enough people want it. If it closes, PDFs you saved are still yours.</dd>
+</dl>
+</section>
+<section id="contact" class="contact"><div><h2>Tell us what is missing</h2><p>Sending jobs to a team, a link the customer can sign from home, your logo: say which one you would really use. If we build it, we will email you.</p></div>
+{{form}}
+</section>

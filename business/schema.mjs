@@ -116,7 +116,12 @@ const v2 = [
   `CREATE TRIGGER proposals_opt_out BEFORE UPDATE OF status ON proposals WHEN NEW.status = 'sent' AND OLD.status <> 'sent' AND (SELECT c.status FROM consents c WHERE c.company_id = NEW.company_id AND c.channel IN ('all', 'email') ORDER BY c.at DESC, c.rowid DESC LIMIT 1) = 'opted_out' BEGIN SELECT RAISE(ABORT, 'this company asked not to be contacted'); END`
 ];
 
-export const MIGRATIONS = [v1, v2];
+// Daily totals from the product sites. No personal data.
+const v3 = [
+  `CREATE TABLE IF NOT EXISTS site_counts (day TEXT NOT NULL, site TEXT NOT NULL, name TEXT NOT NULL, source TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, site, name, source))`
+];
+
+export const MIGRATIONS = [v1, v2, v3];
 
 let ready = false;
 export function forgetMigrated() { ready = false; }

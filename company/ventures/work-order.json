@@ -53,16 +53,16 @@
       "foundAt": "2026-11-28"
     }
   ],
-  "nextAction": "Demand test (ap-company-6): free labelled work order maker is built in ventures/work-order and self-checked at 390, 820 and 1440 px with 0 console errors. Waiting on independent reviews: engineer, qa (local URL), design, security and legal, launched as separate subagents (the lead session could not launch subagents). After engineer, security, legal and local QA pass, devops releases vc-work-order (Vercel reported the team account blocked on 23 Dec 2026), then QA re-tests the live URL before demandTest.liveAt is set.",
+  "nextAction": "Built and tested in ventures/work-order, served by the HQ Worker, not Vercel. When HQ deploys from main again: run engineer, QA, security and legal checks on https://work-order.anchit-tandon.com, then set the stage to testing and start the 14 days.",
   "lead": {
     "name": "Riya",
     "color": "#8C4A2F",
     "trait": "Reads every support message twice."
   },
-  "stage": "validating",
-  "stageSince": "2026-12-23T02:17:14.936Z",
+  "stage": "validated",
+  "stageSince": "2026-12-23T01:51:59.769Z",
   "createdAt": "2026-11-21T17:20:02.768Z",
-  "updatedAt": "2026-12-23T02:22:23.551Z",
+  "updatedAt": "2026-12-23T01:51:59.769Z",
   "priceINR": null,
   "specPath": null,
   "url": null,
@@ -102,15 +102,17 @@
     "total": 19,
     "recommendation": "no-go"
   },
-  "previousKill": {
-    "reason": "CEO no-go on the business case. Score 19 of 35 against a bar of 24: pain 3, willingnessToPay 3, marketSize 4, distribution 2, competitionGap 2, speedToRevenue 2, recurringRevenue 3. The paid tier we would sell (saved jobs, on-screen customer signature, several technicians) is already free in capped form on ServiceM8 Free (https://www.servicem8.com/pricing) and Zoho FSM Free (https://www.zoho.com/fsm/pricing.html), and free on Formester and MaintainX. The 4,900 monthly work order searches are template and form downloads, and page one is held by Adobe, HubSpot, SafetyCulture, DocuSign, Smartsheet, monday.com, Jobber, ClickUp and UpKeep (cases/work-order.md sources 13 and 14). No sizing was done; the case bar already fails.",
-    "at": "2026-11-27T21:47:37.467Z"
+  "stoppedBefore": {
+    "at": "2026-11-27T21:47:37.467Z",
+    "reason": "CEO no-go on the business case. Score 19 of 35 against a bar of 24: pain 3, willingnessToPay 3, marketSize 4, distribution 2, competitionGap 2, speedToRevenue 2, recurringRevenue 3. The paid tier we would sell (saved jobs, on-screen customer signature, several technicians) is already free in capped form on ServiceM8 Free (https://www.servicem8.com/pricing) and Zoho FSM Free (https://www.zoho.com/fsm/pricing.html), and free on Formester and MaintainX. The 4,900 monthly work order searches are template and form downloads, and page one is held by Adobe, HubSpot, SafetyCulture, DocuSign, Smartsheet, monday.com, Jobber, ClickUp and UpKeep (cases/work-order.md sources 13 and 14). No sizing was done; the case bar already fails."
   },
   "demandTest": {
-    "approval": "ap-company-6",
-    "startedAt": "2026-12-23T02:17:14.936Z",
-    "endsAt": "2027-01-06T02:17:14.936Z",
-    "liveAt": null,
-    "url": null
+    "approvalId": "ap-company-6",
+    "days": 14,
+    "startedOn": null,
+    "endsOn": null,
+    "surviveIf": "at least 20 different people leave their details through the form",
+    "why": "The owner approved letting a free, labelled tool go live for 14 days before the business case, and the approval names this idea as the strongest stopped one. The case scored 19 of 35 against a bar of 24: free rivals, slow revenue and reaching buyers all counted against it. The test checks the part nobody had measured, which is whether real people find it and want more. It needs no money upfront.",
+    "launchBy": "2027-01-06T00:00:00.000Z"
   }
 }
