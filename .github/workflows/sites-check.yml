@@ -1,0 +1,30 @@
+# Opens every live product site and idea page in a real browser at 390, 820 and 1440 px, then uses
+# each product once. Sends no enquiry. Runs by hand, once a day, and when the check itself changes.
+name: live sites
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '40 3 * * *'
+  pull_request:
+    paths: ['scripts/sites-check.mjs', '.github/workflows/sites-check.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.56.1 && npx playwright install --with-deps chromium
+      - run: node scripts/sites-check.mjs
+        env:
+          NODE_PATH: /tmp/pw/node_modules
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-screenshots
+          path: shots
+          retention-days: 14
