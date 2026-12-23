@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added",
-  "ventureId": null,
-  "since": "2026-12-22T16:27:44.659Z"
+  "state": "done",
+  "task": "Passed the engineer review: Independent review of https://tech-pack.anchit-tandon.com on 23 Dec 2026 (commit a85041a): the tool does what it promises end to end, and work stays in the visitor's browser. The code changed since is the deletion fix, and all 157 repo tests pass at 40cd58c. Open minor points: there is no spec file yet, and one sender can use up the daily cap of 150 enquiries.",
+  "ventureId": "tech-pack",
+  "since": "2026-12-23T17:12:49.098Z"
 }
