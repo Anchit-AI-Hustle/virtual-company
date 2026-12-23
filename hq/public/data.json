@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T02:30:59.969Z",
+  "builtAt": "2026-12-23T02:31:38.868Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1762,15 +1762,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)",
-      "since": "2026-12-23T02:17:52.133Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)",
+      "since": "2026-12-23T02:31:33.098Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-23T02:17:52.133Z",
-        "action": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)"
+        "at": "2026-12-23T02:31:33.098Z",
+        "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)"
       },
-      "actions": 350
+      "actions": 351
     },
     {
       "id": "research",
@@ -3148,6 +3148,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-23T02:31:33.098Z",
+        "agent": "ops",
+        "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)"
+      },
+      {
         "at": "2026-12-23T02:22:23.579Z",
         "agent": "lead-work-order",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)"
@@ -3205,6 +3210,13 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-23T02:31:33.098Z",
+      "agent": "ops",
+      "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-23T02:30:43.988Z",
       "agent": "research",
@@ -3757,14 +3769,7 @@
       "action": "Pods stay empty: 0 of 5 ideas in the 17:15 UTC batch cleared the full screen; hostel mess management (India) carried for a free tool, paid price and volume check after Firecrawl credits refresh; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:13:38.831Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 17:20 UTC), 0 fully passed, no volume lookups spent. Jewellery billing software (India): free tools do it end to end (vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop, refrens.com/jewellery-software) beside Tally, myBillBook, Busy, Swipe vendor pages, fails freeGap and ap-company-7. Transport bilty software (India): page one is Techjockey, SoftwareSuggest, Capterra, SourceForge, Slashdot, G2, AMCS directory and vendor pages, under 4 weak, fails. Sweet shop billing software (India): Vyapar free (vyaparapp.in/free/billing-software-for-retail-shop/sweet-shop) plus Gofrugal, QueueBuster, Restroworks vendor pages, fails freeGap. Yoga studio software (US): Mindbody, Glofox, Capterra, Software Advice, Uscreen, Virtuagym, 0 of 10 weak, fails. Hostel mess management software (India): page one 6 of 10 weak (scribd.com/document/1030965813/Mess-Management, upwork.com service listing, GitHub student projects x2, ecosyste.ms, peerlist.io article) beside Spacebasic (spacebasic.com/mess-management-system) and Odoo, but a free Play Store app is live (play.google.com/store/apps/details?id=in.commandhq.mess), no sourced paid monthly price found, and the Firecrawl second source and volume lookup were refused (credits out until 22:14 UTC); carried, not staffed",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1459
+  "logTotal": 1460
 }
