@@ -86,7 +86,7 @@ async function journey() {
   const press = async (name, where = page) => { await where.getByRole('button', { name, exact: true }).first().click(); await settle(page); };
   const fill = async (label, v) => page.locator('dialog').getByLabel(label).fill(v);
   await go('today'); need(await page.getByRole('heading', { name: 'Sign in' }).isVisible(), 'a visitor sees only the sign-in form');
-  await page.getByLabel('Sign-in link').fill(`${s.url}/business#key=${link.data.key}`); await press('Sign in');
+  await page.getByLabel('Or paste the link here').fill(`${s.url}/business#key=${link.data.key}`); await press('Sign in');
   need(await page.locator('nav').isVisible(), 'the pasted link signs in');
   await go('approvals');
   const waiting = (sql) => o.rows(`SELECT COUNT(*) n FROM approvals WHERE status = 'pending' AND ${sql}`)[0].n;

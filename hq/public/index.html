@@ -360,7 +360,8 @@
     <section class="view" id="view-help" hidden aria-labelledby="h-help"><div class="panel">
       <h2 id="h-help">How it works</h2>
       <ol class="how">
-        <li><p><b>Agents run the company around the clock</b><span id="howWhen">A CEO agent picks ideas, and a team of agents checks demand, builds and tests them.</span></p></li>
+        <li><p><b>The company runs around the clock</b><span id="howWhen">HQ's own clock runs every five minutes, day and night: it starts due work, checks results, ranks prospects and prepares invoices and reports. AI agents do the research, writing and building in hourly sessions. They share your Claude plan, so they pause if its usage limit is reached and carry on from the queue when it resets.</span></p></li>
+        <li id="faults" hidden><p><b>Open faults</b><span id="faultText"></span></p></li>
         <li><p><b>The agents decide, you can overrule</b><span>Every decision is made by the agents after scoring how realistic and profitable each option is. See them in Decisions and overturn any you disagree with.</span></p></li>
         <li><p><b>Finished products go live</b><span>Each gets its own address on anchit-tandon.com once every check passes.</span></p></li>
       </ol>
@@ -413,37 +414,35 @@
     return f;
   }
 
-  // When the agents next work, from the schedule in the company config (times in IST).
-  function nextSession(d) {
-    var sc = d.schedule; if (!sc || !sc.cycles || !sc.cycles.length) return null;
-    var now = new Date(Date.now() + 330 * 60000), mins = now.getUTCHours() * 60 + now.getUTCMinutes();
-    var times = sc.cycles.map(function (t) { var p = t.split(':'); return +p[0] * 60 + +p[1]; }).sort(function (x, y) { return x - y; });
-    var next = times.filter(function (t) { return t > mins; })[0], day = 'today';
-    if (next === undefined) { next = times[0]; day = 'tomorrow'; }
-    var h = Math.floor(next / 60), m = next % 60;
-    return day + ' at ' + ((h + 11) % 12 + 1) + ':' + (m < 10 ? '0' : '') + m + ' ' + (h < 12 ? 'AM' : 'PM');
+  // What the company is doing right now, from its own five-minute clock (/api/biz/status).
+  var beat = null, beatAt = 0;
+  function loadBeat() {
+    if (Date.now() - beatAt < 55000) return Promise.resolve();
+    beatAt = Date.now();
+    return json('/api/biz/status', { cache: 'no-store' }).then(function (b) { beat = b; }, function () { beat = null; });
   }
 
   function renderStatus(d) {
-    var working = d.office.filter(function (a) { return a.state === 'working'; }).length;
-    var st = $('statusText'); st.textContent = '';
-    if (working) { st.appendChild(el('b', null, plural(working, 'agent', 'agents') + ' working now')); }
-    else { st.appendChild(el('b', null, 'Next work session ' + (nextSession(d) || 'soon'))); }
-    var live = d.ventures.filter(function (v) { return v.stage === 'live' || v.stage === 'scaling'; }).length;
-    var works = d.ventures.filter(function (v) { return ['validating', 'validated', 'spec', 'building', 'qa'].indexOf(v.stage) > -1; }).length;
-    st.appendChild(document.createTextNode('. ' + plural(live, 'product', 'products') + ' live, ' + works + ' in progress. Updated ' + ago(d.builtAt) + '.'));
-    $('status').className = 'status' + (working ? ' on' : '');
-    var h = d.health;
-    var shown = h && h.problems ? h.problems.filter(function (p) { return !(p.id === 'hq-stale' && d.builtAt > h.since); }) : [];
-    if (h && h.status === 'problem' && shown.length) {
-      st.appendChild(document.createTextNode(' '));
-      st.appendChild(el('b', 'alert', 'Being fixed: ' + shown[0].text + (shown.length > 1 ? ' (+' + (shown.length - 1) + ' more)' : '')));
-      $('status').className = 'status warn';
-    }
+    var working = d.office.filter(function (a) { return a.state === 'working'; });
+    var st = $('statusText'), on = !!(beat && beat.ok), doing = beat && beat.now && beat.now[0]; st.textContent = '';
+    var say = function (t) { st.appendChild(document.createTextNode(t)); };
+    if (working.length) st.appendChild(el('b', null, plural(working.length, 'agent', 'agents') + ' working now'));
+    else if (doing) { st.appendChild(el('b', null, doing.agent + ' working now')); say(': ' + doing.task); }
+    else if (on) st.appendChild(el('b', null, 'Company running'));
+    else if (beat) st.appendChild(el('b', 'alert', beat.last_tick ? 'Automation stopped ' + ago(beat.last_tick) + ', restarting' : 'Automation starting'));
+    else st.appendChild(el('b', null, 'Office updated ' + ago(d.builtAt)));
+    say('. ');
+    if (on) say('Checked ' + ago(beat.last_tick) + '. ');
+    if (beat && beat.sites && beat.sites.length) say(plural(beat.sites.length, 'site', 'sites') + ' live. ');
+    if (on && !working.length && !doing && beat.last) say('Last: ' + beat.last.task + ', ' + ago(beat.last.at) + '.');
+    $('status').className = 'status' + (working.length || on ? ' on' : beat ? ' warn' : '');
+    st.title = st.textContent;
+    // Faults the agents are fixing are listed under How it works, with the detail they need.
+    var h = d.health, shown = h && h.status === 'problem' && h.problems ? h.problems.filter(function (p) { return !(p.id === 'hq-stale' && d.builtAt > h.since) && !(p.id === 'business-stopped' && on); }) : [];
+    $('faults').hidden = !shown.length;
+    $('faultText').textContent = shown.map(function (p) { return p.text; }).join(' ');
     var n = d.approvals.length, badge = $('badge');
     badge.hidden = !n; badge.textContent = n;
-    var cyc = (d.schedule && d.schedule.cycles) || [];
-    if (cyc.length) $('howWhen').textContent = (cyc.length > 3 ? plural(cyc.length, 'work session', 'work sessions') + ' a day, day and night (next at ' + (nextSession(d) || 'soon') + ' IST)' : 'At ' + cyc.join(' and ') + ' IST every day') + ': a CEO agent picks ideas and a team of agents checks demand, builds and tests them. Between sessions the office shows the last work.';
   }
 
   // Navigation
@@ -528,16 +527,15 @@
   function copyWord(w) { try { navigator.clipboard.writeText(w); } catch (e) { /* not allowed: the steps say to type it */ } }
   function renderAsks(d) {
     var box = $('asks'); box.textContent = '';
-    var nx = nextSession(d);
     box.appendChild(el('h3', 'asksh', 'Needs you'));
     if (!d.approvals.length) box.appendChild(el('p', 'empty', 'Nothing needs you. The agents decide everything themselves after checking how realistic and profitable each option is. Something only lands here when it truly needs your own login or ID.'));
-    else renderPending(d, box, nx);
-    renderAnswered(d, box, nx);
+    else renderPending(d, box);
+    renderAnswered(d, box);
     renderDecided(d, box);
   }
   // Decisions the owner has answered: off the waiting list at once, shown here until and after
   // the agents have done what the answer asks for.
-  function renderAnswered(d, box, nx) {
+  function renderAnswered(d, box) {
     var list = d.answered || [];
     if (!list.length) return;
     box.appendChild(el('h3', 'asksh', 'You answered'));
@@ -547,7 +545,7 @@
       li.appendChild(el('h3', null, a.title));
       li.appendChild(el('p', 'when later', (a.status === 'approved' ? 'Approved ' : 'You said no ') + when(a.decidedAt)));
       if (a.ownerNote) li.appendChild(el('p', null, 'Your note: ' + a.ownerNote));
-      li.appendChild(el('p', 'chosen', a.carriedOut ? 'Done: ' + a.carriedOut.result : 'Being carried out. The agents act on it in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.'));
+      li.appendChild(el('p', 'chosen', a.carriedOut ? 'Done: ' + a.carriedOut.result : 'Being carried out. The agents pick it up at their next hourly session.'));
       ul.appendChild(li);
     });
     box.appendChild(ul);
@@ -597,9 +595,9 @@
     });
     box.appendChild(ul);
   }
-  function renderPending(d, box, nx) {
+  function renderPending(d, box) {
     var list = d.approvals.slice().sort(function (a, b) { return (b.urgent ? 1 : 0) - (a.urgent ? 1 : 0); });
-    box.appendChild(el('p', 'asksintro', plural(list.length, 'task needs', 'tasks need') + ' you. Press Approve or Say no once. It leaves this list straight away and the agents carry it out in the next work session' + (nx ? ', ' + nx + ' IST' : '') + '.'));
+    box.appendChild(el('p', 'asksintro', plural(list.length, 'task needs', 'tasks need') + ' you. Press Approve or Say no once. It leaves this list straight away and the agents pick it up at their next hourly session.'));
     var ul = el('ul', 'asks');
     list.forEach(function (a, i) {
       var li = el('li', 'ask');
@@ -864,7 +862,7 @@ if (res.status === 200) { given[n] = res.j.answer || { issue: n, answer: word, n
     latestData()
       .then(function (d) {
         if (!d || !d.office || !d.ventures) throw new Error('bad data');
-        return loadAnswers(d);
+        return Promise.all([loadAnswers(d), loadBeat()]).then(function (r) { return r[0]; });
       })
       .then(function (d) {
         fails = 0;

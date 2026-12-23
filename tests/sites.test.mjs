@@ -213,7 +213,7 @@ test('Cloudflare is told about HQ and every product, and keeps the database and 
   const hosts = w.routes.map((r) => { assert.equal(r.custom_domain, true); return r.pattern; });
   assert.deepEqual(hosts.sort(), [HQ_HOST, ...SITES.map(hostOf)].sort());
   assert.equal(w.assets.run_worker_first, true);
-  assert.equal(w.d1_databases[0].binding, 'DB'); assert.deepEqual(w.triggers.crons, ['*/5 * * * *']);
+  assert.equal(w.d1_databases[0].binding, 'DB'); assert.equal(w.triggers, undefined, 'a sixth cron timer on the account fails the release'); assert.equal(w.durable_objects.bindings[0].class_name, 'Clock');
   assert.ok(w.ratelimits.some((r) => r.name === 'SITE_LIMIT'));
 });
 

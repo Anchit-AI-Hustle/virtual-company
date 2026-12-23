@@ -14,7 +14,8 @@
 import { handle, ownerMayDecide, tooManyForms } from './business/api.mjs';
 import { planPage } from './business/page.mjs';
 import { migrate } from './business/schema.mjs';
-import { tick } from './business/engine.mjs';
+// The company's five-minute clock. Cloudflare finds the class here by name (wrangler.jsonc).
+export { Clock } from './business/clock.mjs';
 import { siteForHost } from './sites/registry.mjs';
 import { handleSite } from './sites/router.mjs';
 
@@ -251,13 +252,6 @@ async function health(env, origin) {
 }
 
 export default {
-  // Cloudflare calls this every five minutes, whether or not anyone has HQ open.
-  async scheduled(event, env) {
-    if (!env.DB) throw new Error('The business database is not connected');
-    await migrate(env.DB);
-    console.log('tick', JSON.stringify(await tick(env)));
-  },
-
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname;
