@@ -1,0 +1,61 @@
+# On a private copy of HQ: sign in with a number typed on the computer, use Business, close the app, come back still signed in.
+appId: com.anchittandon.venturehq
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil: { visible: "Business", timeout: 90000 }
+# Tapped at once, while the office is still loading: this must not show the "did not open" screen.
+- tapOn: "Business"
+- extendedWaitUntil: { visible: "Get a number", timeout: 45000 }
+# computer.mjs, started beside this flow, types the number on "the owner's computer".
+- tapOn: "Get a number"
+- extendedWaitUntil: { visible: "Nothing to approve", timeout: 90000 }
+- waitForAnimationToEnd
+- takeScreenshot: owner-1-today
+- pressKey: Home
+- stopApp
+- launchApp
+- extendedWaitUntil: { visible: "Business", timeout: 90000 }
+- tapOn: "Business"
+- extendedWaitUntil: { visible: "Nothing to approve", timeout: 45000 }
+- assertNotVisible: "Get a number"
+- takeScreenshot: owner-2-still-signed-in
+# The row of tabs slides along as each one opens.
+- tapOn: "Records"
+- waitForAnimationToEnd
+- tapOn: "Clients"
+- waitForAnimationToEnd
+- tapOn: "Workflow"
+- waitForAnimationToEnd
+- tapOn: "Growth"
+- waitForAnimationToEnd
+- tapOn: "Access"
+- extendedWaitUntil: { visible: "Download everything", timeout: 30000 }
+- takeScreenshot: owner-3-access
+- tapOn: "Download everything"
+- runFlow:
+    when: { platform: iOS }
+    commands:
+      - extendedWaitUntil: { visible: "Save to Files", timeout: 30000 }
+      - takeScreenshot: owner-4-share
+- runFlow:
+    when: { platform: Android }
+    commands:
+      - waitForAnimationToEnd
+      - takeScreenshot: owner-4-download
+      # Back leaves the tabs one by one, then Business, and never the app.
+      - repeat:
+          while: { notVisible: "Floor plan" }
+          times: 12
+          commands: [back, waitForAnimationToEnd]
+      - assertVisible: "Floor plan"
+# A link to another site opens in the phone's browser and leaves HQ where it was.
+- launchApp
+- extendedWaitUntil: { visible: "Decisions", timeout: 90000 }
+- tapOn: "Decisions"
+- scrollUntilVisible:
+    element: "Open it and comment reject"
+    timeout: 60000
+- tapOn: "Open it and comment reject"
+- extendedWaitUntil: { notVisible: "Decisions", timeout: 30000 }
+- takeScreenshot: owner-5-other-site
