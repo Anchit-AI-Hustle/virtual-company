@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T02:24:00.292Z",
+  "builtAt": "2026-12-23T02:31:38.868Z",
   "report": {
     "date": "2026-12-22",
     "text": "# Morning report, 2026-12-22\n\nBuilt from the company's books at 07:57 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 32 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Let a free tool go live as a 14 day test before the business case (https://github.com/Anchit-AI-Hustle/virtual-company/issues/21)\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Vercel deploys HQ only on request: the next work session deploys it (agents/devops.md). No agent has worked since 2026-12-01T21:12 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -29,7 +29,6 @@
     "idea",
     "validating",
     "validated",
-    "testing",
     "spec",
     "building",
     "qa",
@@ -549,6 +548,43 @@
   ],
   "ventures": [
     {
+      "id": "tech-pack",
+      "title": "Tech Pack Builder",
+      "oneLiner": "Free in-browser tech pack builder for small clothing brands: style info, flat sketch upload, measurement spec table with size grading, bill of materials, construction notes and colourways, exported as a factory-ready PDF with no signup",
+      "customer": "Independent and first-time apparel brands, freelance fashion designers and small private-label sellers (US, UK and India) who send tech packs to manufacturers",
+      "revenueModel": "Free: one complete tech pack printed to PDF, no account. Paid tier (price to be tested in the case, monthly against one-time or per pack): saved style library, auto-grading, BOM cost roll-up, templates, share link for factories",
+      "priceINR": null,
+      "stage": "killed",
+      "score": 15,
+      "url": null,
+      "nextAction": "None.",
+      "metrics": {},
+      "killReason": "No-go: case scores 18 of 35 against a bar of 24 (competitionGap 2, speedToRevenue 2, recurringRevenue 2). Spot checked 28 Nov 2026: Techpacker has no free plan, a 7 day trial and USD 35 a month billed yearly for collaboration features (techpacker.com/pricing); AI Tech Packs sells one-time credits at USD 1 each, 20 credits a standard pack, so about USD 20 a pack with no subscription (aitechpacks.com/pricing). Search buyers pay USD 8 to 12 once for a reusable template (etsy.com/listing/1698863971), far below Rs 500 a month; CLO-SET and template.net already give the free version; no payment rail; likely 90 day revenue about USD 24. A per-pack pivot clears the floor only at 4 or more packs a year and meets a USD 20 incumbent with no new buyer evidence, so no pivot.",
+      "updatedAt": "2026-11-28T07:29:27.846Z",
+      "evidenceCount": 7,
+      "specPath": null,
+      "lead": {
+        "id": "lead-tech-pack",
+        "name": "Mahi",
+        "color": "#946200"
+      },
+      "reviews": {
+        "product": null,
+        "engineer": null,
+        "design": null,
+        "security": null,
+        "legal": null
+      },
+      "qaPassed": null,
+      "goDecision": false,
+      "sizing": null,
+      "businessCase": {
+        "path": "cases/tech-pack.md",
+        "total": 18,
+        "recommendation": "no-go"
+      }
+    },
+    {
       "id": "temp-log",
       "title": "Kitchen Temp Log",
       "oneLiner": "Phone-first fridge, freezer and hot-holding temperature log: staff tap in each reading, out-of-range readings are flagged with a corrective action note, and the month prints as a clean sheet for the inspector. Free, no signup",
@@ -582,43 +618,6 @@
       "businessCase": {
         "path": "cases/temp-log.md",
         "total": 16,
-        "recommendation": "no-go"
-      }
-    },
-    {
-      "id": "tech-pack",
-      "title": "Tech Pack Builder",
-      "oneLiner": "Free in-browser tech pack builder for small clothing brands: style info, flat sketch upload, measurement spec table with size grading, bill of materials, construction notes and colourways, exported as a factory-ready PDF with no signup",
-      "customer": "Independent and first-time apparel brands, freelance fashion designers and small private-label sellers (US, UK and India) who send tech packs to manufacturers",
-      "revenueModel": "Free: one complete tech pack printed to PDF, no account. Paid tier (price to be tested in the case, monthly against one-time or per pack): saved style library, auto-grading, BOM cost roll-up, templates, share link for factories",
-      "priceINR": null,
-      "stage": "validated",
-      "score": 15,
-      "url": null,
-      "nextAction": "Put the free test live at https://tech-pack.anchit-tandon.com, run QA, security and legal checks on the live URL, then start the 14 days.",
-      "metrics": {},
-      "killReason": null,
-      "updatedAt": "2026-12-23T01:51:59.769Z",
-      "evidenceCount": 7,
-      "specPath": null,
-      "lead": {
-        "id": "lead-tech-pack",
-        "name": "Mahi",
-        "color": "#946200"
-      },
-      "reviews": {
-        "product": null,
-        "engineer": null,
-        "design": null,
-        "security": null,
-        "legal": null
-      },
-      "qaPassed": null,
-      "goDecision": false,
-      "sizing": null,
-      "businessCase": {
-        "path": "cases/tech-pack.md",
-        "total": 18,
         "recommendation": "no-go"
       }
     },
@@ -1413,13 +1412,13 @@
       "customer": "Small US service businesses and contractors",
       "revenueModel": "Free single work order with PDF; paid tier for saved jobs, customer signature links and several technicians",
       "priceINR": null,
-      "stage": "validated",
+      "stage": "validating",
       "score": 12,
       "url": null,
-      "nextAction": "Built and tested in ventures/work-order, served by the HQ Worker, not Vercel. When HQ deploys from main again: run engineer, QA, security and legal checks on https://work-order.anchit-tandon.com, then set the stage to testing and start the 14 days.",
+      "nextAction": "Demand test (ap-company-6): free labelled work order maker is built in ventures/work-order and self-checked at 390, 820 and 1440 px with 0 console errors. Waiting on independent reviews: engineer, qa (local URL), design, security and legal, launched as separate subagents (the lead session could not launch subagents). After engineer, security, legal and local QA pass, devops releases vc-work-order (Vercel reported the team account blocked on 23 Dec 2026), then QA re-tests the live URL before demandTest.liveAt is set.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-23T01:51:59.769Z",
+      "updatedAt": "2026-12-23T02:22:23.551Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -1763,15 +1762,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)",
-      "since": "2026-12-23T02:17:52.133Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)",
+      "since": "2026-12-23T02:31:33.098Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-23T02:17:52.133Z",
-        "action": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)"
+        "at": "2026-12-23T02:31:33.098Z",
+        "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)"
       },
-      "actions": 350
+      "actions": 351
     },
     {
       "id": "research",
@@ -1781,16 +1780,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 13 fresh niches cheapest check first (ap-company-8; WebSearch page one, Firecrawl search India for India terms, 22 Dec 2026), 0 passed, so no paid price or volume lookups were needed and no venture was added. Deed plotter (US): a free web deed plotter does the job end to end on page one (mapscaping.com/deed-plotter), fails freeGap. Traffic control plan software (US): page one is Invarion (5 links), SourceForge (3), forconstructionpros (3), Sitemate, under 4 weak, fails ap-company-7. Form 10BD and 80G receipts (India NGOs): page one is incometax.gov.in, cleartax, indiafilings, taxtmi, 5paisa, and a free NGO tool already auto generates 80G receipts and 10BD statements (donate.eklavyaindia.org/features), fails. Exam seating arrangement generator: free no signup generator on page one (eklavvya.com/free-exam-seating-arrangement-generator), fails freeGap. PF ECR file generator (India): page one is weak (YouTube, citehr.com threads, caclubindia.com Excel macro) but a free EPF ECR 2.0 generator already turns a payroll sheet into the upload file with checks (epfecr.dublesh.com/epf-ecr-generator), fails freeGap. 43B(h) MSME payment tracker (India): page one is tallysolutions.com (3), zoho.com (3), ai.icai.org (2), plus calcguru.in and terra-insight.com, 2 of 10 weak, fails. 8D report template (US): asana.com (2), safetyculture.com (2), minitab, projectmanager, smartsheet, asq, azumuta, symestic, 2 of 10 weak, fails. Certified payroll WH-347 (US): page one is weak (state and DOL PDFs, 6 of 10 for wh-347 form, 4 of 10 for certified payroll form) but the DOL runs a free web WH-347 that does all wage, overtime and deduction math and prints a PDF (dol.gov/agencies/whd/forms/wh347-web), and constructionbids.ai has a free generator, fails freeGap. Form 16 Part B (India): page one is free Excel utilities that prepare Part B for 50 employees (tdstax.wordpress.com, apnataxplan.in, arthikdisha.com), fails freeGap. Rate confirmation template (US trucking): page one weak (scribd, etsy, spam PDFs) but free rate con generators exist (vektortms.com/tools/rate-con-generator, arktms.com/templates/rate-confirmation), fails freeGap. New labour code salary structure calculator (India): free calculators fill page one (labourcodecalc.in, salarybox.in, tbalaw.in, quikchex.in, blog.petpooja.com), fails. Antique mall software (US): Capterra, SourceForge, Slashdot, GetApp, Software Advice and vendors antiquesoft.com, simpleconsign.com, 0 of 10 weak, fails. Private investigator case management software (US): guideflow, SourceForge (4), Capterra (2), G2, fitgap, einvestigator.com, under 4 weak, fails. Pattern: in Dec 2026 nearly every form or file job with a weak page one already has a free single purpose web tool, and the recurring jobs are held by directories.",
-      "since": "2026-12-22T16:27:44.311Z",
+      "state": "done",
+      "task": "Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests 7f35a06e-2c5e-4859-b131-e37b9532a1dd US 139 terms, 615d4d03-f6bc-4bf1-a4e4-3ad389d35ca0 US 86 terms, cd61e0c4-69da-486f-97ea-aad247bbd931 India 62 terms), 0 passed, no venture written. Custody schedule maker (US, custody calendar 880): free no-signup makers already do it (smartcalendars.ai/en/custody-schedule-calendar, custodyschedulegenerator.pages.dev, ourfamilywizard.com free calendars). Vacation rental digital guidebook: page one is Hostfully, Guesty, Lodgify, Touch Stay, eviivo (0 to 1 weak). Band EPK template (720): Visme, template.net, Storydoc, Kit, Bandzoogle hold page one. Wedding day timeline (3,600 + template 2,400): The Knot runs a free timeline tool and holds page one with WeddingWire, Zola. Cross stitch pattern maker (12,100): App Store apps and free makers (mymodernmet.com/free-cross-stitch-pattern-maker). Garden planner (8,100): Almanac and GrowVeg under Rs 500 a month, Planner 5D free. AS9102 first article inspection (as9102 1,900, first article inspection 2,400, FAI report 320): page one for as9102 is 6+ PDFs, but first article inspection report is Deltek, Wikipedia, engineering.com (1 to 2 weak) and free or cheap ballooning tools already do it end to end: BalloonForge free exports 3 sheets a day (apps.microsoft.com/detail/9nfjxqnq3q26), BalloonFAI lists a free version, balloonist.io exports AS9102C Excel; 1factory is USD 75 per QC user a month (1factory.com/pricing.html). OMR checker India (omr software 880, omr checker 880, omr sheet scanner 320): page one very weak (IndiaMART, YouTube, Quora, slideserve, small vendors) but EvalBee is a free OMR scanner and grader used by 120,000 teachers (evalbee.com/pricing), so the free gap is closed; also leans toward schools. Other measured terms skipped: album design software India 880 (heavy build), queue management, visitor management, time clock, PTO tracker (SaaS-held page one). omrex.org/pricing could not be fetched (permission not answered). Open ideas stay at 0; the structural problem is unchanged: where buyers pay Rs 500+ and search 1,000+, a free tool or big vendor already holds the job.",
+      "since": "2026-12-23T02:30:43.988Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-22T16:23:55.657Z",
-        "action": "Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24, Shopify catalog 24); selected wp-care-plan; rejected 9 with disconfirming evidence in agency/state.json. Removed seed placeholder prospect Acme (acme.example), which was not a real business. Search volumes not measured, recorded as such"
+        "at": "2026-12-23T02:30:43.988Z",
+        "action": "Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests 7f35a06e-2c5e-4859-b131-e37b9532a1dd US 139 terms, 615d4d03-f6bc-4bf1-a4e4-3ad389d35ca0 US 86 terms, cd61e0c4-69da-486f-97ea-aad247bbd931 India 62 terms), 0 passed, no venture written. Custody schedule maker (US, custody calendar 880): free no-signup makers already do it (smartcalendars.ai/en/custody-schedule-calendar, custodyschedulegenerator.pages.dev, ourfamilywizard.com free calendars). Vacation rental digital guidebook: page one is Hostfully, Guesty, Lodgify, Touch Stay, eviivo (0 to 1 weak). Band EPK template (720): Visme, template.net, Storydoc, Kit, Bandzoogle hold page one. Wedding day timeline (3,600 + template 2,400): The Knot runs a free timeline tool and holds page one with WeddingWire, Zola. Cross stitch pattern maker (12,100): App Store apps and free makers (mymodernmet.com/free-cross-stitch-pattern-maker). Garden planner (8,100): Almanac and GrowVeg under Rs 500 a month, Planner 5D free. AS9102 first article inspection (as9102 1,900, first article inspection 2,400, FAI report 320): page one for as9102 is 6+ PDFs, but first article inspection report is Deltek, Wikipedia, engineering.com (1 to 2 weak) and free or cheap ballooning tools already do it end to end: BalloonForge free exports 3 sheets a day (apps.microsoft.com/detail/9nfjxqnq3q26), BalloonFAI lists a free version, balloonist.io exports AS9102C Excel; 1factory is USD 75 per QC user a month (1factory.com/pricing.html). OMR checker India (omr software 880, omr checker 880, omr sheet scanner 320): page one very weak (IndiaMART, YouTube, Quora, slideserve, small vendors) but EvalBee is a free OMR scanner and grader used by 120,000 teachers (evalbee.com/pricing), so the free gap is closed; also leans toward schools. Other measured terms skipped: album design software India 880 (heavy build), queue management, visitor management, time clock, PTO tracker (SaaS-held page one). omrex.org/pricing could not be fetched (permission not answered). Open ideas stay at 0; the structural problem is unchanged: where buyers pay Rs 500+ and search 1,000+, a free tool or big vendor already holds the job."
       },
-      "actions": 289
+      "actions": 291
     },
     {
       "id": "data",
@@ -2057,26 +2056,6 @@
         "action": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8"
       },
       "actions": 39
-    },
-    {
-      "id": "lead-tech-pack",
-      "name": "Mahi",
-      "title": "Lead, Tech Pack Builder",
-      "department": "pods",
-      "color": "#946200",
-      "trait": "Prices with proof from the market.",
-      "charter": "agents/venture-lead.md",
-      "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session",
-      "since": "2026-12-01T17:13:53.501Z",
-      "ventureId": null,
-      "ventureTitle": null,
-      "last": {
-        "at": "2026-11-28T07:24:33.624Z",
-        "action": "Blocked: needs research, sizing, ceo: this session cannot launch subagents; business case (Meera, test per-pack vs Rs 500/mo), sizing (Farhan) and CEO go/no-go need launching from the main session"
-      },
-      "actions": 3
     },
     {
       "id": "lead-work-order",
@@ -3169,6 +3148,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-23T02:31:33.098Z",
+        "agent": "ops",
+        "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)"
+      },
+      {
         "at": "2026-12-23T02:22:23.579Z",
         "agent": "lead-work-order",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)"
@@ -3227,6 +3211,20 @@
   },
   "log": [
     {
+      "at": "2026-12-23T02:31:33.098Z",
+      "agent": "ops",
+      "action": "Launching independent reviewers for the work-order demand test from the main session (ap-company-3)",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:30:43.988Z",
+      "agent": "research",
+      "action": "Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests 7f35a06e-2c5e-4859-b131-e37b9532a1dd US 139 terms, 615d4d03-f6bc-4bf1-a4e4-3ad389d35ca0 US 86 terms, cd61e0c4-69da-486f-97ea-aad247bbd931 India 62 terms), 0 passed, no venture written. Custody schedule maker (US, custody calendar 880): free no-signup makers already do it (smartcalendars.ai/en/custody-schedule-calendar, custodyschedulegenerator.pages.dev, ourfamilywizard.com free calendars). Vacation rental digital guidebook: page one is Hostfully, Guesty, Lodgify, Touch Stay, eviivo (0 to 1 weak). Band EPK template (720): Visme, template.net, Storydoc, Kit, Bandzoogle hold page one. Wedding day timeline (3,600 + template 2,400): The Knot runs a free timeline tool and holds page one with WeddingWire, Zola. Cross stitch pattern maker (12,100): App Store apps and free makers (mymodernmet.com/free-cross-stitch-pattern-maker). Garden planner (8,100): Almanac and GrowVeg under Rs 500 a month, Planner 5D free. AS9102 first article inspection (as9102 1,900, first article inspection 2,400, FAI report 320): page one for as9102 is 6+ PDFs, but first article inspection report is Deltek, Wikipedia, engineering.com (1 to 2 weak) and free or cheap ballooning tools already do it end to end: BalloonForge free exports 3 sheets a day (apps.microsoft.com/detail/9nfjxqnq3q26), BalloonFAI lists a free version, balloonist.io exports AS9102C Excel; 1factory is USD 75 per QC user a month (1factory.com/pricing.html). OMR checker India (omr software 880, omr checker 880, omr sheet scanner 320): page one very weak (IndiaMART, YouTube, Quora, slideserve, small vendors) but EvalBee is a free OMR scanner and grader used by 120,000 teachers (evalbee.com/pricing), so the free gap is closed; also leans toward schools. Other measured terms skipped: album design software India 880 (heavy build), queue management, visitor management, time clock, PTO tracker (SaaS-held page one). omrex.org/pricing could not be fetched (permission not answered). Open ideas stay at 0; the structural problem is unchanged: where buyers pay Rs 500+ and search 1,000+, a free tool or big vendor already holds the job.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-23T02:22:23.579Z",
       "agent": "lead-work-order",
       "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
@@ -3239,6 +3237,13 @@
       "action": "Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF); self-checked in Playwright at 390, 820, 1440 px: 0 console errors, no horizontal overflow, keyboard reaches print, signature prints",
       "ventureId": "work-order",
       "kind": "done"
+    },
+    {
+      "at": "2026-12-23T02:20:33.590Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): custody schedule maker (US), vacation rental digital guidebook (US), band EPK builder (US), RAMS method statement builder (UK), retail planogram maker (US)",
+      "ventureId": null,
+      "kind": "start"
     },
     {
       "at": "2026-12-23T02:19:08.109Z",
@@ -3764,28 +3769,7 @@
       "action": "Pods stay empty: 0 of 5 ideas in the 17:15 UTC batch cleared the full screen; hostel mess management (India) carried for a free tool, paid price and volume check after Firecrawl credits refresh; no owner comment on issues 16, 18, 21, 22, 24, so nothing is overturned; issue 21 (ap-company-6) stays the open ask",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:13:38.831Z",
-      "agent": "research",
-      "action": "Screened 5 ideas cheapest check first (WebSearch page one 17:20 UTC), 0 fully passed, no volume lookups spent. Jewellery billing software (India): free tools do it end to end (vyaparapp.in/free/billing-software-for-retail-shop/jewellery-shop, refrens.com/jewellery-software) beside Tally, myBillBook, Busy, Swipe vendor pages, fails freeGap and ap-company-7. Transport bilty software (India): page one is Techjockey, SoftwareSuggest, Capterra, SourceForge, Slashdot, G2, AMCS directory and vendor pages, under 4 weak, fails. Sweet shop billing software (India): Vyapar free (vyaparapp.in/free/billing-software-for-retail-shop/sweet-shop) plus Gofrugal, QueueBuster, Restroworks vendor pages, fails freeGap. Yoga studio software (US): Mindbody, Glofox, Capterra, Software Advice, Uscreen, Virtuagym, 0 of 10 weak, fails. Hostel mess management software (India): page one 6 of 10 weak (scribd.com/document/1030965813/Mess-Management, upwork.com service listing, GitHub student projects x2, ecosyste.ms, peerlist.io article) beside Spacebasic (spacebasic.com/mess-management-system) and Odoo, but a free Play Store app is live (play.google.com/store/apps/details?id=in.commandhq.mess), no sourced paid monthly price found, and the Firecrawl second source and volume lookup were refused (credits out until 22:14 UTC); carried, not staffed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T17:13:15.356Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): jewellery billing software (India), transport bilty software (India), sweet shop billing software (India), yoga studio software (US), hostel mess management software (India)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T17:13:15.310Z",
-      "agent": "ceo",
-      "action": "Started: Staff the pods: pods empty, Research screens a fresh batch of 5 (ap-company-8)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1457
+  "logTotal": 1460
 }
