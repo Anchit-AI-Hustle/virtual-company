@@ -40,7 +40,7 @@ jobs:
             git add company/reports company/outbox hq/public/data.json hq/public/history.json
             git commit -q -m "Management: morning report $(TZ=Asia/Kolkata date +%F)"
             for i in 1 2 3 4; do
-              if git pull --rebase -q origin main && git push -q origin HEAD:main; then echo "sent=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+              if git pull --rebase --autostash -q origin main && git push -q origin HEAD:main; then echo "sent=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
               git rebase --abort 2>/dev/null || true; sleep $((i*10))
             done
             exit 1
