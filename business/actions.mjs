@@ -34,7 +34,7 @@ async function decide(c, { ids, answer, note }) {
     }
     if (r.ref_table === 'proposals' && answer === 'rejected') q.push(stmt(db, "INSERT INTO todos (id, title, company_id, deal_id, due_on, notes) SELECT ?, 'Prepare another proposal with a different plan, price or term, or mark the deal Lost', company_id, deal_id, ?, ? FROM proposals WHERE id = ?", newId('td'), istDate(t), note || null, r.ref_id));
     if (r.ref_table === 'requests' && answer === 'approved') q.push(insert(db, 'todos', { id: newId('td'), title: `Approved: ${r.title}`.slice(0, 300), notes: r.snapshot, due_on: istDate(t) }));
-    q.push(audit(db, s.actor, answer, r.ref_table, r.ref_id, r.title));
+    q.push(audit(db, s.actor, answer, r.ref_table, r.ref_id, r.kind));
   }
   const msgs = rows.filter((r) => r.ref_table === 'messages').map((r) => r.ref_id);
   if (msgs.length && answer === 'approved') q.push(stmt(db, "UPDATE deals SET stage = 'Approved', updated_at = ? WHERE stage = 'Outreach Drafted' AND id IN (SELECT deal_id FROM messages WHERE step = 1 AND id IN (SELECT value FROM json_each(?)))", at, JSON.stringify(msgs)));
@@ -66,7 +66,7 @@ async function edit_message(c, { id, subject, body, recipient }) {
     stmt(db, "UPDATE approvals SET status = 'withdrawn', updated_at = ? WHERE ref_table = 'messages' AND ref_id = ? AND status = 'pending'", nowIso(t), id),
     stmt(db, "UPDATE messages SET subject = ?, body = ?, recipient = ?, status = 'draft', updated_at = ? WHERE id = ?", next.subject, next.body, next.recipient, nowIso(t), id),
     approvalFor(db, 'message', 'messages', id, `${co.name}: ${m.channel === 'email' ? 'email' : 'LinkedIn'} ${m.step === 1 ? 'first message' : 'follow-up ' + (m.step - 1)}`, messageSnapshot(next)),
-    audit(db, s.actor, 'edited', 'messages', id, { before: m.body, after: next.body })
+    audit(db, s.actor, 'edited', 'messages', id)
   ]);
   return { id };
 }
@@ -89,7 +89,7 @@ async function send_message(c, { id }) {
     // One line of follow-ups per business: by email if an email went out, otherwise on LinkedIn.
     ...(m.step === 1 && m.channel === 'linkedin' ? [stmt(db, "UPDATE messages SET due_on = ? WHERE deal_id = ? AND channel = 'linkedin' AND step = 2 AND status IN ('draft','approved') AND NOT EXISTS (SELECT 1 FROM messages e WHERE e.deal_id = messages.deal_id AND e.channel = 'email' AND e.status = 'sent')", addDays(today, 4), m.deal_id)] : []),
     ...(m.step === 1 && m.channel === 'email' ? [stmt(db, "UPDATE messages SET due_on = NULL WHERE deal_id = ? AND channel = 'linkedin' AND step = 2 AND status IN ('draft','approved')", m.deal_id), stmt(db, "UPDATE messages SET due_on = CASE step WHEN 2 THEN ? WHEN 3 THEN ? END WHERE deal_id = ? AND channel = 'email' AND step > 1 AND status IN ('draft','approved')", addDays(today, 4), addDays(today, 10), m.deal_id)] : []),
-    audit(db, s.actor, 'sent', 'messages', id, m.recipient)
+    audit(db, s.actor, 'sent', 'messages', id, m.channel)
   ]);
   return { id };
 }
@@ -317,7 +317,7 @@ async function draft_messages(c, { deal_id }) {
 async function ask_owner(c, { kind, title, detail }) {
   if (!['financial', 'integration', 'public_content'].includes(kind)) throw new UserError('Pick what this is about');
   const id = newId('rq');
-  await c.db.batch([approvalFor(c.db, kind, 'requests', id, said(title, 5, 'Say what you want approved').slice(0, 200), said(detail, 15, 'Explain what happens, what it costs and why')), audit(c.db, c.s.actor, 'asked_owner', 'requests', id, title)]);
+  await c.db.batch([approvalFor(c.db, kind, 'requests', id, said(title, 5, 'Say what you want approved').slice(0, 200), said(detail, 15, 'Explain what happens, what it costs and why')), audit(c.db, c.s.actor, 'asked_owner', 'requests', id, kind)]);
   return { id };
 }
 
@@ -332,7 +332,7 @@ async function cancel_task(c, { id }) {
   const { db, s, t } = c;
   const r = await need(db, 'tasks', id, 'The task');
   if (!['pending', 'ready', 'failed'].includes(r.status)) throw new UserError('Only work that is waiting or failed can be cancelled', 409);
-  await db.batch([stmt(db, "UPDATE tasks SET status = 'cancelled', updated_at = ?2 WHERE status IN ('pending','ready','failed') AND id IN (WITH RECURSIVE down(id) AS (SELECT ?1 UNION SELECT x.task_id FROM task_deps x JOIN down ON x.depends_on = down.id) SELECT id FROM down)", id, nowIso(t)), audit(db, s.actor, 'cancelled', 'tasks', id, r.title)]);
+  await db.batch([stmt(db, "UPDATE tasks SET status = 'cancelled', updated_at = ?2 WHERE status IN ('pending','ready','failed') AND id IN (WITH RECURSIVE down(id) AS (SELECT ?1 UNION SELECT x.task_id FROM task_deps x JOIN down ON x.depends_on = down.id) SELECT id FROM down)", id, nowIso(t)), audit(db, s.actor, 'cancelled', 'tasks', id, r.kind)]);
   return { id };
 }
 

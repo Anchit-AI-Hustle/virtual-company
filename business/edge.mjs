@@ -107,7 +107,7 @@ J.classify_reply = async ({ db, input, t }) => {
     if (/\?/.test(r.body)) writes.push(todo(db, 'reply_' + r.id, `${r.name} is interested and also asked a question. Answer it with the proposal`, { company_id: r.company_id, deal_id: r.deal_id, due_on: istDate(t) })); }
   else if (label === 'question') { move('Interested'); writes.push(todo(db, 'reply_' + r.id, `Answer the question from ${r.name}`, { company_id: r.company_id, deal_id: r.deal_id, due_on: istDate(t) })); }
   else if (label !== 'auto_reply') { move('Replied'); writes.push(todo(db, 'reply_' + r.id, `Read the reply from ${r.name} and decide the next step`, { company_id: r.company_id, deal_id: r.deal_id, due_on: istDate(t) })); }
-  return { writes, after, output: { label, confidence, company: r.name } };
+  return { writes, after, output: { label, confidence } };
 };
 
 const fill = (text, map) => text.replace(/\{\{\s*([a-z_]+)\s*\}\}/gi, (m, k) => (map[k.toLowerCase()] ?? m));
@@ -250,10 +250,10 @@ async function overview(db, t) {
   const [ap, opp, pros, rep, todos, stuck, ex] = (await db.batch([
     stmt(db, "SELECT kind, COUNT(*) n FROM approvals WHERE status = 'pending' GROUP BY kind"),
     stmt(db, 'SELECT name, total FROM opportunities WHERE created_at > ? ORDER BY total DESC LIMIT 5', since),
-    stmt(db, "SELECT c.name, d.rank_score FROM stage_history h JOIN deals d ON d.id = h.deal_id JOIN companies c ON c.id = d.company_id WHERE h.to_stage = 'Qualified' AND h.at > ? ORDER BY d.rank_score DESC LIMIT 15", since),
-    stmt(db, "SELECT c.name, i.classification, substr(i.body,1,200) body FROM interactions i JOIN companies c ON c.id = i.company_id WHERE i.kind = 'reply' AND i.at > ? LIMIT 20", since),
-    stmt(db, "SELECT title, due_on FROM todos WHERE status = 'open' AND (due_on IS NULL OR due_on <= ?) ORDER BY due_on LIMIT 20", today),
-    stmt(db, "SELECT title, error FROM tasks WHERE status = 'failed' OR (escalated_at IS NOT NULL AND status NOT IN ('done','cancelled')) LIMIT 10"),
+    stmt(db, "SELECT d.id, c.name, d.rank_score FROM stage_history h JOIN deals d ON d.id = h.deal_id JOIN companies c ON c.id = d.company_id WHERE h.to_stage = 'Qualified' AND h.at > ? ORDER BY d.rank_score DESC LIMIT 15", since),
+    stmt(db, "SELECT i.id, c.name, i.classification, substr(i.body,1,200) body FROM interactions i JOIN companies c ON c.id = i.company_id WHERE i.kind = 'reply' AND i.at > ? LIMIT 20", since),
+    stmt(db, "SELECT id, title, due_on FROM todos WHERE status = 'open' AND (due_on IS NULL OR due_on <= ?) ORDER BY due_on LIMIT 20", today),
+    stmt(db, "SELECT id, title, error FROM tasks WHERE status = 'failed' OR (escalated_at IS NOT NULL AND status NOT IN ('done','cancelled')) LIMIT 10"),
     stmt(db, "SELECT title, due_on FROM deliverables WHERE status <> 'delivered' AND due_on < ? AND " + LIVE_WORK + ' LIMIT 10', today)
   ])).map((r) => r.results);
   return { day: today, approvals: ap, new_opportunities: opp, new_prospects: pros, replies: rep, todos, stuck, delivery_exceptions: ex };
@@ -284,7 +284,7 @@ J.monday_plan = async ({ db, t }) => {
   const day = istDate(t);
   const n = await numbers(db, { t });
   const [work, goals, tests] = (await db.batch([
-    stmt(db, "SELECT agent, title, status FROM tasks WHERE status IN ('pending','ready','running') ORDER BY created_at LIMIT 25"),
+    stmt(db, "SELECT id, agent, title, status FROM tasks WHERE status IN ('pending','ready','running') ORDER BY created_at LIMIT 25"),
     stmt(db, "SELECT v.title, v.due_on, c.name FROM deliverables v JOIN customers u ON u.id = v.customer_id JOIN companies c ON c.id = u.company_id WHERE v.status <> 'delivered' AND v.due_on <= ? AND " + LIVE_WORK.replaceAll('deliverables.', 'v.') + ' ORDER BY v.due_on', addDays(day, 6)),
     stmt(db, "SELECT title, detail FROM insights WHERE status = 'accepted' ORDER BY updated_at DESC LIMIT 5")
   ])).map((r) => r.results);
