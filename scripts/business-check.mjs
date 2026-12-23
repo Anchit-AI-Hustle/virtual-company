@@ -110,7 +110,8 @@ async function journey() {
   await press('Edit', card.locator('[data-message]').first()); const msg = await page.locator('dialog').getByLabel('Message').inputValue();
   await fill('Message', msg + ' Thank you.'); await press('Save', page.locator('dialog'));
   need(await page.getByText('Thank you.').count() > 0, 'an edited message shows its new text');
-  const yes = page.getByRole('button', { name: /^Approve these/ }).first(); await yes.click(); await settle(page);
+  const yes = page.getByRole('button', { name: /^Approve \d+ emails$/ }).first(); await yes.click(); await settle(page);
+  need(o.rows("SELECT COUNT(*) n FROM messages WHERE status = 'approved' AND channel = 'email'")[0].n > 1 && o.rows("SELECT COUNT(*) n FROM messages WHERE status = 'approved' AND channel <> 'email'")[0].n === 0, 'approving the emails leaves LinkedIn waiting');
   await go('outreach'); need(await page.getByRole('link', { name: 'Open in Gmail' }).count() > 0 || await page.getByRole('button', { name: 'Copy text and open page' }).count() > 0, 'the approved message is ready to send');
   await press('I sent it'); need(o.rows("SELECT COUNT(*) n FROM messages WHERE status = 'sent'")[0].n === 1, 'marking it sent records one send');
   await press('They replied'); await fill('Paste what they said', 'Yes, interested. Please send the proposal.'); await press('Save', page.locator('dialog'));

@@ -16,13 +16,14 @@ const enquire = port && args.includes('--enquire');
 const root = path.join(import.meta.dirname, '..'), shots = path.join(root, 'shots');
 fs.mkdirSync(shots, { recursive: true });
 const at = (host, p = '/') => (port ? `http://${host}${p}` : `https://${host}${p}`);
-const browser = await chromium.launch(port ? { args: [`--host-resolver-rules=MAP *.anchit-tandon.com 127.0.0.1:${port}`, '--no-proxy-server'] } : {});
+// The full browser, not the headless shell: only it honours the flag that lets sign-in work over local http.
+const browser = await chromium.launch(port ? { channel: 'chromium', args: [`--host-resolver-rules=MAP *.anchit-tandon.com 127.0.0.1:${port}`, '--no-proxy-server', `--unsafely-treat-insecure-origin-as-secure=http://${HQ_HOST}`] } : {});
 const problems = [], WIDTHS = [[390, 844], [820, 1180], [1440, 900]];
 const ok = (cond, what) => { if (!cond) problems.push(what); console.log((cond ? 'ok    ' : 'FAIL  ') + what); };
 
 async function open(ctx, url, tag) {
   const page = await ctx.newPage();
-  page.on('console', (m) => { if (m.type() === 'error' && !/fonts\.g(oogleapis|static)\.com/.test(m.text() + m.location().url)) problems.push(`${tag} console: ${m.text()}`); });
+  page.on('console', (m) => { if (m.type() === 'error' && !/fonts\.g(oogleapis|static)\.com|api\.github\.com/.test(m.text() + m.location().url)) problems.push(`${tag} console: ${m.text()}`); });
   page.on('pageerror', (e) => problems.push(`${tag} error: ${e.message}`));
   if (!port) await page.route('**/*', async (r) => { if (r.request().resourceType() !== 'document') return r.continue(); const res = await r.fetch(); return r.fulfill({ response: res, body: stripHostingScripts(await res.text()) }); });
   const res = await page.goto(url); await page.waitForLoadState('networkidle');
@@ -132,6 +133,20 @@ for (const [width, height] of WIDTHS) {
     ok(/WC-/.test(await p.textContent('.result')), 'wp-care: enquiry gets a reference: ' + (await p.textContent('.result')).trim());
   }
   await p.screenshot({ path: path.join(shots, 'wp-care-used.png'), fullPage: true }); await ctx.close();
+}
+// HQ: the public office, then what a signed-out phone, tablet and computer see on Business.
+for (const [width, height] of WIDTHS) {
+  const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: width < 1000 }), t = `${width} hq`;
+  const p = await open(ctx, at(HQ_HOST), t); await p.waitForTimeout(1500);
+  ok((await p.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, `${t}: office fits the screen`);
+  const link = p.locator('a[href="/business"]').filter({ visible: true }).first();
+  ok(await link.count() === 1, `${t}: Business is on the page`);
+  await p.screenshot({ path: path.join(shots, `hq-${width}.png`), fullPage: true });
+  await link.click(); await p.getByRole('button', { name: 'Get a number' }).click();
+  const code = p.getByText(/^\d{4} ?\d{4}$/).first(); await code.waitFor({ timeout: 10000 }).catch(() => {});
+  ok(await code.count() === 1, `${t}: Business opens and shows a sign-in number`);
+  ok((await p.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, `${t}: Business fits the screen`);
+  await p.screenshot({ path: path.join(shots, `hq-business-${width}.png`), fullPage: true }); await ctx.close();
 }
 await browser.close();
 console.log(problems.length ? '\n' + problems.length + ' problems\n' + problems.join('\n') : '\nNo problems found');

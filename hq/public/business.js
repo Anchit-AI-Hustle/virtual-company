@@ -125,6 +125,9 @@ const reject = (ids, what, hint) => asking('Say no', 'no', 'Say no to ' + what, 
 const REWRITE = 'Say what to change and the writer tries again. Leave it empty to drop the message.';
 const stepName = (m) => (m.channel === 'linkedin' ? (m.step === 1 ? 'LinkedIn message' : 'LinkedIn follow-up after 4 days') : m.step === 1 ? 'First email' : m.step === 2 ? 'Follow-up after 4 days' : 'Last follow-up after 10 days');
 
+// Emails and LinkedIn messages are approved apart, so a yes to one channel is never a yes to the other.
+const byChannel = (g) => [['email', 'email', 'emails'], ['linkedin', 'LinkedIn message', 'LinkedIn messages'], ['', 'message', 'messages']].map(([c, one, many]) => { const l = g.filter((m) => (['email', 'linkedin'].includes(m.channel) ? m.channel : '') === c); return [l.length > 1 ? `Approve ${l.length} ${many}` : `Approve ${one}`, l]; }).filter(([, l]) => l.length);
+
 V.approvals = async () => {
   const d = await api('view/approvals');
   const other = d.pending.filter((a) => a.kind !== 'message');
@@ -135,7 +138,7 @@ V.approvals = async () => {
     groups.map((g) => h('section', { class: 'card you' }, h('div', { class: 'head' }, h('h3', null, company(g[0].company_id, g[0].company)), h('span', { class: 'small' }, ext(g[0].website))),
       h('p', { class: 'small' }, 'Found: ' + g[0].problem + ' ', ext(g[0].source_url, 'See the source')),
       g.map((m) => h('div', { 'data-message': m.ref_id }, h('p', null, h('strong', null, stepName(m)), ' to ', m.recipient), m.subject && h('p', { class: 'small' }, 'Subject: ' + m.subject), h('div', { class: 'msg' }, m.body), owner() && h('div', { class: 'row' }, editMessage(m), g.length > 1 && reject([m.id], 'this message', REWRITE)))),
-      owner() && h('div', { class: 'row' }, doing(g.length > 1 ? `Approve these ${g.length}` : 'Approve', 'yes', () => decide(g.map((m) => m.id), 'approved'), 'Approved'), reject(g.map((m) => m.id), g[0].company, REWRITE)))),
+      owner() && h('div', { class: 'row' }, byChannel(g).map(([label, list]) => doing(label, 'yes', () => decide(list.map((m) => m.id), 'approved'), 'Approved')), reject(g.map((m) => m.id), g[0].company, REWRITE)))),
     d.past.length > 0 && [h('h2', null, 'Already decided'), table([{ t: 'What', f: (r) => r.title }, { t: 'Answer', f: (r) => tag(r.status) }, { t: 'When', f: (r) => when(r.decided_at) }, { t: 'Note', f: (r) => r.note || '' }], d.past)]];
 };
 
