@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T22:13:31.309Z",
+  "builtAt": "2026-12-23T22:17:05.326Z",
   "report": {
     "date": "2026-12-23",
     "text": "# Morning report, 2026-12-23\n\nBuilt from the company's books at 12:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Launching independent reviewers for the work-order demand test from the main session (ap-company-3); Arya: Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12; Arya (blocked): Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is...\n- Strategy and Data: Meera: Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests...; Anaya: Books checked: no live venture, so no counts to read; Meera: Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24,...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel (blocked): Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner...; Dev: Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes...\n- Growth, Sales and Support: Priya: No live product, no customer messages to handle; Arjun: Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources,...; Arjun: Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases;...\n- Finance, Legal and People: Nikhil: Revenue confirmed: Rs 0, no payments recorded in company/ledger.json; Nikhil: Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0; Nikhil: Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target\n- Venture leads: Riya on work-order: Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3); Riya on work-order: Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF);...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 validated, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: validated, Work Order Maker: validated.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running... No agent has worked since 2026-12-22T16:27 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1921,16 +1921,16 @@
       "color": "#C27A00",
       "trait": "Brings the right buyers without spending a rupee.",
       "charter": "agents/growth.md",
-      "state": "idle",
-      "task": "No live products and no open owner-chat issue: no growth work this cycle",
-      "since": "2026-12-22T16:27:44.909Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
+      "since": "2026-12-23T22:16:51.066Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-01T20:12:12.053Z",
-        "action": "No live products and no open owner-chat issue: no growth work this cycle"
+        "at": "2026-12-23T22:16:51.066Z",
+        "action": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440"
       },
-      "actions": 13
+      "actions": 15
     },
     {
       "id": "sales",
@@ -2036,16 +2036,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
-      "since": "2026-12-23T17:41:22.864Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder",
+      "since": "2026-12-23T22:16:51.099Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-23T17:40:41.142Z",
-        "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
+        "at": "2026-12-23T22:16:51.099Z",
+        "action": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder"
       },
-      "actions": 4
+      "actions": 6
     },
     {
       "id": "lead-work-order",
@@ -3064,6 +3064,26 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-23T22:16:51.099Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder"
+      },
+      {
+        "at": "2026-12-23T22:16:51.066Z",
+        "agent": "growth",
+        "action": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440"
+      },
+      {
+        "at": "2026-12-23T22:15:01.221Z",
+        "agent": "growth",
+        "action": "Started: Helper page for tech-pack: what goes in a tech pack, a checklist"
+      },
+      {
+        "at": "2026-12-23T22:15:01.192Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass: add a sourced tech pack checklist guide page linking to the free tool"
+      },
+      {
         "at": "2026-12-23T17:40:41.142Z",
         "agent": "lead-tech-pack",
         "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started"
@@ -3300,6 +3320,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-23T22:16:51.099Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T22:16:51.066Z",
+      "agent": "growth",
+      "action": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-23T22:15:01.221Z",
+      "agent": "growth",
+      "action": "Started: Helper page for tech-pack: what goes in a tech pack, a checklist",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-23T22:15:01.192Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass: add a sourced tech pack checklist guide page linking to the free tool",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-23T22:13:30.704Z",
       "agent": "support",
@@ -3831,35 +3879,7 @@
       "action": "Blocked: Vercel blocked new deploys for fair use (402 on venture-hq). HQ loads 200 with current data; owner asked to clear it in issue ap-company-10",
       "ventureId": null,
       "kind": "blocked"
-    },
-    {
-      "at": "2026-12-22T16:12:23.911Z",
-      "agent": "devops",
-      "action": "Started: Fix platform alert: deploy venture-hq so the live page matches the repo",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-22T16:12:23.870Z",
-      "agent": "ops",
-      "action": "Started: Morning standup: health has 2 problems (HQ page behind, cycles missed since 1 Dec), 32 ventures all killed, 0 open ideas, agency lane added today",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-01T21:12:49.812Z",
-      "agent": "ops",
-      "action": "Standup 21:15 UTC: health ok, watchdog current, 0 open ventures, research screened 5 ideas, 0 passed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-01T21:12:49.769Z",
-      "agent": "finance",
-      "action": "No revenue recorded: no live product, Rs 0 so far",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1497
+  "logTotal": 1501
 }
