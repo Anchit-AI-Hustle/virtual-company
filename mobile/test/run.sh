@@ -9,6 +9,8 @@ platform=$1; shift
 mkdir -p "$OUT"
 flow() { maestro ${device:+--device "$device"} test --test-output-dir="$OUT" "$here/$1.yaml"; }
 if [ "$platform" = android ]; then
+  # A busy emulator puts "Pixel Launcher isn't responding" over our app. A crash of ours still fails the flow.
+  adb shell settings put global hide_error_dialogs 1
   adb install -r "$1"; flow live; adb uninstall $app
   adb install -r "$2"; adb reverse tcp:8787 tcp:8787
 else
