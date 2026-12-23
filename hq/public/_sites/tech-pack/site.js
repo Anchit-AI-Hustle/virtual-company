@@ -4,6 +4,32 @@
   window.countAction = function (name) {
     fetch('/api/event', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ name: name }), keepalive: true }).catch(function () {});
   };
+  // Form boxes cut long text off on paper. Before printing, each value is copied into plain text
+  // that wraps, and everything left empty is marked so it stays off the page.
+  window.preparePrint = function (sheet) {
+    function shown(c) {
+      if (c.tagName === 'SELECT') return c.selectedOptions[0] ? c.selectedOptions[0].textContent : '';
+      if (!c.value) return '';
+      if (c.type === 'date') return new Date(c.value + 'T00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+      if (c.type === 'datetime-local') return new Date(c.value).toLocaleString(undefined, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+      return c.value;
+    }
+    sheet.querySelectorAll('input:not([type="file"]):not([type="color"]), select, textarea').forEach(function (c) {
+      if (c.closest('.noprint')) return;
+      var next = c.nextElementSibling, text = shown(c), inTable = c.closest('td, .line');
+      if (!next || !next.classList.contains('printed')) { next = document.createElement('span'); next.setAttribute('aria-hidden', 'true'); c.after(next); }
+      next.className = 'printed ' + c.className; next.textContent = text;
+      if (inTable) return;
+      var box = c.parentElement, label = c.id && sheet.querySelector('label[for="' + c.id + '"]');
+      next.classList.toggle('blank', !text); if (label) label.classList.toggle('blank', !text);
+      if (box.tagName === 'DD') { box.classList.toggle('blank', !text); box.previousElementSibling.classList.toggle('blank', !text); }
+      else if (box.parentElement.matches('.grid, .two')) box.classList.toggle('blank', !text);
+    });
+    sheet.querySelectorAll('fieldset:not(.signing)').forEach(function (f) {
+      var used = f.querySelector('tbody tr:not(.blank), .line:not(.blank), img') || Array.prototype.some.call(f.querySelectorAll('input:not([type="file"]):not([type="color"]):not([data-preset]), textarea'), function (c) { return c.value && !c.closest('td, .line, .noprint'); });
+      f.classList.toggle('blank', !used);
+    });
+  };
   var form = document.querySelector('[data-enquiry]');
   if (!form) return;
   var result = form.querySelector('.result'), button = form.querySelector('button[type="submit"]');

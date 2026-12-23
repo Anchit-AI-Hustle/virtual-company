@@ -25,3 +25,8 @@ input[type="checkbox"] { width: 22px; height: 22px; flex: none; }
 .prose h2 { margin-top: 28px; }
 .prose p, .prose ul { margin-top: 10px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+.printed { display: none; }
+@media print {
+  .printed { display: inline-block; white-space: pre-wrap; overflow-wrap: anywhere; } div > .printed { display: block; }
+  :has(+ .printed) { display: none !important; } .blank { display: none !important; }
+}

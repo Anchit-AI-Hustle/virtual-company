@@ -50,7 +50,7 @@
 </fieldset>
 <fieldset class="page"><legend>Measurements</legend>
 <div class="grid setup">
-<div><label for="sizes">Sizes, smallest first, separated by commas</label><input id="sizes" name="sizes" maxlength="120"></div>
+<div><label for="sizes">Sizes, smallest first, separated by commas</label><input id="sizes" name="sizes" data-preset maxlength="120"></div>
 <div><label for="base">Sample size</label><select id="base" name="base"></select></div>
 <div><label for="unit">Unit</label><select id="unit" name="unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></div>
 </div>
@@ -70,7 +70,7 @@
 <div class="scroll" tabindex="0" role="region" aria-label="Colourway table"><table id="colours"><thead></thead><tbody></tbody></table></div>
 <p class="noprint"><button type="button" id="addColours">Add a colourway</button></p>
 </fieldset>
-<fieldset class="page"><legend>Labels, packing and notes</legend><label for="notes">Shown at the end of the PDF</label><textarea id="notes" name="notes" rows="4" maxlength="3000"></textarea></fieldset>
+<fieldset class="page"><legend>Labels, packing and notes</legend><label class="noprint" for="notes">Shown at the end of the PDF</label><textarea id="notes" name="notes" rows="4" maxlength="3000"></textarea></fieldset>
 </form>
 <section class="about">
 <h2>Good to know</h2>

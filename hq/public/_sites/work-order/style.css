@@ -8,7 +8,7 @@ a { color: var(--blue); text-underline-offset: 3px; }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; min-height: 60px; }
 .bar .name { font: 800 1.375rem/44px var(--head); color: var(--blue); text-decoration: none; }
 .label { padding: 3px 10px; background: var(--ink); color: #fff; font-size: 0.875rem; font-weight: 600; }
-.bar .ask { margin-left: auto; line-height: 44px; font-weight: 600; }
+.bar .ask { line-height: 44px; font-weight: 600; }
 h1, h2, legend { font-family: var(--head); letter-spacing: -0.005em; }
 h1 { font-size: clamp(2.25rem, 1.6rem + 3vw, 3.75rem); line-height: 1; font-weight: 800; color: var(--blue); }
 h2 { font-size: 1.75rem; line-height: 1.1; font-weight: 800; color: var(--blue); }
@@ -29,8 +29,8 @@ button:hover { background: #EEF2FF; }
 .sheet .big { font: 800 1.625rem/1.2 var(--head); }
 .sheet-top { display: grid; gap: 20px; padding-bottom: 20px; }
 fieldset { padding-top: 18px; margin-top: 14px; border-top: 3px solid var(--blue); }
-legend { float: left; width: 100%; margin-bottom: 12px; font-size: 1.375rem; font-weight: 800; color: var(--blue); } legend + * { clear: both; }
-.two { display: grid; gap: 14px 24px; } .two > * { min-width: 0; }
+legend { float: left; width: 100%; margin-bottom: 12px; font-size: 1.375rem; font-weight: 800; color: var(--blue); } legend ~ * { clear: both; }
+.two { display: grid; gap: 14px 24px; } .two > * { min-width: 0; } .two > legend { grid-column: 1 / -1; }
 .line { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px 12px; padding: 10px 0 14px; border-bottom: 1px solid var(--rule); align-items: end; }
 .line .what { grid-column: 1 / -1; } .line .amount { text-align: right; min-height: 44px; line-height: 44px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .line .drop { grid-column: 1 / -1; justify-self: start; min-height: 44px; border: 0; padding: 0; text-decoration: underline; font-weight: 500; }
@@ -50,16 +50,16 @@ output { display: block; min-height: 44px; line-height: 44px; }
 .foot { padding: 40px 0; margin-top: 56px; border-top: 3px solid var(--blue); } .foot h2 { font-size: 1.25rem; margin-top: 16px; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 0 24px; } .foot nav a, .foot li a { line-height: 44px; } .foot ul { list-style: none; padding: 0; } .foot li span { display: block; }
 @media (min-width: 700px) {
-  .sheet { padding: 32px 40px 40px; } .sheet-top { grid-template-columns: 1.6fr 1fr; gap: 40px; } .two { grid-template-columns: 1fr 1fr; } .two .wide { grid-column: 1 / -1; }
+  .bar .ask { margin-left: auto; } .sheet { padding: 32px 40px 40px; } .sheet-top { grid-template-columns: 1.6fr 1fr; gap: 40px; } .two { grid-template-columns: 1fr 1fr; } .two .wide { grid-column: 1 / -1; }
   .line { grid-template-columns: 1fr 84px 110px 120px 72px; padding: 6px 0; } .line .what, .line .drop { grid-column: auto; } .line + .line label { position: absolute; left: -9999px; }
   .sum { grid-template-columns: 1fr 300px; } .money { max-width: 140px; } .contact { grid-template-columns: 4fr 5fr; gap: 48px; }
 }
 @media print {
-  @page { margin: 14mm; }
+  @page { margin: 12mm; }
   body { background: #fff; font-size: 10.5pt; } .bar, .intro, .tools, .about, .contact, .foot, .noprint, .drop, .skip, #hint { display: none !important; }
   .sheet { width: 100%; padding: 8px 0 0; box-shadow: none; border-top-width: 6px; } .sheet-top { grid-template-columns: 1.6fr 1fr; gap: 30px; padding-bottom: 8px; } .two { grid-template-columns: 1fr 1fr; } .two .wide { grid-column: 1 / -1; }
-  .sheet input, .sheet textarea { min-height: 0; padding: 3px 0; border-bottom-width: 1px; } .sheet textarea { overflow: hidden; resize: none; } input::-webkit-calendar-picker-indicator { display: none; }
+  .sheet label, .lbl { margin-top: 4px; } .line .printed { margin: 0; }
   .line { grid-template-columns: 1fr 60px 90px 100px; padding: 3px 0; } .line .what { grid-column: auto; } .line .amount { min-height: 0; line-height: 1.6; } .line + .line label { position: absolute; left: -9999px; }
   .sum { display: block; } .sum dl { margin-left: auto; width: 270px; } .blank { display: none !important; }
-  fieldset { margin-top: 8px; padding-top: 8px; } .signing, .line, .sum { break-inside: avoid; } .pad { height: 110px; border: 0; border-bottom: 1px solid var(--ink); } output { min-height: 0; line-height: 1.6; }
+  fieldset { margin-top: 8px; padding-top: 8px; } .signing, .line, .sum { break-inside: avoid; } .pad { height: 90px; margin: 4px 0; border: 0; border-bottom: 1px solid var(--ink); } output { min-height: 0; line-height: 1.6; }
 }

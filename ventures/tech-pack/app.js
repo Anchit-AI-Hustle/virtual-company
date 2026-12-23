@@ -172,8 +172,9 @@
     pack = store.packs[store.packs.length - 1] || blank(); store.current = pack.id; show(); save(true);
   });
   $('print').addEventListener('click', function () {
-    save(true); window.countAction('saved_pdf'); var title = document.title; document.title = [pack.code, pack.style].filter(Boolean).join(' ') || 'Tech pack'; window.print(); document.title = title;
+    save(true); window.preparePrint(form); window.countAction('saved_pdf'); var title = document.title; document.title = [pack.code, pack.style].filter(Boolean).join(' ') || 'Tech pack'; window.print(); document.title = title;
   });
+  window.addEventListener('beforeprint', function () { window.preparePrint(form); });
   store = load(); pack = store.packs.find(function (p) { return p.id === store.current; }) || store.packs[store.packs.length - 1] || blank();
   show();
 }());

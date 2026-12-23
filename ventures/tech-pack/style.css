@@ -21,7 +21,7 @@ label { display: block; margin-bottom: 5px; font-size: 0.9375rem; font-weight: 6
 .tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; position: relative; padding-bottom: 12px; }
 .packs { flex: 1 1 220px; margin: 0; } #saved { flex-basis: 100%; min-height: 1.5em; font-size: 0.9375rem; color: var(--soft); } #saved.bad { color: var(--red); font-weight: 650; }
 .page { padding: 28px 0 36px; border-top: 2px solid var(--ink); }
-legend { float: left; width: 100%; font-size: 1.5rem; margin-bottom: 16px; } legend + * { clear: both; }
+legend { float: left; width: 100%; font-size: 1.5rem; margin-bottom: 16px; } legend ~ * { clear: both; }
 .page > p { margin: 12px 0; }
 .grid { display: grid; gap: 14px 20px; } .grid > * { min-width: 0; }
 .starter { margin: 20px 0; padding: 16px; background: var(--fill); } .starter p { margin-top: 8px; font-size: 0.9375rem; color: var(--soft); } .row { display: grid; gap: 10px; }
@@ -35,7 +35,7 @@ legend { float: left; width: 100%; font-size: 1.5rem; margin-bottom: 16px; } leg
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 th { text-align: left; font-size: 0.875rem; font-weight: 700; padding: 10px; background: var(--fill); border-bottom: 1.5px solid var(--ink); white-space: nowrap; }
 td { border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); padding: 0; } tr:last-child td { border-bottom: 0; } td:last-child { border-right: 0; }
-td input { border: 0; min-height: 46px; background: transparent; min-width: 84px; } td.w input { min-width: 200px; } td.m input { min-width: 130px; } td input[type="color"] { padding: 6px; min-width: 60px; }
+td input { border: 0; min-height: 46px; background: transparent; min-width: 84px; } td.w input { min-width: 240px; } td.m input { min-width: 130px; } td input[type="color"] { padding: 6px; min-width: 60px; }
 th.base, td.base { background: #FBE9E4; } td.base input { font-weight: 700; } td.fixed input { font-weight: 700; color: var(--red); }
 td button { border: 0; min-height: 46px; padding: 8px 12px; text-decoration: underline; font-weight: 500; }
 .about, .contact { padding: 44px 0 0; } .about dt { margin-top: 16px; font-weight: 700; } .about dd { margin: 4px 0 0; max-width: 64ch; color: var(--soft); }
@@ -51,8 +51,8 @@ td button { border: 0; min-height: 46px; padding: 8px 12px; text-decoration: und
 @media print {
   @page { size: A4 landscape; margin: 11mm; }
   body { font-size: 9.5pt; } .bar, .intro, .tools, .about, .contact, .foot, .noprint, .skip, .act, .blank { display: none !important; }
-  .pack { width: 100%; } .page { padding: 8px 0 14px; } legend { font-size: 14pt; margin-bottom: 8px; }
-  input, select, textarea { min-height: 0 !important; padding: 2px 0; border: 0; appearance: none; background: transparent; resize: none; } label { margin: 0; font-size: 8pt; color: var(--soft); }
+  .pack { width: 100%; } .page { padding: 8px 0 14px; break-inside: avoid; } legend { font-size: 14pt; margin-bottom: 8px; }
+  label { margin: 0; font-size: 8pt; color: var(--soft); }
   .grid { grid-template-columns: 1fr 1fr 1fr; gap: 6px 18px; } .grid .wide { grid-column: 1 / -1; } .sketches { grid-template-columns: 1fr 1fr; } .sketch img { height: 105mm; } .sketch, tr { break-inside: avoid; } .sketch input[type="file"] { display: none; } .sketch .under { padding: 6px; }
-  .scroll { overflow: visible; margin-top: 8px; } th { padding: 4px 6px; } td { padding: 2px 6px; } td input, td.w input, td.m input { min-width: 0; } td input[type="color"] { width: 40px; height: 16px; print-color-adjust: exact; } th.base, td.base { print-color-adjust: exact; }
+  .scroll { overflow: visible; margin-top: 8px; } th { padding: 4px 6px; } td { padding: 2px 6px; } td input[type="color"] { width: 40px; height: 16px; print-color-adjust: exact; } th.base, td.base { print-color-adjust: exact; } td.base { font-weight: 700; } td.fixed { font-weight: 700; color: var(--red); }
 }

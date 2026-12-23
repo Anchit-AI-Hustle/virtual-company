@@ -97,7 +97,7 @@
   }
   pad.addEventListener('pointerup', lift); pad.addEventListener('pointercancel', lift);
   $('clear').addEventListener('click', function () { job.strokes = []; job.signedAt = null; job.editedAfter = false; drawPad(); save(); });
-  window.addEventListener('resize', drawPad); window.addEventListener('beforeprint', drawPad); window.addEventListener('afterprint', drawPad);
+  window.addEventListener('resize', drawPad); window.addEventListener('beforeprint', function () { window.preparePrint(form); drawPad(); }); window.addEventListener('afterprint', drawPad);
 
   function fields() { return Array.prototype.filter.call(form.elements, function (e) { return e.name; }); }
   function show() { fields().forEach(function (e) { e.value = job[e.name] || ''; }); drawLines(); drawPad(); listJobs(); }
@@ -121,7 +121,7 @@
     job = store.jobs[store.jobs.length - 1] || blank(); store.current = job.id; show(); save(true);
   });
   $('print').addEventListener('click', function () {
-    save(true); window.countAction('saved_pdf');
+    save(true); window.preparePrint(form); window.countAction('saved_pdf');
     var title = document.title; document.title = [job.number, job.customer].filter(Boolean).join(' ') || 'Work order';
     window.print(); document.title = title;
   });

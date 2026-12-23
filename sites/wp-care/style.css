@@ -4,7 +4,7 @@ body { background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 "Schibsted G
 a { color: var(--green); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid #E0912A; outline-offset: 2px; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 20px; min-height: 64px; max-width: 1160px; margin: 0 auto; }
-.bar .name { font-weight: 800; font-size: 1.125rem; color: var(--ink); text-decoration: none; line-height: 44px; }
+.bar { flex-wrap: wrap; gap: 0 12px; } .bar .name { font-weight: 800; font-size: 1.125rem; color: var(--ink); text-decoration: none; line-height: 44px; }
 .bar .ask { font-weight: 600; line-height: 44px; }
 section > .split, .hero, .report, .prose, .foot { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 .hero { display: grid; gap: 32px; padding-top: 32px; padding-bottom: 64px; }
