@@ -16,7 +16,9 @@ async function decide(c, { ids, answer, note }) {
   const rows = await all(db, 'SELECT * FROM approvals WHERE id IN (SELECT value FROM json_each(?))', JSON.stringify(ids));
   if (rows.length !== new Set(ids).size || rows.some((r) => r.status !== 'pending')) throw new UserError('This was already decided or changed. Reload to see the latest', 409);
   const at = nowIso(t);
-  const q = rows.map((r) => stmt(db, 'UPDATE approvals SET status = ?, decided_at = ?, decided_by = ?, note = ?, updated_at = ? WHERE id = ?', answer, at, s.id, note ? String(note).slice(0, 1000) : null, at, r.id));
+  // A decided approval can never be changed, and a note on several messages may name one person. It
+  // goes with the rewrite instead, where it can still be deleted.
+  const q = rows.map((r) => stmt(db, 'UPDATE approvals SET status = ?, decided_at = ?, decided_by = ?, note = ?, updated_at = ? WHERE id = ?', answer, at, s.id, note && r.ref_table !== 'messages' ? String(note).slice(0, 1000) : null, at, r.id));
   for (const r of rows) {
     if (['offers', 'messages', 'proposals'].includes(r.ref_table)) q.push(stmt(db, `UPDATE ${r.ref_table} SET status = ?, updated_at = ? WHERE id = ?`, answer, at, r.ref_id));
     if (r.ref_table === 'offers') {

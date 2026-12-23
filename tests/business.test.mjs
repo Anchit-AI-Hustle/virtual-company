@@ -816,6 +816,47 @@ test('deletion: messages written, edited and sent, and a recorded reply, all go 
   assert.deepEqual(traces(o), []);
   assert.equal(o.rows('SELECT COUNT(*) n FROM messages')[0].n, before, 'nobody else lost a message');
 });
+test('deletion: other people keep their work, whatever words the deleted person used', async () => {
+  const o = await office();
+  await upTo(o, 'approved');
+  const lead = (n, ref, name, message) => o.kv.set('leads/work-order/' + n, JSON.stringify({ ref, product: 'work-order', name, email: `p${n}@gmail.com`, message, consent: true, page: 'work-order.example.net', at: new Date(o.t).toISOString() }));
+  lead('1', 'WO-AAAAA1', 'Asha', 'Hello'); lead('2', 'WO-BBBBB2', 'Asha Clinic', 'Our price page says hello and does not open'); lead('3', 'WO-CCCCC3', 'Care', 'Price');
+  await o.tick(3);
+  const deal = (ref) => o.rows('SELECT * FROM deals WHERE title LIKE ?', `%${ref}%`)[0];
+  const other = deal('WO-BBBBB2');
+  await done(o.do('draft_messages', { deal_id: other.id })); await o.tick(2);
+  const open = () => JSON.stringify(o.rows("SELECT id, title, status, input, output FROM tasks WHERE kind <> 'backup' ORDER BY id"));
+  const work = () => JSON.stringify([o.rows('SELECT id, payload FROM submissions ORDER BY id'), o.rows('SELECT * FROM opportunities ORDER BY id'), o.rows('SELECT id, subject, body FROM messages ORDER BY id')]);
+  const before = [open(), work()];
+  for (const ref of ['WO-AAAAA1', 'WO-CCCCC3']) await done(o.do('remove', { entity: 'companies', id: deal(ref).company_id }));
+  assert.deepEqual([open(), work()], before);
+  let job; do { job = o.claim(); } while (job && job.kind !== 'draft_outreach');
+  await o.submit(job, drafts(job.input.check)); await o.tick(2);
+  assert.ok(o.rows('SELECT 1 FROM messages WHERE deal_id = ?', other.id).length, 'the other person still gets an answer');
+});
+test('deletion: loose reminders and a note given with a shared "no" go too', async () => {
+  const o = await office();
+  await upTo(o, 'approved');
+  person(o);
+  o.kv.set('leads/work-order/2', JSON.stringify({ ref: 'WO-BBBBB2', product: 'work-order', name: 'Ravi Kumar', email: 'ravi@gmail.com', message: 'The contact form never sends anything', consent: true, page: 'work-order.example.net', at: new Date(o.t).toISOString() }));
+  await o.tick(3);
+  const d = theirDeal(o), r = o.rows("SELECT * FROM deals WHERE title LIKE '%WO-BBBBB2%'")[0];
+  for (const x of [d, r]) {
+    await done(o.do('draft_messages', { deal_id: x.id })); await o.tick(2);
+    let job; do { job = o.claim(); } while (job && job.kind !== 'draft_outreach');
+    await o.submit(job, drafts(job.input.check)); await o.tick(2);
+  }
+  const ids = o.rows("SELECT a.id FROM approvals a JOIN messages m ON m.id = a.ref_id WHERE a.status = 'pending' AND m.deal_id IN (?, ?)", d.id, r.id).map((x) => x.id);
+  await done(o.do('decide', { ids, answer: 'rejected', note: 'Zaphira wants a shorter, warmer note' })); await o.tick(1);
+  await done(o.do('save', { entity: 'todos', row: { title: 'Call Zaphira Quibble back' } }));
+  await done(o.do('remove', { entity: 'companies', id: d.company_id }));
+  await o.tick(4, 60);
+  assert.deepEqual(traces(o), []);
+  const again = o.rows("SELECT input FROM tasks WHERE idem_key LIKE 'redraft:%'").map((x) => x.input).join();
+  assert.match(again, /wants a shorter, warmer note/, 'the other person still gets the rewrite');
+  assert.ok(again.includes(r.id));
+  assert.equal(o.rows("SELECT COUNT(*) n FROM tasks WHERE status = 'ready' AND kind = 'draft_outreach' AND json_array_length(input, '$.deal_ids') = 0")[0].n, 0);
+});
 test('deletion: a client, an opt-out and a business we approached first are kept', async () => {
   const o = await office();
   await upTo(o, 'contacted');
