@@ -1,14 +1,10 @@
 {
   "status": "problem",
-  "since": "2026-12-23T07:54:51.699Z",
+  "since": "2026-12-23T12:24:33.686Z",
   "problems": [
     {
       "id": "hq-page-behind",
       "text": "The live HQ page is older than the page in the repo. Cloudflare deploys it on every push to main, so its last build failed or is still running (agents/devops.md)."
-    },
-    {
-      "id": "business-stopped",
-      "text": "The business scheduler has not run since it was set up. It should run every 5 minutes."
     },
     {
       "id": "cycle-missed",
