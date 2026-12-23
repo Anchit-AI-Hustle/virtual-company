@@ -2,11 +2,14 @@
 # Prints small copies of the test pictures into the job log as base64, one line each: "PICTURE name data".
 # Agent sessions can read job logs but cannot download GitHub's artifacts. pictures.sh <folder>
 set -uo pipefail
-small=$(mktemp -d)
-command -v sips >/dev/null || command -v convert >/dev/null || sudo apt-get install -qqy imagemagick >/dev/null 2>&1
-find "$1" -name '*.png' | sort | while read -r f; do
-  name=$(echo "${f#"$1"/}" | tr '/ ' '__')
-  if command -v sips >/dev/null; then sips -Z 900 -s format jpeg -s formatOptions 60 "$f" --out "$small/p.jpg" >/dev/null 2>&1
-  else convert "$f" -resize 900x900 -quality 60 "$small/p.jpg"; fi
-  echo "PICTURE $name $(base64 < "$small/p.jpg" | tr -d '\n')"
-done
+python3 -m venv "$RUNNER_TEMP/pictures" && "$RUNNER_TEMP/pictures/bin/pip" install -q pillow
+"$RUNNER_TEMP/pictures/bin/python" - "$1" <<'PY'
+import base64, io, pathlib, sys
+from PIL import Image
+root = pathlib.Path(sys.argv[1])
+for f in sorted(root.rglob("*.png")):
+    small, out = Image.open(f).convert("RGB"), io.BytesIO()
+    small.thumbnail((900, 900))
+    small.save(out, "JPEG", quality=60)
+    print("PICTURE", str(f.relative_to(root)).replace("/", "_").replace(" ", "_"), base64.b64encode(out.getvalue()).decode())
+PY

@@ -101,13 +101,19 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           script: bash mobile/test/run.sh android apk/venture-hq.apk work/test.apk
       - if: always()
+        timeout-minutes: 3
+        continue-on-error: true
         run: mkdir -p shots; cp "$WORK/server.log" shots/ || true; bash mobile/test/pictures.sh shots
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: 'shots-android-${{ matrix.device }}', path: shots }
   ios:
-    runs-on: macos-latest
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-latest, macos-15-intel]
     env:
       WORK: ${{ github.workspace }}/work
     steps:
@@ -126,7 +132,7 @@ jobs:
           mkdir -p Payload && cp -R "$RUNNER_TEMP/device/Build/Products/Release-iphoneos/App.app" Payload/
           zip -qry out/venture-hq.ipa Payload && unzip -tq out/venture-hq.ipa
       - uses: actions/upload-artifact@v7
-        with: { name: venture-hq-iphone, path: mobile/out/venture-hq.ipa, if-no-files-found: error }
+        with: { name: 'venture-hq-iphone-${{ matrix.runner }}', path: mobile/out/venture-hq.ipa, if-no-files-found: error }
       - name: The same app for the simulator, and a copy pointed at a private HQ
         working-directory: mobile
         run: |
@@ -164,10 +170,12 @@ jobs:
           done 3< devices.txt
           exit $bad
       - if: always()
+        timeout-minutes: 3
+        continue-on-error: true
         run: mkdir -p shots; cp "$WORK/server.log" shots/ || true; bash mobile/test/pictures.sh shots
       - uses: actions/upload-artifact@v7
         if: always()
-        with: { name: shots-ios, path: shots }
+        with: { name: 'shots-ios-${{ matrix.runner }}', path: shots }
   publish:
     needs: [android-test, ios]
     if: github.ref == 'refs/heads/main'
