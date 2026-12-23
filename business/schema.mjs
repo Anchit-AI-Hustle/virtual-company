@@ -121,7 +121,12 @@ const v3 = [
   `CREATE TABLE IF NOT EXISTS site_counts (day TEXT NOT NULL, site TEXT NOT NULL, name TEXT NOT NULL, source TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, site, name, source))`
 ];
 
-export const MIGRATIONS = [v1, v2, v3];
+// A new phone or computer waiting for the owner to type its number on a signed-in device.
+const v4 = [
+  `CREATE TABLE pairings (code TEXT PRIMARY KEY, key_hash TEXT NOT NULL UNIQUE, device TEXT NOT NULL, expires_at TEXT NOT NULL)`
+];
+
+export const MIGRATIONS = [v1, v2, v3, v4];
 
 let ready = false;
 export function forgetMigrated() { ready = false; }

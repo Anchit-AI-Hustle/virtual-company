@@ -86,7 +86,7 @@ async function journey() {
   const press = async (name, where = page) => { await where.getByRole('button', { name, exact: true }).first().click(); await settle(page); };
   const fill = async (label, v) => page.locator('dialog').getByLabel(label).fill(v);
   await go('today'); need(await page.getByRole('heading', { name: 'Sign in' }).isVisible(), 'a visitor sees only the sign-in form');
-  await page.getByLabel('Or paste the link here').fill(`${s.url}/business#key=${link.data.key}`); await press('Sign in');
+  await page.getByText('I have a sign-in link').click(); await page.getByLabel('Sign-in link').fill(`${s.url}/business#key=${link.data.key}`); await press('Sign in');
   need(await page.locator('nav').isVisible(), 'the pasted link signs in');
   await go('approvals');
   const waiting = (sql) => o.rows(`SELECT COUNT(*) n FROM approvals WHERE status = 'pending' AND ${sql}`)[0].n;
@@ -138,7 +138,18 @@ async function journey() {
   need(o.rows("SELECT COUNT(*) n FROM companies WHERE name LIKE 'Import%'")[0].n === 2, 'a CSV import adds its companies');
   await go('settings'); await press('Add a device or person'); await fill('Name', 'Helper phone'); await press('Create', page.locator('dialog')); await page.waitForTimeout(150);
   need(/#key=hq_/.test(await page.locator('dialog').innerText()), 'a new device gets its own one-time link'); await press('Close', page.locator('dialog'));
-  await press('Sign out'); need(await page.getByRole('heading', { name: 'Sign in' }).isVisible(), 'signing out closes the screens');
+  { // A phone signs in with a number typed here, and opens the same screens.
+    const phone = await (await page.context().browser().newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })).newPage();
+    phone.on('pageerror', (e) => { throw e; });
+    await phone.goto(new URL('/business', page.url()).href); await phone.getByRole('button', { name: 'Get a number' }).click();
+    const number = await phone.locator('.pair').innerText();
+    await phone.screenshot({ path: 'shots/biz-phone-number.png' });
+    await phone.reload(); await phone.locator('.pair').waitFor(); need(await phone.locator('.pair').innerText() === number, 'a phone keeps its number after a reload');
+    await page.getByRole('button', { name: 'Connect a phone' }).last().click(); await page.locator('dialog [name=code]').fill(number); await press('Connect', page.locator('dialog'));
+    await phone.locator('#nav a').first().waitFor({ timeout: 9000 }); await phone.screenshot({ path: 'shots/biz-phone-in.png' });
+    need(await phone.getByRole('link', { name: 'Approvals' }).isVisible(), 'the phone opens Business by itself'); await phone.context().close();
+  }
+  await press('Sign out'); need(await page.getByRole('heading', { name: 'Sign in on this device' }).isVisible(), 'signing out closes the screens');
   s.close();
 }
 const sizes = [[390, 844], [820, 1180], [1440, 900]];

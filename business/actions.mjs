@@ -367,6 +367,15 @@ async function new_key(c, { label, role }) {
   await c.db.batch([insert(c.db, 'access_keys', { id, label: said(label, 2, 'Name this link, for example "My phone"').slice(0, 80), role, key_hash: await sha256(key), single_use: role === 'agent' ? 0 : 1 }), audit(c.db, c.s.actor, 'access_created', 'access_keys', id, { label, role })]);
   return { id, key, role };
 }
+// Lets in the device that shows this number, as the owner. See pairing() in api.mjs.
+async function pair_device(c, { code }) {
+  const n = String(code || '').replace(/\D/g, '');
+  const p = n.length === 8 && await one(c.db, 'SELECT * FROM pairings WHERE code = ? AND expires_at > ?', n, nowIso(c.t));
+  if (!p) throw new UserError('That number is not waiting. Check it, or get a new one on the other device', 404);
+  const id = newId('ak');
+  await c.db.batch([insert(c.db, 'access_keys', { id, label: p.device, role: 'owner', key_hash: p.key_hash, single_use: 1 }), stmt(c.db, 'DELETE FROM pairings WHERE code = ?', n), audit(c.db, c.s.actor, 'access_created', 'access_keys', id, { label: p.device, role: 'owner', by: 'number' })]);
+  return { id, device: p.device };
+}
 async function revoke_key(c, { id }) {
   await need(c.db, 'access_keys', id, 'The access');
   if (id === c.s.key_id) throw new UserError('This is the device you are using. Sign out instead', 409);
@@ -393,7 +402,7 @@ const OPERATOR = {
   import_leads: (c, { rows }) => importLeads(c.db, c.s.actor, rows)
 };
 const OWNER = {
-  decide, edit_message, send_message, choose_opportunity, proposal_sent, proposal_answer, record_payment, reverse_payment, mark_delivered, cancel_subscription, pause_plan, renew_plan, void_invoice, create_proposal, take_page_down, retry_task, cancel_task, insight, new_key, revoke_key, schedule, run_schedule,
+  decide, edit_message, send_message, choose_opportunity, proposal_sent, proposal_answer, record_payment, reverse_payment, mark_delivered, cancel_subscription, pause_plan, renew_plan, void_invoice, create_proposal, take_page_down, retry_task, cancel_task, insight, new_key, pair_device, revoke_key, schedule, run_schedule,
   remove: async (c, { entity, id }) => { await deleteRow(c.db, c.s.actor, entity, id); return { id }; },
   merge: async (c, { keep, other }) => { await mergeCompanies(c.db, c.s.actor, keep, other); return { id: keep }; },
   tick: (c) => tick(c.env, c.t)

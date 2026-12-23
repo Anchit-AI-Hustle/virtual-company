@@ -29,6 +29,24 @@ async function limited(db, bucket, max, seconds, t) {
 // Five forms an hour from one address is plenty for a person.
 export const tooManyForms = async (db, request, t) => limited(db, 'form:' + (await sha256(request.headers.get('cf-connecting-ip') || 'local')).slice(0, 24), 5, 3600, t);
 
+// A new device makes its own random key, sends only the hash, and gets a number to show. When the
+// owner types that number on a signed-in device (actions.mjs pair_device) the hash becomes an access
+// key, and the device signs in with the key only it knows. A number works once, for ten minutes.
+const deviceOf = (ua) => (/iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad' : /Android/.test(ua) ? 'Android phone' : /Windows/.test(ua) ? 'Windows computer' : /Macintosh/.test(ua) ? 'Mac' : 'New device');
+async function pairing(request, env, t) {
+  const db = env.DB, ip = (await sha256(request.headers.get('cf-connecting-ip') || 'local')).slice(0, 24);
+  const { hash } = await request.json().catch(() => ({}));
+  if (typeof hash !== 'string' || !/^[a-f0-9]{64}$/.test(hash)) throw new UserError('Bad request');
+  const open = await one(db, 'SELECT code, expires_at FROM pairings WHERE key_hash = ? AND expires_at > ?', hash, nowIso(t));
+  if (open) return json(200, { ready: false, ...open });
+  if (await one(db, 'SELECT 1 x FROM access_keys WHERE key_hash = ? AND revoked_at IS NULL AND used_at IS NULL', hash)) return json(200, { ready: true });
+  if (await limited(db, 'pair:' + ip, 10, 900, t)) throw new UserError('Too many numbers asked for. Wait 15 minutes', 429);
+  const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 100000000).padStart(8, '0');
+  const expires_at = nowIso(t + 10 * 60000);
+  await db.batch([stmt(db, 'DELETE FROM pairings WHERE expires_at <= ? OR key_hash = ?', nowIso(t), hash), insert(db, 'pairings', { code, key_hash: hash, device: deviceOf(request.headers.get('user-agent') || ''), expires_at })]);
+  return json(200, { ready: false, code, expires_at });
+}
+
 async function signIn(request, env, t, firstHash) {
   const db = env.DB;
   const ip = await sha256(request.headers.get('cf-connecting-ip') || 'local');
@@ -196,6 +214,7 @@ export async function handle(request, env, ctx, { t = Date.now(), firstHash = FI
       if (origin && origin !== url.origin) throw new UserError('Bad request', 403);
       if (Number(request.headers.get('content-length') || 0) > 1000000) throw new UserError('Too large', 413);
       if (path === 'signin') return await signIn(request, env, t, firstHash);
+      if (path === 'pair') return await pairing(request, env, t);
     }
     const s = await session(request, env.DB, t);
     if (!s && path === 'me' && request.method === 'GET') return json(200, { role: null });
