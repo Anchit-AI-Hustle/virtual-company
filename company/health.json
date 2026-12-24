@@ -1,11 +1,7 @@
 {
   "status": "problem",
-  "since": "2026-12-24T10:42:28.794Z",
+  "since": "2026-12-24T10:57:28.781Z",
   "problems": [
-    {
-      "id": "hq-data",
-      "text": "HQ could not read its data from GitHub, so the office would look empty."
-    },
     {
       "id": "ci-red",
       "text": "The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else."
