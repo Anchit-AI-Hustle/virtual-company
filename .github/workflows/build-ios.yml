@@ -1,0 +1,41 @@
+name: Build iOS (Unsigned IPA)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build unsigned .app
+        run: |
+          cd mobile/ios
+          xcodebuild \
+            -project VentureHQ.xcodeproj \
+            -scheme VentureHQ \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            clean build
+
+      - name: Package .ipa
+        run: |
+          mkdir -p Payload
+          cp -r mobile/ios/build/Build/Products/Release-iphoneos/VentureHQ.app Payload/
+          zip -r VentureHQ.ipa Payload
+          rm -rf Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VentureHQ-iOS
+          path: VentureHQ.ipa
