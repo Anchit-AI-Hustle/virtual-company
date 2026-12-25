@@ -142,6 +142,7 @@
     save(true); window.preparePrint(form); window.countAction('saved_pdf');
     var title = document.title; document.title = [job.number, job.customer].filter(Boolean).join(' ') || 'Work order';
     window.print(); document.title = title;
+    if (job.signedAt) $('afterPdf').hidden = false;
   });
   window.addEventListener('pagehide', function () { if (unsaved) save(true); });
   store.onOtherTab(function () { if (unsaved || stroke) listJobs(); else open(job.id); });

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T21:20:02.139Z",
+  "builtAt": "2026-12-25T21:23:51.277Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: Growth adds helper pages buyers search for; the watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order); after a signed PDF the page now asks for an enquiry next to the buttons. Watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-23T17:40:41.114Z",
+      "updatedAt": "2026-12-25T21:23:14.934Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Added /work-order-template/ guide (10 parts, blank layout, FTC and ESIGN sources), linked it from the home page and sitemap, and a nudge to the enquiry form after a work order is signed. Checked at 390, 820, 1440 px, zero console errors",
-      "since": "2026-12-23T22:20:35.884Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors",
+      "since": "2026-12-25T21:23:50.323Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-23T22:17:51.352Z",
-        "action": "Added /work-order-template/ guide (10 parts, blank layout, FTC and ESIGN sources), linked it from the home page and sitemap, and a nudge to the enquiry form after a work order is signed. Checked at 390, 820, 1440 px, zero console errors"
+        "at": "2026-12-25T21:23:50.323Z",
+        "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors"
       },
-      "actions": 9
+      "actions": 11
     }
   ],
   "ventureTrail": {
@@ -3218,6 +3218,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-25T21:23:50.323Z",
+        "agent": "lead-work-order",
+        "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors"
+      },
+      {
+        "at": "2026-12-25T21:15:26.801Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass: add a how-to-write-a-work-order guide and make the enquiry form easier to find after signing"
+      },
+      {
         "at": "2026-12-23T22:17:51.352Z",
         "agent": "lead-work-order",
         "action": "Added /work-order-template/ guide (10 parts, blank layout, FTC and ESIGN sources), linked it from the home page and sitemap, and a nudge to the enquiry form after a work order is signed. Checked at 390, 820, 1440 px, zero console errors"
@@ -3341,6 +3351,13 @@
   },
   "log": [
     {
+      "at": "2026-12-25T21:23:50.323Z",
+      "agent": "lead-work-order",
+      "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-25T21:19:50.663Z",
       "agent": "research",
       "action": "Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India 01a2af12-1e60-7084-b4dc-3cdbd6770b4e, DataForSEO via Firecrawl Alexandria provider requests 014389cc-8a42-4e84-9b29-3b09b5f50242 US 30 terms, 389d3045-9a5b-496a-8b7a-9124baf0b530 IN 12 terms, 9d680c4b-d6d0-47a5-a0ab-d196dceacab1 US 20 terms, 05527231-9a05-4ee7-ae89-cc4afa123ae8 IN 20 terms), 0 passed, no venture written. Free tools already do the job end to end: Bates numbering (3,600 plus bates stamp 2,400) has free no-signup client-side stampers on page one (wildandfreetools.com/pdf-tools/bates-numbering, speechtext.ai/online-bates-numbering, oakgen.ai/tools/bates-numbering); board resolution format India (3,600, page one 8 of 10 weak PDFs on Firecrawl India) has free generators (calcguru.in/board-resolution-generator, kanakkupillai.com/board-resolution-generator, taxclue.in/tools/board-resolution-generator, patronaccounting.com free document generator); box dieline (dieline generator 110) has free makers (govisually.com/free-tools/dieline/rsc-box-dieline, pacdora.com/tools/dieline-generator, newprint.ca/free-dieline-generator); per diem calculator (3,600) is free from Ramp, TravelPerk, GSA finders; org chart maker (2,400) is Lucidchart, Visme, Creately free tiers; storyboard maker (1,000) has StudioBinder free maker (studiobinder.com/free-storyboard-maker). PPAP part submission warrant: head term 8,100 US and 3,600 IN with page one about 10 of 10 weak (scribd, slideshare, spam pages, PDFs, elsmar), and ppap documents 4,400 IN, but these are informational; buyer terms are small (psw form 70, part submission warrant form 70, template 70, ppap software 50, ppap template 40 US; ppap software 30 IN), fillable PSW forms already sit on signnow, dochub, pdffiller, formspal, and the PSW layout is AIAG form CFG-1001, a brand copying risk, fails. Fail on volume: trial exhibit list 50 and exhibit list template 170 (page one 10 of 10 court PDFs), privilege log template 30, certificate of analysis template 90 and coa template 110, music cue sheet 260 and cue sheet template 140, sponsorship proposal template 320 (HubSpot, PandaDoc, ClickUp hold page one), sell sheet template 480 (Canva, ClickUp, HubSpot), spec sheet template 320 (Visme, ClickUp), influencer rate card 170 US and 50 IN (vendor blogs, no Rs 500 product), price list maker 90 US and 260 IN (Canva, Visme, Venngage, VistaCreate free), uPVC window quotation software 10 IN and upvc window software 50 IN (Vyapar free page, Bignaam Excel kits), blinds quoting software null (BlinQ, Quoterite, Capterra hold page one).",
@@ -3366,6 +3383,13 @@
       "agent": "lead-tech-pack",
       "action": "Started: Growth pass: add one search-led helper page (size grading and points of measure guide)",
       "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-25T21:15:26.801Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass: add a how-to-write-a-work-order guide and make the enquiry form easier to find after signing",
+      "ventureId": "work-order",
       "kind": "start"
     },
     {
@@ -3885,21 +3909,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-22T16:27:44.059Z",
-      "agent": "ops",
-      "action": "Filed ap-company-11: owner to approve WordPress Care Plan price and channel (#33)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:27:44.015Z",
-      "agent": "finance",
-      "action": "Agency funnel: 15 researched, 0 contacted, 0 won, MRR Rs 0, costs Rs 0",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1521
+  "logTotal": 1523
 }

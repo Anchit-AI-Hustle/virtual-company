@@ -58,6 +58,9 @@ output { display: block; min-height: 44px; line-height: 44px; }
 .bs-line { display: block; padding-top: 18px; border-bottom: 1.5px solid var(--rule); font-weight: 600; } .bs-tall { padding-top: 54px; }
 .bs-items, .bs-sum { display: grid; grid-template-columns: 1fr 48px 64px 72px; gap: 8px; } .bs-head span { font-weight: 600; } .bs-empty span { height: 26px; border-bottom: 1px solid var(--rule); }
 .bs-sum { grid-template-columns: 1fr; justify-items: end; gap: 4px; } .bs-agree { margin: 0; color: var(--ink); } .bs-sign { padding-top: 40px; }
+#afterPdf { flex-basis: 100%; margin: 0; padding: 12px 14px; background: #EEF2FF; border-left: 4px solid var(--blue); } #afterPdf a { font-weight: 700; }
+.compare { display: grid; gap: 14px; } .compare p { margin: 0; } .compare p + p { margin-top: 6px; } .tip.good { background: #E4F4EA; border-left-color: #1E6B3A; }
+@media (min-width: 700px) { .compare { grid-template-columns: 1fr 1fr; } }
 #next { margin-top: 12px; padding: 12px 14px; background: #EEF2FF; border-left: 4px solid var(--blue); } #next a { font-weight: 700; }
 @media (min-width: 700px) { .bs-row { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); } .blank-sheet { padding: 24px 28px 28px; } }
 .foot { padding: 40px 0; margin-top: 56px; border-top: 3px solid var(--blue); } .foot h2 { font-size: 1.25rem; margin-top: 16px; }

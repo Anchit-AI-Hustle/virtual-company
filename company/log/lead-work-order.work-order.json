@@ -61,5 +61,19 @@
     "action": "Added /work-order-template/ guide (10 parts, blank layout, FTC and ESIGN sources), linked it from the home page and sitemap, and a nudge to the enquiry form after a work order is signed. Checked at 390, 820, 1440 px, zero console errors",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-25T21:15:26.801Z",
+    "agent": "lead-work-order",
+    "action": "Started: Growth pass: add a how-to-write-a-work-order guide and make the enquiry form easier to find after signing",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-25T21:23:50.323Z",
+    "agent": "lead-work-order",
+    "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]
