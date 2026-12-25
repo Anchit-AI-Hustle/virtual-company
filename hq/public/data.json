@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T21:26:35.784Z",
+  "builtAt": "2026-12-25T21:27:16.495Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1708,15 +1708,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "No new idea staffed on 24 Dec 2026: Meera screened 18 fresh niches and none cleared every ap-company-7 and ideaScreen gate (closest were FF&E schedules, weak page one but 110 searches a month, and crochet pattern maker, 2,400 searches but the paid leader is USD 4.99 a month with a free plan). Open ideas stay at 0 and the free pod stays empty rather than staffing an idea that fails the owner's Rs 500 and 1,000 search bars; tech-pack and work-order keep running their demand tests, and the next research cycle should look at jobs with 1,000+ buyer searches first and page one second.",
-      "since": "2026-12-23T22:20:35.225Z",
+      "task": "No new idea staffed on 26 Dec 2026: Meera screened 19 fresh niches and none cleared every ideaScreen and ap-company-7 gate (closest was the PPAP part submission warrant, weak page one but buyer terms only 30 to 90 searches and free fillable forms exist). Third pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027; next batch starts from buyer intent terms of 1,000 plus",
+      "since": "2026-12-25T21:27:07.955Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:17:41.176Z",
-        "action": "No new idea staffed on 24 Dec 2026: Meera screened 18 fresh niches and none cleared every ap-company-7 and ideaScreen gate (closest were FF&E schedules, weak page one but 110 searches a month, and crochet pattern maker, 2,400 searches but the paid leader is USD 4.99 a month with a free plan). Open ideas stay at 0 and the free pod stays empty rather than staffing an idea that fails the owner's Rs 500 and 1,000 search bars; tech-pack and work-order keep running their demand tests, and the next research cycle should look at jobs with 1,000+ buyer searches first and page one second."
+        "at": "2026-12-25T21:26:54.996Z",
+        "action": "No new idea staffed on 26 Dec 2026: Meera screened 19 fresh niches and none cleared every ideaScreen and ap-company-7 gate (closest was the PPAP part submission warrant, weak page one but buyer terms only 30 to 90 searches and free fillable forms exist). Third pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027; next batch starts from buyer intent terms of 1,000 plus"
       },
-      "actions": 237
+      "actions": 238
     },
     {
       "id": "ops",
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; platform alert #45 (red CI, missed sessions 24 and 25 Dec) handled first by DevOps; Research screens a fresh batch so the third pod can be staffed",
-      "since": "2026-12-25T21:13:54.091Z",
+      "state": "idle",
+      "task": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
+      "since": "2026-12-25T21:27:08.009Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:13:54.091Z",
-        "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; platform alert #45 (red CI, missed sessions 24 and 25 Dec) handled first by DevOps; Research screens a fresh batch so the third pod can be staffed"
+        "at": "2026-12-25T21:27:07.896Z",
+        "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business"
       },
-      "actions": 360
+      "actions": 361
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India 01a2af12-1e60-7084-b4dc-3cdbd6770b4e, DataForSEO via Firecrawl Alexandria provider requests 014389cc-8a42-4e84-9b29-3b09b5f50242 US 30 terms, 389d3045-9a5b-496a-8b7a-9124baf0b530 IN 12 terms, 9d680c4b-d6d0-47a5-a0ab-d196dceacab1 US 20 terms, 05527231-9a05-4ee7-ae89-cc4afa123ae8 IN 20 terms), 0 passed, no venture written. Free tools already do the job end to end: Bates numbering (3,600 plus bates stamp 2,400) has free no-signup client-side stampers on page one (wildandfreetools.com/pdf-tools/bates-numbering, speechtext.ai/online-bates-numbering, oakgen.ai/tools/bates-numbering); board resolution format India (3,600, page one 8 of 10 weak PDFs on Firecrawl India) has free generators (calcguru.in/board-resolution-generator, kanakkupillai.com/board-resolution-generator, taxclue.in/tools/board-resolution-generator, patronaccounting.com free document generator); box dieline (dieline generator 110) has free makers (govisually.com/free-tools/dieline/rsc-box-dieline, pacdora.com/tools/dieline-generator, newprint.ca/free-dieline-generator); per diem calculator (3,600) is free from Ramp, TravelPerk, GSA finders; org chart maker (2,400) is Lucidchart, Visme, Creately free tiers; storyboard maker (1,000) has StudioBinder free maker (studiobinder.com/free-storyboard-maker). PPAP part submission warrant: head term 8,100 US and 3,600 IN with page one about 10 of 10 weak (scribd, slideshare, spam pages, PDFs, elsmar), and ppap documents 4,400 IN, but these are informational; buyer terms are small (psw form 70, part submission warrant form 70, template 70, ppap software 50, ppap template 40 US; ppap software 30 IN), fillable PSW forms already sit on signnow, dochub, pdffiller, formspal, and the PSW layout is AIAG form CFG-1001, a brand copying risk, fails. Fail on volume: trial exhibit list 50 and exhibit list template 170 (page one 10 of 10 court PDFs), privilege log template 30, certificate of analysis template 90 and coa template 110, music cue sheet 260 and cue sheet template 140, sponsorship proposal template 320 (HubSpot, PandaDoc, ClickUp hold page one), sell sheet template 480 (Canva, ClickUp, HubSpot), spec sheet template 320 (Visme, ClickUp), influencer rate card 170 US and 50 IN (vendor blogs, no Rs 500 product), price list maker 90 US and 260 IN (Canva, Visme, Venngage, VistaCreate free), uPVC window quotation software 10 IN and upvc window software 50 IN (Vyapar free page, Bignaam Excel kits), blinds quoting software null (BlinQ, Quoterite, Capterra hold page one).",
-      "since": "2026-12-25T21:19:50.663Z",
+      "since": "2026-12-25T21:27:08.063Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 133 page views (9 from Google), 0 enquiries; work-order 193 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
-      "since": "2026-12-25T21:13:54.187Z",
+      "since": "2026-12-25T21:27:08.119Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-22T16:27:44.452Z",
+      "since": "2026-12-25T21:27:08.176Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-22T16:27:44.527Z",
+      "since": "2026-12-25T21:27:08.231Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1823,7 +1823,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-12-22T16:27:44.597Z",
+      "since": "2026-12-25T21:27:08.285Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1842,7 +1842,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Passed the engineer review: Code review 23 Dec 2026 at 46b17c3 of ventures/work-order (index.html, app.js, style.css, README.md) plus shared sites/_shared/site.js. Live https://work-order.anchit-tandon.com serves byte-identical HTML, privacy page, app.js, site.js, style.css and base.css to hq/public/_sites/work-order once Cloudflare's injected script is removed; npm run build:sites reproduces it with no diff. Flow run on the live URL with Playwright at 390 px: lines 2 x 450.10 and 1 x 0.1 with 18 percent tax give 900.30, 162.05, 1,062.35 (money summed in whole cents); tax above 100 is clamped; Sign with typed name without a name shows a plain prompt; a drawn signature inks the canvas and stamps the time; editing after signing marks it Edited after signing; all survives reload; Save as PDF calls print and the A4 output carries business, customer, job, lines, totals, the signature drawing, signer and time; New work order numbers WO-002 and carries the business details; two-tap delete works. localStorage failures are caught and shown. No secrets, no third-party requests or trackers from the code (CSP default-src self), plain HTML/CSS/JS, no em or en dashes, no price or waitlist claim, README says how to build and check. qa-check: 0 product console errors at 390, 820 and 1440, no overflow. Nits, not blocking: printed Tax line runs the percent and the amount together (18 $162.05); currency guesses from browser locale so an en-US browser starts in USD; Cloudflare zone injects its Web Analytics beacon, blocked by our CSP, which is hosting noise in the raw console.",
-      "since": "2026-12-23T17:41:22.775Z",
+      "since": "2026-12-25T21:27:08.348Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1859,11 +1859,11 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass",
-      "since": "2026-12-25T21:26:35.285Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-25T21:27:08.403Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-25T21:26:35.285Z",
         "action": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass"
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "since": "2026-12-25T21:13:54.125Z",
+      "since": "2026-12-25T21:27:08.458Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked",
-      "since": "2026-12-25T21:13:54.155Z",
+      "since": "2026-12-25T21:27:08.514Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-23T22:20:35.431Z",
+      "since": "2026-12-25T21:27:08.567Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-22T16:27:44.976Z",
+      "since": "2026-12-25T21:27:08.620Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No customer messages: 0 enquiries stored for either demand test",
-      "since": "2026-12-25T21:13:54.254Z",
+      "since": "2026-12-25T21:27:08.672Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com",
-      "since": "2026-12-25T21:13:54.223Z",
+      "since": "2026-12-25T21:27:08.724Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1994,7 +1994,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law.",
-      "since": "2026-12-23T17:41:22.952Z",
+      "since": "2026-12-25T21:27:08.777Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-22T16:27:45.248Z",
+      "since": "2026-12-25T21:27:08.828Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally",
-      "since": "2026-12-25T21:17:35.002Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-25T21:27:08.880Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-25T21:17:35.002Z",
         "action": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors",
-      "since": "2026-12-25T21:23:50.323Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-25T21:27:08.930Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-25T21:23:50.323Z",
         "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors"
@@ -3361,6 +3361,20 @@
   },
   "log": [
     {
+      "at": "2026-12-25T21:27:07.896Z",
+      "agent": "ops",
+      "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:26:54.996Z",
+      "agent": "ceo",
+      "action": "No new idea staffed on 26 Dec 2026: Meera screened 19 fresh niches and none cleared every ideaScreen and ap-company-7 gate (closest was the PPAP part submission warrant, weak page one but buyer terms only 30 to 90 searches and free fillable forms exist). Third pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027; next batch starts from buyer intent terms of 1,000 plus",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-25T21:26:35.285Z",
       "agent": "qa",
       "action": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass",
@@ -3905,21 +3919,7 @@
       "action": "Secret scan of the repo: no keys or tokens found",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.133Z",
-      "agent": "ops",
-      "action": "Standup: all 32 ventures killed, 0 live, Rs 0 revenue; HQ build failing since 11 Dec; two owner answers to carry out (ap-company-6, ap-company-11)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.083Z",
-      "agent": "devops",
-      "action": "Blocked: HQ Cloudflare build fails on every push since 11 Dec: dashboard build and deploy commands are wrong, needs the owner (ap-company-12). Vercel account blocked for new deploys.",
-      "ventureId": null,
-      "kind": "blocked"
     }
   ],
-  "logTotal": 1525
+  "logTotal": 1527
 }
