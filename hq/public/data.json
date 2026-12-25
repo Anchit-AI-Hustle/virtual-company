@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T13:15:57.981Z",
+  "builtAt": "2026-12-25T21:13:01.916Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1735,16 +1735,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
-      "since": "2026-12-23T22:20:35.942Z",
+      "state": "working",
+      "task": "Morning standup",
+      "since": "2026-12-25T21:12:42.441Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:19:56.220Z",
-        "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business"
+        "at": "2026-12-25T21:12:42.441Z",
+        "action": "Started: Morning standup"
       },
-      "actions": 358
+      "actions": 359
     },
     {
       "id": "research",
@@ -1887,16 +1887,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "since": "2026-12-23T22:20:35.330Z",
+      "state": "working",
+      "task": "Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check",
+      "since": "2026-12-25T21:12:42.474Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:13:30.591Z",
-        "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200"
+        "at": "2026-12-25T21:12:42.474Z",
+        "action": "Started: Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check"
       },
-      "actions": 126
+      "actions": 127
     },
     {
       "id": "security",
@@ -3340,6 +3340,20 @@
   },
   "log": [
     {
+      "at": "2026-12-25T21:12:42.474Z",
+      "agent": "devops",
+      "action": "Started: Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-25T21:12:42.441Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-23T22:19:56.248Z",
       "agent": "qa",
       "action": "Live tech-pack demand test re-checked with qa-check.js at 390, 820, 1440 px: PASS, 0 product console errors (Cloudflare's injected analytics script is discounted per ap-4)",
@@ -3884,21 +3898,7 @@
       "action": "Screened 13 fresh niches cheapest check first (ap-company-8; WebSearch page one, Firecrawl search India for India terms, 22 Dec 2026), 0 passed, so no paid price or volume lookups were needed and no venture was added. Deed plotter (US): a free web deed plotter does the job end to end on page one (mapscaping.com/deed-plotter), fails freeGap. Traffic control plan software (US): page one is Invarion (5 links), SourceForge (3), forconstructionpros (3), Sitemate, under 4 weak, fails ap-company-7. Form 10BD and 80G receipts (India NGOs): page one is incometax.gov.in, cleartax, indiafilings, taxtmi, 5paisa, and a free NGO tool already auto generates 80G receipts and 10BD statements (donate.eklavyaindia.org/features), fails. Exam seating arrangement generator: free no signup generator on page one (eklavvya.com/free-exam-seating-arrangement-generator), fails freeGap. PF ECR file generator (India): page one is weak (YouTube, citehr.com threads, caclubindia.com Excel macro) but a free EPF ECR 2.0 generator already turns a payroll sheet into the upload file with checks (epfecr.dublesh.com/epf-ecr-generator), fails freeGap. 43B(h) MSME payment tracker (India): page one is tallysolutions.com (3), zoho.com (3), ai.icai.org (2), plus calcguru.in and terra-insight.com, 2 of 10 weak, fails. 8D report template (US): asana.com (2), safetyculture.com (2), minitab, projectmanager, smartsheet, asq, azumuta, symestic, 2 of 10 weak, fails. Certified payroll WH-347 (US): page one is weak (state and DOL PDFs, 6 of 10 for wh-347 form, 4 of 10 for certified payroll form) but the DOL runs a free web WH-347 that does all wage, overtime and deduction math and prints a PDF (dol.gov/agencies/whd/forms/wh347-web), and constructionbids.ai has a free generator, fails freeGap. Form 16 Part B (India): page one is free Excel utilities that prepare Part B for 50 employees (tdstax.wordpress.com, apnataxplan.in, arthikdisha.com), fails freeGap. Rate confirmation template (US trucking): page one weak (scribd, etsy, spam PDFs) but free rate con generators exist (vektortms.com/tools/rate-con-generator, arktms.com/templates/rate-confirmation), fails freeGap. New labour code salary structure calculator (India): free calculators fill page one (labourcodecalc.in, salarybox.in, tbalaw.in, quikchex.in, blog.petpooja.com), fails. Antique mall software (US): Capterra, SourceForge, Slashdot, GetApp, Software Advice and vendors antiquesoft.com, simpleconsign.com, 0 of 10 weak, fails. Private investigator case management software (US): guideflow, SourceForge (4), Capterra (2), G2, fitgap, einvestigator.com, under 4 weak, fails. Pattern: in Dec 2026 nearly every form or file job with a weak page one already has a free single purpose web tool, and the recurring jobs are held by directories.",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:16:02.370Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): deed plotter (US), traffic control plan software (US), Form 10BD and 80G receipts (India NGOs), PF ECR file generator (India), exam seating arrangement (India), 43B(h) MSME payment tracker (India), knitting pattern maker (US), 8D report software (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-22T16:14:09.632Z",
-      "agent": "research",
-      "action": "Started: Agency Market Scout: researching 10 one-person AI-assisted service niches with sourced evidence; removing seed placeholder prospect Acme (acme.example), which was not a real business",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1508
+  "logTotal": 1510
 }
