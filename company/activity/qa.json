@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Live tech-pack demand test re-checked with qa-check.js at 390, 820, 1440 px: PASS, 0 product console errors (Cloudflare's injected analytics script is discounted per ap-4)",
-  "ventureId": null,
-  "since": "2026-12-23T22:20:36.022Z"
+  "state": "done",
+  "task": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass",
+  "ventureId": "work-order",
+  "since": "2026-12-25T21:26:35.285Z"
 }
