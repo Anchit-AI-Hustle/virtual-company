@@ -18,6 +18,7 @@ import { migrate } from './business/schema.mjs';
 export { Clock } from './business/clock.mjs';
 import { siteForHost } from './sites/registry.mjs';
 import { handleSite } from './sites/router.mjs';
+import { installProfile } from './hq/install-profile.mjs';
 
 const json = (status, obj) =>
   new Response(JSON.stringify(obj), {
@@ -272,6 +273,10 @@ export default {
     if (path.startsWith('/answers/') || path.startsWith('/whatsapp/')) return serveStored(request, env);
 
     if (/^\/plans\/[^/]+$/.test(path)) { if (env.DB) await migrate(env.DB); return planPage(request, env, tooManyForms); }
+
+    // The phone app's install page is /get. /install is the address The Third Eye uses for its own.
+    if (path === '/get/venture-hq.mobileconfig') return installProfile(env, url.origin);
+    if (path === '/install' || path === '/install/') return Response.redirect(url.origin + '/get/', 302);
 
     return env.ASSETS.fetch(request);
   }

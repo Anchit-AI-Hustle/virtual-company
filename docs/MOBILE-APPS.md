@@ -9,9 +9,16 @@ https://hq.anchit-tandon.com, so an HQ release reaches the apps without a new ap
 - Business uses the same sign-in cookie as the web. It stays in the app and is left out of phone backups.
 - `.github/workflows/mobile.yml` builds both, runs them on a phone and a tablet of each kind, and from main
   publishes each to the `mobile-latest` release once its own tests pass. A pull request builds and tests but
-  does not publish. The iPhone tests take about 40 minutes, because only GitHub's older Macs are free quickly.
+  does not publish.
 - Tests: `test/live.yaml` runs the shipped app on live HQ and signs in to nothing. The others use a private
   copy of HQ (`test/server.sh`) with an empty database.
+
+## How the owner installs, the same as The Third Eye
+
+- `/get` (and `/install`) shows each phone its own way in, and a computer a code to point the phone at.
+- Android: one tap downloads the signed app from the `mobile-latest` release.
+- iPhone: "Install on iPhone" is a configuration profile made by `hq/install-profile.mjs`. It adds HQ to the
+  home screen as a full-screen web app. The native app file is offered below it, for a computer.
 
 ## Limits
 

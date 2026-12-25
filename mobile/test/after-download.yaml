@@ -1,0 +1,23 @@
+# run.sh has checked the downloaded file by now. Leave the share sheet or the tabs, then follow a link out.
+appId: com.anchittandon.venturehq
+---
+- runFlow:
+    when: { platform: Android }
+    commands:
+      - waitForAnimationToEnd
+      # Back leaves the tabs one by one, then Business, and never the app.
+      - repeat:
+          while: { notVisible: "Floor plan" }
+          times: 12
+          commands: [back, waitForAnimationToEnd]
+      - assertVisible: "Floor plan"
+# A link to another site opens in the phone's browser and leaves HQ where it was.
+- launchApp
+- extendedWaitUntil: { visible: "Decisions", timeout: 240000 }
+- tapOn: "Decisions"
+- scrollUntilVisible:
+    element: "Open it and comment reject"
+    timeout: 240000
+- tapOn: "Open it and comment reject"
+- extendedWaitUntil: { notVisible: "Decisions", timeout: 240000 }
+- takeScreenshot: owner-5-other-site

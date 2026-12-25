@@ -277,3 +277,20 @@ test('no page shows a broken date, and a running test says when it ends', () => 
   for (const f of pages) assert.doesNotMatch(fs.readFileSync(path.join('hq/public', f), 'utf8'), /Invalid Date|\bNaN\b|>undefined</, f);
   for (const [id, w] of Object.entries(WINDOWS)) if (w.startedOn) assert.match(fs.readFileSync(`hq/public/_sites/${id}/index.html`, 'utf8'), /Free 14 day test, until \d{1,2} [A-Z][a-z]+ \d{4}/);
 });
+
+test('the install page gives each phone its own way in, as The Third Eye does', async () => {
+  const page = await (await call('https://hq.anchit-tandon.com/get/')).text();
+  for (const s of ['/get/venture-hq.mobileconfig', 'mobile-latest/venture-hq.apk', 'mobile-latest/venture-hq.ipa', '/get/qr.svg', '/get/get.js']) assert.ok(page.includes(s), s);
+  const short = await call('https://hq.anchit-tandon.com/install');
+  assert.equal(short.status, 302);
+  assert.equal(short.headers.get('location'), 'https://hq.anchit-tandon.com/get/');
+});
+
+test('the iPhone profile has the type iOS installs, opens HQ and carries the icon', async () => {
+  const r = await call('https://hq.anchit-tandon.com/get/venture-hq.mobileconfig');
+  assert.equal(r.headers.get('content-type'), 'application/x-apple-aspen-config');
+  const xml = await r.text();
+  assert.ok(xml.includes('<key>URL</key><string>https://hq.anchit-tandon.com/</string>'));
+  assert.ok(xml.includes('<key>FullScreen</key><true/>'));
+  assert.ok(xml.includes('<data>' + fs.readFileSync(path.join(PUB, 'get/icon-512.png')).toString('base64') + '</data>'));
+});
