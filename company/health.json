@@ -1,15 +1,6 @@
 {
-  "status": "problem",
-  "since": "2026-12-25T13:15:44.436Z",
-  "problems": [
-    {
-      "id": "ci-red",
-      "text": "The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else."
-    },
-    {
-      "id": "cycle-missed",
-      "text": "No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached."
-    }
-  ],
+  "status": "ok",
+  "since": "2026-12-25T21:16:27.414Z",
+  "problems": [],
   "lastRedeployAt": "2026-12-05T03:50:42.828Z"
 }
