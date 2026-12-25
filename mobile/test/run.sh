@@ -28,10 +28,22 @@ fi
 node --no-warnings "$here/computer.mjs" "$WORK" & computer=$!; trap "kill $computer 2>/dev/null || true" EXIT
 flow owner
 wait $computer
-if [ "$platform" = android ]; then
-  adb shell 'cat /sdcard/Download/hq-backup-*.json' > "$WORK/backup.json"
-  python3 -c "import json,sys; d=json.load(open(sys.argv[1])); assert d; print('Downloaded copy opens:', len(d), 'parts')" "$WORK/backup.json"
-fi
+# The download itself. On an iPhone the share sheet belongs to iOS, so the test tool cannot see into it:
+# check the file the app offers there, and keep a picture of the sheet.
+saved=
+for _ in $(seq 60); do
+  if [ "$platform" = android ]; then
+    adb shell 'cat /sdcard/Download/hq-backup-*.json' > "$WORK/backup.json" 2>/dev/null || true
+  else
+    find "$(xcrun simctl get_app_container "$device" $app data)/tmp" -name 'hq-backup-*.json' -exec cp {} "$WORK/backup.json" \;
+  fi
+  if python3 -c "import json,sys; d=json.load(open(sys.argv[1])); assert d; print('Downloaded copy opens:', len(d), 'parts')" "$WORK/backup.json" 2>/dev/null; then saved=1; break; fi
+  sleep 5
+done
+sleep 10
+if [ "$platform" = android ]; then adb exec-out screencap -p > "$OUT/download.png"; else xcrun simctl io "$device" screenshot "$OUT/download.png"; fi
+[ -n "$saved" ] || { echo "The export was not saved"; exit 1; }
+flow after-download
 pkill -f 'wrangler.* dev --port 8787' || true; pkill -f workerd || true; sleep 3
 flow offline
 bash "$here/server.sh" "$WORK"

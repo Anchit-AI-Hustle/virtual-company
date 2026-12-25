@@ -14,10 +14,19 @@
 <link rel="stylesheet" href="/business.css">
 <style>
   main { max-width: 680px; }
-  ol { margin: 8px 0 14px; padding-left: 22px; } li { margin: 6px 0; }
+  ol { margin: 14px 0 0; padding-left: 22px; } li { margin: 6px 0; }
   summary { padding: 10px 0; font-weight: 600; cursor: pointer; }
   code { font-size: 0.875rem; overflow-wrap: anywhere; }
+  .btn.main { width: 100%; min-height: 52px; }
+  .scan { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+  .scan img { width: 176px; height: 176px; border-radius: 10px; }
+  .scan div { flex: 1 1 240px; }
+  .scan h2 { margin-top: 0; }
+  /* get.js names the phone, so each one sees only its own way in. With no script everything shows. */
+  [data-on="android"] .ios, [data-on="android"] .computer, [data-on="ios"] .android, [data-on="ios"] .computer,
+  [data-on="app"] .android, [data-on="app"] .ios, [data-on="app"] .computer { display: none; }
 </style>
+<script src="/get/get.js"></script>
 </head>
 <body>
 <header class="top"><a class="brand" href="/">Venture HQ</a></header>
@@ -25,31 +34,47 @@
   <h1>Get the app</h1>
   <p class="quiet">The app opens the live HQ, so it is always up to date. The Business tab works in it as it does on the web.</p>
 
-  <h2>Android phone or tablet</h2>
-  <section class="card">
-    <ol>
-      <li>Open this page on the phone and tap the button.</li>
-      <li>Open the downloaded file. If the phone asks, allow your browser to install apps.</li>
-      <li>Tap Install. Play Protect may warn that it does not know the app, because it is not from the Play Store.</li>
-    </ol>
-    <a class="btn main" href="https://github.com/Anchit-AI-Hustle/virtual-company/releases/download/mobile-latest/venture-hq.apk">Download for Android</a>
-    <p class="small quiet">Needs Android 10 or later.</p>
+  <section class="card good" id="installed" hidden><p><strong>You are already using the installed app.</strong></p></section>
+
+  <section class="card scan computer">
+    <img src="/get/qr.svg" width="176" height="176" alt="Code that opens this page on a phone">
+    <div>
+      <h2>Point your phone camera here</h2>
+      <p>It opens this page on the phone, ready to install.</p>
+      <p class="quiet">Or open <a href="https://hq.anchit-tandon.com/get">hq.anchit-tandon.com/get</a> on the phone.</p>
+    </div>
   </section>
 
-  <h2>iPhone or iPad</h2>
-  <section class="card">
-    <ol>
-      <li>Open this page in Safari.</li>
-      <li>Tap Share, then Add to Home Screen, then Add.</li>
-      <li>Open Venture HQ from the new icon.</li>
-    </ol>
-    <p class="small quiet">This is free and does not expire.</p>
-    <details>
-      <summary>Install the full iPhone app instead</summary>
-      <p>Apple only lets an app outside its store run when it is signed with an Apple ID. With a free Apple ID that lasts 7 days, then it has to be done again. A paid Apple Developer account removes this limit.</p>
-      <p>With a Mac and a cable, run <code>bash mobile/iphone-install.sh</code> in the project folder. Or sign <a href="https://github.com/Anchit-AI-Hustle/virtual-company/releases/download/mobile-latest/venture-hq.ipa">the app file</a> with Sideloadly or AltStore.</p>
-    </details>
-  </section>
+  <div class="android">
+    <h2>Android</h2>
+    <section class="card">
+      <a class="btn main" href="https://github.com/Anchit-AI-Hustle/virtual-company/releases/download/mobile-latest/venture-hq.apk">Download for Android</a>
+      <ol>
+        <li>Open the downloaded file.</li>
+        <li>If asked, allow installs from your browser, then tap Install.</li>
+      </ol>
+      <p class="small quiet">Needs Android 10 or later. Play Protect may say it does not know the app, because it is not from the Play Store.</p>
+    </section>
+  </div>
+
+  <div class="ios">
+    <h2>iPhone and iPad</h2>
+    <section class="card">
+      <p id="safari" hidden><strong>Open this page in Safari first.</strong> Apple only installs from Safari.</p>
+      <a class="btn main" href="/get/venture-hq.mobileconfig">Install on iPhone</a>
+      <ol>
+        <li>Tap Allow.</li>
+        <li>Open Settings, tap Profile Downloaded, then Install.</li>
+      </ol>
+      <p>Venture HQ is now on your home screen.</p>
+      <p class="small quiet">Settings says the profile is not signed. All it does is add the icon, and you can remove it at any time. If you prefer, tap Share in Safari, then Add to Home Screen.</p>
+      <details>
+        <summary>Native iPhone app (needs a computer)</summary>
+        <p>Apple lets a free Apple ID install it for 7 days at a time. With a Mac and a cable, run <code>bash mobile/iphone-install.sh</code> from the project. It needs running again every 7 days.</p>
+        <p><a class="btn" href="https://github.com/Anchit-AI-Hustle/virtual-company/releases/download/mobile-latest/venture-hq.ipa">iPhone app file for Sideloadly or AltStore</a></p>
+      </details>
+    </section>
+  </div>
 
   <h2>Sign in to Business</h2>
   <section class="card">
