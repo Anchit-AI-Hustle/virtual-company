@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T21:13:01.916Z",
+  "builtAt": "2026-12-25T21:13:54.887Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -83,8 +83,8 @@
     "costUSD": 0,
     "netUSD": 0,
     "fx": {
-      "usdInr": 92.8193,
-      "asOf": "2026-12-23",
+      "usdInr": 92.9547,
+      "asOf": "2026-12-25",
       "source": "https://open.er-api.com/v6/latest/USD"
     },
     "monthlyCapINR": 0
@@ -1735,16 +1735,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "working",
-      "task": "Morning standup",
-      "since": "2026-12-25T21:12:42.441Z",
+      "state": "done",
+      "task": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; platform alert #45 (red CI, missed sessions 24 and 25 Dec) handled first by DevOps; Research screens a fresh batch so the third pod can be staffed",
+      "since": "2026-12-25T21:13:54.091Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:12:42.441Z",
-        "action": "Started: Morning standup"
+        "at": "2026-12-25T21:13:54.091Z",
+        "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; platform alert #45 (red CI, missed sessions 24 and 25 Dec) handled first by DevOps; Research screens a fresh batch so the third pod can be staffed"
       },
-      "actions": 359
+      "actions": 360
     },
     {
       "id": "research",
@@ -1773,16 +1773,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 58 home views (6 from Google), 0 enquiries; work-order 84 home views (5 from Google), 5 signed events, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
-      "since": "2026-12-23T22:20:35.269Z",
+      "state": "done",
+      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 133 page views (9 from Google), 0 enquiries; work-order 193 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
+      "since": "2026-12-25T21:13:54.187Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:13:30.647Z",
-        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 58 home views (6 from Google), 0 enquiries; work-order 84 home views (5 from Google), 5 signed events, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal"
+        "at": "2026-12-25T21:13:54.187Z",
+        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 133 page views (9 from Google), 0 enquiries; work-order 193 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal"
       },
-      "actions": 26
+      "actions": 27
     },
     {
       "id": "sizing",
@@ -1887,16 +1887,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "working",
-      "task": "Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check",
-      "since": "2026-12-25T21:12:42.474Z",
+      "state": "done",
+      "task": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+      "since": "2026-12-25T21:13:54.125Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:12:42.474Z",
-        "action": "Started: Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check"
+        "at": "2026-12-25T21:13:54.125Z",
+        "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200"
       },
-      "actions": 127
+      "actions": 129
     },
     {
       "id": "security",
@@ -1906,16 +1906,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Repo scanned for keys, tokens and private keys: none found, no .env files",
-      "since": "2026-12-23T22:20:36.130Z",
+      "state": "done",
+      "task": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked",
+      "since": "2026-12-25T21:13:54.155Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:13:30.619Z",
-        "action": "Repo scanned for keys, tokens and private keys: none found, no .env files"
+        "at": "2026-12-25T21:13:54.155Z",
+        "action": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked"
       },
-      "actions": 159
+      "actions": 160
     },
     {
       "id": "growth",
@@ -1963,16 +1963,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
+      "state": "done",
       "task": "No customer messages: 0 enquiries stored for either demand test",
-      "since": "2026-12-23T22:20:36.191Z",
+      "since": "2026-12-25T21:13:54.254Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:13:30.704Z",
+        "at": "2026-12-25T21:13:54.254Z",
         "action": "No customer messages: 0 enquiries stored for either demand test"
       },
-      "actions": 35
+      "actions": 36
     },
     {
       "id": "finance",
@@ -1982,16 +1982,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed: Rs 0 (no payment source live). USD to INR 92.8193 recorded for 23 Dec from open.er-api.com",
-      "since": "2026-12-23T22:20:35.388Z",
+      "state": "done",
+      "task": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com",
+      "since": "2026-12-25T21:13:54.223Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-23T22:13:30.676Z",
-        "action": "Revenue confirmed: Rs 0 (no payment source live). USD to INR 92.8193 recorded for 23 Dec from open.er-api.com"
+        "at": "2026-12-25T21:13:54.223Z",
+        "action": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com"
       },
-      "actions": 70
+      "actions": 71
     },
     {
       "id": "legal",
@@ -3340,6 +3340,55 @@
   },
   "log": [
     {
+      "at": "2026-12-25T21:13:54.254Z",
+      "agent": "support",
+      "action": "No customer messages: 0 enquiries stored for either demand test",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:13:54.223Z",
+      "agent": "finance",
+      "action": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:13:54.187Z",
+      "agent": "data",
+      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 133 page views (9 from Google), 0 enquiries; work-order 193 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:13:54.155Z",
+      "agent": "security",
+      "action": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:13:54.125Z",
+      "agent": "devops",
+      "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:13:54.091Z",
+      "agent": "ops",
+      "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; platform alert #45 (red CI, missed sessions 24 and 25 Dec) handled first by DevOps; Research screens a fresh batch so the third pod can be staffed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:13:54.059Z",
+      "agent": "devops",
+      "action": "Red CI on main fixed: four dashes in the web-3d-section skill replaced with hyphens, npm run check passes (158 tests), pushed d54f22a",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-25T21:12:42.474Z",
       "agent": "devops",
       "action": "Started: Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check",
@@ -3849,56 +3898,7 @@
       "action": "Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:23:55.854Z",
-      "agent": "finance",
-      "action": "Started: Agency funnel check: npm run agency:check",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-22T16:23:55.816Z",
-      "agent": "sales",
-      "action": "Agency Prospect Researcher: added 15 real prospects (status researched) with generator-tag evidence against wordpress.org releases; contact roles only where the site supports them, no names, emails or phones stored. No outreach drafts written: Outreach Writer needs an owner-approved offer and channel first",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:23:55.778Z",
-      "agent": "sales",
-      "action": "Started: Agency Prospect Researcher: finding Indian small businesses whose public site source shows outdated WordPress core",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-22T16:23:55.737Z",
-      "agent": "sales",
-      "action": "Agency Offer Architect: draft WordPress Care Plan offer recorded (weekly updates with backups, post-update checks, monthly report, capacity 15 sites); proposed Rs 3,999 a month needs owner approval, purchasable false",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:23:55.698Z",
-      "agent": "sales",
-      "action": "Started: Agency Offer Architect: drafting one monthly WordPress Care Plan offer with sourced competitor prices",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-22T16:23:55.657Z",
-      "agent": "research",
-      "action": "Agency Market Scout: scored 10 service niches from opened sources (top: WordPress care plan 27/35, podcast editing 25, bookkeeping 24, Shopify catalog 24); selected wp-care-plan; rejected 9 with disconfirming evidence in agency/state.json. Removed seed placeholder prospect Acme (acme.example), which was not a real business. Search volumes not measured, recorded as such",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:19:23.714Z",
-      "agent": "research",
-      "action": "Screened 13 fresh niches cheapest check first (ap-company-8; WebSearch page one, Firecrawl search India for India terms, 22 Dec 2026), 0 passed, so no paid price or volume lookups were needed and no venture was added. Deed plotter (US): a free web deed plotter does the job end to end on page one (mapscaping.com/deed-plotter), fails freeGap. Traffic control plan software (US): page one is Invarion (5 links), SourceForge (3), forconstructionpros (3), Sitemate, under 4 weak, fails ap-company-7. Form 10BD and 80G receipts (India NGOs): page one is incometax.gov.in, cleartax, indiafilings, taxtmi, 5paisa, and a free NGO tool already auto generates 80G receipts and 10BD statements (donate.eklavyaindia.org/features), fails. Exam seating arrangement generator: free no signup generator on page one (eklavvya.com/free-exam-seating-arrangement-generator), fails freeGap. PF ECR file generator (India): page one is weak (YouTube, citehr.com threads, caclubindia.com Excel macro) but a free EPF ECR 2.0 generator already turns a payroll sheet into the upload file with checks (epfecr.dublesh.com/epf-ecr-generator), fails freeGap. 43B(h) MSME payment tracker (India): page one is tallysolutions.com (3), zoho.com (3), ai.icai.org (2), plus calcguru.in and terra-insight.com, 2 of 10 weak, fails. 8D report template (US): asana.com (2), safetyculture.com (2), minitab, projectmanager, smartsheet, asq, azumuta, symestic, 2 of 10 weak, fails. Certified payroll WH-347 (US): page one is weak (state and DOL PDFs, 6 of 10 for wh-347 form, 4 of 10 for certified payroll form) but the DOL runs a free web WH-347 that does all wage, overtime and deduction math and prints a PDF (dol.gov/agencies/whd/forms/wh347-web), and constructionbids.ai has a free generator, fails freeGap. Form 16 Part B (India): page one is free Excel utilities that prepare Part B for 50 employees (tdstax.wordpress.com, apnataxplan.in, arthikdisha.com), fails freeGap. Rate confirmation template (US trucking): page one weak (scribd, etsy, spam PDFs) but free rate con generators exist (vektortms.com/tools/rate-con-generator, arktms.com/templates/rate-confirmation), fails freeGap. New labour code salary structure calculator (India): free calculators fill page one (labourcodecalc.in, salarybox.in, tbalaw.in, quikchex.in, blog.petpooja.com), fails. Antique mall software (US): Capterra, SourceForge, Slashdot, GetApp, Software Advice and vendors antiquesoft.com, simpleconsign.com, 0 of 10 weak, fails. Private investigator case management software (US): guideflow, SourceForge (4), Capterra (2), G2, fitgap, einvestigator.com, under 4 weak, fails. Pattern: in Dec 2026 nearly every form or file job with a weak page one already has a free single purpose web tool, and the recurring jobs are held by directories.",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1510
+  "logTotal": 1517
 }

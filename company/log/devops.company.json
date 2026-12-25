@@ -831,5 +831,26 @@
     "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-25T21:12:42.474Z",
+    "agent": "devops",
+    "action": "Started: Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-25T21:13:54.059Z",
+    "agent": "devops",
+    "action": "Red CI on main fixed: four dashes in the web-3d-section skill replaced with hyphens, npm run check passes (158 tests), pushed d54f22a",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-25T21:13:54.125Z",
+    "agent": "devops",
+    "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
