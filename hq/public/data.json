@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T21:16:38.862Z",
+  "builtAt": "2026-12-25T21:17:50.567Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: Growth adds helper pages buyers search for; the watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/ and size-grading/ (added 26 Dec). Next growth pass: a bill of materials guide. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-23T17:40:41.114Z",
+      "updatedAt": "2026-12-25T21:17:34.983Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder",
-      "since": "2026-12-23T22:20:35.826Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally",
+      "since": "2026-12-25T21:17:35.002Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-23T22:16:51.099Z",
-        "action": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder"
+        "at": "2026-12-25T21:17:35.002Z",
+        "action": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally"
       },
-      "actions": 6
+      "actions": 8
     },
     {
       "id": "lead-work-order",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-25T21:17:35.002Z",
+        "agent": "lead-tech-pack",
+        "action": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally"
+      },
+      {
+        "at": "2026-12-25T21:15:37.236Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass: add one search-led helper page (size grading and points of measure guide)"
+      },
+      {
         "at": "2026-12-23T22:19:56.248Z",
         "agent": "qa",
         "action": "Live tech-pack demand test re-checked with qa-check.js at 390, 820, 1440 px: PASS, 0 product console errors (Cloudflare's injected analytics script is discounted per ap-4)"
@@ -3330,6 +3340,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-25T21:17:35.002Z",
+      "agent": "lead-tech-pack",
+      "action": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-25T21:15:37.236Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass: add one search-led helper page (size grading and points of measure guide)",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-25T21:13:54.254Z",
       "agent": "support",
@@ -3875,21 +3899,7 @@
       "action": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:26:08.007Z",
-      "agent": "engineer",
-      "action": "Fixed agency bug: tests overwrote agency/state.json on every npm run check (wiped this cycle's niche, offer and prospect research); writes now only from the CLI, regression test added",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-22T16:23:56.040Z",
-      "agent": "finance",
-      "action": "Agency funnel check passed: 15 researched, 0 contacted, 0 won, Rs 0 confirmed revenue, Rs 0 recorded costs, 15 clients remaining to target",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1517
+  "logTotal": 1519
 }
