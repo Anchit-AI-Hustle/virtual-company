@@ -26,7 +26,7 @@ export const SITES = [
     id: 'tech-pack', name: 'Tech Pack Builder', dir: 'ventures/tech-pack', kind: 'test', keeps: 'sketches, measurements and notes', ideaId: 'tech-pack',
     blurb: 'Build a tech pack with graded sizes and a materials list, ready for the factory.',
     description: 'Free tech pack builder for small clothing brands. Sketches, graded measurements, materials and construction notes, saved as a PDF. No signup.',
-    pages: ['', 'what-goes-in-a-tech-pack/', 'size-grading/', 'bill-of-materials/', 'tech-pack-example/', 'privacy/'], theme: '#B4371F', refPrefix: 'TP',
+    pages: ['', 'what-goes-in-a-tech-pack/', 'size-grading/', 'bill-of-materials/', 'tech-pack-example/', 'hoodie-tech-pack/', 'privacy/'], theme: '#B4371F', refPrefix: 'TP',
     fonts: ['archivo-latin-wdth-normal.woff2'],
     form: { link: 'Tell us what is missing', button: 'Send', message: 'What should it do that it does not do yet?' }
   }
