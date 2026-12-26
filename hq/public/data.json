@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T07:25:22.567Z",
+  "builtAt": "2026-12-26T07:26:14.971Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1859,16 +1859,16 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "idle",
-      "task": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass",
-      "since": "2026-12-26T03:22:56.274Z",
+      "state": "done",
+      "task": "Local QA before release: tech-pack lead-tp-hoodie fe427f1 and work-order lead-wo-guide-links fdfd9e8 pass at 390, 820, 1440 px, 0 console errors, links 200, tools still work end to end; verdicts recorded only after the live check so the demand-test gate keeps its live-URL pass",
+      "since": "2026-12-26T07:25:54.880Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:26:35.285Z",
-        "action": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass"
+        "at": "2026-12-26T07:25:54.880Z",
+        "action": "Local QA before release: tech-pack lead-tp-hoodie fe427f1 and work-order lead-wo-guide-links fdfd9e8 pass at 390, 820, 1440 px, 0 console errors, links 200, tools still work end to end; verdicts recorded only after the live check so the demand-test gate keeps its live-URL pass"
       },
-      "actions": 12
+      "actions": 13
     },
     {
       "id": "devops",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
-      "task": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only",
-      "since": "2026-12-26T07:14:15.857Z",
+      "state": "working",
+      "task": "Release tech-pack hoodie tech pack page and work-order More guides blocks (engineer, design, legal passed; QA local pass)",
+      "since": "2026-12-26T07:25:46.507Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T07:14:15.857Z",
-        "action": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only"
+        "at": "2026-12-26T07:25:46.507Z",
+        "action": "Started: Release tech-pack hoodie tech pack page and work-order More guides blocks (engineer, design, legal passed; QA local pass)"
       },
-      "actions": 138
+      "actions": 139
     },
     {
       "id": "security",
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
-      "since": "2026-12-26T07:14:15.889Z",
+      "task": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only",
+      "since": "2026-12-26T07:25:54.844Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:14:15.889Z",
-        "action": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text"
+        "at": "2026-12-26T07:25:54.844Z",
+        "action": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only"
       },
-      "actions": 165
+      "actions": 166
     },
     {
       "id": "growth",
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, legal. Home page now targets tech pack template (title, meta, one FAQ answer), commit 247c286 on local branch lead-tp-template-review in worktree agent-ab0a1f6a6a22899ae; not pushed live because this session cannot launch reviewer subagents. npm run check passes (160/160)",
-      "since": "2026-12-26T04:15:54.309Z",
+      "state": "done",
+      "task": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px",
+      "since": "2026-12-26T07:23:30.671Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T04:15:54.309Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, legal. Home page now targets tech pack template (title, meta, one FAQ answer), commit 247c286 on local branch lead-tp-template-review in worktree agent-ab0a1f6a6a22899ae; not pushed live because this session cannot launch reviewer subagents. npm run check passes (160/160)"
+        "at": "2026-12-26T07:23:30.671Z",
+        "action": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px"
       },
-      "actions": 15
+      "actions": 19
     },
     {
       "id": "lead-work-order",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
-      "task": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review",
-      "since": "2026-12-26T04:26:17.616Z",
+      "state": "blocked",
+      "task": "needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)",
+      "since": "2026-12-26T07:16:38.835Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T04:26:17.616Z",
-        "action": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review"
+        "at": "2026-12-26T07:16:38.835Z",
+        "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)"
       },
-      "actions": 20
+      "actions": 23
     }
   ],
   "ventureTrail": {
@@ -3074,6 +3074,11 @@
         "action": "Started: Re-review tech-pack hoodie example page at 02f5e6d"
       },
       {
+        "at": "2026-12-26T07:23:30.671Z",
+        "agent": "lead-tech-pack",
+        "action": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px"
+      },
+      {
         "at": "2026-12-26T07:20:43.635Z",
         "agent": "design",
         "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass"
@@ -3117,6 +3122,21 @@
         "at": "2026-12-26T07:20:21.354Z",
         "agent": "legal",
         "action": "Started: Legal review of hoodie tech pack page and work-order guide links"
+      },
+      {
+        "at": "2026-12-26T07:18:19.066Z",
+        "agent": "lead-tech-pack",
+        "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-tp-hoodie, commit 76cbfa2)"
+      },
+      {
+        "at": "2026-12-26T07:18:11.698Z",
+        "agent": "lead-tech-pack",
+        "action": "added /hoodie-tech-pack/ helper page (graded hoodie spec, BOM, construction callouts), linked from home FAQ and T-shirt example, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors"
+      },
+      {
+        "at": "2026-12-26T07:15:16.639Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: growth pass: hoodie tech pack helper page"
       },
       {
         "at": "2026-12-26T07:14:15.857Z",
@@ -3393,6 +3413,21 @@
         "action": "Started: Legal review of work-order More guides links"
       },
       {
+        "at": "2026-12-26T07:16:38.835Z",
+        "agent": "lead-work-order",
+        "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)"
+      },
+      {
+        "at": "2026-12-26T07:16:31.886Z",
+        "agent": "lead-work-order",
+        "action": "Rebuilt More guides block on the 3 guide pages plus a Guides block on home: each links the other pages, links are 44 px tap targets (list-style none, block, 10px padding), rebuilt _sites/work-order; check 160/160; Playwright 390/820/1440 no overflow, 0 console errors, all links 200"
+      },
+      {
+        "at": "2026-12-26T07:15:10.472Z",
+        "agent": "lead-work-order",
+        "action": "Started: Rebuild More guides cross-link block on guide pages and home, 44 px tap targets (lost local branch)"
+      },
+      {
         "at": "2026-12-26T04:26:17.616Z",
         "agent": "lead-work-order",
         "action": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review"
@@ -3606,6 +3641,27 @@
   },
   "log": [
     {
+      "at": "2026-12-26T07:25:54.880Z",
+      "agent": "qa",
+      "action": "Local QA before release: tech-pack lead-tp-hoodie fe427f1 and work-order lead-wo-guide-links fdfd9e8 pass at 390, 820, 1440 px, 0 console errors, links 200, tools still work end to end; verdicts recorded only after the live check so the demand-test gate keeps its live-URL pass",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:25:54.844Z",
+      "agent": "security",
+      "action": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:25:46.507Z",
+      "agent": "devops",
+      "action": "Started: Release tech-pack hoodie tech pack page and work-order More guides blocks (engineer, design, legal passed; QA local pass)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T07:25:16.631Z",
       "agent": "design",
       "action": "Passed tech-pack hoodie page re-review at 02f5e6d",
@@ -3625,6 +3681,13 @@
       "action": "Started: Re-review tech-pack hoodie example page at 02f5e6d",
       "ventureId": "tech-pack",
       "kind": "start"
+    },
+    {
+      "at": "2026-12-26T07:23:30.671Z",
+      "agent": "lead-tech-pack",
+      "action": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px",
+      "ventureId": "tech-pack",
+      "kind": "done"
     },
     {
       "at": "2026-12-26T07:20:43.635Z",
@@ -3736,6 +3799,48 @@
       "agent": "legal",
       "action": "Started: Legal review of hoodie tech pack page and work-order guide links",
       "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T07:18:19.066Z",
+      "agent": "lead-tech-pack",
+      "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-tp-hoodie, commit 76cbfa2)",
+      "ventureId": "tech-pack",
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-26T07:18:11.698Z",
+      "agent": "lead-tech-pack",
+      "action": "added /hoodie-tech-pack/ helper page (graded hoodie spec, BOM, construction callouts), linked from home FAQ and T-shirt example, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:16:38.835Z",
+      "agent": "lead-work-order",
+      "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)",
+      "ventureId": "work-order",
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-26T07:16:31.886Z",
+      "agent": "lead-work-order",
+      "action": "Rebuilt More guides block on the 3 guide pages plus a Guides block on home: each links the other pages, links are 44 px tap targets (list-style none, block, 10px padding), rebuilt _sites/work-order; check 160/160; Playwright 390/820/1440 no overflow, 0 console errors, all links 200",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:15:16.639Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: growth pass: hoodie tech pack helper page",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T07:15:10.472Z",
+      "agent": "lead-work-order",
+      "action": "Started: Rebuild More guides cross-link block on guide pages and home, 44 px tap targets (lost local branch)",
+      "ventureId": "work-order",
       "kind": "start"
     },
     {
@@ -4094,77 +4199,7 @@
       "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:13:17.770Z",
-      "agent": "support",
-      "action": "Support checked: 0 intake rows, no customer messages on tech-pack or work-order",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:13:17.726Z",
-      "agent": "finance",
-      "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:13:17.680Z",
-      "agent": "data",
-      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 02:21 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:13:17.637Z",
-      "agent": "security",
-      "action": "Secret scan 03:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:13:17.596Z",
-      "agent": "devops",
-      "action": "Live URLs checked 03:15 UTC: tech-pack, work-order, HQ and /business all 200",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:12:50.722Z",
-      "agent": "security",
-      "action": "Started: Secret scan",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T03:12:49.513Z",
-      "agent": "devops",
-      "action": "Started: Check live URLs",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T03:12:32.460Z",
-      "agent": "ops",
-      "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue, 0 open ideas; health ok, no platform alerts, watchdog ran 03:02 UTC; owner asks #32 #33 #35 still open; Research screens a fresh batch, pods run growth passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:12:32.417Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T02:21:50.567Z",
-      "agent": "ops",
-      "action": "Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors at 390/820/1440",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1624
+  "logTotal": 1634
 }
