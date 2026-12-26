@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Passed the qa review: qa-check PASS on https://tech-pack.anchit-tandon.com: HTTP 200, 0 product console errors at 390/820/1440, no sideways scroll (tables scroll inside their own region). Playwright at 390 px: typed own rows in measurements, materials and construction plus a materials row named Thread, then picked Hoodie: added 9 measurements, 8 materials (example Thread skipped because a typed Thread row existed) and 7 construction rows, and kept every typed row. Pressing again added nothing and said the rows are already there (row counts unchanged in all three tables). Switching to T-shirt added only the 4/2/2 rows whose names were not present, no duplicate names. Rows survive a reload. In inches, numbers convert (grade 2.5 cm shows 0.98) and the empty starting row is replaced, not left blank. Status message is in a role=status element. Example rows name no supplier, price or count.",
-  "ventureId": null,
-  "since": "2026-12-26T13:29:28.581Z"
+  "state": "done",
+  "task": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow",
+  "ventureId": "tech-pack",
+  "since": "2026-12-26T17:21:06.095Z"
 }

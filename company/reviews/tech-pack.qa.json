@@ -8,6 +8,6 @@
   "consoleErrors": 0,
   "role": "qa",
   "passed": true,
-  "at": "2026-12-26T13:28:04.679Z",
-  "notes": "qa-check PASS on https://tech-pack.anchit-tandon.com: HTTP 200, 0 product console errors at 390/820/1440, no sideways scroll (tables scroll inside their own region). Playwright at 390 px: typed own rows in measurements, materials and construction plus a materials row named Thread, then picked Hoodie: added 9 measurements, 8 materials (example Thread skipped because a typed Thread row existed) and 7 construction rows, and kept every typed row. Pressing again added nothing and said the rows are already there (row counts unchanged in all three tables). Switching to T-shirt added only the 4/2/2 rows whose names were not present, no duplicate names. Rows survive a reload. In inches, numbers convert (grade 2.5 cm shows 0.98) and the empty starting row is replaced, not left blank. Status message is in a role=status element. Example rows name no supplier, price or count."
+  "at": "2026-12-26T17:21:06.040Z",
+  "notes": "Live retest after 5f590e7. qa-check: HTTP 200, 0 product console errors at 390, 820, 1440 px. Hoodie example (9 measurements, 9 materials, 7 construction rows) printed via preparePrint + print media: 1699 characters in 166 printed values measured, 0 mid-word line breaks, 0 elements past the A4 content width (portrait 710px and landscape 1039px), td .printed computes overflow-wrap: break-word. page.pdf A4 gives 2 pages, all hoodie words intact in pdftotext, Overlock whole in the Stitch column, no clipped columns on visual check. Only console errors seen outside qa-check were the two Cloudflare-injected scripts blocked by CSP."
 }
