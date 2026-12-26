@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T19:19:48.173Z",
+  "builtAt": "2026-12-26T19:20:29.983Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1712,9 +1712,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Decision desk 19:16 UTC: no answered approvals left to carry out, no reject comments on decided issues, no owner-chat issue; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027 (no kill rule applies before endsOn); 0 open ideas, so Meera screens another fresh batch cheapest check first (ap-company-8); third pod stays empty until an idea clears the screen",
-      "since": "2026-12-26T19:14:06.421Z",
+      "since": "2026-12-26T19:20:21.714Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1731,16 +1731,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "working",
-      "task": "Launch pods tech-pack (Mahi), work-order (Riya) and a Research screen",
-      "since": "2026-12-26T19:14:06.456Z",
+      "state": "idle",
+      "task": "Pods reported 19:24 UTC: tech-pack (Mahi) and work-order (Riya) live health pass clean, all pages 200, qa-check passes at 390, 820, 1440 px, no code changed; Meera screened 12 niches, 0 passed (closest: UK minor works certificate app, about 2,000 UK searches and GBP 10 to 20 a month paid, failed because a free no sign-up tool already exists)",
+      "since": "2026-12-26T19:20:21.922Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T19:14:06.456Z",
-        "action": "Started: Launch pods tech-pack (Mahi), work-order (Riya) and a Research screen"
+        "at": "2026-12-26T19:20:16.027Z",
+        "action": "Pods reported 19:24 UTC: tech-pack (Mahi) and work-order (Riya) live health pass clean, all pages 200, qa-check passes at 390, 820, 1440 px, no code changed; Meera screened 12 niches, 0 passed (closest: UK minor works certificate app, about 2,000 UK searches and GBP 10 to 20 a month paid, failed because a free no sign-up tool already exists)"
       },
-      "actions": 414
+      "actions": 415
     },
     {
       "id": "research",
@@ -1750,9 +1750,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026, Firecrawl search UK jobs 01a2b3c9-eafc-74ec-b9ad-f483e1876cb9, 01a2b3c9-f000-7787-b282-a84f2829f7a2, 01a2b3ca-aee7-71c9-8ed7-e3aafe3d174c, 01a2b3ca-b456-772e-a595-a27148173b96 and AU job 01a2b3c9-f3c4-758c-9e82-a0e3b3fd424a; DataForSEO via Firecrawl Alexandria request d44d688a-9a4c-4878-8a32-c39619e58333, provider requests 220d5b9e-8d5d-477c-a786-5d7ddd98e878 US, 1dae72ab-7ec5-49c6-91cd-45fef715be47 UK, 8317ef88-962a-4a11-9be2-405ed0e26728 AU), 0 passed, no venture written, no candidate reached legal. Closest miss, minor works certificate app (UK electricians): volume clears (minor works certificate 1,300, minor electrical installation works certificate 320, electrical certificate software 210, minor works certificate template 170 a month, UK), paid price clears (Electrical Certificate App GBP 20 plus VAT a month, electricalcertificateapp.co.uk/pricing; Certly GBP 14.99 a month per checker.app/eicr-software-pricing-electrician-yearly-cost-uk-2026; SpeedCert from GBP 10, speed-cert.com), and page one is about 4 of 10 weak (IET model form PDF electrical.theiet.org/media/2821/bs7671-meiwcv2.pdf, reddit.com/r/ukelectricians, YouTube, tradesparky.com blog), but a free no sign-up web form already fills the certificate and exports the PDF end to end (fieldhive.com/tools/minor-electrical-installation-works-certificate), and the IET gives the official forms free and pdfFiller and Screwfix forum fill-in PDFs exist, fails freeGap; more than 10 small paid vendors also write the comparison pages. Failed volume after a weak or mixed page one: trucking expense tracker for owner operators (page one weak: shoeboxed.com PDF, 2 etsy.com listings, a Google Sheet, routific and track-pod blogs, spam template pages, about 7 of 10; but trucking expense spreadsheet 70, owner operator expense spreadsheet 40, trucking accounting software 210, owner operator accounting software 30, about 350; cost per mile calculator trucking 880 already has free calculators at track-pod.com and routific.com), TTRPG campaign manager (page one weak: Obsidian community plugins, itch.io, taskade, App Store, but these are free and close the gap; dnd campaign manager 140, rpg campaign manager 110, dnd campaign tracker 50; world anvil 22,200 is a brand term), vehicle walkaround check app UK (page one is small single purpose vendors convey-tech, fleetcheck, fleetgo at GBP 2 a month, novadata, vehocheck; walkaround check app 20, vehicle check app 210, hgv walkaround check 140, driver walkaround check 30), test and tag software AU (small vendors clevermode, taskrs, koalaris, extag, tagntrack plus a free sitemate register template; test and tag software 40, app 20, register 140; test and tag 5,400 is service buyer intent). Vendor or directory held page one (0 to 2 of 10 weak), fails ap-company-7: piercing studio software (vagaro, fresha, mangomint, rev23, painfulpleasures), bike repair shop software (orderry x4, raftlabs, lightspeedhq, capterra, roapp), flight school scheduling software (flightschedulepro, aviatize, softwareadvice, getapp, sourceforge, flightlogger), talent agency software (sourceforge, clickup x2, slashdot x2, syngency, casting42; 20 searches), loan signing agent software (lender eSign vendors wolterskluwer, docmagic, onespan, signnow; wrong intent), real estate photography booking software (getapp x5, capterra, checkcherry, setmore, propphoto). Watch repair shop software: repairdesk and repairshopr plus thin listicles, 10 searches a month, fails volume. Pattern unchanged: where page one is weak the buyer terms are tiny, and the one niche with UK volume and a paying market already has a free end to end form.",
-      "since": "2026-12-26T19:19:29.770Z",
+      "since": "2026-12-26T19:20:21.958Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1769,9 +1769,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts 19:14 UTC: both demand tests record no visitor numbers in the books; nothing to reconcile, no number invented",
-      "since": "2026-12-26T19:13:24.920Z",
+      "since": "2026-12-26T19:20:21.749Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1883,9 +1883,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live check 19:13 UTC: HQ, HQ business, tech-pack and work-order all return 200; watchdog.js only flags HQ books behind until this push",
-      "since": "2026-12-26T19:13:14.787Z",
+      "since": "2026-12-26T19:20:21.781Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1902,9 +1902,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 19:14 UTC at cce8270: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
-      "since": "2026-12-26T19:13:24.840Z",
+      "since": "2026-12-26T19:20:21.995Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1959,9 +1959,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No customer messages in the books for tech-pack or work-order this cycle",
-      "since": "2026-12-26T19:13:24.955Z",
+      "since": "2026-12-26T19:20:22.032Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1978,9 +1978,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed so far Rs 0: ledger empty, no price shown in either demand test",
-      "since": "2026-12-26T19:13:24.881Z",
+      "since": "2026-12-26T19:20:21.815Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2036,11 +2036,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Live health pass 27 Dec: tech-pack.anchit-tandon.com and all 7 helper pages (what-goes-in-a-tech-pack, size-grading, bill-of-materials, tech-pack-example, hoodie-tech-pack, jeans-tech-pack, blank-tech-pack-template) return HTTP 200; qa-check.js PASS at 390, 820 and 1440 px with 0 console errors from the product. No code changed. Test runs to 2027-01-06.",
-      "since": "2026-12-26T19:15:12.854Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T19:20:21.851Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T19:15:12.854Z",
         "action": "Live health pass 27 Dec: tech-pack.anchit-tandon.com and all 7 helper pages (what-goes-in-a-tech-pack, size-grading, bill-of-materials, tech-pack-example, hoodie-tech-pack, jeans-tech-pack, blank-tech-pack-template) return HTTP 200; qa-check.js PASS at 390, 820 and 1440 px with 0 console errors from the product. No code changed. Test runs to 2027-01-06."
@@ -2056,11 +2056,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Health pass 27 Dec 2026: home and all 7 helper pages (work order template, how to write a work order, work order vs invoice, maintenance, auto repair, construction templates, work order examples) return 200, plus style.css and app.js; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Free test runs to 2027-01-06.",
-      "since": "2026-12-26T19:15:11.756Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T19:20:21.887Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T19:15:11.756Z",
         "action": "Health pass 27 Dec 2026: home and all 7 helper pages (work order template, how to write a work order, work order vs invoice, maintenance, auto repair, construction templates, work order examples) return 200, plus style.css and app.js; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Free test runs to 2027-01-06."
@@ -4266,6 +4266,13 @@
   },
   "log": [
     {
+      "at": "2026-12-26T19:20:16.027Z",
+      "agent": "ops",
+      "action": "Pods reported 19:24 UTC: tech-pack (Mahi) and work-order (Riya) live health pass clean, all pages 200, qa-check passes at 390, 820, 1440 px, no code changed; Meera screened 12 niches, 0 passed (closest: UK minor works certificate app, about 2,000 UK searches and GBP 10 to 20 a month paid, failed because a free no sign-up tool already exists)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T19:19:29.770Z",
       "agent": "research",
       "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026, Firecrawl search UK jobs 01a2b3c9-eafc-74ec-b9ad-f483e1876cb9, 01a2b3c9-f000-7787-b282-a84f2829f7a2, 01a2b3ca-aee7-71c9-8ed7-e3aafe3d174c, 01a2b3ca-b456-772e-a595-a27148173b96 and AU job 01a2b3c9-f3c4-758c-9e82-a0e3b3fd424a; DataForSEO via Firecrawl Alexandria request d44d688a-9a4c-4878-8a32-c39619e58333, provider requests 220d5b9e-8d5d-477c-a786-5d7ddd98e878 US, 1dae72ab-7ec5-49c6-91cd-45fef715be47 UK, 8317ef88-962a-4a11-9be2-405ed0e26728 AU), 0 passed, no venture written, no candidate reached legal. Closest miss, minor works certificate app (UK electricians): volume clears (minor works certificate 1,300, minor electrical installation works certificate 320, electrical certificate software 210, minor works certificate template 170 a month, UK), paid price clears (Electrical Certificate App GBP 20 plus VAT a month, electricalcertificateapp.co.uk/pricing; Certly GBP 14.99 a month per checker.app/eicr-software-pricing-electrician-yearly-cost-uk-2026; SpeedCert from GBP 10, speed-cert.com), and page one is about 4 of 10 weak (IET model form PDF electrical.theiet.org/media/2821/bs7671-meiwcv2.pdf, reddit.com/r/ukelectricians, YouTube, tradesparky.com blog), but a free no sign-up web form already fills the certificate and exports the PDF end to end (fieldhive.com/tools/minor-electrical-installation-works-certificate), and the IET gives the official forms free and pdfFiller and Screwfix forum fill-in PDFs exist, fails freeGap; more than 10 small paid vendors also write the comparison pages. Failed volume after a weak or mixed page one: trucking expense tracker for owner operators (page one weak: shoeboxed.com PDF, 2 etsy.com listings, a Google Sheet, routific and track-pod blogs, spam template pages, about 7 of 10; but trucking expense spreadsheet 70, owner operator expense spreadsheet 40, trucking accounting software 210, owner operator accounting software 30, about 350; cost per mile calculator trucking 880 already has free calculators at track-pod.com and routific.com), TTRPG campaign manager (page one weak: Obsidian community plugins, itch.io, taskade, App Store, but these are free and close the gap; dnd campaign manager 140, rpg campaign manager 110, dnd campaign tracker 50; world anvil 22,200 is a brand term), vehicle walkaround check app UK (page one is small single purpose vendors convey-tech, fleetcheck, fleetgo at GBP 2 a month, novadata, vehocheck; walkaround check app 20, vehicle check app 210, hgv walkaround check 140, driver walkaround check 30), test and tag software AU (small vendors clevermode, taskrs, koalaris, extag, tagntrack plus a free sitemate register template; test and tag software 40, app 20, register 140; test and tag 5,400 is service buyer intent). Vendor or directory held page one (0 to 2 of 10 weak), fails ap-company-7: piercing studio software (vagaro, fresha, mangomint, rev23, painfulpleasures), bike repair shop software (orderry x4, raftlabs, lightspeedhq, capterra, roapp), flight school scheduling software (flightschedulepro, aviatize, softwareadvice, getapp, sourceforge, flightlogger), talent agency software (sourceforge, clickup x2, slashdot x2, syngency, casting42; 20 searches), loan signing agent software (lender eSign vendors wolterskluwer, docmagic, onespan, signnow; wrong intent), real estate photography booking software (getapp x5, capterra, checkcherry, setmore, propphoto). Watch repair shop software: repairdesk and repairshopr plus thin listicles, 10 searches a month, fails volume. Pattern unchanged: where page one is weak the buyer terms are tiny, and the one niche with UK volume and a paying market already has a free end to end form.",
@@ -4817,14 +4824,7 @@
       "action": "Ran 5 independent reviewers: work-order /work-order-examples/ and tech-pack example picker both pass engineer, qa, design, security and legal. Nits: tech-pack PDF Stitch column breaks Overlock mid-word; site-wide HSTS header missing",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T13:29:28.050Z",
-      "agent": "ops",
-      "action": "Business queue checked in D1 13:50 UTC: nothing due for this session",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1862
+  "logTotal": 1863
 }
