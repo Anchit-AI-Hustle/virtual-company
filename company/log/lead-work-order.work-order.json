@@ -334,5 +334,19 @@
     "action": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims.",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T21:15:30.378Z",
+    "agent": "lead-work-order",
+    "action": "Started: Growth pass",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T21:16:12.530Z",
+    "agent": "lead-work-order",
+    "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed.",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

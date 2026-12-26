@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T21:16:22.361Z",
+  "builtAt": "2026-12-26T21:16:45.592Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2056,16 +2056,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims.",
-      "since": "2026-12-26T20:26:23.794Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed.",
+      "since": "2026-12-26T21:16:12.530Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T20:24:18.284Z",
-        "action": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims."
+        "at": "2026-12-26T21:16:12.530Z",
+        "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed."
       },
-      "actions": 48
+      "actions": 50
     }
   ],
   "ventureTrail": {
@@ -3708,6 +3708,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T21:16:12.530Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed."
+      },
+      {
+        "at": "2026-12-26T21:15:30.378Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass"
+      },
+      {
         "at": "2026-12-26T20:24:18.284Z",
         "agent": "lead-work-order",
         "action": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims."
@@ -4296,11 +4306,25 @@
   },
   "log": [
     {
+      "at": "2026-12-26T21:16:12.530Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T21:16:05.523Z",
       "agent": "lead-tech-pack",
       "action": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06.",
       "ventureId": "tech-pack",
       "kind": "done"
+    },
+    {
+      "at": "2026-12-26T21:15:30.378Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass",
+      "ventureId": "work-order",
+      "kind": "start"
     },
     {
       "at": "2026-12-26T21:15:29.337Z",
@@ -4840,21 +4864,7 @@
       "action": "Started: Screen a fresh batch of about 15 niches cheapest check first (ap-company-8): email signature manager (US), sales territory mapping (US), full and final settlement (India), AQL inspection report (sourcing), employee handbook builder (US), bulk ID card maker (India), computer repair shop software (US), manpower supply billing (India), testimonial collection widget, freight class calculator (US), beam calculator (US), single line diagram software, interview scorecard, shelf price tag maker (India), petty cash book (India)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:13:15.471Z",
-      "agent": "ceo",
-      "action": "Decision desk 17:17 UTC: no answered approvals left to carry out, no reject comments on decided issues, no owner-chat issue; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027 (no kill rule applies before endsOn); third pod stays empty until an idea clears the screen, so Meera screens another fresh batch cheapest check first (ap-company-8)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:13:15.408Z",
-      "agent": "ceo",
-      "action": "Started: Decision desk",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1883
+  "logTotal": 1885
 }
