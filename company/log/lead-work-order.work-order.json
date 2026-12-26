@@ -320,5 +320,19 @@
     "action": "Health pass 27 Dec 2026: home and all 7 helper pages (work order template, how to write a work order, work order vs invoice, maintenance, auto repair, construction templates, work order examples) return 200, plus style.css and app.js; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Free test runs to 2027-01-06.",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T20:15:27.765Z",
+    "agent": "lead-work-order",
+    "action": "Started: Growth pass with Sana: one-tap choices after signing that fill in the enquiry message, so a signed user only adds name and email",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T20:24:18.284Z",
+    "agent": "lead-work-order",
+    "action": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims.",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

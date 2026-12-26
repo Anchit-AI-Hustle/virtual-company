@@ -144,9 +144,15 @@
     window.print(); document.title = title;
     if (job.signedAt) $('afterPdf').hidden = false;
   });
-  // The enquiry links after signing jump to the form and put the cursor in its first box.
+  // The choices after signing jump to the form, write the picked answer into the message box
+  // (never over words the visitor typed) and put the cursor in the name box.
+  var picked = '';
   Array.prototype.forEach.call(document.querySelectorAll('a[data-ask]'), function (a) {
-    a.addEventListener('click', function (ev) { var f = $('f-name'); if (!f) return; ev.preventDefault(); f.scrollIntoView({ block: 'center' }); f.focus({ preventScroll: true }); });
+    a.addEventListener('click', function (ev) {
+      var f = $('f-name'), m = $('f-message'); if (!f) return; ev.preventDefault();
+      if (m && a.dataset.ask && (!m.value.trim() || m.value === picked)) { picked = 'I would use: ' + a.dataset.ask + '.'; m.value = picked; }
+      f.scrollIntoView({ block: 'center' }); f.focus({ preventScroll: true });
+    });
   });
   window.addEventListener('pagehide', function () { if (unsaved) save(true); });
   store.onOtherTab(function () { if (unsaved || stroke) listJobs(); else open(job.id); });

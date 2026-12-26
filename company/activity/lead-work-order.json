@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Health pass 27 Dec 2026: home and all 7 helper pages (work order template, how to write a work order, work order vs invoice, maintenance, auto repair, construction templates, work order examples) return 200, plus style.css and app.js; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Free test runs to 2027-01-06.",
-  "ventureId": null,
-  "since": "2026-12-26T19:20:21.887Z"
+  "state": "done",
+  "task": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims.",
+  "ventureId": "work-order",
+  "since": "2026-12-26T20:24:18.284Z"
 }

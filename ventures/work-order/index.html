@@ -9,7 +9,7 @@
 <label class="jobs"><span>Saved on this device</span><select id="jobs"></select></label>
 <button type="button" id="remove">Delete this one</button>
 <p id="saved" role="status"></p>
-<p id="afterPdf" hidden>Got your PDF? One question for this free test: would you use a link the customer can sign from home, or sending jobs to your team?<br><a class="cta" href="#contact" data-ask>Tell us in one line</a></p>
+<p id="afterPdf" hidden>Got your PDF? One question for this free test: which would you use? Pick one and we fill in the message for you.<br><a class="cta" href="#contact" data-ask="A link my customer can sign from home">Customer signs from home</a> <a class="cta" href="#contact" data-ask="Sending work orders to my team">Sending jobs to my team</a></p>
 </div>
 <form id="wo" class="sheet" autocomplete="off" novalidate>
 <header class="sheet-top">
@@ -45,7 +45,7 @@
 <div class="pad"><canvas id="pad" tabindex="0" role="img" aria-label="Signature box. Draw with a finger, pen or mouse. To sign without drawing, type the name below and use Sign with the typed name."></canvas><span id="hint">Sign here</span></div>
 <div class="two"><div><label for="signer">Name of the person signing</label><input id="signer" name="signer" maxlength="100"></div><div><span class="lbl">Signed on</span><output id="signedAt">Not signed</output></div></div>
 <p class="noprint"><button type="button" id="typed">Sign with the typed name</button> <button type="button" id="clear">Clear signature</button></p><p class="noprint" id="typedHelp" role="status"></p>
-<p class="noprint" id="next" hidden>Signed. Would a link the customer can sign from home, or sending jobs to your team, help you? Tell us what you would use, and we will email you if we build it. It takes your name, email and one line.<br><a class="cta" href="#contact" data-ask>Tell us what you would use</a></p>
+<p class="noprint" id="next" hidden>Signed. Would a link the customer can sign from home, or sending jobs to your team, help you? Pick one and we fill in the message, so it takes only your name and email. We will email you if we build it.<br><a class="cta" href="#contact" data-ask="A link my customer can sign from home">Customer signs from home</a> <a class="cta" href="#contact" data-ask="Sending work orders to my team">Sending jobs to my team</a></p>
 </fieldset>
 </form>
 <section class="about">
