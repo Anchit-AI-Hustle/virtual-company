@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:29:09.427Z",
+  "builtAt": "2026-12-26T12:29:35.802Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Decision desk 12:20 UTC: no answered decision waiting, no reject comments, no owner-chat comments; hold tech-pack (Mahi) and work-order (Riya) tests to 6 Jan 2027; Meera screens a fresh batch of niches for the empty 3rd pod",
-      "since": "2026-12-26T12:14:45.785Z",
+      "since": "2026-12-26T12:29:25.699Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,9 +1726,9 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)",
-      "since": "2026-12-26T12:29:00.816Z",
+      "since": "2026-12-26T12:29:25.763Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India job 01a2b249-56a4-708b-b242-9f989789613b), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent and no venture was written. Vendor and directory held page one (0 to 2 of 10 weak), fails ap-company-7: TDS return software India (g2.com TDSMAN, slashdot and sourceforge GenTDS, kpmg.com, cleartax.in, indiamart, softwaresuggest, techjockey, saginfotech), church presentation software (capterra x6, g2, sourceforge, slashdot, churchtrac; capterra lists free tools), modular kitchen design software (sourceforge x4, compusoftgroup, cyncly, chiefarchitect, smartdraw, bobvila), photo culling software (sourceforge, digitalcameraworld, petapixel, fstoppers, aftershoot, narrative.so), liability waiver software (jotform, capterra, smartwaiver, slashdot, softwareadvice, getapp, pandadoc), gift voucher software UK (getapp, slashdot, sourceforge x3, capterra, sumup.com). Trading journal: page one is brokers and publishers (forex.com, ig.com, axi.com, fxcm.com, tradingview, tastylive), plus a finance flag. Free tools already do the job end to end: book formatting (reedsy.com/studio/format-a-book free app, kindlepreneur and selfpublishing.com listicles), raffle ticket template (canva.com/create/tickets/raffle, create.microsoft.com, zeffy.com and donorbox.org free templates), family tree maker (wikipedia, mackiev.com brand, smartdraw free maker, familysearch free), handwriting font maker (arcade.pirillo.com/fontcrafter.html free, Microsoft Font Maker free, App Store), guitar tab software (Guitar Pro brand, TuxGuitar free, App Store, wikipedia list), sewing pattern drafting (freesewing.eu and flathub.org Seamly2D free), wedding invitation video maker India (canva.com, adobe.com/express, invideo.io free makers, invitecrafter.com). Closest miss, cut list optimizer: page one is mostly small sites and forums (miniwebtool.com, raw.org, rogueengineer.com x2, madegooddesigns.com, docs.rs, lib.rs, finewoodworking, sawmillcreek, alternativeto), about 8 of 10 weak, but at least four of those are free optimizers that already do the job end to end, fails freeGap. Pattern unchanged: paid desktop and creator tools either have vendor held page ones or a free tool that already closes the gap.",
-      "since": "2026-12-26T12:18:19.349Z",
+      "since": "2026-12-26T12:29:25.822Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "D1 site_counts 23 to 26 Dec: work-order 176 home views, 6 template guide, 5 signed, 0 enquiries; tech-pack 131 home views, 11 guide views, 0 enquiries (views include our own QA checks)",
-      "since": "2026-12-26T12:14:09.968Z",
+      "since": "2026-12-26T12:29:25.890Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-26T09:32:11.698Z",
+      "since": "2026-12-26T12:29:25.951Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-26T09:32:11.743Z",
+      "since": "2026-12-26T12:29:26.015Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1821,11 +1821,11 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "done",
+      "state": "idle",
       "task": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
-      "since": "2026-12-26T12:25:14.186Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T12:29:26.078Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:25:14.186Z",
         "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px"
@@ -1840,11 +1840,11 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "done",
+      "state": "idle",
       "task": "Code review passed for /construction-work-order-template/",
-      "since": "2026-12-26T12:20:41.704Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T12:29:26.139Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:20:41.704Z",
         "action": "Code review passed for /construction-work-order-template/"
@@ -1859,11 +1859,11 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking).",
-      "since": "2026-12-26T12:23:10.622Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T12:29:26.205Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:23:10.622Z",
         "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking)."
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URLs 200: HQ, work-order, tech-pack. cycle-missed clears with this session's work; watchdog.js shows only HQ books behind until push",
-      "since": "2026-12-26T12:13:16.344Z",
+      "since": "2026-12-26T12:29:26.267Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,11 +1897,11 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)",
-      "since": "2026-12-26T12:26:43.534Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T12:29:26.330Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:26:43.534Z",
         "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)"
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-26T09:32:11.997Z",
+      "since": "2026-12-26T12:29:26.394Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-26T09:32:12.047Z",
+      "since": "2026-12-26T12:29:26.463Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No enquiries on work-order or tech-pack forms (D1 site_counts, 26 Dec); nothing to answer",
-      "since": "2026-12-26T12:14:10.038Z",
+      "since": "2026-12-26T12:29:26.527Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed: Rs 0 (ledger empty). FX 92.946475 INR per USD already recorded today from open.er-api.com",
-      "since": "2026-12-26T12:14:10.001Z",
+      "since": "2026-12-26T12:29:26.593Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1992,11 +1992,11 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "Legal pass on construction work order template page",
-      "since": "2026-12-26T12:28:19.751Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T12:29:26.659Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:28:19.751Z",
         "action": "Legal pass on construction work order template page"
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-26T09:32:12.226Z",
+      "since": "2026-12-26T12:29:26.720Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
-      "since": "2026-12-26T12:16:16.596Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T12:29:26.849Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:16:16.596Z",
         "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027",
-      "since": "2026-12-26T12:29:00.772Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T12:29:26.782Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T12:29:00.772Z",
         "action": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027"
