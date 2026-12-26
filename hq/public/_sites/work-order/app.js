@@ -144,6 +144,10 @@
     window.print(); document.title = title;
     if (job.signedAt) $('afterPdf').hidden = false;
   });
+  // The enquiry links after signing jump to the form and put the cursor in its first box.
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-ask]'), function (a) {
+    a.addEventListener('click', function (ev) { var f = $('f-name'); if (!f) return; ev.preventDefault(); f.scrollIntoView({ block: 'center' }); f.focus({ preventScroll: true }); });
+  });
   window.addEventListener('pagehide', function () { if (unsaved) save(true); });
   store.onOtherTab(function () { if (unsaved || stroke) listJobs(); else open(job.id); });
   open(); if (window.document.fonts) document.fonts.ready.then(drawPad);

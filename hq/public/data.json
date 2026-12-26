@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T03:17:21.425Z",
+  "builtAt": "2026-12-26T03:17:55.396Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order added 26 Dec); after a signed PDF the page asks for an enquiry next to the buttons. Watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, now with a layout to paste into Word, Excel or Google Docs and the formulas, added 26 Dec for the search 'work order template word', 4,400 a month in the US per seodata.dev; how to write a work order; work order vs invoice vs purchase order). After signing, the enquiry ask is now a clear button that puts the cursor in the form. Watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-26T02:16:55.076Z",
+      "updatedAt": "2026-12-26T03:17:43.216Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors",
-      "since": "2026-12-26T02:21:51.435Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product",
+      "since": "2026-12-26T03:17:43.243Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T02:17:30.159Z",
-        "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors"
+        "at": "2026-12-26T03:17:43.243Z",
+        "action": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product"
       },
-      "actions": 13
+      "actions": 15
     }
   ],
   "ventureTrail": {
@@ -3243,6 +3243,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T03:17:43.243Z",
+        "agent": "lead-work-order",
+        "action": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product"
+      },
+      {
+        "at": "2026-12-26T03:14:56.092Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass: work order number helper section and clearer enquiry link after signing"
+      },
+      {
         "at": "2026-12-26T02:17:30.159Z",
         "agent": "lead-work-order",
         "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors"
@@ -3391,11 +3401,25 @@
   },
   "log": [
     {
+      "at": "2026-12-26T03:17:43.243Z",
+      "agent": "lead-work-order",
+      "action": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T03:17:05.329Z",
       "agent": "lead-tech-pack",
       "action": "growth pass: added /tech-pack-example/ (filled-in T-shirt tech pack, page by page; search term tech pack example, 590/mo US per https://api.seodata.dev/v1/keyword?q=how%20to%20make%20a%20tech%20pack&country=us evidence row; SERP checked via WebSearch 26 Dec: scribd, fiverr, gumroad, techpacks.squarespace.com on page one). Sourced: bommestudio.com, shopify.com/blog/how-to-create-a-tech-pack, techpacker.com/blog/t-shirt-tech-pack. Linked from home FAQ, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally",
       "ventureId": "tech-pack",
       "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:14:56.092Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass: work order number helper section and clearer enquiry link after signing",
+      "ventureId": "work-order",
+      "kind": "start"
     },
     {
       "at": "2026-12-26T03:14:34.670Z",
@@ -3935,21 +3959,7 @@
       "action": "Started: Fix false HQ page-behind alert from Cloudflare bot script",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-23T17:13:52.721Z",
-      "agent": "ops",
-      "action": "Started: Morning standup and platform check",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-23T17:12:50.382Z",
-      "agent": "ceo",
-      "action": "Started the 14 day free test on its own address, after engineer, QA, security and legal passed on the live version",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1549
+  "logTotal": 1551
 }

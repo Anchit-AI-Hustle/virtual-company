@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Work Order Template: What to Include, Plus a Free Form</title>
-<meta name="description" content="The 10 parts every work order template needs, a blank layout to copy, and a free work order form you fill on your phone, signed on screen and saved as a PDF.">
+<title>Work Order Template: What to Include, for Word, Excel or Your Phone</title>
+<meta name="description" content="The 10 parts every work order template needs, a layout to paste into Word, Excel or Google Docs with the formulas, and a free work order form you fill on your phone and get signed on screen.">
 <link rel="canonical" href="https://work-order.anchit-tandon.com/work-order-template/">
-<meta property="og:title" content="Work Order Template: What to Include, Plus a Free Form">
-<meta property="og:description" content="The 10 parts every work order template needs, a blank layout to copy, and a free work order form you fill on your phone, signed on screen and saved as a PDF.">
+<meta property="og:title" content="Work Order Template: What to Include, for Word, Excel or Your Phone">
+<meta property="og:description" content="The 10 parts every work order template needs, a layout to paste into Word, Excel or Google Docs with the formulas, and a free work order form you fill on your phone and get signed on screen.">
 <meta property="og:url" content="https://work-order.anchit-tandon.com/work-order-template/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1B3A8C">
@@ -54,6 +54,51 @@
 <p class="bs-agree">I agree to the work described above.</p>
 <div class="bs-row"><span class="bs-line bs-sign">Customer signature</span><span class="bs-line">Printed name</span><span class="bs-line">Date</span></div>
 </figure>
+<h2 id="word-excel">Work order template for Word, Excel or Google Docs</h2>
+<p>We do not offer a Word or Excel file to download. You do not need one: the text below is the same layout, ready to paste. Select it all (tap and hold on a phone, or click in the box and press Ctrl+A or Cmd+A), copy it, and paste it into a new document.</p>
+<label class="copy-label" for="wo-text">Work order layout as plain text</label>
+<textarea id="wo-text" class="copy-box" rows="16" readonly spellcheck="false">WORK ORDER
+Your business:
+Phone, email or address:
+Licence number (if your trade needs one):
+Work order number:            Date:
+Customer name:
+Customer phone or email:
+Job address:
+Work to be done:
+Start:            Expected finish:            Done by:
+Item | Qty | Rate | Amount
+     |     |      |
+     |     |      |
+Subtotal:
+Tax:
+Total:
+Notes and terms:
+I agree to the work described above.
+Customer signature:            Printed name:            Date:</textarea>
+<h3>In Word or Google Docs</h3>
+<ul>
+<li>Paste the text, then make "WORK ORDER" big and bold so nobody mistakes it for an invoice.</li>
+<li>Turn the Item, Qty, Rate and Amount lines into a table with four columns, and add rows as you need them.</li>
+<li>Save it as your blank, then use Save as or Make a copy for each new job, so the blank stays clean.</li>
+<li>The customer signs on paper, or on a printed PDF.</li>
+</ul>
+<h3>In Excel or Google Sheets</h3>
+<p>A spreadsheet is worth it if you want the totals to add up by themselves. Put the line items in columns, starting in row 2:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Spreadsheet layout, scrolls sideways on small screens">
+<table class="docs">
+<caption>Line items with formulas</caption>
+<thead><tr><th scope="col">Column</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th></tr></thead>
+<tbody>
+<tr><th scope="row">Row 1</th><td>Item</td><td>Qty</td><td>Rate</td><td>Amount</td></tr>
+<tr><th scope="row">Row 2</th><td>Replace kitchen tap</td><td>1</td><td>2500</td><td><code>=B2*C2</code></td></tr>
+<tr><th scope="row">Row 3</th><td>Labour, hours</td><td>2</td><td>600</td><td><code>=B3*C3</code></td></tr>
+<tr><th scope="row">Row 4</th><td>Subtotal</td><td></td><td></td><td><code>=SUM(D2:D3)</code></td></tr>
+</tbody>
+</table>
+</div>
+<p>A formula starts with an equals sign, and the asterisk multiplies<a class="ref" href="#s3" aria-label="Source 3">3</a>. SUM adds a range of cells, so <code>=SUM(D2:D3)</code> adds every amount from D2 to D3<a class="ref" href="#s4" aria-label="Source 4">4</a>. When you add rows, widen the range. The amounts in the example are only there to show the layout.</p>
+<p>A Word or Excel file still has to be printed or turned into a PDF before anyone signs it. If you would rather skip that, the <a href="/">free work order form</a> on this site works on a phone, adds the totals and takes the signature on screen.</p>
 <h2>Paper form or phone?</h2>
 <p>Paper carbon forms work, but they get lost, smudged and retyped. The <a href="/">Work Order Maker</a> is a free work order form for your phone:</p>
 <ul>
@@ -66,6 +111,8 @@
 <ol class="sources">
 <li id="s1">US Federal Trade Commission, <a href="https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam">How To Avoid a Home Improvement Scam</a>. Read 24 December 2026.</li>
 <li id="s2">15 U.S. Code section 7001(a), <a href="https://www.law.cornell.edu/uscode/text/15/7001">General rule of validity</a> (the ESIGN Act), Legal Information Institute, Cornell Law School. Read 24 December 2026.</li>
+<li id="s3">Microsoft Support, <a href="https://support.microsoft.com/en-us/office/create-a-simple-formula-in-excel-11a5f0e5-38a3-4115-85bc-f4a465f64a8a">Create a simple formula in Excel</a>. Read 26 December 2026.</li>
+<li id="s4">Microsoft Support, <a href="https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89">SUM function</a>. Read 26 December 2026.</li>
 </ol>
 <p><a class="cta" href="/">Make a work order now</a></p>
 </article>
