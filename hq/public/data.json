@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T17:21:11.020Z",
+  "builtAt": "2026-12-26T17:21:24.876Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1840,16 +1840,16 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "idle",
-      "task": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break.",
-      "since": "2026-12-26T13:29:28.539Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
+      "since": "2026-12-26T17:21:18.817Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T13:27:42.911Z",
-        "action": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break."
+        "at": "2026-12-26T17:21:18.817Z",
+        "action": "Engineer review of 5f590e7 tech-pack print fix: pass"
       },
-      "actions": 31
+      "actions": 34
     },
     {
       "id": "qa",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T17:21:18.817Z",
+        "agent": "engineer",
+        "action": "Engineer review of 5f590e7 tech-pack print fix: pass"
+      },
+      {
+        "at": "2026-12-26T17:21:18.762Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Reviewed 5f590e7: one print-only rule, .pack td .printed { overflow-wrap: break-word }, inside @media print in ventures/tech-pack/style.css, built copy in hq/public/_sites/tech-pack identical and served live. It overrides the shared .printed overflow-wrap: anywhere (sites/_shared) only in table cells, so column widths size to whole words. Playwright on the live URL with print emulation, all three starters at 1039 and 760 px: old rule split Overlock twice in the hoodie Stitch column, new rule 0 split words, 0 table or page overflow; a 120 char unbroken value still wraps inside the table. Screen layout unchanged at 390, 820 and 1440 px. No secrets, no dashes in the diff. Only console errors are the Cloudflare injected beacon and inline script blocked by CSP, not product code and not from this change."
+      },
+      {
+        "at": "2026-12-26T17:21:18.712Z",
+        "agent": "engineer",
+        "action": "Started: Reviewing 5f590e7 print CSS fix for tech-pack PDF table word splitting"
+      },
+      {
         "at": "2026-12-26T17:21:06.095Z",
         "agent": "qa",
         "action": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow"
@@ -4191,6 +4206,27 @@
   },
   "log": [
     {
+      "at": "2026-12-26T17:21:18.817Z",
+      "agent": "engineer",
+      "action": "Engineer review of 5f590e7 tech-pack print fix: pass",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:21:18.762Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Reviewed 5f590e7: one print-only rule, .pack td .printed { overflow-wrap: break-word }, inside @media print in ventures/tech-pack/style.css, built copy in hq/public/_sites/tech-pack identical and served live. It overrides the shared .printed overflow-wrap: anywhere (sites/_shared) only in table cells, so column widths size to whole words. Playwright on the live URL with print emulation, all three starters at 1039 and 760 px: old rule split Overlock twice in the hoodie Stitch column, new rule 0 split words, 0 table or page overflow; a 120 char unbroken value still wraps inside the table. Screen layout unchanged at 390, 820 and 1440 px. No secrets, no dashes in the diff. Only console errors are the Cloudflare injected beacon and inline script blocked by CSP, not product code and not from this change.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:21:18.712Z",
+      "agent": "engineer",
+      "action": "Started: Reviewing 5f590e7 print CSS fix for tech-pack PDF table word splitting",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T17:21:06.095Z",
       "agent": "qa",
       "action": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow",
@@ -4728,28 +4764,7 @@
       "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking).",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:22:46.101Z",
-      "agent": "qa",
-      "action": "QA passed live construction work order template page",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:22:46.052Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Construction work order template page (https://work-order.anchit-tandon.com/construction-work-order-template/) passes live QA: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width (scrollWidth equals viewport); all 9 internal links and 2 sister-site links return 200, in-page anchors #main #s1 #s2 #s3 and cross-page #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker tool (24 fields, works). External sources Levelset and Method 200; Virginia Tech Pressbooks returns CloudFront 403 from the sandbox but 200 via an independent fetch. Free test labelled, no price. Minor: inline citation superscript links are about 16px tall (inline-link exception, not blocking).",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:21:35.431Z",
-      "agent": "qa",
-      "action": "Started: QA of live construction work order template page",
-      "ventureId": "work-order",
-      "kind": "start"
     }
   ],
-  "logTotal": 1822
+  "logTotal": 1825
 }

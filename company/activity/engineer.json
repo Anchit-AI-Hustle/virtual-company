@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break.",
-  "ventureId": null,
-  "since": "2026-12-26T13:29:28.539Z"
+  "state": "done",
+  "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
+  "ventureId": "tech-pack",
+  "since": "2026-12-26T17:21:18.817Z"
 }
