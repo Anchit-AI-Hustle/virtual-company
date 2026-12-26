@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T04:25:11.487Z",
+  "builtAt": "2026-12-26T04:26:24.640Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design (guide cross-links on branch lead-wo-guide-links, commit 4a1217f; session cannot launch subagents, decision ap-company-3)",
-      "since": "2026-12-26T04:15:39.625Z",
+      "state": "done",
+      "task": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review",
+      "since": "2026-12-26T04:26:17.616Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T04:15:39.625Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design (guide cross-links on branch lead-wo-guide-links, commit 4a1217f; session cannot launch subagents, decision ap-company-3)"
+        "at": "2026-12-26T04:26:17.616Z",
+        "action": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review"
       },
-      "actions": 19
+      "actions": 20
     }
   ],
   "ventureTrail": {
@@ -3288,6 +3288,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T04:26:17.616Z",
+        "agent": "lead-work-order",
+        "action": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review"
+      },
+      {
         "at": "2026-12-26T04:25:04.935Z",
         "agent": "design",
         "action": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review"
@@ -3495,6 +3500,13 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T04:26:17.616Z",
+      "agent": "lead-work-order",
+      "action": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T04:25:04.935Z",
       "agent": "design",
@@ -4047,14 +4059,7 @@
       "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 133 page views (9 from Google), 0 enquiries; work-order 193 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:13:54.155Z",
-      "agent": "security",
-      "action": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1593
+  "logTotal": 1594
 }
