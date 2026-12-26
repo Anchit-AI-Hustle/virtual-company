@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:23:24.725Z",
+  "builtAt": "2026-12-26T12:25:32.364Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1821,16 +1821,16 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "idle",
-      "task": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column",
-      "since": "2026-12-26T09:32:11.786Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
+      "since": "2026-12-26T12:25:14.186Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T09:31:45.255Z",
-        "action": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column"
+        "at": "2026-12-26T12:25:14.186Z",
+        "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px"
       },
-      "actions": 23
+      "actions": 26
     },
     {
       "id": "engineer",
@@ -3523,6 +3523,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T12:25:14.186Z",
+        "agent": "design",
+        "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px"
+      },
+      {
+        "at": "2026-12-26T12:25:14.130Z",
+        "agent": "design",
+        "action": "Passed the design review: Live /construction-work-order-template/ checked at 390, 820 and 1440 px (Playwright, DPR 1): no horizontal overflow (scrollWidth = viewport at all three), nothing cut off or overlapping. Clear hierarchy: H1, one-line intro, single primary CTA above the fold on a phone, then H2 sections in a logical order (who, why, fields, work vs change order, blank layout, paste text, filled example, phone form, sources). Same header, test badge, type, colours, blank-layout card, plain-text box, More guides and footer as /auto-repair-work-order-template/, so it reads as one site. Body text dark navy on light grey and white card, readable contrast; buttons are 44+ px tall. Only sub-44 px targets are inline footnote numbers (24x16), same as the sibling guide and exempt as inline links. Copy is honest about what the free form does not do yet. Console errors seen are the Cloudflare-injected beacon and its inline script blocked by CSP, present identically on the auto-repair page, not product code. Nits, not blocking: in the blank layout the Signature label sits lower than Printed name and Date (shared with the auto-repair page), and a tall unlabeled gap above Scope of work reads as writing space without a cue."
+      },
+      {
+        "at": "2026-12-26T12:24:08.361Z",
+        "agent": "design",
+        "action": "Started: Visual review of live /construction-work-order-template/ at 390, 820, 1440 px"
+      },
+      {
         "at": "2026-12-26T12:23:10.622Z",
         "agent": "qa",
         "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking)."
@@ -3980,6 +3995,27 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T12:25:14.186Z",
+      "agent": "design",
+      "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:25:14.130Z",
+      "agent": "design",
+      "action": "Passed the design review: Live /construction-work-order-template/ checked at 390, 820 and 1440 px (Playwright, DPR 1): no horizontal overflow (scrollWidth = viewport at all three), nothing cut off or overlapping. Clear hierarchy: H1, one-line intro, single primary CTA above the fold on a phone, then H2 sections in a logical order (who, why, fields, work vs change order, blank layout, paste text, filled example, phone form, sources). Same header, test badge, type, colours, blank-layout card, plain-text box, More guides and footer as /auto-repair-work-order-template/, so it reads as one site. Body text dark navy on light grey and white card, readable contrast; buttons are 44+ px tall. Only sub-44 px targets are inline footnote numbers (24x16), same as the sibling guide and exempt as inline links. Copy is honest about what the free form does not do yet. Console errors seen are the Cloudflare-injected beacon and its inline script blocked by CSP, present identically on the auto-repair page, not product code. Nits, not blocking: in the blank layout the Signature label sits lower than Printed name and Date (shared with the auto-repair page), and a tall unlabeled gap above Scope of work reads as writing space without a cue.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:24:08.361Z",
+      "agent": "design",
+      "action": "Started: Visual review of live /construction-work-order-template/ at 390, 820, 1440 px",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T12:23:10.622Z",
       "agent": "qa",
@@ -4518,28 +4554,7 @@
       "action": "Design review passed: maintenance work order template page at 390/820/1440",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:43.583Z",
-      "agent": "design",
-      "action": "Passed the design review: Maintenance work order template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Strong hierarchy: H1, short lead, primary CTA above the fold, fields list, types table, blank layout card, plain-text copy box, filled example, ESIGN note, phone CTA, sources. Matches work-order-template in palette, type, header test badge, More guides and footer. No horizontal page overflow; blank layout reflows cleanly from 3 columns to 1; nothing cut or overlapping. Primary buttons are 44 px plus. Navy on pale blue reads well. No em or en dashes in copy. Console errors are only the Cloudflare beacon and injected inline script blocked by CSP, on every page of the venture. Nit: citation superscript links (1, 2, 3) are about 16 px tall, under the 44 px tap guide, same as the existing work-order-template page; consider larger hit areas later.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:43.534Z",
-      "agent": "design",
-      "action": "Design review passed: blank tech pack template page at 390/820/1440",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:43.479Z",
-      "agent": "design",
-      "action": "Passed the design review: Blank tech pack template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Clear hierarchy: H1, how to get the PDF, contents, seven template pages, builder CTA, sources. Same type, red accent, rules and footer as hoodie-tech-pack and the other guides. No horizontal page overflow; wide blank tables scroll inside keyboard-focusable labelled regions (cut column at 390 px is the scroll cue, same pattern as sibling pages). CTA button and nav links are full-size; only the hidden skip link is under 44 px. Body text dark on white, readable. No em or en dashes in copy. Console errors seen are only the Cloudflare-injected beacon and inline script blocked by CSP, present on every page of the venture, not from the product. Nit: at 390 px the wide tables could show a small 'scroll for more columns' hint.",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1746
+  "logTotal": 1749
 }
