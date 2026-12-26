@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T18:16:22.309Z",
+  "builtAt": "2026-12-26T18:16:46.676Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2032,15 +2032,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
       "state": "done",
-      "task": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked",
-      "since": "2026-12-26T17:22:10.781Z",
+      "task": "Health pass 26 Dec: all 9 pages plus robots.txt and sitemap.xml return 200; qa-check.js PASS at 390, 820, 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027.",
+      "since": "2026-12-26T18:16:13.622Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T17:22:10.781Z",
-        "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked"
+        "at": "2026-12-26T18:16:13.622Z",
+        "action": "Health pass 26 Dec: all 9 pages plus robots.txt and sitemap.xml return 200; qa-check.js PASS at 390, 820, 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027."
       },
-      "actions": 37
+      "actions": 39
     },
     {
       "id": "lead-work-order",
@@ -2052,15 +2052,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
       "state": "done",
-      "task": "Live health pass 26 Dec 18:3x UTC: all 9 pages plus sitemap.xml and robots.txt return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027.",
-      "since": "2026-12-26T18:16:07.658Z",
+      "task": "Health pass: all 9 live pages 200, no sideways scroll at 390/820/1440, qa-check.js PASS with 0 product console errors (only the known Cloudflare beacon is blocked), every outbound source link resolves (FTC, CA leginfo and Adobe 403/404 only to bots, 200 via a normal fetch). No defect and no uncovered search term (repair order template is served by the auto repair page), so no page changes; corrected stale nextAction",
+      "since": "2026-12-26T17:17:07.886Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T18:16:07.658Z",
-        "action": "Live health pass 26 Dec 18:3x UTC: all 9 pages plus sitemap.xml and robots.txt return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027."
+        "at": "2026-12-26T17:17:07.886Z",
+        "action": "Health pass: all 9 live pages 200, no sideways scroll at 390/820/1440, qa-check.js PASS with 0 product console errors (only the known Cloudflare beacon is blocked), every outbound source link resolves (FTC, CA leginfo and Adobe 403/404 only to bots, 200 via a normal fetch). No defect and no uncovered search term (repair order template is served by the auto repair page), so no page changes; corrected stale nextAction"
       },
-      "actions": 44
+      "actions": 43
     }
   ],
   "ventureTrail": {
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T18:16:13.622Z",
+        "agent": "lead-tech-pack",
+        "action": "Health pass 26 Dec: all 9 pages plus robots.txt and sitemap.xml return 200; qa-check.js PASS at 390, 820, 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027."
+      },
+      {
+        "at": "2026-12-26T18:15:54.535Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: live health pass on tech-pack demand test"
+      },
+      {
         "at": "2026-12-26T17:22:10.781Z",
         "agent": "lead-tech-pack",
         "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked"
@@ -3663,11 +3673,6 @@
     ],
     "work-order": [
       {
-        "at": "2026-12-26T18:16:07.658Z",
-        "agent": "lead-work-order",
-        "action": "Live health pass 26 Dec 18:3x UTC: all 9 pages plus sitemap.xml and robots.txt return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027."
-      },
-      {
         "at": "2026-12-26T17:17:07.886Z",
         "agent": "lead-work-order",
         "action": "Health pass: all 9 live pages 200, no sideways scroll at 390/820/1440, qa-check.js PASS with 0 product console errors (only the known Cloudflare beacon is blocked), every outbound source link resolves (FTC, CA leginfo and Adobe 403/404 only to bots, 200 via a normal fetch). No defect and no uncovered search term (repair order template is served by the auto repair page), so no page changes; corrected stale nextAction"
@@ -4231,11 +4236,18 @@
   },
   "log": [
     {
-      "at": "2026-12-26T18:16:07.658Z",
-      "agent": "lead-work-order",
-      "action": "Live health pass 26 Dec 18:3x UTC: all 9 pages plus sitemap.xml and robots.txt return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027.",
-      "ventureId": "work-order",
+      "at": "2026-12-26T18:16:13.622Z",
+      "agent": "lead-tech-pack",
+      "action": "Health pass 26 Dec: all 9 pages plus robots.txt and sitemap.xml return 200; qa-check.js PASS at 390, 820, 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027.",
+      "ventureId": "tech-pack",
       "kind": "done"
+    },
+    {
+      "at": "2026-12-26T18:15:54.535Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: live health pass on tech-pack demand test",
+      "ventureId": "tech-pack",
+      "kind": "start"
     },
     {
       "at": "2026-12-26T18:15:00.130Z",
@@ -4782,14 +4794,7 @@
       "action": "Decision desk 13:20 UTC: no reject comments, no owner-chat; ap-company-2 (WhatsApp) stays carriedOut null because the WhatsApp workflow reports its GitHub secrets missing, 37 messages waiting; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; Meera screens a fresh batch for the empty 3rd pod",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T13:14:58.960Z",
-      "agent": "finance",
-      "action": "Revenue confirmed so far Rs 0; no payments exist in any source",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1841
+  "logTotal": 1842
 }
