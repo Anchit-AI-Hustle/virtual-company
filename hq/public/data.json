@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T09:17:09.703Z",
+  "builtAt": "2026-12-26T09:18:30.551Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ and hoodie-tech-pack/. Added 26 Dec, awaiting engineer, qa, design, security and legal reviews: blank-tech-pack-template/, a printable blank template (seven pages, prints alone in A4 landscape) for free tech pack template 590 US searches a month, tech pack template free 480, tech pack template free download 140, blank tech pack template 70 and tech pack template pdf 50 (seodata.dev, read 26 Dec); page one for free tech pack template is template.net editors and spam mirrors (WebSearch 26 Dec). Chosen over sweatshirt tech pack (480, but seodata lists the hoodie terms as its nearest group, which hoodie-tech-pack/ already targets) and jacket tech pack (50). Next growth pass: a trousers or jeans tech pack page if search data supports it. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/ and blank-tech-pack-template/. Added 26 Dec, awaiting engineer, qa, design, security and legal reviews: jeans-tech-pack/, a worked jeans and trousers example built on the builder trousers preset, for pants tech pack 70 US searches a month, jeans tech pack 50, tech pack for jeans 50, cargo pants tech pack 40, jean tech pack 30, denim tech pack 20 and tech pack pants 20 (seodata.dev, read 26 Dec; trousers tech pack and tech pack for pants show 0). Page one is weak: for jeans tech pack only a Scribd document and a Coroflot sketch are tech pack results, the rest are shops selling tech jeans; pants tech pack is all shops selling tech pants (WebSearch 26 Dec), so part of that 70 is shoppers. Chosen over t-shirt tech pack (260, already targeted by tech-pack-example/) and how to make a tech pack (260, close to what-goes-in-a-tech-pack/). Next growth pass: only if a term of 200 or more with weak page one is left uncovered; otherwise stop adding pages and watch enquiries. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-26T08:17:26.000Z",
+      "updatedAt": "2026-12-26T09:18:16.424Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews",
-      "since": "2026-12-26T08:24:30.797Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "built jeans-tech-pack/ helper page (pants 70, jeans 50, tech pack for jeans 50 US searches, seodata.dev); linked from home FAQ, T-shirt, hoodie and blank template pages and the sitemap; 390/820/1440 no overflow, 0 console errors",
+      "since": "2026-12-26T09:18:16.461Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T08:24:29.460Z",
-        "action": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews"
+        "at": "2026-12-26T09:18:16.461Z",
+        "action": "built jeans-tech-pack/ helper page (pants 70, jeans 50, tech pack for jeans 50 US searches, seodata.dev); linked from home FAQ, T-shirt, hoodie and blank template pages and the sitemap; 390/820/1440 no overflow, 0 console errors"
       },
-      "actions": 24
+      "actions": 26
     },
     {
       "id": "lead-work-order",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T09:18:16.461Z",
+        "agent": "lead-tech-pack",
+        "action": "built jeans-tech-pack/ helper page (pants 70, jeans 50, tech pack for jeans 50 US searches, seodata.dev); linked from home FAQ, T-shirt, hoodie and blank template pages and the sitemap; 390/820/1440 no overflow, 0 console errors"
+      },
+      {
+        "at": "2026-12-26T09:17:03.667Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: growth pass: jeans tech pack helper page (jeans-tech-pack/)"
+      },
+      {
         "at": "2026-12-26T08:24:29.460Z",
         "agent": "lead-tech-pack",
         "action": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews"
@@ -3836,11 +3846,25 @@
   },
   "log": [
     {
+      "at": "2026-12-26T09:18:16.461Z",
+      "agent": "lead-tech-pack",
+      "action": "built jeans-tech-pack/ helper page (pants 70, jeans 50, tech pack for jeans 50 US searches, seodata.dev); linked from home FAQ, T-shirt, hoodie and blank template pages and the sitemap; 390/820/1440 no overflow, 0 console errors",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T09:17:09.217Z",
       "agent": "lead-work-order",
       "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /auto-repair-work-order-template/ (commit f6520c8)",
       "ventureId": "work-order",
       "kind": "blocked"
+    },
+    {
+      "at": "2026-12-26T09:17:03.667Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: growth pass: jeans tech pack helper page (jeans-tech-pack/)",
+      "ventureId": "tech-pack",
+      "kind": "start"
     },
     {
       "at": "2026-12-26T09:16:34.827Z",
@@ -4380,21 +4404,7 @@
       "action": "Passed the legal review: Branch lead-wo-guide-links @ fdfd9e8: More guides / Guides nav blocks on home and three guides, plus CSS. Links are internal only, to pages that exist. Link text 'fill in, sign and save a PDF, free' matches what the product does today (signature pad and PDF on home). Site-wide Free 14 day test label unchanged; no price, payment, waitlist, numbers or social proof added; no third-party brands; no regulated advice. No em or en dashes.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:21.471Z",
-      "agent": "legal",
-      "action": "Started: Legal review of work-order More guides links",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:20:21.433Z",
-      "agent": "legal",
-      "action": "Legal pass on hoodie tech pack page (lead-tp-hoodie fe427f1)",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1693
+  "logTotal": 1695
 }
