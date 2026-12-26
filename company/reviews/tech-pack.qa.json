@@ -8,6 +8,6 @@
   "consoleErrors": 0,
   "role": "qa",
   "passed": true,
-  "at": "2026-12-26T07:32:38.695Z",
-  "notes": "Live: / , /hoodie-tech-pack/ (new), /tech-pack-example/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. All 8 contents-list anchors resolve; every internal link on the three pages returns 200; home builder renders (44 fields) and site.js/app.js load 200."
+  "at": "2026-12-26T08:23:08.260Z",
+  "notes": "Live / and new /blank-tech-pack-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. Template page: wide tables scroll inside keyboard-focusable wrappers, no overlap; print gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no intro/menu/footer. Keyboard: skip link, links and table wrappers reachable. No price, no dashes. All 14 links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link to it; cover Summary bottom border uneven in print."
 }

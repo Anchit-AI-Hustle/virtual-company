@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:22:16.271Z",
+  "builtAt": "2026-12-26T08:23:31.589Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1859,16 +1859,16 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "idle",
-      "task": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200.",
-      "since": "2026-12-26T07:33:13.301Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall).",
+      "since": "2026-12-26T08:23:08.304Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T07:32:38.772Z",
-        "action": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200."
+        "at": "2026-12-26T08:23:08.304Z",
+        "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall)."
       },
-      "actions": 17
+      "actions": 23
     },
     {
       "id": "devops",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T08:23:08.260Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live / and new /blank-tech-pack-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. Template page: wide tables scroll inside keyboard-focusable wrappers, no overlap; print gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no intro/menu/footer. Keyboard: skip link, links and table wrappers reachable. No price, no dashes. All 14 links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link to it; cover Summary bottom border uneven in print."
+      },
+      {
+        "at": "2026-12-26T08:22:33.651Z",
+        "agent": "qa",
+        "action": "QA pass on live blank tech pack template page: 0 console errors, 7 template pages print, links work"
+      },
+      {
+        "at": "2026-12-26T08:22:33.565Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live /blank-tech-pack-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. Wide tables scroll inside keyboard-focusable wrappers, no overlap. Print media gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no text/menu/footer. Keyboard: skip link, all links and table wrappers reachable. No price, no dashes. All 14 outbound and internal links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link back; cover Summary box bottom border renders uneven in print."
+      },
+      {
         "at": "2026-12-26T08:21:56.166Z",
         "agent": "engineer",
         "action": "Code review: tech-pack blank template (7d05abe) pass, work-order maintenance template (43fa8cb) pass. Static HTML/CSS only, links and anchors resolve, no dashes, no secrets."
@@ -3448,6 +3463,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T08:23:08.304Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall)."
+      },
+      {
+        "at": "2026-12-26T08:22:33.688Z",
+        "agent": "qa",
+        "action": "QA pass on live maintenance work order template page: 0 console errors, no overflow, links work"
+      },
+      {
+        "at": "2026-12-26T08:22:33.607Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live /maintenance-work-order-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea work at all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it; home page loads. Nits: footnote links are 16px tall (inline, exempt); gofmx.com source returns 403 to automated fetch (bot wall, likely fine for people)."
+      },
+      {
         "at": "2026-12-26T08:22:00.352Z",
         "agent": "engineer",
         "action": "Code review: work-order maintenance work order template (43fa8cb) pass. Static HTML, links and anchors resolve, no dashes, no secrets."
@@ -3780,6 +3810,48 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T08:23:08.304Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall).",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:23:08.260Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live / and new /blank-tech-pack-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. Template page: wide tables scroll inside keyboard-focusable wrappers, no overlap; print gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no intro/menu/footer. Keyboard: skip link, links and table wrappers reachable. No price, no dashes. All 14 links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link to it; cover Summary bottom border uneven in print.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:22:33.688Z",
+      "agent": "qa",
+      "action": "QA pass on live maintenance work order template page: 0 console errors, no overflow, links work",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:22:33.651Z",
+      "agent": "qa",
+      "action": "QA pass on live blank tech pack template page: 0 console errors, 7 template pages print, links work",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:22:33.607Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live /maintenance-work-order-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea work at all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it; home page loads. Nits: footnote links are 16px tall (inline, exempt); gofmx.com source returns 403 to automated fetch (bot wall, likely fine for people).",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:22:33.565Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live /blank-tech-pack-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. Wide tables scroll inside keyboard-focusable wrappers, no overlap. Print media gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no text/menu/footer. Keyboard: skip link, all links and table wrappers reachable. No price, no dashes. All 14 outbound and internal links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link back; cover Summary box bottom border renders uneven in print.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T08:22:00.352Z",
       "agent": "engineer",
@@ -4297,49 +4369,7 @@
       "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:15.889Z",
-      "agent": "security",
-      "action": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:15.857Z",
-      "agent": "devops",
-      "action": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:15.823Z",
-      "agent": "ops",
-      "action": "Standup 07:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health problem cycle-missed (no session since 04:26 UTC), watchdog ran 07:02 UTC, npm run check 160/160; no owner-chat issue, no reject comments on decided issues; work-order guide-link fix from last session was only on a local branch and is lost, so Riya redoes it",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:12:40.247Z",
-      "agent": "devops",
-      "action": "Started: Fix platform alert: cycle-missed (no agent worked since 04:26 UTC)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:12:40.212Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T04:26:52.689Z",
-      "agent": "devops",
-      "action": "Started: Release tech-pack home title, meta and FAQ (engineer, design, legal passed)",
-      "ventureId": "tech-pack",
-      "kind": "start"
     }
   ],
-  "logTotal": 1674
+  "logTotal": 1680
 }
