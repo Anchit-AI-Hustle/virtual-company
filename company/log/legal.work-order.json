@@ -26,5 +26,26 @@
     "action": "Legal review of work-order 4a1217f More guides link block: pass",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:20:21.471Z",
+    "agent": "legal",
+    "action": "Started: Legal review of work-order More guides links",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T07:20:21.510Z",
+    "agent": "legal",
+    "action": "Passed the legal review: Branch lead-wo-guide-links @ fdfd9e8: More guides / Guides nav blocks on home and three guides, plus CSS. Links are internal only, to pages that exist. Link text 'fill in, sign and save a PDF, free' matches what the product does today (signature pad and PDF on home). Site-wide Free 14 day test label unchanged; no price, payment, waitlist, numbers or social proof added; no third-party brands; no regulated advice. No em or en dashes.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:20:21.551Z",
+    "agent": "legal",
+    "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

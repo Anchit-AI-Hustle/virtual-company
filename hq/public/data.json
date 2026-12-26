@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T07:18:03.791Z",
+  "builtAt": "2026-12-26T07:20:26.918Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1993,15 +1993,15 @@
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
       "state": "done",
-      "task": "Legal review of work-order 4a1217f More guides link block: pass",
-      "since": "2026-12-26T04:23:38.340Z",
+      "task": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)",
+      "since": "2026-12-26T07:20:21.551Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T04:23:38.340Z",
-        "action": "Legal review of work-order 4a1217f More guides link block: pass"
+        "at": "2026-12-26T07:20:21.551Z",
+        "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)"
       },
-      "actions": 40
+      "actions": 46
     },
     {
       "id": "people",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T07:20:21.433Z",
+        "agent": "legal",
+        "action": "Legal pass on hoodie tech pack page (lead-tp-hoodie fe427f1)"
+      },
+      {
+        "at": "2026-12-26T07:20:21.390Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Branch lead-tp-hoodie @ fe427f1: new /hoodie-tech-pack/ guide plus two internal links. Site-wide Free 14 day test label applies (build-sites testLabel); FAQ still says it is a 14 day test. No price, payment, waitlist or social proof. Measurements labelled as illustration and match the builder's hoodie starter in app.js. Sources opened: Techpacker (Baukh, 20 Apr 2023) quotes on flats, tolerance, BOM and supplier info match; SanMar spec sheet quotes on chest and body length match (page does not name the Nike product, short attributed quotes only, no brand misuse); Winslet's (Sarma, 8 Sep 2025) hood, pocket order, overlock/lockstitch and 1 cm / 2 cm allowances match. Pantone named only as a generic colour reference. No regulated advice. No em or en dashes."
+      },
+      {
+        "at": "2026-12-26T07:20:21.354Z",
+        "agent": "legal",
+        "action": "Started: Legal review of hoodie tech pack page and work-order guide links"
+      },
+      {
         "at": "2026-12-26T07:14:15.857Z",
         "agent": "devops",
         "action": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only"
@@ -3298,6 +3313,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T07:20:21.551Z",
+        "agent": "legal",
+        "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)"
+      },
+      {
+        "at": "2026-12-26T07:20:21.510Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Branch lead-wo-guide-links @ fdfd9e8: More guides / Guides nav blocks on home and three guides, plus CSS. Links are internal only, to pages that exist. Link text 'fill in, sign and save a PDF, free' matches what the product does today (signature pad and PDF on home). Site-wide Free 14 day test label unchanged; no price, payment, waitlist, numbers or social proof added; no third-party brands; no regulated advice. No em or en dashes."
+      },
+      {
+        "at": "2026-12-26T07:20:21.471Z",
+        "agent": "legal",
+        "action": "Started: Legal review of work-order More guides links"
+      },
+      {
         "at": "2026-12-26T04:26:17.616Z",
         "agent": "lead-work-order",
         "action": "Design fix on branch lead-wo-guide-links (commit 056fe6e): More guides links now 44 px tall (list-style none, line-height 44px); rebuilt _sites/work-order; check 160/160; local 390/820/1440 no overflow, 0 console errors. Not live, needs design re-review"
@@ -3510,6 +3540,48 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T07:20:21.551Z",
+      "agent": "legal",
+      "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:21.510Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Branch lead-wo-guide-links @ fdfd9e8: More guides / Guides nav blocks on home and three guides, plus CSS. Links are internal only, to pages that exist. Link text 'fill in, sign and save a PDF, free' matches what the product does today (signature pad and PDF on home). Site-wide Free 14 day test label unchanged; no price, payment, waitlist, numbers or social proof added; no third-party brands; no regulated advice. No em or en dashes.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:21.471Z",
+      "agent": "legal",
+      "action": "Started: Legal review of work-order More guides links",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T07:20:21.433Z",
+      "agent": "legal",
+      "action": "Legal pass on hoodie tech pack page (lead-tp-hoodie fe427f1)",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:21.390Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Branch lead-tp-hoodie @ fe427f1: new /hoodie-tech-pack/ guide plus two internal links. Site-wide Free 14 day test label applies (build-sites testLabel); FAQ still says it is a 14 day test. No price, payment, waitlist or social proof. Measurements labelled as illustration and match the builder's hoodie starter in app.js. Sources opened: Techpacker (Baukh, 20 Apr 2023) quotes on flats, tolerance, BOM and supplier info match; SanMar spec sheet quotes on chest and body length match (page does not name the Nike product, short attributed quotes only, no brand misuse); Winslet's (Sarma, 8 Sep 2025) hood, pocket order, overlock/lockstitch and 1 cm / 2 cm allowances match. Pantone named only as a generic colour reference. No regulated advice. No em or en dashes.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:21.354Z",
+      "agent": "legal",
+      "action": "Started: Legal review of hoodie tech pack page and work-order guide links",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T07:14:16.052Z",
       "agent": "ceo",
@@ -4027,49 +4099,7 @@
       "action": "Secret scan of the repo: no keys or tokens found",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:13:01.578Z",
-      "agent": "devops",
-      "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:13:01.535Z",
-      "agent": "devops",
-      "action": "Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale HQ books rebuild on this push",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:12:12.722Z",
-      "agent": "devops",
-      "action": "Started: Platform alert #48: missed work sessions, confirm with watchdog",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T02:12:06.205Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-25T21:27:07.896Z",
-      "agent": "ops",
-      "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:26:54.996Z",
-      "agent": "ceo",
-      "action": "No new idea staffed on 26 Dec 2026: Meera screened 19 fresh niches and none cleared every ideaScreen and ap-company-7 gate (closest was the PPAP part submission warrant, weak page one but buyer terms only 30 to 90 searches and free fillable forms exist). Third pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027; next batch starts from buyer intent terms of 1,000 plus",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1605
+  "logTotal": 1611
 }
