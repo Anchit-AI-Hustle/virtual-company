@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T06:02:40.560Z",
+  "builtAt": "2026-12-26T07:14:23.927Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1713,15 +1713,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "done",
-      "task": "No new idea staffed (4th pass, 26 Dec): Meera screened 12 more niches and none cleared every ideaScreen and ap-company-7 gate (closest COSHH assessment UK: 2,400 searches and weak template page one, but the main term is held by HSE, BritSafe and Citation); open ideas stay at 0 rather than lower the owner's bars",
-      "since": "2026-12-26T04:21:38.078Z",
+      "task": "Decision desk: no answered decision waits to be carried out, no reject comments; held the two running demand tests and staffed no new idea (four screening passes today found none clearing ideaScreen and ap-company-7)",
+      "since": "2026-12-26T07:14:16.052Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T04:21:38.078Z",
-        "action": "No new idea staffed (4th pass, 26 Dec): Meera screened 12 more niches and none cleared every ideaScreen and ap-company-7 gate (closest COSHH assessment UK: 2,400 searches and weak template page one, but the main term is held by HSE, BritSafe and Citation); open ideas stay at 0 rather than lower the owner's bars"
+        "at": "2026-12-26T07:14:16.052Z",
+        "action": "Decision desk: no answered decision waits to be carried out, no reject comments; held the two running demand tests and staffed no new idea (four screening passes today found none clearing ideaScreen and ap-company-7)"
       },
-      "actions": 241
+      "actions": 242
     },
     {
       "id": "ops",
@@ -1733,14 +1733,14 @@
       "charter": "agents/ops.md",
       "state": "done",
       "task": "Business queue checked: nothing due for this session",
-      "since": "2026-12-26T04:13:08.231Z",
+      "since": "2026-12-26T07:14:16.019Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T04:13:08.231Z",
+        "at": "2026-12-26T07:14:16.019Z",
         "action": "Business queue checked: nothing due for this session"
       },
-      "actions": 372
+      "actions": 375
     },
     {
       "id": "research",
@@ -1770,15 +1770,15 @@
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
       "state": "done",
-      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC",
-      "since": "2026-12-26T04:13:08.128Z",
+      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries",
+      "since": "2026-12-26T07:14:15.921Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T04:13:08.128Z",
-        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC"
+        "at": "2026-12-26T07:14:15.921Z",
+        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries"
       },
-      "actions": 30
+      "actions": 31
     },
     {
       "id": "sizing",
@@ -1883,16 +1883,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "working",
-      "task": "Release tech-pack home title, meta and FAQ (engineer, design, legal passed)",
-      "since": "2026-12-26T04:26:52.689Z",
+      "state": "done",
+      "task": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only",
+      "since": "2026-12-26T07:14:15.857Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T04:26:52.689Z",
-        "action": "Started: Release tech-pack home title, meta and FAQ (engineer, design, legal passed)"
+        "at": "2026-12-26T07:14:15.857Z",
+        "action": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only"
       },
-      "actions": 136
+      "actions": 138
     },
     {
       "id": "security",
@@ -1903,15 +1903,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan of the repo: no keys or tokens found",
-      "since": "2026-12-26T04:13:08.093Z",
+      "task": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
+      "since": "2026-12-26T07:14:15.889Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T04:13:08.093Z",
-        "action": "Secret scan of the repo: no keys or tokens found"
+        "at": "2026-12-26T07:14:15.889Z",
+        "action": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text"
       },
-      "actions": 164
+      "actions": 165
     },
     {
       "id": "growth",
@@ -1960,15 +1960,15 @@
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
       "state": "done",
-      "task": "No customer messages for either test: 0 enquiries in the business database",
-      "since": "2026-12-26T04:13:08.199Z",
+      "task": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database",
+      "since": "2026-12-26T07:14:15.986Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T04:13:08.199Z",
-        "action": "No customer messages for either test: 0 enquiries in the business database"
+        "at": "2026-12-26T07:14:15.986Z",
+        "action": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database"
       },
-      "actions": 39
+      "actions": 40
     },
     {
       "id": "finance",
@@ -1979,15 +1979,15 @@
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
       "state": "done",
-      "task": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
-      "since": "2026-12-26T04:13:08.162Z",
+      "task": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)",
+      "since": "2026-12-26T07:14:15.952Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T04:13:08.162Z",
-        "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend"
+        "at": "2026-12-26T07:14:15.952Z",
+        "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)"
       },
-      "actions": 74
+      "actions": 75
     },
     {
       "id": "legal",
@@ -3064,6 +3064,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T07:14:15.857Z",
+        "agent": "devops",
+        "action": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only"
+      },
+      {
         "at": "2026-12-26T04:26:52.689Z",
         "agent": "devops",
         "action": "Started: Release tech-pack home title, meta and FAQ (engineer, design, legal passed)"
@@ -3510,6 +3515,76 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T07:14:16.052Z",
+      "agent": "ceo",
+      "action": "Decision desk: no answered decision waits to be carried out, no reject comments; held the two running demand tests and staffed no new idea (four screening passes today found none clearing ideaScreen and ap-company-7)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:16.019Z",
+      "agent": "ops",
+      "action": "Business queue checked: nothing due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:15.986Z",
+      "agent": "support",
+      "action": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:15.952Z",
+      "agent": "finance",
+      "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:15.921Z",
+      "agent": "data",
+      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:15.889Z",
+      "agent": "security",
+      "action": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:15.857Z",
+      "agent": "devops",
+      "action": "Live check: tech-pack, work-order, tech-pack-example and HQ all 200; tech-pack home title release confirmed live (Free tech pack template, saved as PDF); cycle-missed alert clears with this session's pushes, watchdog.js check only",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:14:15.823Z",
+      "agent": "ops",
+      "action": "Standup 07:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health problem cycle-missed (no session since 04:26 UTC), watchdog ran 07:02 UTC, npm run check 160/160; no owner-chat issue, no reject comments on decided issues; work-order guide-link fix from last session was only on a local branch and is lost, so Riya redoes it",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:12:40.247Z",
+      "agent": "devops",
+      "action": "Started: Fix platform alert: cycle-missed (no agent worked since 04:26 UTC)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T07:12:40.212Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T04:26:52.689Z",
       "agent": "devops",
@@ -3999,77 +4074,7 @@
       "action": "No new idea staffed on 26 Dec 2026: Meera screened 19 fresh niches and none cleared every ideaScreen and ap-company-7 gate (closest was the PPAP part submission warrant, weak page one but buyer terms only 30 to 90 searches and free fillable forms exist). Third pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027; next batch starts from buyer intent terms of 1,000 plus",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:26:35.285Z",
-      "agent": "qa",
-      "action": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:26:35.247Z",
-      "agent": "qa",
-      "action": "Live re-check of tech-pack.anchit-tandon.com/ and /size-grading/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll (wide tables scroll inside labelled focusable wrappers). All 7 internal links return 200. No price shown. Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every builder control (print, new, packs, all fields, starter, table inputs, add buttons) with a visible focus ring. Result: pass",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:23:50.323Z",
-      "agent": "lead-work-order",
-      "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:19:50.663Z",
-      "agent": "research",
-      "action": "Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India 01a2af12-1e60-7084-b4dc-3cdbd6770b4e, DataForSEO via Firecrawl Alexandria provider requests 014389cc-8a42-4e84-9b29-3b09b5f50242 US 30 terms, 389d3045-9a5b-496a-8b7a-9124baf0b530 IN 12 terms, 9d680c4b-d6d0-47a5-a0ab-d196dceacab1 US 20 terms, 05527231-9a05-4ee7-ae89-cc4afa123ae8 IN 20 terms), 0 passed, no venture written. Free tools already do the job end to end: Bates numbering (3,600 plus bates stamp 2,400) has free no-signup client-side stampers on page one (wildandfreetools.com/pdf-tools/bates-numbering, speechtext.ai/online-bates-numbering, oakgen.ai/tools/bates-numbering); board resolution format India (3,600, page one 8 of 10 weak PDFs on Firecrawl India) has free generators (calcguru.in/board-resolution-generator, kanakkupillai.com/board-resolution-generator, taxclue.in/tools/board-resolution-generator, patronaccounting.com free document generator); box dieline (dieline generator 110) has free makers (govisually.com/free-tools/dieline/rsc-box-dieline, pacdora.com/tools/dieline-generator, newprint.ca/free-dieline-generator); per diem calculator (3,600) is free from Ramp, TravelPerk, GSA finders; org chart maker (2,400) is Lucidchart, Visme, Creately free tiers; storyboard maker (1,000) has StudioBinder free maker (studiobinder.com/free-storyboard-maker). PPAP part submission warrant: head term 8,100 US and 3,600 IN with page one about 10 of 10 weak (scribd, slideshare, spam pages, PDFs, elsmar), and ppap documents 4,400 IN, but these are informational; buyer terms are small (psw form 70, part submission warrant form 70, template 70, ppap software 50, ppap template 40 US; ppap software 30 IN), fillable PSW forms already sit on signnow, dochub, pdffiller, formspal, and the PSW layout is AIAG form CFG-1001, a brand copying risk, fails. Fail on volume: trial exhibit list 50 and exhibit list template 170 (page one 10 of 10 court PDFs), privilege log template 30, certificate of analysis template 90 and coa template 110, music cue sheet 260 and cue sheet template 140, sponsorship proposal template 320 (HubSpot, PandaDoc, ClickUp hold page one), sell sheet template 480 (Canva, ClickUp, HubSpot), spec sheet template 320 (Visme, ClickUp), influencer rate card 170 US and 50 IN (vendor blogs, no Rs 500 product), price list maker 90 US and 260 IN (Canva, Visme, Venngage, VistaCreate free), uPVC window quotation software 10 IN and upvc window software 50 IN (Vyapar free page, Bignaam Excel kits), blinds quoting software null (BlinQ, Quoterite, Capterra hold page one).",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:17:56.987Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch of about 18 niches cheapest check first (ap-company-8): uPVC window quotation (India), box dieline generator, blinds quoting, Bates numbering, trial exhibit list, privilege log, board resolution format (India), PPAP PSW, certificate of analysis, sell sheet, spec sheet, influencer rate card (India), sponsorship proposal, storyboard, org chart, per diem, price list maker (India), music cue sheet",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-25T21:17:35.002Z",
-      "agent": "lead-tech-pack",
-      "action": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:15:37.236Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: Growth pass: add one search-led helper page (size grading and points of measure guide)",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-25T21:15:26.801Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass: add a how-to-write-a-work-order guide and make the enquiry form easier to find after signing",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-25T21:13:54.254Z",
-      "agent": "support",
-      "action": "No customer messages: 0 enquiries stored for either demand test",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:13:54.223Z",
-      "agent": "finance",
-      "action": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1595
+  "logTotal": 1605
 }
