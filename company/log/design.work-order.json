@@ -61,5 +61,12 @@
     "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T13:26:06.355Z",
+    "agent": "design",
+    "action": "Passed the design review: Live /work-order-examples/ at 390, 820, 1440: no horizontal overflow (scrollWidth = viewport), .ex cards stack label over value at 390 and go to a 170px label column at 700px and up, white card on #d9dee8 page with #1b3a8c labels (high contrast), body text readable. Keyboard focus shows a 3px orange outline. CTA tap target about 48px. No em or en dashes. Copy labels examples as made up and lists what the form does not do yet, so it does not over-promise. Only console errors are the Cloudflare analytics beacon blocked by CSP, not product code. Nit: inline citation superscripts are small, but they are inline links.",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

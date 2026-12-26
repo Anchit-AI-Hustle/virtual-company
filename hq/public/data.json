@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:26:18.747Z",
+  "builtAt": "2026-12-26T13:26:42.991Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1821,16 +1821,16 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "idle",
-      "task": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
-      "since": "2026-12-26T12:29:26.078Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice.",
+      "since": "2026-12-26T13:26:06.424Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T12:25:14.186Z",
-        "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px"
+        "at": "2026-12-26T13:26:06.424Z",
+        "action": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice."
       },
-      "actions": 26
+      "actions": 28
     },
     {
       "id": "engineer",
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T13:26:06.424Z",
+        "agent": "design",
+        "action": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice."
+      },
+      {
         "at": "2026-12-26T13:26:01.610Z",
         "agent": "legal",
         "action": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes."
@@ -3547,6 +3552,11 @@
       }
     ],
     "work-order": [
+      {
+        "at": "2026-12-26T13:26:06.355Z",
+        "agent": "design",
+        "action": "Passed the design review: Live /work-order-examples/ at 390, 820, 1440: no horizontal overflow (scrollWidth = viewport), .ex cards stack label over value at 390 and go to a 170px label column at 700px and up, white card on #d9dee8 page with #1b3a8c labels (high contrast), body text readable. Keyboard focus shows a 3px orange outline. CTA tap target about 48px. No em or en dashes. Copy labels examples as made up and lists what the form does not do yet, so it does not over-promise. Only console errors are the Cloudflare analytics beacon blocked by CSP, not product code. Nit: inline citation superscripts are small, but they are inline links."
+      },
       {
         "at": "2026-12-26T13:26:01.556Z",
         "agent": "legal",
@@ -4080,6 +4090,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T13:26:06.424Z",
+      "agent": "design",
+      "action": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:26:06.355Z",
+      "agent": "design",
+      "action": "Passed the design review: Live /work-order-examples/ at 390, 820, 1440: no horizontal overflow (scrollWidth = viewport), .ex cards stack label over value at 390 and go to a 170px label column at 700px and up, white card on #d9dee8 page with #1b3a8c labels (high contrast), body text readable. Keyboard focus shows a 3px orange outline. CTA tap target about 48px. No em or en dashes. Copy labels examples as made up and lists what the form does not do yet, so it does not over-promise. Only console errors are the Cloudflare analytics beacon blocked by CSP, not product code. Nit: inline citation superscripts are small, but they are inline links.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T13:26:01.610Z",
       "agent": "legal",
@@ -4625,21 +4649,7 @@
       "action": "Passed the design review: Auto repair page matches the maintenance page in header, badge, headings, tip box and blank layout card; clear hierarchy, WCAG AA contrast, 44 px buttons, no overflow or clipping at 390, 820 or 1440 px",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:25:54.698Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live /auto-repair-work-order-template/: qa-check.js PASS, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 links 200, the leginfo.legislature.ca.gov citation answers 403 bot check to headless clients",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:25:54.655Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1776
+  "logTotal": 1778
 }
