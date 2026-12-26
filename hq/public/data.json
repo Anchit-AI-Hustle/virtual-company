@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:21:34.513Z",
+  "builtAt": "2026-12-26T08:21:47.016Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1992,16 +1992,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)",
-      "since": "2026-12-26T07:33:13.123Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test",
+      "since": "2026-12-26T08:21:30.830Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T07:20:21.551Z",
-        "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)"
+        "at": "2026-12-26T08:21:30.830Z",
+        "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test"
       },
-      "actions": 46
+      "actions": 50
     },
     {
       "id": "people",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T08:21:30.741Z",
+        "agent": "legal",
+        "action": "Legal pass on tech-pack blank tech pack template page: labelled free test, no price, sources verified, no third-party branding copied"
+      },
+      {
+        "at": "2026-12-26T08:21:30.686Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Legal review of /blank-tech-pack-template/ (live and source): page and site banner label it a free 14 day test, no price, no payment, no waitlist claim, no numbers, testimonials or user counts. No legal claims or advice. Third parties (Apparel Entrepreneurship, Creston Apparel, Techpacker) only cited by name with links; section list matches all three sources, dates checked (3 Mar 2026, 1 Oct 2026, 20 Apr 2023). Template is blank, no copied branding or text. Privacy line (data stays on device) matches the builder."
+      },
+      {
         "at": "2026-12-26T08:21:16.782Z",
         "agent": "security",
         "action": "Security review of blank tech pack template page (7d05abe): pass, static page, no scripts, no trackers, headers good"
@@ -3418,6 +3428,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T08:21:30.830Z",
+        "agent": "legal",
+        "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test"
+      },
+      {
+        "at": "2026-12-26T08:21:30.787Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Legal review of /maintenance-work-order-template/ (live and source): free 14 day test banner, no price, no payment, no waitlist claim, no invented numbers or testimonials. FMX field list checked against gofmx.com and matches, including supervisor approval. UpKeep type definitions checked and match; UpKeep lists six types (adds predictive, safety) and the page shows four, which is a fair selection, not a false claim. ESIGN line checked against 15 USC 7001(a) on Cornell LII: 'may not be denied legal effect only because it is electronic' is accurate, hedged with 'does not make every signature valid', 'rules differ by state and country' and 'This is not legal advice'. FMX and UpKeep only named and linked, no logos or copied text beyond short attributed facts. Example job (MWO-031, 14 Elm Street) is clearly marked made-up. Limits of the tool are stated honestly."
+      },
+      {
         "at": "2026-12-26T08:21:16.880Z",
         "agent": "security",
         "action": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good"
@@ -3720,6 +3740,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T08:21:30.830Z",
+      "agent": "legal",
+      "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:30.787Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Legal review of /maintenance-work-order-template/ (live and source): free 14 day test banner, no price, no payment, no waitlist claim, no invented numbers or testimonials. FMX field list checked against gofmx.com and matches, including supervisor approval. UpKeep type definitions checked and match; UpKeep lists six types (adds predictive, safety) and the page shows four, which is a fair selection, not a false claim. ESIGN line checked against 15 USC 7001(a) on Cornell LII: 'may not be denied legal effect only because it is electronic' is accurate, hedged with 'does not make every signature valid', 'rules differ by state and country' and 'This is not legal advice'. FMX and UpKeep only named and linked, no logos or copied text beyond short attributed facts. Example job (MWO-031, 14 Elm Street) is clearly marked made-up. Limits of the tool are stated honestly.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:30.741Z",
+      "agent": "legal",
+      "action": "Legal pass on tech-pack blank tech pack template page: labelled free test, no price, sources verified, no third-party branding copied",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:30.686Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Legal review of /blank-tech-pack-template/ (live and source): page and site banner label it a free 14 day test, no price, no payment, no waitlist claim, no numbers, testimonials or user counts. No legal claims or advice. Third parties (Apparel Entrepreneurship, Creston Apparel, Techpacker) only cited by name with links; section list matches all three sources, dates checked (3 Mar 2026, 1 Oct 2026, 20 Apr 2023). Template is blank, no copied branding or text. Privacy line (data stays on device) matches the builder.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T08:21:16.880Z",
       "agent": "security",
@@ -4251,35 +4299,7 @@
       "action": "Passed the engineer review: Reviewed commit 4a1217f (branch lead-wo-guide-links): one nav.more-guides block on each of the three guide pages, each linking to the other two. Minimal (3 lines), valid HTML (nav with aria-label, h2, ul/li balanced), sits inside .prose so existing h2/ul styles apply. All targets resolve: /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ exist in source, in sites/registry.mjs pages and in hq/public/_sites/work-order; link text matches each page h1. Cherry-picked onto origin/main 0b48192: npm run check exit 0, 160/160 tests. Finding: the commit does not include the built files; build:sites changes the three hq/public/_sites/work-order guide pages by exactly the same added line. Not blocking because scripts/push.sh lines 41-42 rebuild and stage hq/public/_sites before pushing, but the lead must publish only through push.sh. No secrets, no em or en dashes, copy is plain link text with no claims.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:24:32.984Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Reviewed commit 247c286 (branch lead-tp-template-review): home title, meta description, og:title, og:description and source front-matter now say tech pack template; one new FAQ dt/dd. Diff is minimal (2 files, source plus built). Cherry-picked onto origin/main 0b48192: npm run check exit 0, 160/160 tests, and build:sites regenerated hq/public/_sites/tech-pack with zero diff, so built output matches source. Valid HTML: dl now 7 dt and 7 dd, tags balanced. No new links (existing ones resolve). FAQ claim checked: the T-shirt, hoodie and trousers starters exist in index.html and app.js; PDF save and on-device storage match the product. No secrets, no em or en dashes, no invented numbers. Nit: JSON-LD description still uses the registry text (builder, not template), accurate so not blocking.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:23:38.340Z",
-      "agent": "legal",
-      "action": "Legal review of work-order 4a1217f More guides link block: pass",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:23:38.297Z",
-      "agent": "legal",
-      "action": "Legal review of two unreleased copy changes: tech-pack 247c286 (template title, meta, FAQ) pass; work-order 4a1217f (More guides links) pass",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:23:38.258Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Commit 4a1217f (lead-wo-guide-links): 'More guides' nav added to the three guide pages. Only internal links; all three targets exist in ventures/work-order and each label matches the target page's h1 and title. No new claims, no price, no brand use, no legal or regulated advice added, existing sources and free test labelling untouched, no em or en dashes.",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1662
+  "logTotal": 1666
 }
