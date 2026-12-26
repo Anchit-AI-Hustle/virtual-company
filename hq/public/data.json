@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:26:42.991Z",
+  "builtAt": "2026-12-26T13:27:57.717Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1840,16 +1840,16 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "idle",
-      "task": "Code review passed for /construction-work-order-template/",
-      "since": "2026-12-26T12:29:26.139Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break.",
+      "since": "2026-12-26T13:27:42.911Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T12:20:41.704Z",
-        "action": "Code review passed for /construction-work-order-template/"
+        "at": "2026-12-26T13:27:42.911Z",
+        "action": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break."
       },
-      "actions": 29
+      "actions": 31
     },
     {
       "id": "qa",
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T13:27:42.911Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break."
+      },
+      {
         "at": "2026-12-26T13:26:06.424Z",
         "agent": "design",
         "action": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice."
@@ -3552,6 +3557,11 @@
       }
     ],
     "work-order": [
+      {
+        "at": "2026-12-26T13:27:42.861Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Reviewed 8479e64/e6805b9: new /work-order-examples/ is plain static HTML in the shared guide shell, no new JS or dependencies; .ex style is 2 scoped CSS rules (single column at 390, 170px label grid from 700px); registry pages[] and sitemap include the page; all 7 other pages (home + 6 guides) link to it in More guides and the page does not link to itself. Product claims in 'Write one like these' match ventures/work-order/index.html fields (business, customer, address, work, start, Done by, lines, tax %, notes, signature pad, PDF, localStorage only) and it says honestly there is no priority/not-included field or photo upload; /#contact exists. Examples are labelled made up, no prices; Fluke quote verified on the source page, Field Nation link returns 200. No en/em dashes. Live: HTTP 200, canonical and title correct, 5 example blocks, no horizontal overflow at 390/820/1440, scripts/qa-check.js PASS with 0 product console errors at all 3 widths."
+      },
       {
         "at": "2026-12-26T13:26:06.355Z",
         "agent": "design",
@@ -4090,6 +4100,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T13:27:42.911Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Reviewed f58eb57 (app.js, index.html): STARTERS adds tee/hoodie/trousers materials and construction rows with no supplier, price or count invented; merge() keeps every row with typed content (ignores hex/other/fixed keys), adds only example rows whose item/area/name is not already present (case-insensitive), falls back to one blank row, then redraws and saves; starterSaid is a role=status line reset on show(). Old packs without bom/build are normalised to arrays at load (line 7), so no crash path. Live tests at 390/820/1440: hoodie adds 9/9/7 rows, second click adds 0 and says so, adding T-shirt after hoodie adds only 4/2/2 new names, a typed 'Main fabric' row is kept and not duplicated, inches converts measurements (2.5 cm grade -> 0.98), rows persist after reload, no overflow; qa-check.js PASS with 0 product console errors. Print/PDF shows full long descriptions (preparePrint). Nit for the lead: in the A4 PDF the narrow Stitch column breaks 'Overlock' mid-word (Overloc/k); consider a wider stitch column or no mid-word break.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:27:42.861Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Reviewed 8479e64/e6805b9: new /work-order-examples/ is plain static HTML in the shared guide shell, no new JS or dependencies; .ex style is 2 scoped CSS rules (single column at 390, 170px label grid from 700px); registry pages[] and sitemap include the page; all 7 other pages (home + 6 guides) link to it in More guides and the page does not link to itself. Product claims in 'Write one like these' match ventures/work-order/index.html fields (business, customer, address, work, start, Done by, lines, tax %, notes, signature pad, PDF, localStorage only) and it says honestly there is no priority/not-included field or photo upload; /#contact exists. Examples are labelled made up, no prices; Fluke quote verified on the source page, Field Nation link returns 200. No en/em dashes. Live: HTTP 200, canonical and title correct, 5 example blocks, no horizontal overflow at 390/820/1440, scripts/qa-check.js PASS with 0 product console errors at all 3 widths.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T13:26:06.424Z",
       "agent": "design",
@@ -4635,21 +4659,7 @@
       "action": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:25:54.782Z",
-      "agent": "security",
-      "action": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:25:54.739Z",
-      "agent": "design",
-      "action": "Passed the design review: Auto repair page matches the maintenance page in header, badge, headings, tip box and blank layout card; clear hierarchy, WCAG AA contrast, 44 px buttons, no overflow or clipping at 390, 820 or 1440 px",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1778
+  "logTotal": 1780
 }
