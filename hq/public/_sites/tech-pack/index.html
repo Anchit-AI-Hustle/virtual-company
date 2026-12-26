@@ -23,6 +23,7 @@
 <section class="intro">
 <h1>Give the factory one clear document</h1>
 <p>Enter one sample size and how much each measurement grows. The other sizes fill themselves in. Everything stays on this device.</p>
+<p class="try"><button type="button" id="tryTee">See it with a T-shirt example</button> <span>Fills in example measurements, materials and construction rows that you then replace with your own.</span></p>
 </section>
 <div class="tools" role="group" aria-label="This tech pack">
 <button type="button" class="primary" id="print">Save as PDF or print</button>
@@ -54,7 +55,7 @@
 <div><label for="base">Sample size</label><select id="base" name="base"></select></div>
 <div><label for="unit">Unit</label><select id="unit" name="unit"><option value="cm">Centimetres</option><option value="in">Inches</option></select></div>
 </div>
-<div class="starter noprint"><label for="starter">Start from an example</label><div class="row"><select id="starter"><option value="tee">T-shirt</option><option value="hoodie">Hoodie</option><option value="trousers">Trousers</option></select><button type="button" id="useStarter">Fill in the examples</button></div><p>Adds example rows to the measurements, materials and construction tables. Rows you already typed stay. The examples show the format: replace them with your own sample's numbers and suppliers.</p><p id="starterSaid" role="status"></p></div>
+<div class="starter noprint" id="starterBox"><label for="starter">Start from an example</label><div class="row"><select id="starter"><option value="tee">T-shirt</option><option value="hoodie">Hoodie</option><option value="trousers">Trousers</option></select><button type="button" id="useStarter">Fill in the examples</button></div><p>Adds example rows to the measurements, materials and construction tables. Rows you already typed stay. The examples show the format: replace them with your own sample's numbers and suppliers.</p><p id="starterSaid" role="status"></p></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Measurement table"><table id="spec"><thead></thead><tbody></tbody></table></div>
 <p class="noprint"><button type="button" id="addPom">Add a measurement</button></p>
 </fieldset>

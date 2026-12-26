@@ -229,6 +229,9 @@
     armed = null; b.textContent = 'Delete this one'; clearTimeout(timer); store.drop(pack.id);
     var left = store.read().items; open(left.length ? left[left.length - 1].id : null);
   });
+  $('tryTee').addEventListener('click', function () {
+    $('starter').value = 'tee'; $('useStarter').click(); $('starterBox').scrollIntoView({ block: 'start' }); $('useStarter').focus();
+  });
   $('print').addEventListener('click', function () {
     save(true); window.preparePrint(form); window.countAction('saved_pdf'); var title = document.title; document.title = [pack.code, pack.style].filter(Boolean).join(' ') || 'Tech pack'; window.print(); document.title = title;
   });
