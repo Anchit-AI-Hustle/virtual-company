@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:12:54.724Z",
+  "builtAt": "2026-12-26T08:13:32.307Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -74,8 +74,8 @@
     "costUSD": 0,
     "netUSD": 0,
     "fx": {
-      "usdInr": 92.9547,
-      "asOf": "2026-12-25",
+      "usdInr": 92.946475,
+      "asOf": "2026-12-26",
       "source": "https://open.er-api.com/v6/latest/USD"
     },
     "monthlyCapINR": 0
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries",
-      "since": "2026-12-26T07:33:12.170Z",
+      "state": "done",
+      "task": "Counts: no live product with traffic counters yet; tech-pack and work-order are free tests with no stored counts in the repo, so nothing to verify",
+      "since": "2026-12-26T08:13:31.654Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:14:15.921Z",
-        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries"
+        "at": "2026-12-26T08:13:31.654Z",
+        "action": "Counts: no live product with traffic counters yet; tech-pack and work-order are free tests with no stored counts in the repo, so nothing to verify"
       },
-      "actions": 31
+      "actions": 32
     },
     {
       "id": "sizing",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only",
-      "since": "2026-12-26T07:33:13.458Z",
+      "state": "done",
+      "task": "Secret scan of the repo: no keys or tokens found",
+      "since": "2026-12-26T08:13:31.584Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:25:54.844Z",
-        "action": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only"
+        "at": "2026-12-26T08:13:31.584Z",
+        "action": "Secret scan of the repo: no keys or tokens found"
       },
-      "actions": 166
+      "actions": 167
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database",
-      "since": "2026-12-26T07:33:13.536Z",
+      "state": "done",
+      "task": "No customer messages for tech-pack or work-order (no open support issues)",
+      "since": "2026-12-26T08:13:31.686Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:14:15.986Z",
-        "action": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database"
+        "at": "2026-12-26T08:13:31.686Z",
+        "action": "No customer messages for tech-pack or work-order (no open support issues)"
       },
-      "actions": 40
+      "actions": 41
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)",
-      "since": "2026-12-26T07:33:12.411Z",
+      "state": "done",
+      "task": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com",
+      "since": "2026-12-26T08:13:31.619Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:14:15.952Z",
-        "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)"
+        "at": "2026-12-26T08:13:31.619Z",
+        "action": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com"
       },
-      "actions": 75
+      "actions": 76
     },
     {
       "id": "legal",
@@ -3671,6 +3671,34 @@
   },
   "log": [
     {
+      "at": "2026-12-26T08:13:31.686Z",
+      "agent": "support",
+      "action": "No customer messages for tech-pack or work-order (no open support issues)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:13:31.654Z",
+      "agent": "data",
+      "action": "Counts: no live product with traffic counters yet; tech-pack and work-order are free tests with no stored counts in the repo, so nothing to verify",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:13:31.619Z",
+      "agent": "finance",
+      "action": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:13:31.584Z",
+      "agent": "security",
+      "action": "Secret scan of the repo: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T08:12:41.293Z",
       "agent": "devops",
       "action": "Live URL check: tech-pack, work-order and HQ all return 200",
@@ -4201,35 +4229,7 @@
       "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:13:08.093Z",
-      "agent": "security",
-      "action": "Secret scan of the repo: no keys or tokens found",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:13:08.062Z",
-      "agent": "devops",
-      "action": "Live URLs checked 04:15 UTC: tech-pack, work-order, HQ and /business all 200",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:13:08.032Z",
-      "agent": "ops",
-      "action": "Standup 04:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 04:02 UTC, npm run check passing; no owner-chat issue open, no reject comments on decided issues",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:12:35.339Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1645
+  "logTotal": 1649
 }
