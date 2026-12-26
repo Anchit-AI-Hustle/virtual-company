@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T02:13:02.335Z",
+  "builtAt": "2026-12-26T02:17:04.936Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -564,10 +564,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/ and size-grading/ (added 26 Dec). Next growth pass: a bill of materials guide. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/ and bill-of-materials/ (added 26 Dec). Next growth pass: a tech pack example page. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-25T21:17:34.983Z",
+      "updatedAt": "2026-12-26T02:16:45.014Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2036,16 +2036,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally",
-      "since": "2026-12-25T21:27:08.880Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors",
+      "since": "2026-12-26T02:16:45.039Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-25T21:17:35.002Z",
-        "action": "Added size grading guide (tech-pack.anchit-tandon.com/size-grading/): sourced grade rules, worked example, tolerance check; linked from home and sitemap; Playwright 390/820/1440 no overflow, 0 console errors locally"
+        "at": "2026-12-26T02:16:45.039Z",
+        "action": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors"
       },
-      "actions": 8
+      "actions": 10
     },
     {
       "id": "lead-work-order",
@@ -3064,6 +3064,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T02:16:45.039Z",
+        "agent": "lead-tech-pack",
+        "action": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors"
+      },
+      {
+        "at": "2026-12-26T02:14:57.307Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: growth pass: bill of materials guide page"
+      },
+      {
         "at": "2026-12-25T21:26:35.247Z",
         "agent": "qa",
         "action": "Live re-check of tech-pack.anchit-tandon.com/ and /size-grading/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll (wide tables scroll inside labelled focusable wrappers). All 7 internal links return 200. No price shown. Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every builder control (print, new, packs, all fields, starter, table inputs, add buttons) with a visible focus ring. Result: pass"
@@ -3365,6 +3375,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T02:16:45.039Z",
+      "agent": "lead-tech-pack",
+      "action": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T02:14:57.307Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: growth pass: bill of materials guide page",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T02:13:01.721Z",
       "agent": "ops",
@@ -3910,21 +3934,7 @@
       "action": "Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF); self-checked in Playwright at 390, 820, 1440 px: 0 console errors, no horizontal overflow, keyboard reaches print, signature prints",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:20:33.590Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch cheapest check first (ap-company-8): custody schedule maker (US), vacation rental digital guidebook (US), band EPK builder (US), RAMS method statement builder (UK), retail planogram maker (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-23T02:19:08.109Z",
-      "agent": "lead-work-order",
-      "action": "Started: Demand test: build free labelled work order maker in ventures/work-order",
-      "ventureId": "work-order",
-      "kind": "start"
     }
   ],
-  "logTotal": 1534
+  "logTotal": 1536
 }
