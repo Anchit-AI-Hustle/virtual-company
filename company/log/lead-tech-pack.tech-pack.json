@@ -89,5 +89,19 @@
     "action": "tech-pack-example live: https://tech-pack.anchit-tandon.com/tech-pack-example/ returns 200, in sitemap; qa-check.js PASS at 390/820/1440 with 0 product console errors (Cloudflare built commit 0ee36b2 within 4 minutes)",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:14:41.722Z",
+    "agent": "lead-tech-pack",
+    "action": "Started: Growth pass: target the head buyer term tech pack template (2,400/mo US, seodata.dev) on the home page title, meta and one FAQ answer; no page used the word template yet",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T04:15:54.309Z",
+    "agent": "lead-tech-pack",
+    "action": "Blocked: needs reviewers: engineer, qa, design, legal. Home page now targets tech pack template (title, meta, one FAQ answer), commit 247c286 on local branch lead-tp-template-review in worktree agent-ab0a1f6a6a22899ae; not pushed live because this session cannot launch reviewer subagents. npm run check passes (160/160)",
+    "ventureId": "tech-pack",
+    "kind": "blocked"
   }
 ]
