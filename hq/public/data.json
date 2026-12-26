@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T03:23:05.896Z",
+  "builtAt": "2026-12-26T04:13:08.900Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Pods reported: tech-pack added /tech-pack-example/ (one line in sites/registry.mjs for its sitemap), work-order added a Word, Excel and Google Docs template section and a clearer enquiry button after signing; both 200 live, qa-check 0 console errors at 390/820/1440",
-      "since": "2026-12-26T03:22:55.978Z",
+      "state": "done",
+      "task": "Business queue checked: nothing due for this session",
+      "since": "2026-12-26T04:13:08.231Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:22:55.869Z",
-        "action": "Pods reported: tech-pack added /tech-pack-example/ (one line in sites/registry.mjs for its sitemap), work-order added a Word, Excel and Google Docs template section and a clearer enquiry button after signing; both 200 live, qa-check 0 console errors at 390/820/1440"
+        "at": "2026-12-26T04:13:08.231Z",
+        "action": "Business queue checked: nothing due for this session"
       },
-      "actions": 369
+      "actions": 372
     },
     {
       "id": "research",
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 02:21 UTC",
-      "since": "2026-12-26T03:22:56.062Z",
+      "state": "done",
+      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC",
+      "since": "2026-12-26T04:13:08.128Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:13:17.680Z",
-        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 02:21 UTC"
+        "at": "2026-12-26T04:13:08.128Z",
+        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC"
       },
-      "actions": 29
+      "actions": 30
     },
     {
       "id": "sizing",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URLs checked 03:15 UTC: tech-pack, work-order, HQ and /business all 200",
-      "since": "2026-12-26T03:22:56.314Z",
+      "state": "done",
+      "task": "Live URLs checked 04:15 UTC: tech-pack, work-order, HQ and /business all 200",
+      "since": "2026-12-26T04:13:08.062Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:13:17.596Z",
-        "action": "Live URLs checked 03:15 UTC: tech-pack, work-order, HQ and /business all 200"
+        "at": "2026-12-26T04:13:08.062Z",
+        "action": "Live URLs checked 04:15 UTC: tech-pack, work-order, HQ and /business all 200"
       },
-      "actions": 134
+      "actions": 135
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 03:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
-      "since": "2026-12-26T03:22:56.360Z",
+      "state": "done",
+      "task": "Secret scan of the repo: no keys or tokens found",
+      "since": "2026-12-26T04:13:08.093Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:13:17.637Z",
-        "action": "Secret scan 03:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text"
+        "at": "2026-12-26T04:13:08.093Z",
+        "action": "Secret scan of the repo: no keys or tokens found"
       },
-      "actions": 163
+      "actions": 164
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "Support checked: 0 intake rows, no customer messages on tech-pack or work-order",
-      "since": "2026-12-26T03:22:56.491Z",
+      "state": "done",
+      "task": "No customer messages for either test: 0 enquiries in the business database",
+      "since": "2026-12-26T04:13:08.199Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:13:17.770Z",
-        "action": "Support checked: 0 intake rows, no customer messages on tech-pack or work-order"
+        "at": "2026-12-26T04:13:08.199Z",
+        "action": "No customer messages for either test: 0 enquiries in the business database"
       },
-      "actions": 38
+      "actions": 39
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
+      "state": "done",
       "task": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
-      "since": "2026-12-26T03:22:56.532Z",
+      "since": "2026-12-26T04:13:08.162Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:13:17.726Z",
+        "at": "2026-12-26T04:13:08.162Z",
         "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend"
       },
-      "actions": 73
+      "actions": 74
     },
     {
       "id": "legal",
@@ -3411,6 +3411,62 @@
   },
   "log": [
     {
+      "at": "2026-12-26T04:13:08.231Z",
+      "agent": "ops",
+      "action": "Business queue checked: nothing due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:13:08.199Z",
+      "agent": "support",
+      "action": "No customer messages for either test: 0 enquiries in the business database",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:13:08.162Z",
+      "agent": "finance",
+      "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:13:08.128Z",
+      "agent": "data",
+      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:13:08.093Z",
+      "agent": "security",
+      "action": "Secret scan of the repo: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:13:08.062Z",
+      "agent": "devops",
+      "action": "Live URLs checked 04:15 UTC: tech-pack, work-order, HQ and /business all 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:13:08.032Z",
+      "agent": "ops",
+      "action": "Standup 04:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 04:02 UTC, npm run check passing; no owner-chat issue open, no reject comments on decided issues",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:12:35.339Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T03:22:55.869Z",
       "agent": "ops",
       "action": "Pods reported: tech-pack added /tech-pack-example/ (one line in sites/registry.mjs for its sitemap), work-order added a Word, Excel and Google Docs template section and a clearer enquiry button after signing; both 200 live, qa-check 0 console errors at 390/820/1440",
@@ -3913,63 +3969,7 @@
       "action": "Repo scanned for keys, tokens and private keys: none found, no .env files",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:13:30.591Z",
-      "agent": "devops",
-      "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:12:40.158Z",
-      "agent": "ops",
-      "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027); 0 live; Rs 0 revenue; no idea in the pipeline, so the CEO and Research screen new ideas this cycle; platform alert #43 is the missed session, cleared by this run; npm run check passes (158 tests)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:12:40.129Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-23T17:41:22.593Z",
-      "agent": "ops",
-      "action": "Business queue checked: nothing due for this session; offer waits for the owner at /business",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:41:12.481Z",
-      "agent": "ceo",
-      "action": "Research screened about 30 niches, none passed (a free single-purpose tool already does each job); no new idea staffed, third pod stays empty rather than lower the screen",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:40:41.221Z",
-      "agent": "lead-work-order",
-      "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:40:41.142Z",
-      "agent": "lead-tech-pack",
-      "action": "All four live reviews passed (engineer, QA 0 console errors at 390/820/1440, security, legal); moved to testing, 14 day free test started",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:39:36.608Z",
-      "agent": "research",
-      "action": "Screened about 30 fresh niches for 3 new ideas (23 Dec 2026; DataForSEO via Firecrawl Alexandria requests bc87cc0d-652c-4a1a-aa1e-a239dcdd7eb0, ceaaad8a-09c4-4fe3-8937-c60ed3cc3af1, 1c690f62-b3fb-4e79-9b3b-05cb8136ba1b, f04b54b3-8387-45b4-b3e7-ce1c25fe623c, beb69ce6-9acd-4e5a-875d-c355637cc301, 04c4fe93-cf9a-42ab-b856-b1a7cf961675 US and ade2cea4-aeca-438d-bf08-a549494cf4dd India; WebSearch and Firecrawl page one), 0 passed, no venture written. Run of show (run of show 4,400, template 1,300; Lasso Rundown USD 1,099 a year, lasso.io/rundown-pricing): page one looked weak today (4 to 6 of 10 on both sources) but the 28 and 29 Nov fail still applies, a free no-signup maker does the job end to end (rundown.pro/run-of-show-template) and remo.co/ai-run-of-show-generator is free. Board meeting minutes template (1,300): minutes page one weak, but board meeting agenda template (1,000) is 0 of 10 weak on WebSearch (Asana, Smartsheet, Nasdaq, HubSpot), and altftool.com/products/minutes/board-meeting-minutes is a free no-signup builder. MOM format India (minutes of meeting format 14,800, mom format 2,900): page one very weak but altftool.com/products/minutes/mom-format is free, no signup, exports PDF. Interior design quotation India (1,900 plus format 880): page one 8 of 10 weak, but InteriorBook sells it at Rs 99 a month or Rs 599 a year with a free plan (interiorbook.in/pricing) and DzynFlow has a free plan (dzynflow.com/quotation-maker); already logged as failed 21 Nov. Bar bending schedule India (4,400): free online BBS with stock-cut optimisation and Excel export on page one (quickboq.in/bar-bending-schedule). Stage plot (2,400 plus maker 1,600 plus tech rider 1,000): free web app petesimple.github.io/stageplot does it end to end. Silent auction bid sheet (4,400): 32auctions free for 20 items, Zeffy free. Dupont, Panama, Pitman schedules (17,400 combined): free generators (gridroster.com, teambridge.com/tools). End credits template (3,800): free generators (ende.app). Real estate CMA (2,900): Zillow, Chase, RPR, HAR hold page one. Punch list (6,600): Procore, Autodesk, Smartsheet. Commercial invoice, tour itinerary, call sheet, tattoo consent: big vendors or free builders. Electrical panel labels (2,900) and DTF gang sheet (6,000): buyers want physical prints. Survivor and office pools skipped as gambling. Pattern unchanged: where 1,000+ buyers search and someone charges Rs 500+, a free single purpose tool already exists.",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1565
+  "logTotal": 1573
 }
