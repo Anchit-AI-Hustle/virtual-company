@@ -1,6 +1,6 @@
 {
-  "state": "done",
+  "state": "idle",
   "task": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing).",
-  "ventureId": "tech-pack",
-  "since": "2026-12-26T13:25:40.883Z"
+  "ventureId": null,
+  "since": "2026-12-26T13:29:28.671Z"
 }
