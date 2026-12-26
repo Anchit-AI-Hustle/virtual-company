@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T09:18:50.025Z",
+  "builtAt": "2026-12-26T09:26:34.911Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1821,16 +1821,16 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "idle",
-      "task": "Design review passed: maintenance work order template page at 390/820/1440",
-      "since": "2026-12-26T08:24:29.707Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts",
+      "since": "2026-12-26T09:25:59.992Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T08:21:43.633Z",
-        "action": "Design review passed: maintenance work order template page at 390/820/1440"
+        "at": "2026-12-26T09:25:59.992Z",
+        "action": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts"
       },
-      "actions": 20
+      "actions": 22
     },
     {
       "id": "engineer",
@@ -1840,16 +1840,16 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "idle",
-      "task": "Code review: work-order maintenance work order template (43fa8cb) pass. Static HTML, links and anchors resolve, no dashes, no secrets.",
-      "since": "2026-12-26T08:24:29.788Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build",
+      "since": "2026-12-26T09:25:54.655Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T08:22:00.352Z",
-        "action": "Code review: work-order maintenance work order template (43fa8cb) pass. Static HTML, links and anchors resolve, no dashes, no secrets."
+        "at": "2026-12-26T09:25:54.655Z",
+        "action": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build"
       },
-      "actions": 24
+      "actions": 25
     },
     {
       "id": "qa",
@@ -1859,16 +1859,16 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "idle",
-      "task": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall).",
-      "since": "2026-12-26T08:24:31.123Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients",
+      "since": "2026-12-26T09:26:26.708Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T08:23:08.304Z",
-        "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall)."
+        "at": "2026-12-26T09:26:26.708Z",
+        "action": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients"
       },
-      "actions": 23
+      "actions": 25
     },
     {
       "id": "devops",
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan 09:15 UTC: no key patterns in tracked files beyond earlier log text",
-      "since": "2026-12-26T09:13:13.375Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages",
+      "since": "2026-12-26T09:25:54.782Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T09:13:13.375Z",
-        "action": "Secret scan 09:15 UTC: no key patterns in tracked files beyond earlier log text"
+        "at": "2026-12-26T09:25:54.782Z",
+        "action": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages"
       },
-      "actions": 172
+      "actions": 173
     },
     {
       "id": "growth",
@@ -1992,16 +1992,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test",
-      "since": "2026-12-26T08:24:30.940Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code",
+      "since": "2026-12-26T09:25:54.829Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T08:21:30.830Z",
-        "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test"
+        "at": "2026-12-26T09:25:54.829Z",
+        "action": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code"
       },
-      "actions": 50
+      "actions": 51
     },
     {
       "id": "people",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal for /auto-repair-work-order-template/ (commit f6520c8)",
-      "since": "2026-12-26T09:17:09.217Z",
+      "state": "done",
+      "task": "Auto repair work order template page live and passed engineer, qa, design, security and legal reviews",
+      "since": "2026-12-26T09:25:59.954Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T09:17:09.217Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /auto-repair-work-order-template/ (commit f6520c8)"
+        "at": "2026-12-26T09:25:59.954Z",
+        "action": "Auto repair work order template page live and passed engineer, qa, design, security and legal reviews"
       },
-      "actions": 31
+      "actions": 32
     }
   ],
   "ventureTrail": {
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T09:25:59.992Z",
+        "agent": "design",
+        "action": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts"
+      },
+      {
         "at": "2026-12-26T09:18:47.498Z",
         "agent": "lead-tech-pack",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /jeans-tech-pack/ (commit 67f3848)"
@@ -3483,6 +3488,41 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T09:26:26.708Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients"
+      },
+      {
+        "at": "2026-12-26T09:25:59.954Z",
+        "agent": "lead-work-order",
+        "action": "Auto repair work order template page live and passed engineer, qa, design, security and legal reviews"
+      },
+      {
+        "at": "2026-12-26T09:25:54.829Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code"
+      },
+      {
+        "at": "2026-12-26T09:25:54.782Z",
+        "agent": "security",
+        "action": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages"
+      },
+      {
+        "at": "2026-12-26T09:25:54.739Z",
+        "agent": "design",
+        "action": "Passed the design review: Auto repair page matches the maintenance page in header, badge, headings, tip box and blank layout card; clear hierarchy, WCAG AA contrast, 44 px buttons, no overflow or clipping at 390, 820 or 1440 px"
+      },
+      {
+        "at": "2026-12-26T09:25:54.698Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live /auto-repair-work-order-template/: qa-check.js PASS, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 links 200, the leginfo.legislature.ca.gov citation answers 403 bot check to headless clients"
+      },
+      {
+        "at": "2026-12-26T09:25:54.655Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build"
+      },
+      {
         "at": "2026-12-26T09:17:09.217Z",
         "agent": "lead-work-order",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /auto-repair-work-order-template/ (commit f6520c8)"
@@ -3850,6 +3890,62 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T09:26:26.708Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:59.992Z",
+      "agent": "design",
+      "action": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:59.954Z",
+      "agent": "lead-work-order",
+      "action": "Auto repair work order template page live and passed engineer, qa, design, security and legal reviews",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:54.829Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:54.782Z",
+      "agent": "security",
+      "action": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:54.739Z",
+      "agent": "design",
+      "action": "Passed the design review: Auto repair page matches the maintenance page in header, badge, headings, tip box and blank layout card; clear hierarchy, WCAG AA contrast, 44 px buttons, no overflow or clipping at 390, 820 or 1440 px",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:54.698Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live /auto-repair-work-order-template/: qa-check.js PASS, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 links 200, the leginfo.legislature.ca.gov citation answers 403 bot check to headless clients",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:25:54.655Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T09:18:47.498Z",
       "agent": "lead-tech-pack",
@@ -4353,63 +4449,7 @@
       "action": "Failed the design review: Branch lead-tp-hoodie at fe427f1, rendered locally from the built hq/public/_sites/tech-pack with Playwright at 390, 820 and 1440 px. Pass on: no horizontal overflow at any width (scrollWidth equals viewport; tables sit in scroll regions), nothing cut off or overlapping, zero console errors, link colour #B4371F on white about 6.4:1 and on the CTA tint about 5.4:1, focus-visible 3px blue outline, layout matches /tech-pack-example/, and the new links from the home FAQ and /tech-pack-example/ read as inline sentence links. Fail on one thing: the 'What is in this example' list near the top of /hoodie-tech-pack/ is a stacked list of six links. Each link is 17 px tall on a 24 px row with no gap (41 px when it wraps at 390 px), below the 44 px minimum with spacing. Fix: give that list's links display:block, min-height 44px, a line-height that centres the text and a small gap between rows (the same pattern as work-order's .more-guides a), then rebuild the sites. The older /tech-pack-example/ list has the same flaw and should get the same fix.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:43.503Z",
-      "agent": "design",
-      "action": "Started: Design review: tech-pack /hoodie-tech-pack/ (fe427f1) and work-order More guides (fdfd9e8)",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:20:36.945Z",
-      "agent": "engineer",
-      "action": "Reviewed lead-wo-guide-links: pass",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:36.903Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Branch lead-wo-guide-links @ fdfd9e8 vs main 84386fd: diff touches only ventures/work-order (3 guides, home, style.css), hq/public/_sites/work-order and the lead's own log/activity. Added nav blocks are plain HTML with unique ids, CSS gives 44 px tap targets, no scripts or external assets. Every link points to a page in the registry and resolves in _sites/work-order (6 files, 0 broken links or anchors, no duplicate ids, tags balanced). No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/work-order unchanged (only hq/public/ideas/work-order trail regenerates from the new log entry). npm run check exit 0, 160/160 tests.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:36.868Z",
-      "agent": "engineer",
-      "action": "Started: Review lead-wo-guide-links branch (More guides cross-links)",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:20:36.836Z",
-      "agent": "engineer",
-      "action": "Reviewed lead-tp-hoodie: pass",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:36.798Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Branch lead-tp-hoodie @ fe427f1 vs main 84386fd: diff touches only ventures/tech-pack, hq/public/_sites/tech-pack, the lead's own log/activity and the one sites/registry.mjs pages entry (hoodie-tech-pack/). New page is plain HTML, no scripts/styles/external assets, only external hrefs are 3 cited sources. All internal links and anchors in _sites/tech-pack resolve (8 files, 0 broken, no duplicate ids, tags balanced). Spec numbers match the builder's hoodie starter data in app JS exactly, grading arithmetic correct, UI labels cited exist. No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/tech-pack unchanged (only hq/public/ideas/tech-pack trail regenerates from the new log entry, which push.sh rebuilds). npm run check exit 0, 160/160 tests.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:36.762Z",
-      "agent": "engineer",
-      "action": "Started: Review lead-tp-hoodie branch (hoodie tech pack page)",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:20:21.551Z",
-      "agent": "legal",
-      "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1696
+  "logTotal": 1704
 }

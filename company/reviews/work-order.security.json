@@ -1,6 +1,6 @@
 {
   "role": "security",
   "passed": true,
-  "at": "2026-12-26T08:21:16.827Z",
-  "notes": "Reviewed 43fa8cb maintenance-work-order-template (index.html, registry pages entry, More guides link edits). Static HTML only: copy box is a readonly textarea with fixed text and no JS; no new script, inline handler, iframe, form or third-party asset; site.js unchanged (no innerHTML sinks). No secrets. No target=_blank; external links are three plain source links (gofmx, upkeep, cornell). Example job is made-up with no real personal data; no new data collected beyond the existing enquiry form. Live https://work-order.anchit-tandon.com/maintenance-work-order-template/ 200 with CSP default-src 'self', object-src none, base-uri none, form-action self, frame-ancestors none, nosniff, strict-origin-when-cross-origin, Permissions-Policy camera/mic/geo off. Note: Cloudflare edge challenge-platform inline script is zone-wide, not from this commit, blocked by CSP."
+  "at": "2026-12-26T09:25:54.782Z",
+  "notes": "Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages"
 }

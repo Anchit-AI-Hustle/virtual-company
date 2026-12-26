@@ -1,6 +1,6 @@
 {
   "role": "engineer",
   "passed": true,
-  "at": "2026-12-26T08:21:56.124Z",
-  "notes": "Code review of 43fa8cb (maintenance-work-order-template). Plain static HTML, no new JS, CSS or dependencies; every class used (blank-sheet, bs-*, copy-box, table-wrap, ref, parts, tip, more-guides, cta) already exists in style.css. No secrets. Built and live page balance-checked: no mismatched tags, no duplicate ids, #s1-#s3 footnote anchors and aria-labelledby resolve, textarea has a label. Every internal link on the live page returns 200 including /work-order-template/#word-excel (anchor exists) and /#contact; the four More guides / Guides blocks now link the new page; registry and sitemap updated. The note about the app's missing priority/type/equipment fields matches the home form (Work to be done field exists). Source links: UpKeep and Cornell return 200; FMX returns 403 to an automated client, likely bot protection, not a broken path. No U+2014 or U+2013 in any touched file. Live URL 200."
+  "at": "2026-12-26T09:25:54.655Z",
+  "notes": "Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build"
 }
