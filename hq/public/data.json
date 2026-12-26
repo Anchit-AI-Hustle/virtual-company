@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:28:33.355Z",
+  "builtAt": "2026-12-26T12:29:09.427Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance work order template, and auto repair work order template, which passed engineer, qa, design, security and legal reviews and went live in commit 057ffa2), cross-linked with More guides blocks and a Guides block on home. New page built 26 Dec: /construction-work-order-template/. Checked 26 Dec: it is already in main (commit 2f20dd7) and already served live with HTTP 200, because the Worker builds on every push to main; the live HTML matches npm run build:sites except the script Cloudflare injects. It has had no engineer, qa, design, security or legal review yet (the reviews in company/reviews/work-order.*.json are for the auto repair page). It was chosen because the construction and contractor cluster is the largest trade cluster not yet covered: construction work order 90, construction work order template 90, contractor work order 90, contractor work order template 40, handyman work order template 40, handyman work order 10 US searches a month (about 360 in all), against HVAC about 150 (hvac work order template 50, hvac work order 40, hvac service ticket 40, hvac service ticket template 20), electrical about 90, plumbing 70, landscaping 50, cleaning 20 and IT work order template 10 (DataForSEO Google Ads via Firecrawl Alexandria, task 12261015-3093-0367-0000-69915ade67d2, read 26 Dec 2026). Page one for construction and contractor work order template is mostly vendors (ServiceTitan, Smartsheet, Connecteam, Method, Jobber, Typeform, Workyard, Lumiform, Arrivy, template.net, Adobe) but also carries an Oracle product manual page and a BART test server page (WebSearch 26 Dec 2026). Next: the Chief of Staff launches engineer, qa, design, security and legal reviewers on the live URL (lead session could not launch subagents); if any fails, the lead fixes or pulls the page from the registry and sitemap. Possible next growth pass: repair order template (260 a month) or HVAC work order template. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates. The construction page went live on push before review (the Worker builds every push to main); engineer, qa, design, security and legal all passed it on the live URL on 26 Dec 2026 (company/reviews/work-order.*.json). Possible next growth pass: repair order template (260 a month) or HVAC work order template, reviewed before or immediately after push. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-26T12:16:13.708Z",
+      "updatedAt": "2026-12-26T12:29:00.749Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "working",
-      "task": "Launching 5 reviewers for work-order construction page (lead needs reviewers, ap-company-3)",
-      "since": "2026-12-26T12:19:03.280Z",
+      "state": "done",
+      "task": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)",
+      "since": "2026-12-26T12:29:00.816Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T12:19:03.280Z",
-        "action": "Started: Launching 5 reviewers for work-order construction page (lead needs reviewers, ap-company-3)"
+        "at": "2026-12-26T12:29:00.816Z",
+        "action": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)"
       },
-      "actions": 391
+      "actions": 392
     },
     {
       "id": "research",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents",
-      "since": "2026-12-26T12:16:13.736Z",
+      "state": "done",
+      "task": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027",
+      "since": "2026-12-26T12:29:00.772Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T12:16:13.736Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents"
+        "at": "2026-12-26T12:29:00.772Z",
+        "action": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027"
       },
-      "actions": 36
+      "actions": 37
     }
   ],
   "ventureTrail": {
@@ -3523,6 +3523,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T12:29:00.772Z",
+        "agent": "lead-work-order",
+        "action": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027"
+      },
+      {
         "at": "2026-12-26T12:28:19.751Z",
         "agent": "legal",
         "action": "Legal pass on construction work order template page"
@@ -4025,6 +4030,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T12:29:00.816Z",
+      "agent": "ops",
+      "action": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:29:00.772Z",
+      "agent": "lead-work-order",
+      "action": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T12:28:19.751Z",
       "agent": "legal",
@@ -4570,21 +4589,7 @@
       "action": "QA pass on live maintenance work order template page: 0 console errors, no overflow, links work",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:22:33.651Z",
-      "agent": "qa",
-      "action": "QA pass on live blank tech pack template page: 0 console errors, 7 template pages print, links work",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:22:33.607Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live /maintenance-work-order-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea work at all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it; home page loads. Nits: footnote links are 16px tall (inline, exempt); gofmx.com source returns 403 to automated fetch (bot wall, likely fine for people).",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1755
+  "logTotal": 1757
 }

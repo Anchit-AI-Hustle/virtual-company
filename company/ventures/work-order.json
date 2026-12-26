@@ -53,7 +53,7 @@
       "foundAt": "2026-11-28"
     }
   ],
-  "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance work order template, and auto repair work order template, which passed engineer, qa, design, security and legal reviews and went live in commit 057ffa2), cross-linked with More guides blocks and a Guides block on home. New page built 26 Dec: /construction-work-order-template/. Checked 26 Dec: it is already in main (commit 2f20dd7) and already served live with HTTP 200, because the Worker builds on every push to main; the live HTML matches npm run build:sites except the script Cloudflare injects. It has had no engineer, qa, design, security or legal review yet (the reviews in company/reviews/work-order.*.json are for the auto repair page). It was chosen because the construction and contractor cluster is the largest trade cluster not yet covered: construction work order 90, construction work order template 90, contractor work order 90, contractor work order template 40, handyman work order template 40, handyman work order 10 US searches a month (about 360 in all), against HVAC about 150 (hvac work order template 50, hvac work order 40, hvac service ticket 40, hvac service ticket template 20), electrical about 90, plumbing 70, landscaping 50, cleaning 20 and IT work order template 10 (DataForSEO Google Ads via Firecrawl Alexandria, task 12261015-3093-0367-0000-69915ade67d2, read 26 Dec 2026). Page one for construction and contractor work order template is mostly vendors (ServiceTitan, Smartsheet, Connecteam, Method, Jobber, Typeform, Workyard, Lumiform, Arrivy, template.net, Adobe) but also carries an Oracle product manual page and a BART test server page (WebSearch 26 Dec 2026). Next: the Chief of Staff launches engineer, qa, design, security and legal reviewers on the live URL (lead session could not launch subagents); if any fails, the lead fixes or pulls the page from the registry and sitemap. Possible next growth pass: repair order template (260 a month) or HVAC work order template. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+  "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates. The construction page went live on push before review (the Worker builds every push to main); engineer, qa, design, security and legal all passed it on the live URL on 26 Dec 2026 (company/reviews/work-order.*.json). Possible next growth pass: repair order template (260 a month) or HVAC work order template, reviewed before or immediately after push. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
   "lead": {
     "name": "Riya",
     "color": "#8C4A2F",
@@ -62,7 +62,7 @@
   "stage": "testing",
   "stageSince": "2026-12-23T17:40:41.114Z",
   "createdAt": "2026-11-21T17:20:02.768Z",
-  "updatedAt": "2026-12-26T12:16:13.708Z",
+  "updatedAt": "2026-12-26T12:29:00.749Z",
   "priceINR": null,
   "specPath": null,
   "url": "https://work-order.anchit-tandon.com",
