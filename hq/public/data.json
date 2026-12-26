@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T21:19:54.100Z",
+  "builtAt": "2026-12-26T22:12:41.649Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Close the day 21:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, agents idle",
-      "since": "2026-12-26T21:19:41.895Z",
+      "task": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue",
+      "since": "2026-12-26T22:12:25.918Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T21:19:41.895Z",
-        "action": "Close the day 21:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, agents idle"
+        "at": "2026-12-26T22:12:25.918Z",
+        "action": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue"
       },
-      "actions": 423
+      "actions": 425
     },
     {
       "id": "research",
@@ -4301,6 +4301,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T22:12:25.918Z",
+      "agent": "ops",
+      "action": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:12:25.886Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 22:12 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T21:19:41.895Z",
       "agent": "ops",
       "action": "Close the day 21:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, agents idle",
@@ -4845,21 +4859,7 @@
       "action": "Started: Reviewing tech-pack print/PDF table wrapping (5f590e7) and screen at 390/820/1440",
       "ventureId": "tech-pack",
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:18:37.580Z",
-      "agent": "ops",
-      "action": "Started: Launch reviewers for tech-pack print fix 5f590e7 (ap-company-3)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:18:05.979Z",
-      "agent": "lead-tech-pack",
-      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)",
-      "ventureId": "tech-pack",
-      "kind": "blocked"
     }
   ],
-  "logTotal": 1891
+  "logTotal": 1893
 }
