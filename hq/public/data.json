@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T23:01:58.102Z",
+  "builtAt": "2026-12-26T02:13:02.335Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1731,16 +1731,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
-      "since": "2026-12-25T21:27:08.009Z",
+      "state": "done",
+      "task": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; alert #48 (missed sessions) handled first by DevOps; Research screens fresh niches; pods run growth passes",
+      "since": "2026-12-26T02:13:01.721Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:27:07.896Z",
-        "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business"
+        "at": "2026-12-26T02:13:01.721Z",
+        "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; alert #48 (missed sessions) handled first by DevOps; Research screens fresh niches; pods run growth passes"
       },
-      "actions": 361
+      "actions": 363
     },
     {
       "id": "research",
@@ -1883,16 +1883,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
+      "state": "done",
       "task": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "since": "2026-12-25T21:27:08.458Z",
+      "since": "2026-12-26T02:13:01.578Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:13:54.125Z",
+        "at": "2026-12-26T02:13:01.578Z",
         "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200"
       },
-      "actions": 129
+      "actions": 132
     },
     {
       "id": "security",
@@ -1902,16 +1902,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked",
-      "since": "2026-12-25T21:27:08.514Z",
+      "state": "done",
+      "task": "Secret scan of the repo: no keys or tokens found",
+      "since": "2026-12-26T02:13:01.622Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:13:54.155Z",
-        "action": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked"
+        "at": "2026-12-26T02:13:01.622Z",
+        "action": "Secret scan of the repo: no keys or tokens found"
       },
-      "actions": 160
+      "actions": 161
     },
     {
       "id": "growth",
@@ -1978,16 +1978,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com",
-      "since": "2026-12-25T21:27:08.724Z",
+      "state": "done",
+      "task": "Ledger checked: no confirmed revenue, Rs 0; no paid spend",
+      "since": "2026-12-26T02:13:01.667Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-25T21:13:54.223Z",
-        "action": "Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com"
+        "at": "2026-12-26T02:13:01.667Z",
+        "action": "Ledger checked: no confirmed revenue, Rs 0; no paid spend"
       },
-      "actions": 71
+      "actions": 72
     },
     {
       "id": "legal",
@@ -3366,6 +3366,55 @@
   },
   "log": [
     {
+      "at": "2026-12-26T02:13:01.721Z",
+      "agent": "ops",
+      "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; alert #48 (missed sessions) handled first by DevOps; Research screens fresh niches; pods run growth passes",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T02:13:01.667Z",
+      "agent": "finance",
+      "action": "Ledger checked: no confirmed revenue, Rs 0; no paid spend",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T02:13:01.622Z",
+      "agent": "security",
+      "action": "Secret scan of the repo: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T02:13:01.578Z",
+      "agent": "devops",
+      "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T02:13:01.535Z",
+      "agent": "devops",
+      "action": "Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale HQ books rebuild on this push",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T02:12:12.722Z",
+      "agent": "devops",
+      "action": "Started: Platform alert #48: missed work sessions, confirm with watchdog",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T02:12:06.205Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-25T21:27:07.896Z",
       "agent": "ops",
       "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
@@ -3875,56 +3924,7 @@
       "action": "Started: Demand test: build free labelled work order maker in ventures/work-order",
       "ventureId": "work-order",
       "kind": "start"
-    },
-    {
-      "at": "2026-12-23T02:17:52.476Z",
-      "agent": "ceo",
-      "action": "Decided: Fix two Cloudflare build settings: only the owner's login can change them, filed as pending ap-company-12",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.435Z",
-      "agent": "ceo",
-      "action": "Blocked: ap-company-11 (WordPress Care Plan by Gmail) not carried out: the business database does not exist until HQ's Cloudflare build is fixed",
-      "ventureId": null,
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-23T02:17:52.384Z",
-      "agent": "ceo",
-      "action": "Carried out ap-company-6: added the 14 day demand test rule and restarted work-order as the first demand test with lead Riya",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.336Z",
-      "agent": "support",
-      "action": "No live product, no customer messages to handle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.292Z",
-      "agent": "finance",
-      "action": "Revenue confirmed: Rs 0, no payments recorded in company/ledger.json",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.245Z",
-      "agent": "data",
-      "action": "Books checked: no live venture, so no counts to read",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:17:52.195Z",
-      "agent": "security",
-      "action": "Secret scan of the repo: no keys or tokens found",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1527
+  "logTotal": 1534
 }
