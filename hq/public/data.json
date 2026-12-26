@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:03:32.288Z",
+  "builtAt": "2026-12-26T13:13:28.747Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1731,16 +1731,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)",
-      "since": "2026-12-26T12:29:25.763Z",
+      "state": "done",
+      "task": "Standup 13:15 UTC: last cycle 12:29 UTC; 2 pods in 14 day demand tests to 6 Jan 2027 (work-order, Riya: 8 pages live, construction page reviewed; tech-pack, Mahi); 30 ventures killed; checks 160/160 pass; watchdog hq-data alert at 13:03 was a one-off read failure, data 200 now; no blockers",
+      "since": "2026-12-26T13:13:13.898Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T12:29:00.816Z",
-        "action": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)"
+        "at": "2026-12-26T13:13:13.898Z",
+        "action": "Standup 13:15 UTC: last cycle 12:29 UTC; 2 pods in 14 day demand tests to 6 Jan 2027 (work-order, Riya: 8 pages live, construction page reviewed; tech-pack, Mahi); 30 ventures killed; checks 160/160 pass; watchdog hq-data alert at 13:03 was a one-off read failure, data 200 now; no blockers"
       },
-      "actions": 392
+      "actions": 394
     },
     {
       "id": "research",
@@ -4036,6 +4036,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T13:13:13.898Z",
+      "agent": "ops",
+      "action": "Standup 13:15 UTC: last cycle 12:29 UTC; 2 pods in 14 day demand tests to 6 Jan 2027 (work-order, Riya: 8 pages live, construction page reviewed; tech-pack, Mahi); 30 ventures killed; checks 160/160 pass; watchdog hq-data alert at 13:03 was a one-off read failure, data 200 now; no blockers",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:13:13.856Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T12:29:00.816Z",
       "agent": "ops",
       "action": "Ran 5 independent reviewers on work-order construction page: all pass. Noted: Worker pages go live on push before review; security asks for HSTS in sites/router.mjs secure() (site-wide, not new)",
@@ -4580,21 +4594,7 @@
       "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall).",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:23:08.260Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live / and new /blank-tech-pack-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. Template page: wide tables scroll inside keyboard-focusable wrappers, no overlap; print gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no intro/menu/footer. Keyboard: skip link, links and table wrappers reachable. No price, no dashes. All 14 links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link to it; cover Summary bottom border uneven in print.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:22:33.688Z",
-      "agent": "qa",
-      "action": "QA pass on live maintenance work order template page: 0 console errors, no overflow, links work",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1757
+  "logTotal": 1759
 }
