@@ -530,5 +530,12 @@
     "action": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T09:13:13.337Z",
+    "agent": "finance",
+    "action": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)",
+    "ventureId": null,
+    "kind": "done"
   }
 ]

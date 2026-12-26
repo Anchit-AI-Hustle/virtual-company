@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:24:39.904Z",
+  "builtAt": "2026-12-26T09:13:21.968Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440",
-      "since": "2026-12-26T08:24:30.988Z",
+      "state": "done",
+      "task": "Business queue checked in D1: nothing due for this session",
+      "since": "2026-12-26T09:13:13.300Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:24:29.587Z",
-        "action": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440"
+        "at": "2026-12-26T09:13:13.300Z",
+        "action": "Business queue checked in D1: nothing due for this session"
       },
-      "actions": 380
+      "actions": 383
     },
     {
       "id": "research",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Cloudflare build for 7d05abe and 43fa8cb is live: blank-tech-pack-template and maintenance-work-order-template both return 200, check run success",
-      "since": "2026-12-26T08:24:29.746Z",
+      "state": "done",
+      "task": "All live URLs return 200: HQ, tech-pack, work-order and their two newest helper pages",
+      "since": "2026-12-26T09:12:50.878Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:19:41.859Z",
-        "action": "Cloudflare build for 7d05abe and 43fa8cb is live: blank-tech-pack-template and maintenance-work-order-template both return 200, check run success"
+        "at": "2026-12-26T09:12:50.878Z",
+        "action": "All live URLs return 200: HQ, tech-pack, work-order and their two newest helper pages"
       },
-      "actions": 142
+      "actions": 143
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good",
-      "since": "2026-12-26T08:24:31.244Z",
+      "state": "done",
+      "task": "Secret scan 09:15 UTC: no key patterns in tracked files beyond earlier log text",
+      "since": "2026-12-26T09:13:13.375Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:21:16.880Z",
-        "action": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good"
+        "at": "2026-12-26T09:13:13.375Z",
+        "action": "Secret scan 09:15 UTC: no key patterns in tracked files beyond earlier log text"
       },
-      "actions": 171
+      "actions": 172
     },
     {
       "id": "growth",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com",
-      "since": "2026-12-26T08:24:29.826Z",
+      "state": "done",
+      "task": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)",
+      "since": "2026-12-26T09:13:13.337Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:13:31.619Z",
-        "action": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com"
+        "at": "2026-12-26T09:13:13.337Z",
+        "action": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)"
       },
-      "actions": 76
+      "actions": 77
     },
     {
       "id": "legal",
@@ -3821,6 +3821,48 @@
   },
   "log": [
     {
+      "at": "2026-12-26T09:13:13.375Z",
+      "agent": "security",
+      "action": "Secret scan 09:15 UTC: no key patterns in tracked files beyond earlier log text",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:13:13.337Z",
+      "agent": "finance",
+      "action": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:13:13.300Z",
+      "agent": "ops",
+      "action": "Business queue checked in D1: nothing due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:12:50.878Z",
+      "agent": "devops",
+      "action": "All live URLs return 200: HQ, tech-pack, work-order and their two newest helper pages",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:12:50.836Z",
+      "agent": "ops",
+      "action": "Standup 09:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 09:02 UTC, CI green, npm run check 160 pass; no owner-chat issue, no reject comments; HQ and both test sites plus their newest pages return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:12:44.226Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T08:24:29.587Z",
       "agent": "ops",
       "action": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440",
@@ -4337,49 +4379,7 @@
       "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-tp-hoodie, commit 76cbfa2)",
       "ventureId": "tech-pack",
       "kind": "blocked"
-    },
-    {
-      "at": "2026-12-26T07:18:11.698Z",
-      "agent": "lead-tech-pack",
-      "action": "added /hoodie-tech-pack/ helper page (graded hoodie spec, BOM, construction callouts), linked from home FAQ and T-shirt example, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:16:38.835Z",
-      "agent": "lead-work-order",
-      "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)",
-      "ventureId": "work-order",
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-26T07:16:31.886Z",
-      "agent": "lead-work-order",
-      "action": "Rebuilt More guides block on the 3 guide pages plus a Guides block on home: each links the other pages, links are 44 px tap targets (list-style none, block, 10px padding), rebuilt _sites/work-order; check 160/160; Playwright 390/820/1440 no overflow, 0 console errors, all links 200",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:15:16.639Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: growth pass: hoodie tech pack helper page",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:15:10.472Z",
-      "agent": "lead-work-order",
-      "action": "Started: Rebuild More guides cross-link block on guide pages and home, 44 px tap targets (lost local branch)",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:14:16.052Z",
-      "agent": "ceo",
-      "action": "Decision desk: no answered decision waits to be carried out, no reject comments; held the two running demand tests and staffed no new idea (four screening passes today found none clearing ideaScreen and ap-company-7)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1684
+  "logTotal": 1690
 }
