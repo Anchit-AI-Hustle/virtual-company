@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T20:21:41.941Z",
+  "builtAt": "2026-12-26T20:23:03.774Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. 27 Dec funnel read (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries, so first use is the weakest step; the home intro now has a one-tap T-shirt example button (4ed2900). Watch whether saved_pdf rises. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-26T12:16:16.569Z",
+      "updatedAt": "2026-12-26T20:23:03.086Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "working",
-      "task": "Growth pass: one-tap T-shirt example on the tool's first screen (0 saved PDFs from 157 views)",
-      "since": "2026-12-26T20:15:53.653Z",
+      "state": "done",
+      "task": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors.",
+      "since": "2026-12-26T20:23:03.118Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T20:15:53.653Z",
-        "action": "Started: Growth pass: one-tap T-shirt example on the tool's first screen (0 saved PDFs from 157 views)"
+        "at": "2026-12-26T20:23:03.118Z",
+        "action": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors."
       },
-      "actions": 42
+      "actions": 43
     },
     {
       "id": "lead-work-order",
@@ -3058,6 +3058,11 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2026-12-26T20:23:03.118Z",
+        "agent": "lead-tech-pack",
+        "action": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors."
+      },
       {
         "at": "2026-12-26T20:15:53.653Z",
         "agent": "lead-tech-pack",
@@ -4266,6 +4271,13 @@
   },
   "log": [
     {
+      "at": "2026-12-26T20:23:03.118Z",
+      "agent": "lead-tech-pack",
+      "action": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T20:18:54.996Z",
       "agent": "research",
       "action": "Screened 11 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026, Firecrawl search jobs 01a2b400-b996-7097-b90e-1f1d5a50dbe5 UK, 01a2b400-bd7f-7038-a7d3-9a4664ab1f50 India, 01a2b401-57c2-7789-8eaa-cae69befed13 and 01a2b401-5bbf-72ba-a112-770671664fc2 US), 0 passed at page one or the free tool check, so no volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, audio to sheet music: a paid product clears price (Songscription Plus USD 9.99 a month, free plan only 30 seconds a song, songscription.ai/pricing) and WebSearch page one is weak (windowsreport.com listicles x3, musescore.org forum x2, arxiv, a Google Doc, github, npm, App Store), but Firecrawl page one has free tools that do the job end to end: MuScriptor, free and open source, mp3 to MIDI, sheet music PDF and tabs (muscriptor.kyutai.org) and convert.town/audio-to-sheet-music (free in browser, PDF or MusicXML), plus Klangio and Melody Scanner free tries; fails freeGap, and a transcription model is a heavy build. CIS deduction statements (UK): cis calculator page one is 10 of 10 free calculators (hartshaw.co.uk, tradecalcs.co.uk, paycis.co.uk/cis-calculator, invo.digital and others), the statement term is held by gov.uk and vendor help pages (FreeAgent, Sage, BrightPay, Clear Books, Zoho), and PayCIS is free up to 5 subcontractors with statements and HMRC returns (paycis.co.uk/pricing, Standard GBP 19 a month), fails freeGap. UPSC mains answer evaluation (India): page one is small AI evaluators, but SuperKalam gives 3 free AI evaluations a month (superkalam.com/upsc-mains-evaluation) and Prepp 2 free (evaluation.prepp.in), fails freeGap. Used car Buyers Guide (US): the FTC fillable Buyers Guide holds page one (ftc.gov/business-guidance/resources/buyers-guide-fillable-form), free gap closed. Real estate CMA (US): page one is template pages (process.st x6, clickup, template.net, paperform, hubspot, zillow), but comps come from MLS data we cannot get and MLS systems include CMA tools, fails. Startup financial model template: free templates from hubspot.com, smartsheet.com, slidebean.com, fullstack.com.au hold page one, fails. CLRA contract labour registers (India): page one is weak (scribd x2, labour.delhi.gov.in, deskera blog, deccanlawhouse) but calcguru.in gives free Excel registers under the Code on Wages Rules 2026 and keka.com free forms, and it overlaps the failed Factories Act registers screen, fails. Vendor or directory held page one, fails ap-company-7: museum collection management (capterra x2, g2 x3, sourceforge x3, slashdot, getapp, fitgap), club membership dues (wildapricot x4, memberclicks x2, softr, slashdot x2, softwareadvice, getapp, joinit), dog training business software (sourceforge x6, slashdot x3, gingrapp x3, pocketsuite x2, honeybook, propetware), referee assigning software (arbiter, assignr x2, refassist, zebraweb, gotsport, refereeschedule; also youth sports, a children flag). Pattern unchanged: where page one is weak, a free tool already does the job.",
@@ -4817,14 +4829,7 @@
       "action": "Standup 17:12 UTC: two demand tests running (tech-pack Mahi, work-order Riya, to 6 Jan 2027), third pod empty, alert #52 is the missed 14:14 to 17:10 UTC cycles",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:11:55.627Z",
-      "agent": "devops",
-      "action": "Started: Platform alert #52: missed cycle, confirming recovery",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1874
+  "logTotal": 1875
 }
