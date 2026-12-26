@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T17:19:53.175Z",
+  "builtAt": "2026-12-26T17:20:18.696Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1992,16 +1992,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes.",
-      "since": "2026-12-26T13:29:28.882Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
+      "since": "2026-12-26T17:20:00.933Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T13:26:01.610Z",
-        "action": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes."
+        "at": "2026-12-26T17:20:00.933Z",
+        "action": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live"
       },
-      "actions": 57
+      "actions": 60
     },
     {
       "id": "people",
@@ -3058,6 +3058,21 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2026-12-26T17:20:00.933Z",
+        "agent": "legal",
+        "action": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live"
+      },
+      {
+        "at": "2026-12-26T17:20:00.853Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Reviewed 5f590e7 and live https://tech-pack.anchit-tandon.com/ (live style.css matches repo, includes the new print rule). The change is one print-only CSS line (.pack td .printed overflow-wrap: break-word) plus brain logs; it adds no text, claims, price or data collection. Live page still labelled Free 14 day test, until 6 January 2027, with a Why is it free answer; no price beyond schema price 0, no payment, no waitlist or user count claims, no testimonials, logos or scarcity. Tool data stays in the browser; the only personal data is the optional enquiry form (name, email, message, consent box). /privacy/ returns 200 and states what is kept, why, where and how to delete it. No em or en dashes."
+      },
+      {
+        "at": "2026-12-26T17:20:00.753Z",
+        "agent": "legal",
+        "action": "Started: Legal review of 5f590e7 print CSS change and live demand test rules"
+      },
       {
         "at": "2026-12-26T17:19:52.626Z",
         "agent": "security",
@@ -4161,6 +4176,27 @@
   },
   "log": [
     {
+      "at": "2026-12-26T17:20:00.933Z",
+      "agent": "legal",
+      "action": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:20:00.853Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Reviewed 5f590e7 and live https://tech-pack.anchit-tandon.com/ (live style.css matches repo, includes the new print rule). The change is one print-only CSS line (.pack td .printed overflow-wrap: break-word) plus brain logs; it adds no text, claims, price or data collection. Live page still labelled Free 14 day test, until 6 January 2027, with a Why is it free answer; no price beyond schema price 0, no payment, no waitlist or user count claims, no testimonials, logos or scarcity. Tool data stays in the browser; the only personal data is the optional enquiry form (name, email, message, consent box). /privacy/ returns 200 and states what is kept, why, where and how to delete it. No em or en dashes.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:20:00.753Z",
+      "agent": "legal",
+      "action": "Started: Legal review of 5f590e7 print CSS change and live demand test rules",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T17:19:52.626Z",
       "agent": "security",
       "action": "Security review of 5f590e7: pass, print-only CSS, headers unchanged",
@@ -4698,28 +4734,7 @@
       "action": "Started: Code review of /construction-work-order-template/ page",
       "ventureId": "work-order",
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T12:19:03.280Z",
-      "agent": "ops",
-      "action": "Started: Launching 5 reviewers for work-order construction page (lead needs reviewers, ap-company-3)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T12:18:19.349Z",
-      "agent": "research",
-      "action": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India job 01a2b249-56a4-708b-b242-9f989789613b), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent and no venture was written. Vendor and directory held page one (0 to 2 of 10 weak), fails ap-company-7: TDS return software India (g2.com TDSMAN, slashdot and sourceforge GenTDS, kpmg.com, cleartax.in, indiamart, softwaresuggest, techjockey, saginfotech), church presentation software (capterra x6, g2, sourceforge, slashdot, churchtrac; capterra lists free tools), modular kitchen design software (sourceforge x4, compusoftgroup, cyncly, chiefarchitect, smartdraw, bobvila), photo culling software (sourceforge, digitalcameraworld, petapixel, fstoppers, aftershoot, narrative.so), liability waiver software (jotform, capterra, smartwaiver, slashdot, softwareadvice, getapp, pandadoc), gift voucher software UK (getapp, slashdot, sourceforge x3, capterra, sumup.com). Trading journal: page one is brokers and publishers (forex.com, ig.com, axi.com, fxcm.com, tradingview, tastylive), plus a finance flag. Free tools already do the job end to end: book formatting (reedsy.com/studio/format-a-book free app, kindlepreneur and selfpublishing.com listicles), raffle ticket template (canva.com/create/tickets/raffle, create.microsoft.com, zeffy.com and donorbox.org free templates), family tree maker (wikipedia, mackiev.com brand, smartdraw free maker, familysearch free), handwriting font maker (arcade.pirillo.com/fontcrafter.html free, Microsoft Font Maker free, App Store), guitar tab software (Guitar Pro brand, TuxGuitar free, App Store, wikipedia list), sewing pattern drafting (freesewing.eu and flathub.org Seamly2D free), wedding invitation video maker India (canva.com, adobe.com/express, invideo.io free makers, invitecrafter.com). Closest miss, cut list optimizer: page one is mostly small sites and forums (miniwebtool.com, raw.org, rogueengineer.com x2, madegooddesigns.com, docs.rs, lib.rs, finewoodworking, sawmillcreek, alternativeto), about 8 of 10 weak, but at least four of those are free optimizers that already do the job end to end, fails freeGap. Pattern unchanged: paid desktop and creator tools either have vendor held page ones or a free tool that already closes the gap.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:17:38.459Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch of about 15 niches cheapest check first (ap-company-8): TDS return software (India), trading journal, church presentation software, modular kitchen design software (India), photo culling software, book formatting software, raffle ticket maker, family tree maker, liability waiver software, gift voucher software (UK), handwriting font maker, guitar tab software, sewing pattern software, wedding invitation video maker (India), cut list optimizer",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1816
+  "logTotal": 1819
 }
