@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T14:13:34.990Z",
+  "builtAt": "2026-12-26T14:14:26.791Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Decision desk 13:20 UTC: no reject comments, no owner-chat; ap-company-2 (WhatsApp) stays carriedOut null because the WhatsApp workflow reports its GitHub secrets missing, 37 messages waiting; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; Meera screens a fresh batch for the empty 3rd pod",
-      "since": "2026-12-26T13:29:28.233Z",
+      "state": "done",
+      "task": "Decision desk 14:16 UTC: no answered approvals left to carry out, no reject comments, no owner-chat; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027 (no kill rule applies before endsOn); third pod stays empty until an idea clears the screen, so Meera screens another fresh batch cheapest check first (ap-company-8)",
+      "since": "2026-12-26T14:14:26.064Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T13:14:59.005Z",
-        "action": "Decision desk 13:20 UTC: no reject comments, no owner-chat; ap-company-2 (WhatsApp) stays carriedOut null because the WhatsApp workflow reports its GitHub secrets missing, 37 messages waiting; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; Meera screens a fresh batch for the empty 3rd pod"
+        "at": "2026-12-26T14:14:26.064Z",
+        "action": "Decision desk 14:16 UTC: no answered approvals left to carry out, no reject comments, no owner-chat; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027 (no kill rule applies before endsOn); third pod stays empty until an idea clears the screen, so Meera screens another fresh batch cheapest check first (ap-company-8)"
       },
-      "actions": 246
+      "actions": 247
     },
     {
       "id": "ops",
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 14:12 UTC: platform ok (watchdog 14:03 success, no platform-alert, no owner-chat issue, no owner comments since 25 Dec); pods tech-pack (Mahi) and work-order (Riya) in demand tests to 6 Jan 2027, last cycle's examples page and example picker passed all 5 reviews and are live (200); 3rd pod empty, Research screens again; open nits: tech-pack PDF Stitch column wraps Overlock mid-word, HSTS header missing",
-      "since": "2026-12-26T14:12:42.709Z",
+      "task": "Business queue 14:16 UTC: D1 virtual-company-business reachable, claim returned no task due for this session",
+      "since": "2026-12-26T14:14:26.016Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T14:12:42.709Z",
-        "action": "Standup 14:12 UTC: platform ok (watchdog 14:03 success, no platform-alert, no owner-chat issue, no owner comments since 25 Dec); pods tech-pack (Mahi) and work-order (Riya) in demand tests to 6 Jan 2027, last cycle's examples page and example picker passed all 5 reviews and are live (200); 3rd pod empty, Research screens again; open nits: tech-pack PDF Stitch column wraps Overlock mid-word, HSTS header missing"
+        "at": "2026-12-26T14:14:26.016Z",
+        "action": "Business queue 14:16 UTC: D1 virtual-company-business reachable, claim returned no task due for this session"
       },
-      "actions": 399
+      "actions": 400
     },
     {
       "id": "research",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing).",
-      "since": "2026-12-26T13:29:28.671Z",
+      "state": "done",
+      "task": "Secret scan of the repo at d87573b: no keys or tokens found",
+      "since": "2026-12-26T14:14:25.929Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T13:25:40.883Z",
-        "action": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing)."
+        "at": "2026-12-26T14:14:25.929Z",
+        "action": "Secret scan of the repo at d87573b: no keys or tokens found"
       },
-      "actions": 182
+      "actions": 183
     },
     {
       "id": "growth",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed so far Rs 0; no payments exist in any source",
-      "since": "2026-12-26T13:29:28.838Z",
+      "state": "done",
+      "task": "Revenue confirmed so far Rs 0: no price is shown in either demand test and the ledger is empty; the Razorpay connector refused this session (authentication failed), so no payment source was readable beyond the books",
+      "since": "2026-12-26T14:14:25.972Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T13:14:58.960Z",
-        "action": "Revenue confirmed so far Rs 0; no payments exist in any source"
+        "at": "2026-12-26T14:14:25.972Z",
+        "action": "Revenue confirmed so far Rs 0: no price is shown in either demand test and the ledger is empty; the Razorpay connector refused this session (authentication failed), so no payment source was readable beyond the books"
       },
-      "actions": 80
+      "actions": 81
     },
     {
       "id": "legal",
@@ -4121,6 +4121,34 @@
   },
   "log": [
     {
+      "at": "2026-12-26T14:14:26.064Z",
+      "agent": "ceo",
+      "action": "Decision desk 14:16 UTC: no answered approvals left to carry out, no reject comments, no owner-chat; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027 (no kill rule applies before endsOn); third pod stays empty until an idea clears the screen, so Meera screens another fresh batch cheapest check first (ap-company-8)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T14:14:26.016Z",
+      "agent": "ops",
+      "action": "Business queue 14:16 UTC: D1 virtual-company-business reachable, claim returned no task due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T14:14:25.972Z",
+      "agent": "finance",
+      "action": "Revenue confirmed so far Rs 0: no price is shown in either demand test and the ledger is empty; the Razorpay connector refused this session (authentication failed), so no payment source was readable beyond the books",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T14:14:25.929Z",
+      "agent": "security",
+      "action": "Secret scan of the repo at d87573b: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T14:12:42.754Z",
       "agent": "devops",
       "action": "Lights on 14:13 UTC: HQ, HQ business, tech-pack, work-order and /work-order-examples/ all return 200",
@@ -4651,35 +4679,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T09:32:12.353Z",
-      "agent": "ops",
-      "action": "Closed cycle 26 Dec 09:55 UTC: jeans tech pack and auto repair work order pages reviewed and live, business queue empty, Rs 0 revenue",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:31:45.467Z",
-      "agent": "research",
-      "action": "Screened 22 fresh niches with DataForSEO volumes, price pages and page one counts; none passed (volume under 1,000 for niche B2B terms, free tools for every hobby term above it)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:31:45.426Z",
-      "agent": "ceo",
-      "action": "Decision desk 09:50 UTC: no answered decision waiting, no reject comments, no owner-chat; Meera screened 22 more niches (closest murder mystery party kits, 19,410 searches and USD 35 kits, but complete free kits and free AI kit generators already do the job), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:31:45.388Z",
-      "agent": "lead-tech-pack",
-      "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1789
+  "logTotal": 1793
 }
