@@ -2693,5 +2693,19 @@
     "action": "Business queue checked in D1 10:20 UTC: nothing due for this session",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T12:12:32.195Z",
+    "agent": "ops",
+    "action": "Started: Morning standup",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T12:13:16.300Z",
+    "agent": "ops",
+    "action": "Standup: last cycle 10:17 UTC; 2 pods in 14 day demand tests (work-order, lead Riya: construction page awaiting reviews; tech-pack, lead Mahi); 30 ventures killed; checks 160/160 pass; blocker: none beyond cycle-missed alert",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
