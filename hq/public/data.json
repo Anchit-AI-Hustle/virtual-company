@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T03:21:57.478Z",
+  "builtAt": "2026-12-26T03:22:33.718Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue, 0 open ideas; health ok, no platform alerts, watchdog ran 03:02 UTC; owner asks #32 #33 #35 still open; Research screens a fresh batch, pods run growth passes",
-      "since": "2026-12-26T03:12:32.460Z",
+      "task": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
+      "since": "2026-12-26T03:13:26.995Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:12:32.460Z",
-        "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue, 0 open ideas; health ok, no platform alerts, watchdog ran 03:02 UTC; owner asks #32 #33 #35 still open; Research screens a fresh batch, pods run growth passes"
+        "at": "2026-12-26T03:13:26.995Z",
+        "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business"
       },
-      "actions": 367
+      "actions": 368
     },
     {
       "id": "research",
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
-      "since": "2026-12-26T02:21:50.778Z",
+      "state": "done",
+      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 02:21 UTC",
+      "since": "2026-12-26T03:13:17.680Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T02:21:50.330Z",
-        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal"
+        "at": "2026-12-26T03:13:17.680Z",
+        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 02:21 UTC"
       },
-      "actions": 28
+      "actions": 29
     },
     {
       "id": "sizing",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "since": "2026-12-26T02:21:51.046Z",
+      "state": "done",
+      "task": "Live URLs checked 03:15 UTC: tech-pack, work-order, HQ and /business all 200",
+      "since": "2026-12-26T03:13:17.596Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T02:13:01.578Z",
-        "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200"
+        "at": "2026-12-26T03:13:17.596Z",
+        "action": "Live URLs checked 03:15 UTC: tech-pack, work-order, HQ and /business all 200"
       },
-      "actions": 132
+      "actions": 134
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan of the repo: no keys or tokens found",
-      "since": "2026-12-26T02:21:51.091Z",
+      "state": "done",
+      "task": "Secret scan 03:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
+      "since": "2026-12-26T03:13:17.637Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T02:13:01.622Z",
-        "action": "Secret scan of the repo: no keys or tokens found"
+        "at": "2026-12-26T03:13:17.637Z",
+        "action": "Secret scan 03:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text"
       },
-      "actions": 161
+      "actions": 163
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "Support checked: no customer messages and no enquiries on tech-pack or work-order",
-      "since": "2026-12-26T02:21:51.217Z",
+      "state": "done",
+      "task": "Support checked: 0 intake rows, no customer messages on tech-pack or work-order",
+      "since": "2026-12-26T03:13:17.770Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T02:21:50.425Z",
-        "action": "Support checked: no customer messages and no enquiries on tech-pack or work-order"
+        "at": "2026-12-26T03:13:17.770Z",
+        "action": "Support checked: 0 intake rows, no customer messages on tech-pack or work-order"
       },
-      "actions": 37
+      "actions": 38
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Ledger checked: no confirmed revenue, Rs 0; no paid spend",
-      "since": "2026-12-26T02:21:51.263Z",
+      "state": "done",
+      "task": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
+      "since": "2026-12-26T03:13:17.726Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T02:13:01.667Z",
-        "action": "Ledger checked: no confirmed revenue, Rs 0; no paid spend"
+        "at": "2026-12-26T03:13:17.726Z",
+        "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend"
       },
-      "actions": 72
+      "actions": 73
     },
     {
       "id": "legal",
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
-      "task": "tech-pack-example live: https://tech-pack.anchit-tandon.com/tech-pack-example/ returns 200, in sitemap; qa-check.js PASS at 390/820/1440 with 0 product console errors (Cloudflare built commit 0ee36b2 within 4 minutes)",
-      "since": "2026-12-26T03:21:56.719Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "state": "idle",
+      "task": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors",
+      "since": "2026-12-26T03:22:24.111Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T03:21:56.719Z",
         "action": "tech-pack-example live: https://tech-pack.anchit-tandon.com/tech-pack-example/ returns 200, in sitemap; qa-check.js PASS at 390/820/1440 with 0 product console errors (Cloudflare built commit 0ee36b2 within 4 minutes)"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
-      "task": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors",
-      "since": "2026-12-26T03:19:13.975Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "state": "idle",
+      "task": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors",
+      "since": "2026-12-26T03:22:24.174Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T03:19:13.975Z",
         "action": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors"
@@ -3467,6 +3467,62 @@
       "kind": "start"
     },
     {
+      "at": "2026-12-26T03:13:26.995Z",
+      "agent": "ops",
+      "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:13:17.770Z",
+      "agent": "support",
+      "action": "Support checked: 0 intake rows, no customer messages on tech-pack or work-order",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:13:17.726Z",
+      "agent": "finance",
+      "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:13:17.680Z",
+      "agent": "data",
+      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 02:21 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:13:17.637Z",
+      "agent": "security",
+      "action": "Secret scan 03:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:13:17.596Z",
+      "agent": "devops",
+      "action": "Live URLs checked 03:15 UTC: tech-pack, work-order, HQ and /business all 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T03:12:50.722Z",
+      "agent": "security",
+      "action": "Started: Secret scan",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T03:12:49.513Z",
+      "agent": "devops",
+      "action": "Started: Check live URLs",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T03:12:32.460Z",
       "agent": "ops",
       "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue, 0 open ideas; health ok, no platform alerts, watchdog ran 03:02 UTC; owner asks #32 #33 #35 still open; Research screens a fresh batch, pods run growth passes",
@@ -3913,63 +3969,7 @@
       "action": "Passed the qa review: Independent QA by Ishaan (qa), live https://tech-pack.anchit-tandon.com, Playwright Chromium, 23 Dec 2026. qa-check.js: HTTP 200, 0 product console errors at 390, 820 and 1440 px, no sideways scroll. Screenshots read at all three widths: nothing cut off or overlapping, labelled 'Free 14 day test, until 6 January 2027', no price, payment, waitlist or user-count claims, no dashes. Core flow at 390 px: empty state, T-shirt example fills 8 rows, grading correct (grade 3 from M=53 gives 47/50/53/56/59, negative grade grades down, typed size override stays fixed), letters in grade fall back to 0 safely, sizes list capped at 14, empty sizes keeps previous sizes, cm to inches converts, sketch upload shown and kept after reload, non-image file gives a clear error, style list persists, New style and two-tap delete work, Save as PDF calls print and the print layout gives a clean A4 landscape pack with sketch and the full graded table. Enquiry form: empty submit and bad email blocked by browser validation; simulated network failure (request intercepted, nothing sent) shows 'Not sent: you seem to be offline' and keeps the text. Privacy page loads and matches behaviour. Minor, not blocking: at 390 px the size columns sit in a horizontal scroll region (labelled, keyboard focusable) with no visible scroll hint; footer text links are 17 px tall.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:19:29.617Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Code review 23 Dec 2026 at 46b17c3 of ventures/work-order (index.html, app.js, style.css, README.md) plus shared sites/_shared/site.js. Live https://work-order.anchit-tandon.com serves byte-identical HTML, privacy page, app.js, site.js, style.css and base.css to hq/public/_sites/work-order once Cloudflare's injected script is removed; npm run build:sites reproduces it with no diff. Flow run on the live URL with Playwright at 390 px: lines 2 x 450.10 and 1 x 0.1 with 18 percent tax give 900.30, 162.05, 1,062.35 (money summed in whole cents); tax above 100 is clamped; Sign with typed name without a name shows a plain prompt; a drawn signature inks the canvas and stamps the time; editing after signing marks it Edited after signing; all survives reload; Save as PDF calls print and the A4 output carries business, customer, job, lines, totals, the signature drawing, signer and time; New work order numbers WO-002 and carries the business details; two-tap delete works. localStorage failures are caught and shown. No secrets, no third-party requests or trackers from the code (CSP default-src self), plain HTML/CSS/JS, no em or en dashes, no price or waitlist claim, README says how to build and check. qa-check: 0 product console errors at 390, 820 and 1440, no overflow. Nits, not blocking: printed Tax line runs the percent and the amount together (18 $162.05); currency guesses from browser locale so an en-US browser starts in USD; Cloudflare zone injects its Web Analytics beacon, blocked by our CSP, which is hosting noise in the raw console.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:19:29.547Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Code review 23 Dec 2026 at 46b17c3 of ventures/tech-pack (index.html, app.js, style.css) plus shared sites/_shared/site.js. Live https://tech-pack.anchit-tandon.com serves byte-identical HTML, privacy page, app.js, site.js, style.css and base.css to hq/public/_sites/tech-pack once Cloudflare's injected script is removed; npm run build:sites reproduces the build with no diff. Flow run on the live URL with Playwright at 390 px: T-shirt example fills 8 rows graded correctly from M (chest 48/50.5/53/55.5/58 at 2.5 grade); editing the sample size regrades; a typed-over size stays fixed; cm to inches and back returns the exact numbers; changing the size list and the sample size keeps every number; BOM rows add and save; a PNG sketch is shrunk and shown, a non-image gets a plain error; everything survives reload; Save as PDF calls print, and the A4 print output carries style, sketch, the full graded table and the BOM with empty sections hidden. localStorage write failures are caught and shown. No secrets, no third-party requests or trackers from the code (CSP default-src self), plain HTML/CSS/JS, no em or en dashes, no price or waitlist claim. qa-check: 0 product console errors at 390, 820 and 1440, no overflow. Nits, not blocking: ventures/tech-pack has no README.md (work-order has one; add the same three lines, the charter asks for it); Cloudflare zone injects its Web Analytics beacon and bot script, which our CSP blocks, so raw console shows CSP errors that are hosting noise, not product errors (turn off auto-inject in the zone to silence it).",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:18:54.298Z",
-      "agent": "security",
-      "action": "Passed the security review: Tara, 23 Dec 2026, commit 46b17c3, live https://work-order.anchit-tandon.com read directly. Secrets: git grep of tracked files and git history for GitHub, Stripe, AWS, Slack, Google, Razorpay, Vercel keys, JWTs and private keys found none (only dummy keys in tests/orchestration-check.test.js); no .env or credential files tracked. Live headers on / and /privacy/: CSP default-src 'self' (no inline script allowed, object-src none, base-uri none, form-action self, frame-ancestors none), X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy. No third-party scripts or trackers: only /site.js and /app.js, both byte-identical to the repo. Data: customer names, contacts, addresses, prices and signature strokes stay in localStorage on this subdomain only; nothing in app.js sends them; network calls are only /api/event (fixed names saved_pdf and signed, no content) and /api/enquiry (only the enquiry form's fields). XSS: every user value goes through textContent, input.value or canvas fillText (typed signature); no innerHTML; preparePrint and document.title use textContent. Form endpoint tested live with bad input only: no or foreign Origin 403 (a tech-pack Origin is refused on work-order too), GET 405, bad JSON, array and oversize 400, bad email or no consent 400, honeypot dropped, unknown event 400; rate limited 20 a minute per IP plus 150 a day; leads kept privately under leads/ in KV (not served by the public route) and moved into the private D1, whose /business UI has a strict CSP and no innerHTML. hq/public/data.json holds no emails or phone numbers. The page states plainly that the signature does not verify who signed. Hardening ideas, not blockers: add Strict-Transport-Security; check content-length before reading the body; Cloudflare's injected bot-check inline script is blocked by the CSP and logs a CSP console message that is not from the product.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:18:54.243Z",
-      "agent": "security",
-      "action": "Passed the security review: Tara, 23 Dec 2026, commit 46b17c3, live https://tech-pack.anchit-tandon.com read directly. Secrets: git grep of tracked files and git history for GitHub, Stripe, AWS, Slack, Google, Razorpay, Vercel keys, JWTs and private keys found none (only dummy keys in tests/orchestration-check.test.js); no .env or credential files tracked. Live headers on / and /privacy/: CSP default-src 'self' (no inline script allowed, object-src none, base-uri none, form-action self, frame-ancestors none), X-Content-Type-Options nosniff, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy. No third-party scripts or trackers: only /site.js and /app.js, both byte-identical to the repo; JSON-LD is data. Data: sketches are shrunk to JPEG data URLs and kept with measurements in localStorage on this subdomain only; nothing in app.js sends them; the only network calls are /api/event (a fixed event name) and /api/enquiry (only the enquiry form's own fields). XSS: user text is rendered with textContent and input.value, the one innerHTML is a fixed string, the print path (preparePrint) and document.title use textContent. Form endpoint tested live with bad input only: no or foreign Origin 403, GET 405, bad JSON, array and over 8000 bytes 400, bad email or no consent 400 with field, honeypot silently dropped; rate limited 20 a minute per IP plus 150 a day per site; leads stored under leads/ in KV, which the public /answers and /whatsapp route never serves (checked worker.js regex), then moved into the private D1. hq/public/data.json holds no emails or phone numbers. Hardening ideas, not blockers: add Strict-Transport-Security; readJson buffers the whole body before the size check, so check content-length first; Cloudflare's injected bot-check inline script is blocked by the CSP and logs a CSP message in the console, which comes from Cloudflare, not the product.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:18:29.793Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:18:29.734Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Live re-check 23 Dec of https://tech-pack.anchit-tandon.com/ and /privacy/ (served files match ventures/tech-pack and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names on the page. Claims hold in the browser: the starter fills a graded table and is labelled as example numbers to replace, and sketches are shrunk with a canvas and kept in localStorage. The only network calls are page assets and POST /api/event. The production FAQ says only that a pack is enough to ask for a quote and a sample. The privacy page matches the code: the work stays in the browser; the form keeps name, email, message, consent time, ref and page in Cloudflare KV (no IP); visits are daily totals by known source with no cookie or IP; unreadable leads expire after 90 days; the form shows the ref the deletion steps ask for. B2B apparel documents, not a regulated category. No em or en dashes in the HTML, JS, CSS or SVG. No cookies were set. Note for devops: Cloudflare injects its Web Analytics beacon and bot script into the page. CSP blocks both today, so the privacy page stays true, but if CSP is loosened that page needs updating or the injection turned off. Not a check against any specific privacy law.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:15:34.739Z",
-      "agent": "ops",
-      "action": "Blocked: Business queue: nothing due for this session (research_prospects already claimed by another session until 20:14 UTC; approve_offer waits for the owner)",
-      "ventureId": null,
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-23T17:15:34.688Z",
-      "agent": "ceo",
-      "action": "Pods: keep tech-pack (Mahi) and work-order (Riya) in validated, both tools are live at their subdomains, so run engineer, QA, security and legal on the live URLs to start the 14 day tests; 3rd pod stays empty until Research screens new ideas (only 2 open)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1555
+  "logTotal": 1563
 }
