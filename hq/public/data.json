@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T20:24:19.229Z",
+  "builtAt": "2026-12-26T20:26:33.161Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries so far), no answered decision left to carry out, no owner reject comments; 0 open ideas so Research screens a fresh batch this cycle",
-      "since": "2026-12-26T20:13:57.361Z",
+      "since": "2026-12-26T20:26:22.793Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 20:15 UTC: health ok, no platform-alert, watchdog ran 20:04 UTC success, no owner-chat issue open, no owner comments on decided issues, 160 tests pass; 2 demand tests running (tech-pack, work-order, end 6 Jan), 0 open ideas, 0 pods staffed",
-      "since": "2026-12-26T20:13:57.111Z",
+      "state": "idle",
+      "task": "Close the day 21:30 UTC: tests pass, tech-pack and work-order growth passes live and QA passed, 11 niches screened 0 passed, agents idle",
+      "since": "2026-12-26T20:26:24.290Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.111Z",
-        "action": "Standup 20:15 UTC: health ok, no platform-alert, watchdog ran 20:04 UTC success, no owner-chat issue open, no owner comments on decided issues, 160 tests pass; 2 demand tests running (tech-pack, work-order, end 6 Jan), 0 open ideas, 0 pods staffed"
+        "at": "2026-12-26T20:26:24.248Z",
+        "action": "Close the day 21:30 UTC: tests pass, tech-pack and work-order growth passes live and QA passed, 11 niches screened 0 passed, agents idle"
       },
-      "actions": 417
+      "actions": 419
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 11 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026, Firecrawl search jobs 01a2b400-b996-7097-b90e-1f1d5a50dbe5 UK, 01a2b400-bd7f-7038-a7d3-9a4664ab1f50 India, 01a2b401-57c2-7789-8eaa-cae69befed13 and 01a2b401-5bbf-72ba-a112-770671664fc2 US), 0 passed at page one or the free tool check, so no volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, audio to sheet music: a paid product clears price (Songscription Plus USD 9.99 a month, free plan only 30 seconds a song, songscription.ai/pricing) and WebSearch page one is weak (windowsreport.com listicles x3, musescore.org forum x2, arxiv, a Google Doc, github, npm, App Store), but Firecrawl page one has free tools that do the job end to end: MuScriptor, free and open source, mp3 to MIDI, sheet music PDF and tabs (muscriptor.kyutai.org) and convert.town/audio-to-sheet-music (free in browser, PDF or MusicXML), plus Klangio and Melody Scanner free tries; fails freeGap, and a transcription model is a heavy build. CIS deduction statements (UK): cis calculator page one is 10 of 10 free calculators (hartshaw.co.uk, tradecalcs.co.uk, paycis.co.uk/cis-calculator, invo.digital and others), the statement term is held by gov.uk and vendor help pages (FreeAgent, Sage, BrightPay, Clear Books, Zoho), and PayCIS is free up to 5 subcontractors with statements and HMRC returns (paycis.co.uk/pricing, Standard GBP 19 a month), fails freeGap. UPSC mains answer evaluation (India): page one is small AI evaluators, but SuperKalam gives 3 free AI evaluations a month (superkalam.com/upsc-mains-evaluation) and Prepp 2 free (evaluation.prepp.in), fails freeGap. Used car Buyers Guide (US): the FTC fillable Buyers Guide holds page one (ftc.gov/business-guidance/resources/buyers-guide-fillable-form), free gap closed. Real estate CMA (US): page one is template pages (process.st x6, clickup, template.net, paperform, hubspot, zillow), but comps come from MLS data we cannot get and MLS systems include CMA tools, fails. Startup financial model template: free templates from hubspot.com, smartsheet.com, slidebean.com, fullstack.com.au hold page one, fails. CLRA contract labour registers (India): page one is weak (scribd x2, labour.delhi.gov.in, deskera blog, deccanlawhouse) but calcguru.in gives free Excel registers under the Code on Wages Rules 2026 and keka.com free forms, and it overlaps the failed Factories Act registers screen, fails. Vendor or directory held page one, fails ap-company-7: museum collection management (capterra x2, g2 x3, sourceforge x3, slashdot, getapp, fitgap), club membership dues (wildapricot x4, memberclicks x2, softr, slashdot x2, softwareadvice, getapp, joinit), dog training business software (sourceforge x6, slashdot x3, gingrapp x3, pocketsuite x2, honeybook, propetware), referee assigning software (arbiter, assignr x2, refassist, zebraweb, gotsport, refereeschedule; also youth sports, a children flag). Pattern unchanged: where page one is weak, a free tool already does the job.",
-      "since": "2026-12-26T20:18:54.996Z",
+      "since": "2026-12-26T20:26:24.032Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "D1 site_counts 23 to 26 Dec at 20:16 UTC: tech-pack 136 home, 157 views, 10 google-referred, 0 enquiries; work-order 181 home, 219 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 18:17",
-      "since": "2026-12-26T20:13:57.237Z",
+      "since": "2026-12-26T20:26:22.860Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URLs 200: hq, hq/business, tech-pack, work-order (20:13 UTC); watchdog.js only flags HQ books behind this session's own new lines",
-      "since": "2026-12-26T20:13:57.160Z",
+      "since": "2026-12-26T20:26:22.951Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan of tracked files (key, token and private key patterns): none found",
-      "since": "2026-12-26T20:13:57.200Z",
+      "since": "2026-12-26T20:26:24.121Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No enquiries on either demand test (D1 counts 0), nothing to answer",
-      "since": "2026-12-26T20:13:57.317Z",
+      "since": "2026-12-26T20:26:24.208Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed so far: Rs 0 (ledger empty, no payments taken; no exchange rate recorded today since nothing to convert)",
-      "since": "2026-12-26T20:13:57.275Z",
+      "since": "2026-12-26T20:26:23.043Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors.",
-      "since": "2026-12-26T20:23:03.118Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T20:26:23.694Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T20:23:03.118Z",
         "action": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors."
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims.",
-      "since": "2026-12-26T20:24:18.284Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T20:26:23.794Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T20:24:18.284Z",
         "action": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims."
@@ -4281,6 +4281,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T20:26:24.248Z",
+      "agent": "ops",
+      "action": "Close the day 21:30 UTC: tests pass, tech-pack and work-order growth passes live and QA passed, 11 niches screened 0 passed, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T20:26:22.723Z",
+      "agent": "ops",
+      "action": "Business queue: D1 virtual-company-business reached, claim returned no due task, nothing to do",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T20:24:18.284Z",
       "agent": "lead-work-order",
       "action": "After signing and after the PDF, the single enquiry link is now two one-tap choices (Customer signs from home, Sending jobs to my team) that jump to the form, write the pick into the message box without overwriting typed words, and focus the name box, so an enquiry needs only name, email and the consent tick. Tested locally at 390/820/1440: one line per button, no sideways scroll, 0 console errors. No price, no claims.",
@@ -4825,21 +4839,7 @@
       "action": "D1 site_counts 23 to 26 Dec at 17:15 UTC: work-order 179 home views, 8 template views, 5 signed, 0 enquiries; tech-pack 134 home views, 6 guide, 3 example, 2 jeans views, 0 enquiries (includes our QA checks)",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:12:33.930Z",
-      "agent": "devops",
-      "action": "Lights on 17:12 UTC: HQ, HQ business, tech-pack, work-order and /work-order-examples/ all return 200; watchdog ran 17:03 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:12:33.886Z",
-      "agent": "security",
-      "action": "Secret scan 17:13 UTC at 66a971c: no real key patterns (ghp_, github_pat_, sk_live, sk_test, rzp_, AKIA, xox, private key, vercel_) in tracked files; matches are earlier scan reports",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1877
+  "logTotal": 1879
 }
