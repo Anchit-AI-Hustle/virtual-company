@@ -1,6 +1,6 @@
 {
   "role": "design",
-  "passed": true,
-  "at": "2026-12-26T04:25:04.818Z",
-  "notes": "Commit 247c286 (home title, meta description, og tags, new FAQ 'Is this a tech pack template?') cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/tech-pack/ locally and opened with Playwright at 390, 820 and 1440 px. No page-level horizontal overflow at any width (the colourway table scrolls inside its own box, as before). New dt/dd use the same 16px/700 question and grey answer style as the other FAQ entries, answer text contrast 7.5:1, FAQ links 5.99:1, every FAQ link reached by Tab with the 3px focus outline. Zero console errors or failed requests. Copy is accurate: the starter menu really offers T-shirt, Hoodie and Trousers and the PDF save exists; no over-promise, no dashes. Title 55 characters, reads naturally."
+  "passed": false,
+  "at": "2026-12-26T07:20:43.550Z",
+  "notes": "Branch lead-tp-hoodie at fe427f1, rendered locally from the built hq/public/_sites/tech-pack with Playwright at 390, 820 and 1440 px. Pass on: no horizontal overflow at any width (scrollWidth equals viewport; tables sit in scroll regions), nothing cut off or overlapping, zero console errors, link colour #B4371F on white about 6.4:1 and on the CTA tint about 5.4:1, focus-visible 3px blue outline, layout matches /tech-pack-example/, and the new links from the home FAQ and /tech-pack-example/ read as inline sentence links. Fail on one thing: the 'What is in this example' list near the top of /hoodie-tech-pack/ is a stacked list of six links. Each link is 17 px tall on a 24 px row with no gap (41 px when it wraps at 390 px), below the 44 px minimum with spacing. Fix: give that list's links display:block, min-height 44px, a line-height that centres the text and a small gap between rows (the same pattern as work-order's .more-guides a), then rebuild the sites. The older /tech-pack-example/ list has the same flaw and should get the same fix."
 }

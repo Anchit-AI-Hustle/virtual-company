@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T07:20:42.828Z",
+  "builtAt": "2026-12-26T07:21:02.686Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -573,7 +573,7 @@
       "reviews": {
         "product": null,
         "engineer": true,
-        "design": true,
+        "design": false,
         "security": true,
         "legal": true
       },
@@ -1394,7 +1394,7 @@
       "reviews": {
         "product": null,
         "engineer": true,
-        "design": false,
+        "design": true,
         "security": true,
         "legal": true
       },
@@ -1822,15 +1822,15 @@
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
       "state": "done",
-      "task": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review",
-      "since": "2026-12-26T04:25:04.935Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "task": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass",
+      "since": "2026-12-26T07:20:43.635Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T04:25:04.935Z",
-        "action": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review"
+        "at": "2026-12-26T07:20:43.635Z",
+        "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass"
       },
-      "actions": 9
+      "actions": 13
     },
     {
       "id": "engineer",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T07:20:43.635Z",
+        "agent": "design",
+        "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass"
+      },
+      {
+        "at": "2026-12-26T07:20:43.550Z",
+        "agent": "design",
+        "action": "Failed the design review: Branch lead-tp-hoodie at fe427f1, rendered locally from the built hq/public/_sites/tech-pack with Playwright at 390, 820 and 1440 px. Pass on: no horizontal overflow at any width (scrollWidth equals viewport; tables sit in scroll regions), nothing cut off or overlapping, zero console errors, link colour #B4371F on white about 6.4:1 and on the CTA tint about 5.4:1, focus-visible 3px blue outline, layout matches /tech-pack-example/, and the new links from the home FAQ and /tech-pack-example/ read as inline sentence links. Fail on one thing: the 'What is in this example' list near the top of /hoodie-tech-pack/ is a stacked list of six links. Each link is 17 px tall on a 24 px row with no gap (41 px when it wraps at 390 px), below the 44 px minimum with spacing. Fix: give that list's links display:block, min-height 44px, a line-height that centres the text and a small gap between rows (the same pattern as work-order's .more-guides a), then rebuild the sites. The older /tech-pack-example/ list has the same flaw and should get the same fix."
+      },
+      {
+        "at": "2026-12-26T07:20:43.503Z",
+        "agent": "design",
+        "action": "Started: Design review: tech-pack /hoodie-tech-pack/ (fe427f1) and work-order More guides (fdfd9e8)"
+      },
+      {
         "at": "2026-12-26T07:20:36.836Z",
         "agent": "engineer",
         "action": "Reviewed lead-tp-hoodie: pass"
@@ -3328,6 +3343,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T07:20:43.590Z",
+        "agent": "design",
+        "action": "Passed the design review: Branch lead-wo-guide-links at fdfd9e8, rendered locally from the built hq/public/_sites/work-order with Playwright at 390, 820 and 1440 px on the home page, /work-order-template/, /how-to-write-a-work-order/ and /work-order-vs-invoice/. The More guides and Guides blocks: each link is display:block, at least 44 px tall (68 px when it wraps at 390 px) with a 4 px gap. No horizontal overflow and nothing cut off or overlapping at any width. Zero console errors. Link #1B3A8C on #D9DEE8 is about 8:1. The orange focus-visible outline is clearly visible. The blue top rule and heading match the venture's existing type and colours. Each page links to the other three and not to itself, and the home block lines up with the 900 px content column."
+      },
+      {
         "at": "2026-12-26T07:20:36.945Z",
         "agent": "engineer",
         "action": "Reviewed lead-wo-guide-links: pass"
@@ -3570,6 +3590,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T07:20:43.635Z",
+      "agent": "design",
+      "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:43.590Z",
+      "agent": "design",
+      "action": "Passed the design review: Branch lead-wo-guide-links at fdfd9e8, rendered locally from the built hq/public/_sites/work-order with Playwright at 390, 820 and 1440 px on the home page, /work-order-template/, /how-to-write-a-work-order/ and /work-order-vs-invoice/. The More guides and Guides blocks: each link is display:block, at least 44 px tall (68 px when it wraps at 390 px) with a 4 px gap. No horizontal overflow and nothing cut off or overlapping at any width. Zero console errors. Link #1B3A8C on #D9DEE8 is about 8:1. The orange focus-visible outline is clearly visible. The blue top rule and heading match the venture's existing type and colours. Each page links to the other three and not to itself, and the home block lines up with the 900 px content column.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:43.550Z",
+      "agent": "design",
+      "action": "Failed the design review: Branch lead-tp-hoodie at fe427f1, rendered locally from the built hq/public/_sites/tech-pack with Playwright at 390, 820 and 1440 px. Pass on: no horizontal overflow at any width (scrollWidth equals viewport; tables sit in scroll regions), nothing cut off or overlapping, zero console errors, link colour #B4371F on white about 6.4:1 and on the CTA tint about 5.4:1, focus-visible 3px blue outline, layout matches /tech-pack-example/, and the new links from the home FAQ and /tech-pack-example/ read as inline sentence links. Fail on one thing: the 'What is in this example' list near the top of /hoodie-tech-pack/ is a stacked list of six links. Each link is 17 px tall on a 24 px row with no gap (41 px when it wraps at 390 px), below the 44 px minimum with spacing. Fix: give that list's links display:block, min-height 44px, a line-height that centres the text and a small gap between rows (the same pattern as work-order's .more-guides a), then rebuild the sites. The older /tech-pack-example/ list has the same flaw and should get the same fix.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:43.503Z",
+      "agent": "design",
+      "action": "Started: Design review: tech-pack /hoodie-tech-pack/ (fe427f1) and work-order More guides (fdfd9e8)",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T07:20:36.945Z",
       "agent": "engineer",
@@ -4101,35 +4149,7 @@
       "action": "Support checked: no customer messages and no enquiries on tech-pack or work-order",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:21:50.330Z",
-      "agent": "data",
-      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries. Direct views include our own checks, so Google visits are the honest signal",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:18:41.158Z",
-      "agent": "research",
-      "action": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests addcd69a-7dd4-4754-995c-6f9ca5eb6c2b US 26 terms and 499f455e-5236-4a75-ba08-2bb2ed11c87c India 15 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, turf booking software (India): page one is weak (apps.apple.com/us/app/-/id6745404313, dayschedule.com forum post, slotturf.pages.dev, z3connectwebsite.pages.dev, mwm.ai, two issuu pages, about 6 of 10), but the big terms are player intent (turf booking 4,400, turf booking app 1,900, turf booking near me 720) served by consumer apps, while owner buyer terms are tiny (turf booking software null, turf management software 20, sports venue booking software 10, box cricket booking software null), fails volume. CAM reconciliation (US): page one about 6 of 10 weak (guideflow.com, gitnux.org, wifitalents.com, worldmetrics.org listicles, widergy.com spam) beside stratafolio.com and Oracle docs, but cam reconciliation is 880 and mostly informational, cam reconciliation software 40, template 40, fails volume. Crop planning for market farms: page one 10 of 10 weak (permies.com, code.google.com/p/cropplanning, ibiblio mailing lists, scribd, slideshare) but crop planning software 40, crop planner 40, market garden planner 30, fails volume. CSA farm share software: weak page one (taskade, hobbyfarms, cornell, github) beside Farmigo and CSAware, csa software 110, fails volume. Headstone design software: listicle spam page one (gitnux, zipdo, wifitalents) but 40 a month, design your own headstone 210 is consumer intent, fails volume. RUBS utility billing (US): SaaS blogs (tenantcloud, butterflymx, mrisoftware) plus biggerpockets forum, rubs billing 140, rubs calculator 70, fails volume and page one. Free tools close the gap: pay stub generator 27,100 (free at shopify.com/tools/pay-stub-generator, waveapps.com/tools/pay-stub-generator, wix.com/tools/pay-stub-generator), marriage biodata maker India 22,200 (free at ap7am.com/tools/marriage-biodata, astroyogi.com/marriage-biodata-maker, instaastro.com/marriage-biodata), kundli software India 8,100 (free astrosage.com/kundli/kundlisoftware.asp and App Store apps). Vendors or directories hold page one (0 to 2 of 10 weak) and volume is small: parking management software India (Capterra India, IndiaMART, Slashdot; 1,600 but spiky, 90 to 5,400), portable toilet rental software (mcsrentalsoftware, servicecore, point-of-rental; 70), submeter billing (GetApp, Capterra, MRI; 10), bike rental software (Capterra, Booqable, SourceForge; 50), hotel housekeeping software (Mews, Cloudbeds, hoteltechreport; 50), translation agency software (Slashdot, G2, Capterra; translation management software 70). Pattern unchanged: weak page ones go with tiny buyer volume, and big volume goes with free tools or consumer intent",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:17:35.931Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch of about 15 niches cheapest check first (ap-company-8): turf booking software (India), parking management software (India), marriage biodata maker (India), kundli software for astrologers (India), CAM reconciliation (US), pay stub generator (US), headstone design software (US), portable toilet rental software (US), submeter billing, RUBS utility billing (US), bike rental software, crop planning software (US), CSA farm share software (US), hotel housekeeping software, translation agency software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T02:17:30.159Z",
-      "agent": "lead-work-order",
-      "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1617
+  "logTotal": 1621
 }
