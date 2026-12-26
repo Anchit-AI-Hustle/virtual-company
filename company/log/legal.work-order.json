@@ -68,5 +68,26 @@
     "action": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T12:27:35.161Z",
+    "agent": "legal",
+    "action": "Started: Legal review of construction work order template page",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T12:28:19.703Z",
+    "agent": "legal",
+    "action": "Passed the legal review: Construction work order template page (/construction-work-order-template/) live 200: header labels it a free 14 day test until 6 Jan 2027, footer says it is a test; no price, payment or waitlist claim; explicit not-legal-advice line on change orders and no guarantee the layout meets any contract or local rule; no lien claims. Sources checked live: Levelset (paraphrase of one page work order, specs, timeframe, price is fair), Method (fields listed match its page; competitors named only as cited sources, no logos or copied text), VT Pressbooks ch14 CC BY-NC-SA (change order definition, add/delete/change details, no payment without signed change order match, attributed). Example labelled made-up; no reviews or user counts. Product claims (job address, start, done by, numbering, tax, signature, PDF, localStorage only) match the app; limits stated. Privacy link in footer, /privacy/ 200. No em or en dashes.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T12:28:19.751Z",
+    "agent": "legal",
+    "action": "Legal pass on construction work order template page",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

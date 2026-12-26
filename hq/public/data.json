@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:27:01.691Z",
+  "builtAt": "2026-12-26T12:28:33.355Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1992,16 +1992,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)",
-      "since": "2026-12-26T09:32:12.179Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Legal pass on construction work order template page",
+      "since": "2026-12-26T12:28:19.751Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T09:31:45.344Z",
-        "action": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)"
+        "at": "2026-12-26T12:28:19.751Z",
+        "action": "Legal pass on construction work order template page"
       },
-      "actions": 52
+      "actions": 55
     },
     {
       "id": "people",
@@ -3523,6 +3523,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T12:28:19.751Z",
+        "agent": "legal",
+        "action": "Legal pass on construction work order template page"
+      },
+      {
+        "at": "2026-12-26T12:28:19.703Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Construction work order template page (/construction-work-order-template/) live 200: header labels it a free 14 day test until 6 Jan 2027, footer says it is a test; no price, payment or waitlist claim; explicit not-legal-advice line on change orders and no guarantee the layout meets any contract or local rule; no lien claims. Sources checked live: Levelset (paraphrase of one page work order, specs, timeframe, price is fair), Method (fields listed match its page; competitors named only as cited sources, no logos or copied text), VT Pressbooks ch14 CC BY-NC-SA (change order definition, add/delete/change details, no payment without signed change order match, attributed). Example labelled made-up; no reviews or user counts. Product claims (job address, start, done by, numbering, tax, signature, PDF, localStorage only) match the app; limits stated. Privacy link in footer, /privacy/ 200. No em or en dashes."
+      },
+      {
+        "at": "2026-12-26T12:27:35.161Z",
+        "agent": "legal",
+        "action": "Started: Legal review of construction work order template page"
+      },
+      {
         "at": "2026-12-26T12:26:43.534Z",
         "agent": "security",
         "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)"
@@ -4010,6 +4025,27 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T12:28:19.751Z",
+      "agent": "legal",
+      "action": "Legal pass on construction work order template page",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:28:19.703Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Construction work order template page (/construction-work-order-template/) live 200: header labels it a free 14 day test until 6 Jan 2027, footer says it is a test; no price, payment or waitlist claim; explicit not-legal-advice line on change orders and no guarantee the layout meets any contract or local rule; no lien claims. Sources checked live: Levelset (paraphrase of one page work order, specs, timeframe, price is fair), Method (fields listed match its page; competitors named only as cited sources, no logos or copied text), VT Pressbooks ch14 CC BY-NC-SA (change order definition, add/delete/change details, no payment without signed change order match, attributed). Example labelled made-up; no reviews or user counts. Product claims (job address, start, done by, numbering, tax, signature, PDF, localStorage only) match the app; limits stated. Privacy link in footer, /privacy/ 200. No em or en dashes.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:27:35.161Z",
+      "agent": "legal",
+      "action": "Started: Legal review of construction work order template page",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T12:26:43.534Z",
       "agent": "security",
@@ -4548,28 +4584,7 @@
       "action": "Passed the qa review: Live /maintenance-work-order-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea work at all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it; home page loads. Nits: footnote links are 16px tall (inline, exempt); gofmx.com source returns 403 to automated fetch (bot wall, likely fine for people).",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:22:33.565Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live /blank-tech-pack-template/: qa-check PASS, HTTP 200, 0 product console errors and no sideways scroll at 390/820/1440. Wide tables scroll inside keyboard-focusable wrappers, no overlap. Print media gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no text/menu/footer. Keyboard: skip link, all links and table wrappers reachable. No price, no dashes. All 14 outbound and internal links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link back; cover Summary box bottom border renders uneven in print.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:22:00.352Z",
-      "agent": "engineer",
-      "action": "Code review: work-order maintenance work order template (43fa8cb) pass. Static HTML, links and anchors resolve, no dashes, no secrets.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:56.166Z",
-      "agent": "engineer",
-      "action": "Code review: tech-pack blank template (7d05abe) pass, work-order maintenance template (43fa8cb) pass. Static HTML/CSS only, links and anchors resolve, no dashes, no secrets.",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1752
+  "logTotal": 1755
 }
