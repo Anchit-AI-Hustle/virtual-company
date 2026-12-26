@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T10:12:48.312Z",
+  "builtAt": "2026-12-26T10:13:39.112Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 10:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 10:02 UTC, npm run check 160 pass; no owner-chat issue, no reject comments on decided issues; HQ and all 16 test site pages return 200",
-      "since": "2026-12-26T10:12:47.695Z",
+      "task": "Business queue checked in D1 10:20 UTC: nothing due for this session",
+      "since": "2026-12-26T10:13:38.430Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T10:12:47.695Z",
-        "action": "Standup 10:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 10:02 UTC, npm run check 160 pass; no owner-chat issue, no reject comments on decided issues; HQ and all 16 test site pages return 200"
+        "at": "2026-12-26T10:13:38.430Z",
+        "action": "Business queue checked in D1 10:20 UTC: nothing due for this session"
       },
-      "actions": 386
+      "actions": 387
     },
     {
       "id": "research",
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Counts: no live product with traffic counters yet; tech-pack and work-order are free tests with no stored counts in the repo, so nothing to verify",
-      "since": "2026-12-26T09:32:11.655Z",
+      "state": "done",
+      "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 150 page views (10 from Google), 0 enquiries; work-order 190 page views (8 from Google), 5 signed work orders, 0 enquiries",
+      "since": "2026-12-26T10:13:38.319Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:13:31.654Z",
-        "action": "Counts: no live product with traffic counters yet; tech-pack and work-order are free tests with no stored counts in the repo, so nothing to verify"
+        "at": "2026-12-26T10:13:38.319Z",
+        "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 150 page views (10 from Google), 0 enquiries; work-order 190 page views (8 from Google), 5 signed work orders, 0 enquiries"
       },
-      "actions": 32
+      "actions": 33
     },
     {
       "id": "sizing",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/",
-      "since": "2026-12-26T09:32:11.953Z",
+      "state": "done",
+      "task": "Secret scan 10:20 UTC: no key patterns in tracked files",
+      "since": "2026-12-26T10:13:38.277Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T09:31:45.300Z",
-        "action": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/"
+        "at": "2026-12-26T10:13:38.277Z",
+        "action": "Secret scan 10:20 UTC: no key patterns in tracked files"
       },
-      "actions": 174
+      "actions": 175
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No customer messages for tech-pack or work-order (no open support issues)",
-      "since": "2026-12-26T09:32:12.087Z",
+      "state": "done",
+      "task": "No customer messages: 0 enquiries on either test site",
+      "since": "2026-12-26T10:13:38.390Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:13:31.686Z",
-        "action": "No customer messages for tech-pack or work-order (no open support issues)"
+        "at": "2026-12-26T10:13:38.390Z",
+        "action": "No customer messages: 0 enquiries on either test site"
       },
-      "actions": 41
+      "actions": 42
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)",
-      "since": "2026-12-26T09:32:12.130Z",
+      "state": "done",
+      "task": "Confirmed revenue Rs 0: no paid product and no payments recorded in the ledger",
+      "since": "2026-12-26T10:13:38.354Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T09:13:13.337Z",
-        "action": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)"
+        "at": "2026-12-26T10:13:38.354Z",
+        "action": "Confirmed revenue Rs 0: no paid product and no payments recorded in the ledger"
       },
-      "actions": 77
+      "actions": 78
     },
     {
       "id": "legal",
@@ -3921,6 +3921,41 @@
   },
   "log": [
     {
+      "at": "2026-12-26T10:13:38.430Z",
+      "agent": "ops",
+      "action": "Business queue checked in D1 10:20 UTC: nothing due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:13:38.390Z",
+      "agent": "support",
+      "action": "No customer messages: 0 enquiries on either test site",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:13:38.354Z",
+      "agent": "finance",
+      "action": "Confirmed revenue Rs 0: no paid product and no payments recorded in the ledger",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:13:38.319Z",
+      "agent": "data",
+      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 150 page views (10 from Google), 0 enquiries; work-order 190 page views (8 from Google), 5 signed work orders, 0 enquiries",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:13:38.277Z",
+      "agent": "security",
+      "action": "Secret scan 10:20 UTC: no key patterns in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T10:12:47.731Z",
       "agent": "devops",
       "action": "All live URLs return 200: HQ, work-order (7 pages), tech-pack (9 pages)",
@@ -4444,42 +4479,7 @@
       "action": "Pods reported: tech-pack added /hoodie-tech-pack/ and fixed contents-list tap targets, work-order rebuilt its lost guide cross-links; both released and QA passed live",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:33:12.012Z",
-      "agent": "lead-work-order",
-      "action": "More guides cross-links live on all guide pages and home of https://work-order.anchit-tandon.com after engineer, design, legal and live QA passed",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:33:11.975Z",
-      "agent": "lead-tech-pack",
-      "action": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:33:11.931Z",
-      "agent": "devops",
-      "action": "Released c403717: tech-pack /hoodie-tech-pack/ and work-order More guides blocks live (Cloudflare Workers build, both 200); QA passed both live at 390, 820, 1440 with 0 console errors",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:32:38.772Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:32:38.735Z",
-      "agent": "qa",
-      "action": "Live QA of work-order: home and 3 guide pages pass at 390/820/1440 px, 0 product console errors, every link in the new More guides blocks returns 200, builder loads",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1716
+  "logTotal": 1721
 }
