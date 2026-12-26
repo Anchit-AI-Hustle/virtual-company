@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T21:19:32.703Z",
+  "builtAt": "2026-12-26T21:19:54.100Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1708,15 +1708,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries so far), no answered decision left to carry out, no owner reject comments; 0 open ideas so Research screens a fresh batch this cycle",
-      "since": "2026-12-26T20:26:22.793Z",
+      "task": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries each so far; work-order has 5 signed work orders, tech-pack 0 saved PDFs), no answered decision left to carry out, no owner reject comments; Meera screened 10 more niches, 0 passed (trade software terms sit at 10 to 50 searches a month), so the third pod stays empty",
+      "since": "2026-12-26T21:19:40.870Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.361Z",
-        "action": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries so far), no answered decision left to carry out, no owner reject comments; 0 open ideas so Research screens a fresh batch this cycle"
+        "at": "2026-12-26T21:19:40.783Z",
+        "action": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries each so far; work-order has 5 signed work orders, tech-pack 0 saved PDFs), no answered decision left to carry out, no owner reject comments; Meera screened 10 more niches, 0 passed (trade software terms sit at 10 to 50 searches a month), so the third pod stays empty"
       },
-      "actions": 252
+      "actions": 253
     },
     {
       "id": "ops",
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 21:16 UTC: health ok, watchdog 21:04 and 21:13 UTC success, CI green, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered decision waiting, 160 tests pass; 2 demand tests running (tech-pack Mahi, work-order Riya, end 6 Jan), 0 open ideas, third pod empty",
-      "since": "2026-12-26T21:14:23.711Z",
+      "task": "Close the day 21:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, agents idle",
+      "since": "2026-12-26T21:19:41.895Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T21:14:23.711Z",
-        "action": "Standup 21:16 UTC: health ok, watchdog 21:04 and 21:13 UTC success, CI green, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered decision waiting, 160 tests pass; 2 demand tests running (tech-pack Mahi, work-order Riya, end 6 Jan), 0 open ideas, third pod empty"
+        "at": "2026-12-26T21:19:41.895Z",
+        "action": "Close the day 21:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, agents idle"
       },
-      "actions": 421
+      "actions": 423
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 10 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests 7bdaf589-59f5-4420-880d-aa7054f6425b India 23 terms and 329d5fc5-22bb-4854-a92e-e0d86c8a53e2 US 22 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, plot booking and plot layout software for Indian land developers: page one is weak on both terms (m.indiamart.com listings x3, propwise-five.vercel.app, realeztate-marketing.pages.dev, slideshare x2, producthunt; plotex.pages.dev blog x3, fiverr x2, a jsdelivr readme, id.land blogs, about 7 to 8 of 10) and no free tool does it end to end, but developer buyer volume fails: plot management software 30, plot layout software 10, plotting software 50, land plotting software 10, plot booking software, real estate plot booking software, colony layout software and plot inventory software null; plot layout 1,000 is generic drawing intent, not developer software. Failed page one or free tool: makeup artist booking software (vagaro.com holds 6 of top 10), padel court booking software (cal.com blog in 8 languages, Playtomic, SuperSaaS, Koalendar), asphalt paving estimating (sourceforge, slashdot, g2, hcss, houzz, 2 to 3 weak), CCTV quotation India (free vyaparapp.in/quotation-formats/z/cctv does the quote, rest indiamart), spray foam estimating (free board foot and set calculators on page one: tigerfoam.com/technical/estimating, datadrivenaec.com/tools/spray-foam-coverage-calculator, calculator.academy), homestay software India (capterra.in, goodfirms, hotelogix, indiamart). Failed volume after weak or mixed page one: homestay software 10 and homestay management software 10 (IN), lift AMC software and elevator AMC software null, elevator maintenance software 10 (IN and US), cctv quotation 320 and format 260 (IN), gutter estimating software 30 and gutter estimate template 70 (US; gutter estimate 390 and gutter calculator 480 are homeowner intent), epoxy flooring estimating software null and epoxy flooring estimate 20, spray foam estimating software 10 (spray foam calculator 720 is served free), padel booking software 10, makeup artist software 10, asphalt estimating software 30, paving estimating software 20. Pattern holds: trade and developer software terms in these niches sit at 10 to 50 a month.",
-      "since": "2026-12-26T21:18:28.996Z",
+      "since": "2026-12-26T21:19:40.970Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1766,7 +1766,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "D1 site_counts 23 to 26 Dec at 20:16 UTC: tech-pack 136 home, 157 views, 10 google-referred, 0 enquiries; work-order 181 home, 219 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 18:17",
-      "since": "2026-12-26T20:26:22.860Z",
+      "since": "2026-12-26T21:19:41.016Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-26T18:19:59.383Z",
+      "since": "2026-12-26T21:19:41.078Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-26T18:19:59.102Z",
+      "since": "2026-12-26T21:19:41.126Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1823,7 +1823,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "since": "2026-12-26T18:19:57.273Z",
+      "since": "2026-12-26T21:19:41.174Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1842,7 +1842,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "since": "2026-12-26T18:19:57.390Z",
+      "since": "2026-12-26T21:19:41.234Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1861,7 +1861,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow",
-      "since": "2026-12-26T18:19:59.152Z",
+      "since": "2026-12-26T21:19:41.288Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1879,15 +1879,15 @@
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
       "state": "idle",
-      "task": "Live URLs 200: hq, hq/business, tech-pack, work-order (20:13 UTC); watchdog.js only flags HQ books behind this session's own new lines",
-      "since": "2026-12-26T20:26:22.951Z",
+      "task": "Live check 21:20 UTC: tech-pack, work-order and HQ return 200; watchdog 21:13 UTC success",
+      "since": "2026-12-26T21:19:41.340Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.160Z",
-        "action": "Live URLs 200: hq, hq/business, tech-pack, work-order (20:13 UTC); watchdog.js only flags HQ books behind this session's own new lines"
+        "at": "2026-12-26T21:19:40.657Z",
+        "action": "Live check 21:20 UTC: tech-pack, work-order and HQ return 200; watchdog 21:13 UTC success"
       },
-      "actions": 153
+      "actions": 154
     },
     {
       "id": "security",
@@ -1899,7 +1899,7 @@
       "charter": "agents/security.md",
       "state": "idle",
       "task": "Secret scan of tracked files (key, token and private key patterns): none found",
-      "since": "2026-12-26T20:26:24.121Z",
+      "since": "2026-12-26T21:19:41.390Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-26T18:19:57.503Z",
+      "since": "2026-12-26T21:19:41.441Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-26T18:19:59.267Z",
+      "since": "2026-12-26T21:19:41.496Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1956,7 +1956,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "No enquiries on either demand test (D1 counts 0), nothing to answer",
-      "since": "2026-12-26T20:26:24.208Z",
+      "since": "2026-12-26T21:19:41.543Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1975,7 +1975,7 @@
       "charter": "agents/finance.md",
       "state": "idle",
       "task": "Revenue confirmed so far: Rs 0 (ledger empty, no payments taken; no exchange rate recorded today since nothing to convert)",
-      "since": "2026-12-26T20:26:23.043Z",
+      "since": "2026-12-26T21:19:41.595Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1994,7 +1994,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "since": "2026-12-26T18:19:58.928Z",
+      "since": "2026-12-26T21:19:41.653Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-26T18:19:59.045Z",
+      "since": "2026-12-26T21:19:41.707Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06.",
-      "since": "2026-12-26T21:16:05.523Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T21:19:41.768Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T21:16:05.523Z",
         "action": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06."
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed.",
-      "since": "2026-12-26T21:16:12.530Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T21:19:41.830Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T21:16:12.530Z",
         "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed."
@@ -4301,6 +4301,34 @@
   },
   "log": [
     {
+      "at": "2026-12-26T21:19:41.895Z",
+      "agent": "ops",
+      "action": "Close the day 21:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T21:19:40.783Z",
+      "agent": "ceo",
+      "action": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries each so far; work-order has 5 signed work orders, tech-pack 0 saved PDFs), no answered decision left to carry out, no owner reject comments; Meera screened 10 more niches, 0 passed (trade software terms sit at 10 to 50 searches a month), so the third pod stays empty",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T21:19:40.718Z",
+      "agent": "ops",
+      "action": "Business queue 21:30 UTC: D1 virtual-company-business reached, claim returned no due task",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T21:19:40.657Z",
+      "agent": "devops",
+      "action": "Live check 21:20 UTC: tech-pack, work-order and HQ return 200; watchdog 21:13 UTC success",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T21:18:28.996Z",
       "agent": "research",
       "action": "Screened 10 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests 7bdaf589-59f5-4420-880d-aa7054f6425b India 23 terms and 329d5fc5-22bb-4854-a92e-e0d86c8a53e2 US 22 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, plot booking and plot layout software for Indian land developers: page one is weak on both terms (m.indiamart.com listings x3, propwise-five.vercel.app, realeztate-marketing.pages.dev, slideshare x2, producthunt; plotex.pages.dev blog x3, fiverr x2, a jsdelivr readme, id.land blogs, about 7 to 8 of 10) and no free tool does it end to end, but developer buyer volume fails: plot management software 30, plot layout software 10, plotting software 50, land plotting software 10, plot booking software, real estate plot booking software, colony layout software and plot inventory software null; plot layout 1,000 is generic drawing intent, not developer software. Failed page one or free tool: makeup artist booking software (vagaro.com holds 6 of top 10), padel court booking software (cal.com blog in 8 languages, Playtomic, SuperSaaS, Koalendar), asphalt paving estimating (sourceforge, slashdot, g2, hcss, houzz, 2 to 3 weak), CCTV quotation India (free vyaparapp.in/quotation-formats/z/cctv does the quote, rest indiamart), spray foam estimating (free board foot and set calculators on page one: tigerfoam.com/technical/estimating, datadrivenaec.com/tools/spray-foam-coverage-calculator, calculator.academy), homestay software India (capterra.in, goodfirms, hotelogix, indiamart). Failed volume after weak or mixed page one: homestay software 10 and homestay management software 10 (IN), lift AMC software and elevator AMC software null, elevator maintenance software 10 (IN and US), cctv quotation 320 and format 260 (IN), gutter estimating software 30 and gutter estimate template 70 (US; gutter estimate 390 and gutter calculator 480 are homeowner intent), epoxy flooring estimating software null and epoxy flooring estimate 20, spray foam estimating software 10 (spray foam calculator 720 is served free), padel booking software 10, makeup artist software 10, asphalt estimating software 30, paving estimating software 20. Pattern holds: trade and developer software terms in these niches sit at 10 to 50 a month.",
@@ -4831,35 +4859,7 @@
       "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)",
       "ventureId": "tech-pack",
       "kind": "blocked"
-    },
-    {
-      "at": "2026-12-26T17:18:05.929Z",
-      "agent": "lead-tech-pack",
-      "action": "PDF fix live (5f590e7): tool table values in the A4 print wrap only between words; Playwright on live: Overlock no longer split, long tokens still wrap inside the page, screen layout unchanged",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:17:07.886Z",
-      "agent": "lead-work-order",
-      "action": "Health pass: all 9 live pages 200, no sideways scroll at 390/820/1440, qa-check.js PASS with 0 product console errors (only the known Cloudflare beacon is blocked), every outbound source link resolves (FTC, CA leginfo and Adobe 403/404 only to bots, 200 via a normal fetch). No defect and no uncovered search term (repair order template is served by the auto repair page), so no page changes; corrected stale nextAction",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:16:40.362Z",
-      "agent": "lead-work-order",
-      "action": "Started: Health pass on the live test: crawl all 9 pages at 390/820/1440, check links and console errors, look for an uncovered buyer search term",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:16:28.988Z",
-      "agent": "research",
-      "action": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent and no venture was written. Closest miss, full and final settlement calculator (India): page one has several small single purpose sites (corridalegal.com/full-and-final-settlement-calculator, toolisky.com, ezhrm.in/tools/full-final-settlement-calculator, restaurantdaily.vercel.app/tools/fnf-settlement, salarybox.in) beside razorpay.com, zoho.com/in/payroll, pockethrms.com and zimyo.com, but at least four of those are free FnF calculators that already do the job end to end (ezhrm, zimyo.com/resources/calculators/full-final-calculator, toolisky, pazcare.com/full-and-final-settlement), and the paid value is payroll suites, fails freeGap. Vendor and directory held page one (0 to 2 of 10 weak), fails ap-company-7: email signature manager (g2.com x8, sourceforge x5, capterra, slashdot, exclaimer.com), sales territory mapping (caliper.com Maptitude x4, maptive.com, badgermapping.com, salesforce.com, pipedrive.com, copper.com, sourceforge, slashdot), computer repair shop software (capterra x9, softwareadvice, getapp x3, goodfirms), bulk ID card software India (indiamart x8, sourceforge x5, classonapp.com), manpower supply billing India (indiamart x7, indpayroll.com, clear.in, ramco.com; mybillbook.in free), testimonial collection tool (testimonial.to, senja.io, shapo.io, userpilot, g2, producthunt; free tiers), single line diagram software (etap.com x8, abb.com DOCweb, trace-software, getapp), beam calculator (strucalc, enercalc, clearcalcs, bentley, sourceforge, softpedia; SkyCiv has a free beam calculator), interview scorecard template (asana, rippling, indeed, clickup, smartsheet, paycor, bamboohr, greenhouse free templates), shelf price tag maker India (capterra.in x8, apps.shopify.com, zebra.com, indiamart). Free tools already do the job end to end: freight class calculator (fedex.com, shipstation.com, omnicalculator.com, estes-express.com, odfl.com, inchcalculator.com, schneider.com free), AQL inspection report (safetyculture.com library x10 free, process.st, mangoapps free templates), employee handbook builder (netchex.com free builder, shrm.org, paychex, airmason; also a Legal flag on policy wording), petty cash book format India (vertex42.com, exceldemy.com, mybillbook.in, template.net free templates, and no Rs 500 a month petty cash product found, fails price too). Pattern unchanged: B2B workflow software terms are held by directories and vendors, and where small sites hold page one a free tool already closes the gap",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1887
+  "logTotal": 1891
 }
