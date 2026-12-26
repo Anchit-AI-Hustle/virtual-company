@@ -40,5 +40,26 @@
     "action": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing).",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:19:30.784Z",
+    "agent": "security",
+    "action": "Started: Security review of 5f590e7 print CSS change",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T17:19:52.536Z",
+    "agent": "security",
+    "action": "Passed the security review: Reviewed 5f590e7: one print-only CSS rule (.pack td .printed { overflow-wrap: break-word; }) in ventures/tech-pack/style.css and its HQ copy; no secrets, no new external resources (no url(), @import or http), no JS or form change, no new data collection. Live https://tech-pack.anchit-tandon.com/style.css matches the repo byte for byte. Live headers unchanged: CSP default-src 'self' with object-src none, base-uri none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy camera/mic/geo off. Commit touches no worker, router, registry or header files.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:19:52.626Z",
+    "agent": "security",
+    "action": "Security review of 5f590e7: pass, print-only CSS, headers unchanged",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T17:18:56.984Z",
+  "builtAt": "2026-12-26T17:19:53.175Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan 17:13 UTC at 66a971c: no real key patterns (ghp_, github_pat_, sk_live, sk_test, rzp_, AKIA, xox, private key, vercel_) in tracked files; matches are earlier scan reports",
-      "since": "2026-12-26T17:12:33.886Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Security review of 5f590e7: pass, print-only CSS, headers unchanged",
+      "since": "2026-12-26T17:19:52.626Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T17:12:33.886Z",
-        "action": "Secret scan 17:13 UTC at 66a971c: no real key patterns (ghp_, github_pat_, sk_live, sk_test, rzp_, AKIA, xox, private key, vercel_) in tracked files; matches are earlier scan reports"
+        "at": "2026-12-26T17:19:52.626Z",
+        "action": "Security review of 5f590e7: pass, print-only CSS, headers unchanged"
       },
-      "actions": 185
+      "actions": 188
     },
     {
       "id": "growth",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T17:19:52.626Z",
+        "agent": "security",
+        "action": "Security review of 5f590e7: pass, print-only CSS, headers unchanged"
+      },
+      {
+        "at": "2026-12-26T17:19:52.536Z",
+        "agent": "security",
+        "action": "Passed the security review: Reviewed 5f590e7: one print-only CSS rule (.pack td .printed { overflow-wrap: break-word; }) in ventures/tech-pack/style.css and its HQ copy; no secrets, no new external resources (no url(), @import or http), no JS or form change, no new data collection. Live https://tech-pack.anchit-tandon.com/style.css matches the repo byte for byte. Live headers unchanged: CSP default-src 'self' with object-src none, base-uri none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy camera/mic/geo off. Commit touches no worker, router, registry or header files."
+      },
+      {
+        "at": "2026-12-26T17:19:30.784Z",
+        "agent": "security",
+        "action": "Started: Security review of 5f590e7 print CSS change"
+      },
+      {
         "at": "2026-12-26T17:18:05.979Z",
         "agent": "lead-tech-pack",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)"
@@ -4146,6 +4161,27 @@
   },
   "log": [
     {
+      "at": "2026-12-26T17:19:52.626Z",
+      "agent": "security",
+      "action": "Security review of 5f590e7: pass, print-only CSS, headers unchanged",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:19:52.536Z",
+      "agent": "security",
+      "action": "Passed the security review: Reviewed 5f590e7: one print-only CSS rule (.pack td .printed { overflow-wrap: break-word; }) in ventures/tech-pack/style.css and its HQ copy; no secrets, no new external resources (no url(), @import or http), no JS or form change, no new data collection. Live https://tech-pack.anchit-tandon.com/style.css matches the repo byte for byte. Live headers unchanged: CSP default-src 'self' with object-src none, base-uri none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy camera/mic/geo off. Commit touches no worker, router, registry or header files.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:19:30.784Z",
+      "agent": "security",
+      "action": "Started: Security review of 5f590e7 print CSS change",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T17:18:37.580Z",
       "agent": "ops",
       "action": "Started: Launch reviewers for tech-pack print fix 5f590e7 (ap-company-3)",
@@ -4683,28 +4719,7 @@
       "action": "Started: Screen a fresh batch of about 15 niches cheapest check first (ap-company-8): TDS return software (India), trading journal, church presentation software, modular kitchen design software (India), photo culling software, book formatting software, raffle ticket maker, family tree maker, liability waiver software, gift voucher software (UK), handwriting font maker, guitar tab software, sewing pattern software, wedding invitation video maker (India), cut list optimizer",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T12:16:16.596Z",
-      "agent": "lead-tech-pack",
-      "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:16:13.736Z",
-      "agent": "lead-work-order",
-      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents",
-      "ventureId": "work-order",
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-26T12:14:45.785Z",
-      "agent": "ceo",
-      "action": "Decision desk 12:20 UTC: no answered decision waiting, no reject comments, no owner-chat comments; hold tech-pack (Mahi) and work-order (Riya) tests to 6 Jan 2027; Meera screens a fresh batch of niches for the empty 3rd pod",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1813
+  "logTotal": 1816
 }
