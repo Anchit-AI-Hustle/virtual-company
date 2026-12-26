@@ -257,5 +257,19 @@
     "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T18:15:54.535Z",
+    "agent": "lead-tech-pack",
+    "action": "Started: live health pass on tech-pack demand test",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T18:16:13.622Z",
+    "agent": "lead-tech-pack",
+    "action": "Health pass 26 Dec: all 9 pages plus robots.txt and sitemap.xml return 200; qa-check.js PASS at 390, 820, 1440 px with 0 product console errors. No defect found, no code changed. Test runs to 6 Jan 2027.",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]
