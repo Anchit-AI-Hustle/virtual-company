@@ -75,5 +75,12 @@
     "action": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T09:31:45.255Z",
+    "agent": "design",
+    "action": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

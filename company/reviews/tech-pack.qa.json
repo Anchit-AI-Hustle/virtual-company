@@ -8,6 +8,6 @@
   "consoleErrors": 0,
   "role": "qa",
   "passed": true,
-  "at": "2026-12-26T08:23:08.260Z",
-  "notes": "Live / and new /blank-tech-pack-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. Template page: wide tables scroll inside keyboard-focusable wrappers, no overlap; print gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no intro/menu/footer. Keyboard: skip link, links and table wrappers reachable. No price, no dashes. All 14 links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link to it; cover Summary bottom border uneven in print."
+  "at": "2026-12-26T09:31:45.208Z",
+  "notes": "Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12"
 }

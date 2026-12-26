@@ -1,6 +1,6 @@
 {
   "role": "design",
   "passed": true,
-  "at": "2026-12-26T08:21:43.479Z",
-  "notes": "Blank tech pack template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Clear hierarchy: H1, how to get the PDF, contents, seven template pages, builder CTA, sources. Same type, red accent, rules and footer as hoodie-tech-pack and the other guides. No horizontal page overflow; wide blank tables scroll inside keyboard-focusable labelled regions (cut column at 390 px is the scroll cue, same pattern as sibling pages). CTA button and nav links are full-size; only the hidden skip link is under 44 px. Body text dark on white, readable. No em or en dashes in copy. Console errors seen are only the Cloudflare-injected beacon and inline script blocked by CSP, present on every page of the venture, not from the product. Nit: at 390 px the wide tables could show a small 'scroll for more columns' hint."
+  "at": "2026-12-26T09:31:45.255Z",
+  "notes": "Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column"
 }

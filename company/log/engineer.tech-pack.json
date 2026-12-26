@@ -61,5 +61,12 @@
     "action": "Code review: tech-pack blank template (7d05abe) pass, work-order maintenance template (43fa8cb) pass. Static HTML/CSS only, links and anchors resolve, no dashes, no secrets.",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T09:31:45.162Z",
+    "agent": "engineer",
+    "action": "Passed the engineer review: Code review of /jeans-tech-pack/ (commit 67f3848, table fix b9d5b12): valid HTML, one h1, all internal links resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build; fix adds one rule scoped to the new spec class",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

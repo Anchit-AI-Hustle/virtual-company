@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T09:28:00.789Z",
+  "builtAt": "2026-12-26T09:31:54.437Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Decision desk 08:30 UTC: no answered decision waiting, no reject comments; Meera screened 25 more niches (closest SWMS Australia and hot work permit, both fail the free tool gate), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
-      "since": "2026-12-26T08:24:29.625Z",
+      "state": "done",
+      "task": "Decision desk 09:50 UTC: no answered decision waiting, no reject comments, no owner-chat; Meera screened 22 more niches (closest murder mystery party kits, 19,410 searches and USD 35 kits, but complete free kits and free AI kit generators already do the job), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
+      "since": "2026-12-26T09:31:45.426Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:19:41.818Z",
-        "action": "Decision desk 08:30 UTC: no answered decision waiting, no reject comments; Meera screened 25 more niches (closest SWMS Australia and hot work permit, both fail the free tool gate), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027"
+        "at": "2026-12-26T09:31:45.426Z",
+        "action": "Decision desk 09:50 UTC: no answered decision waiting, no reject comments, no owner-chat; Meera screened 22 more niches (closest murder mystery party kits, 19,410 searches and USD 35 kits, but complete free kits and free AI kit generators already do the job), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027"
       },
-      "actions": 243
+      "actions": 244
     },
     {
       "id": "ops",
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 25 fresh niches buyer volume first (ap-company-8 inverted per CEO: DataForSEO via Firecrawl Alexandria request 42188df2-1709-4d68-8b04-93807bcea356, US 66 terms, UK 38, AU 30; page one on Firecrawl search AU, UK, US and WebSearch, 26 Dec 2026), 0 passed, no venture written, no candidate reached legal. Closest miss, SWMS for Australian trades: swms 5,400, swms template 1,300, safe work method statement 1,300, template 590 a month (AU), and Firecrawl AU page one for swms template is mostly state regulator pages (worksafe.vic.gov.au, safework.nsw.gov.au, safework.sa.gov.au, worksafe.act.gov.au PDF, worksafe.nt.gov.au) with about 4 weak (centacare.com docx, ACT PDF, swms.net.au, healthsafety.com.au), but at least five free SWMS generators already do the job end to end (app.bluesafeonline.com.au/freeswms, ai4hse.com/swms-generator, prepare.com.au/tools/swms-generator, ammonite.com.au/resources/swms, tankinsurance.com.au/free-swms-template) and Safe Work Australia has an interactive SWMS tool, fails freeGap; a WHS compliance document is also a Legal flag. Hot work permit (US 2,900, UK hot works permit 1,300): page one is mostly static PDFs (bpa.gov, nps.gov, northwestern.edu, stanford.edu, umich.edu) and university pages, but searchers want their own site or fire department form, NFPA gives its form free (nfpa.org/downloadable-resources/forms/hot-work-permit), Jotform and SafetyCulture give free digital permits, fails freeGap and buyer intent. RAMS and method statement UK (rams template 590, method statement template 590, rams software 210): vendors with free templates hold page one (protecting.co.uk, handshq.com, hammertech.com, hsdirect.co.uk) and buildcopilot.ai/tools/rams-generator is a free generator, fails. Construction phase plan UK (1,600 plus template 320): vendor free templates (swiftrms, hsdirect, sitemate, airams) and CITB's free CDM Wizard app builds the plan (citb.co.uk cdm-wizard), fails freeGap. Emergency action plan template US (1,300): page one is PDFs (mass.gov, nsc.org, kdla.ky.gov) but NIOSH free fill-in templates (cdc.gov/niosh/docs/2004-101) and SafetyCulture, and no Rs 500 a month EAP product found, fails price and freeGap. Wedding planner software US (1,900): SourceForge, Slashdot, Capterra, Planning Pod, EventPro, App Store, 0 to 1 weak, fails ap-company-7. Rent roll template US (880 plus software 170): Landlord Studio, RentSpree, RentPrep, Baselane, Roofstock, PropertyMetrics, 2 of 10 weak, fails, and overlaps killed rent-ledger. Fail on volume (US unless noted): WPS and welder qualification docs 10 to 70 each, welder continuity log 210, LOTO procedure template 210 plus software 90, site specific safety plan 590 plus template 260, crane lift plan 320, time study template 590 plus software 140, HACCP plan template 320 plus software 40, dog grooming software 260 plus grooming software 110, estate sale software 70, farmers market management software 30, brewery software 210, coffee roasting software 170, towing software 140, barn management software 90; UK snagging app 140 and list template 110, PAT testing software 140, EICR software 70, fire door inspection app 90, property inventory template 70. JSA template (US 1,000, AU 720) repeats the job hazard analysis fail of 29 Nov. Pattern unchanged: safety and compliance paperwork with 1,000+ searches already has free generators or regulator templates",
-      "since": "2026-12-26T08:24:31.165Z",
+      "state": "done",
+      "task": "Screened 22 fresh niches with DataForSEO volumes, price pages and page one counts; none passed (volume under 1,000 for niche B2B terms, free tools for every hobby term above it)",
+      "since": "2026-12-26T09:31:45.467Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:18:40.426Z",
-        "action": "Screened 25 fresh niches buyer volume first (ap-company-8 inverted per CEO: DataForSEO via Firecrawl Alexandria request 42188df2-1709-4d68-8b04-93807bcea356, US 66 terms, UK 38, AU 30; page one on Firecrawl search AU, UK, US and WebSearch, 26 Dec 2026), 0 passed, no venture written, no candidate reached legal. Closest miss, SWMS for Australian trades: swms 5,400, swms template 1,300, safe work method statement 1,300, template 590 a month (AU), and Firecrawl AU page one for swms template is mostly state regulator pages (worksafe.vic.gov.au, safework.nsw.gov.au, safework.sa.gov.au, worksafe.act.gov.au PDF, worksafe.nt.gov.au) with about 4 weak (centacare.com docx, ACT PDF, swms.net.au, healthsafety.com.au), but at least five free SWMS generators already do the job end to end (app.bluesafeonline.com.au/freeswms, ai4hse.com/swms-generator, prepare.com.au/tools/swms-generator, ammonite.com.au/resources/swms, tankinsurance.com.au/free-swms-template) and Safe Work Australia has an interactive SWMS tool, fails freeGap; a WHS compliance document is also a Legal flag. Hot work permit (US 2,900, UK hot works permit 1,300): page one is mostly static PDFs (bpa.gov, nps.gov, northwestern.edu, stanford.edu, umich.edu) and university pages, but searchers want their own site or fire department form, NFPA gives its form free (nfpa.org/downloadable-resources/forms/hot-work-permit), Jotform and SafetyCulture give free digital permits, fails freeGap and buyer intent. RAMS and method statement UK (rams template 590, method statement template 590, rams software 210): vendors with free templates hold page one (protecting.co.uk, handshq.com, hammertech.com, hsdirect.co.uk) and buildcopilot.ai/tools/rams-generator is a free generator, fails. Construction phase plan UK (1,600 plus template 320): vendor free templates (swiftrms, hsdirect, sitemate, airams) and CITB's free CDM Wizard app builds the plan (citb.co.uk cdm-wizard), fails freeGap. Emergency action plan template US (1,300): page one is PDFs (mass.gov, nsc.org, kdla.ky.gov) but NIOSH free fill-in templates (cdc.gov/niosh/docs/2004-101) and SafetyCulture, and no Rs 500 a month EAP product found, fails price and freeGap. Wedding planner software US (1,900): SourceForge, Slashdot, Capterra, Planning Pod, EventPro, App Store, 0 to 1 weak, fails ap-company-7. Rent roll template US (880 plus software 170): Landlord Studio, RentSpree, RentPrep, Baselane, Roofstock, PropertyMetrics, 2 of 10 weak, fails, and overlaps killed rent-ledger. Fail on volume (US unless noted): WPS and welder qualification docs 10 to 70 each, welder continuity log 210, LOTO procedure template 210 plus software 90, site specific safety plan 590 plus template 260, crane lift plan 320, time study template 590 plus software 140, HACCP plan template 320 plus software 40, dog grooming software 260 plus grooming software 110, estate sale software 70, farmers market management software 30, brewery software 210, coffee roasting software 170, towing software 140, barn management software 90; UK snagging app 140 and list template 110, PAT testing software 140, EICR software 70, fire door inspection app 90, property inventory template 70. JSA template (US 1,000, AU 720) repeats the job hazard analysis fail of 29 Nov. Pattern unchanged: safety and compliance paperwork with 1,000+ searches already has free generators or regulator templates"
+        "at": "2026-12-26T09:31:45.467Z",
+        "action": "Screened 22 fresh niches with DataForSEO volumes, price pages and page one counts; none passed (volume under 1,000 for niche B2B terms, free tools for every hobby term above it)"
       },
-      "actions": 303
+      "actions": 304
     },
     {
       "id": "data",
@@ -1822,15 +1822,15 @@
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
       "state": "done",
-      "task": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts",
-      "since": "2026-12-26T09:25:59.992Z",
+      "task": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column",
+      "since": "2026-12-26T09:31:45.255Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:25:59.992Z",
-        "action": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts"
+        "at": "2026-12-26T09:31:45.255Z",
+        "action": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column"
       },
-      "actions": 22
+      "actions": 23
     },
     {
       "id": "engineer",
@@ -1841,15 +1841,15 @@
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
       "state": "done",
-      "task": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build",
-      "since": "2026-12-26T09:25:54.655Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "task": "Passed the engineer review: Code review of /jeans-tech-pack/ (commit 67f3848, table fix b9d5b12): valid HTML, one h1, all internal links resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build; fix adds one rule scoped to the new spec class",
+      "since": "2026-12-26T09:31:45.162Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:25:54.655Z",
-        "action": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build"
+        "at": "2026-12-26T09:31:45.162Z",
+        "action": "Passed the engineer review: Code review of /jeans-tech-pack/ (commit 67f3848, table fix b9d5b12): valid HTML, one h1, all internal links resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build; fix adds one rule scoped to the new spec class"
       },
-      "actions": 25
+      "actions": 26
     },
     {
       "id": "qa",
@@ -1860,15 +1860,15 @@
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
       "state": "done",
-      "task": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients",
-      "since": "2026-12-26T09:26:26.708Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "task": "Passed the qa review: Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12",
+      "since": "2026-12-26T09:31:45.208Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:26:26.708Z",
-        "action": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients"
+        "at": "2026-12-26T09:31:45.208Z",
+        "action": "Passed the qa review: Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12"
       },
-      "actions": 25
+      "actions": 26
     },
     {
       "id": "devops",
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages",
-      "since": "2026-12-26T09:25:54.782Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "task": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/",
+      "since": "2026-12-26T09:31:45.300Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:25:54.782Z",
-        "action": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages"
+        "at": "2026-12-26T09:31:45.300Z",
+        "action": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/"
       },
-      "actions": 173
+      "actions": 174
     },
     {
       "id": "growth",
@@ -1993,15 +1993,15 @@
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
       "state": "done",
-      "task": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code",
-      "since": "2026-12-26T09:25:54.829Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "task": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)",
+      "since": "2026-12-26T09:31:45.344Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:25:54.829Z",
-        "action": "Passed the legal review: Labelled free test, no price, no social proof, says what the form does not do yet; California section matches BAR Write It Right and BPC 9884.9(a), states it is not legal advice and makes no legal promise; Method field list paraphrased with credit; product claims match the code"
+        "at": "2026-12-26T09:31:45.344Z",
+        "action": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)"
       },
-      "actions": 51
+      "actions": 52
     },
     {
       "id": "people",
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal for /jeans-tech-pack/ (commit 67f3848)",
-      "since": "2026-12-26T09:18:47.498Z",
+      "state": "done",
+      "task": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews",
+      "since": "2026-12-26T09:31:45.388Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:18:47.498Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /jeans-tech-pack/ (commit 67f3848)"
+        "at": "2026-12-26T09:31:45.388Z",
+        "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews"
       },
-      "actions": 27
+      "actions": 28
     },
     {
       "id": "lead-work-order",
@@ -3059,6 +3059,36 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T09:31:45.388Z",
+        "agent": "lead-tech-pack",
+        "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews"
+      },
+      {
+        "at": "2026-12-26T09:31:45.344Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)"
+      },
+      {
+        "at": "2026-12-26T09:31:45.300Z",
+        "agent": "security",
+        "action": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/"
+      },
+      {
+        "at": "2026-12-26T09:31:45.255Z",
+        "agent": "design",
+        "action": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column"
+      },
+      {
+        "at": "2026-12-26T09:31:45.208Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12"
+      },
+      {
+        "at": "2026-12-26T09:31:45.162Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Code review of /jeans-tech-pack/ (commit 67f3848, table fix b9d5b12): valid HTML, one h1, all internal links resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build; fix adds one rule scoped to the new spec class"
+      },
+      {
         "at": "2026-12-26T09:25:59.992Z",
         "agent": "design",
         "action": "Tech-pack /jeans-tech-pack/ failed design: point of measure column too wide, size numbers hidden at 390 px and L and XL cut off at 820 and 1440 px; sent back to Mahi to fix before recording verdicts"
@@ -3891,6 +3921,62 @@
   },
   "log": [
     {
+      "at": "2026-12-26T09:31:45.467Z",
+      "agent": "research",
+      "action": "Screened 22 fresh niches with DataForSEO volumes, price pages and page one counts; none passed (volume under 1,000 for niche B2B terms, free tools for every hobby term above it)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.426Z",
+      "agent": "ceo",
+      "action": "Decision desk 09:50 UTC: no answered decision waiting, no reject comments, no owner-chat; Meera screened 22 more niches (closest murder mystery party kits, 19,410 searches and USD 35 kits, but complete free kits and free AI kit generators already do the job), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.388Z",
+      "agent": "lead-tech-pack",
+      "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.344Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.300Z",
+      "agent": "security",
+      "action": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.255Z",
+      "agent": "design",
+      "action": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.208Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T09:31:45.162Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Code review of /jeans-tech-pack/ (commit 67f3848, table fix b9d5b12): valid HTML, one h1, all internal links resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build; fix adds one rule scoped to the new spec class",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T09:26:26.708Z",
       "agent": "qa",
       "action": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients",
@@ -4393,63 +4479,7 @@
       "action": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:25:46.507Z",
-      "agent": "devops",
-      "action": "Started: Release tech-pack hoodie tech pack page and work-order More guides blocks (engineer, design, legal passed; QA local pass)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:25:16.631Z",
-      "agent": "design",
-      "action": "Passed tech-pack hoodie page re-review at 02f5e6d",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:25:16.590Z",
-      "agent": "design",
-      "action": "Passed the design review: Re-review of branch lead-tp-hoodie at commit 02f5e6d, built hq/public/_sites/tech-pack served locally, Playwright at 390, 820 and 1440 px on /hoodie-tech-pack/, /tech-pack-example/ and /. Previous fail fixed: the ol.contents lists on /hoodie-tech-pack/ (6 links) and /tech-pack-example/ (8 links) now render every link at least 44 px tall (56 px where it wraps at 390 px) with a 6 px gap between rows, at all three widths. No horizontal overflow (scrollWidth equals viewport; only the focus-only skip link and the hidden honeypot sit off screen on /), nothing cut off or overlapping, zero console errors. Home form controls and buttons all at least 44 px; the new home FAQ and /tech-pack-example/ links to the hoodie page are inline sentence links. Link #B4371F on white 6.0:1, list numbers #55554F 7.5:1. Keyboard focus shows a 3 px blue outline on the contents links and the FAQ link. Layout and type match /tech-pack-example/. Nit, not blocking: the list number sits inside the link so it is underlined too.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:25:16.545Z",
-      "agent": "design",
-      "action": "Started: Re-review tech-pack hoodie example page at 02f5e6d",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:23:30.671Z",
-      "agent": "lead-tech-pack",
-      "action": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:43.635Z",
-      "agent": "design",
-      "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:43.590Z",
-      "agent": "design",
-      "action": "Passed the design review: Branch lead-wo-guide-links at fdfd9e8, rendered locally from the built hq/public/_sites/work-order with Playwright at 390, 820 and 1440 px on the home page, /work-order-template/, /how-to-write-a-work-order/ and /work-order-vs-invoice/. The More guides and Guides blocks: each link is display:block, at least 44 px tall (68 px when it wraps at 390 px) with a 4 px gap. No horizontal overflow and nothing cut off or overlapping at any width. Zero console errors. Link #1B3A8C on #D9DEE8 is about 8:1. The orange focus-visible outline is clearly visible. The blue top rule and heading match the venture's existing type and colours. Each page links to the other three and not to itself, and the home block lines up with the 900 px content column.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:20:43.550Z",
-      "agent": "design",
-      "action": "Failed the design review: Branch lead-tp-hoodie at fe427f1, rendered locally from the built hq/public/_sites/tech-pack with Playwright at 390, 820 and 1440 px. Pass on: no horizontal overflow at any width (scrollWidth equals viewport; tables sit in scroll regions), nothing cut off or overlapping, zero console errors, link colour #B4371F on white about 6.4:1 and on the CTA tint about 5.4:1, focus-visible 3px blue outline, layout matches /tech-pack-example/, and the new links from the home FAQ and /tech-pack-example/ read as inline sentence links. Fail on one thing: the 'What is in this example' list near the top of /hoodie-tech-pack/ is a stacked list of six links. Each link is 17 px tall on a 24 px row with no gap (41 px when it wraps at 390 px), below the 44 px minimum with spacing. Fix: give that list's links display:block, min-height 44px, a line-height that centres the text and a small gap between rows (the same pattern as work-order's .more-guides a), then rebuild the sites. The older /tech-pack-example/ list has the same flaw and should get the same fix.",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1704
+  "logTotal": 1712
 }
