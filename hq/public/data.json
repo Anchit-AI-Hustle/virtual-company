@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:13:51.850Z",
+  "builtAt": "2026-12-26T13:14:59.640Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1712,16 +1712,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Decision desk 12:20 UTC: no answered decision waiting, no reject comments, no owner-chat comments; hold tech-pack (Mahi) and work-order (Riya) tests to 6 Jan 2027; Meera screens a fresh batch of niches for the empty 3rd pod",
-      "since": "2026-12-26T12:29:25.699Z",
+      "state": "done",
+      "task": "Decision desk 13:20 UTC: no reject comments, no owner-chat; ap-company-2 (WhatsApp) stays carriedOut null because the WhatsApp workflow reports its GitHub secrets missing, 37 messages waiting; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; Meera screens a fresh batch for the empty 3rd pod",
+      "since": "2026-12-26T13:14:59.005Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T12:14:45.785Z",
-        "action": "Decision desk 12:20 UTC: no answered decision waiting, no reject comments, no owner-chat comments; hold tech-pack (Mahi) and work-order (Riya) tests to 6 Jan 2027; Meera screens a fresh batch of niches for the empty 3rd pod"
+        "at": "2026-12-26T13:14:59.005Z",
+        "action": "Decision desk 13:20 UTC: no reject comments, no owner-chat; ap-company-2 (WhatsApp) stays carriedOut null because the WhatsApp workflow reports its GitHub secrets missing, 37 messages waiting; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; Meera screens a fresh batch for the empty 3rd pod"
       },
-      "actions": 245
+      "actions": 246
     },
     {
       "id": "ops",
@@ -1883,16 +1883,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URLs 200: HQ, work-order, tech-pack. cycle-missed clears with this session's work; watchdog.js shows only HQ books behind until push",
-      "since": "2026-12-26T12:29:26.267Z",
+      "state": "done",
+      "task": "Lights on 13:18 UTC: HQ, tech-pack and work-order return 200; hq-data alert from 13:03 was a one-off, watchdog.js now reads data 200",
+      "since": "2026-12-26T13:14:58.869Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T12:13:16.344Z",
-        "action": "Live URLs 200: HQ, work-order, tech-pack. cycle-missed clears with this session's work; watchdog.js shows only HQ books behind until push"
+        "at": "2026-12-26T13:14:58.869Z",
+        "action": "Lights on 13:18 UTC: HQ, tech-pack and work-order return 200; hq-data alert from 13:03 was a one-off, watchdog.js now reads data 200"
       },
-      "actions": 146
+      "actions": 147
     },
     {
       "id": "security",
@@ -1902,16 +1902,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)",
-      "since": "2026-12-26T12:29:26.330Z",
+      "state": "done",
+      "task": "Secret scan of the repo at 57d9eab: no keys or tokens found",
+      "since": "2026-12-26T13:14:58.918Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T12:26:43.534Z",
-        "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)"
+        "at": "2026-12-26T13:14:58.918Z",
+        "action": "Secret scan of the repo at 57d9eab: no keys or tokens found"
       },
-      "actions": 179
+      "actions": 180
     },
     {
       "id": "growth",
@@ -1978,16 +1978,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed: Rs 0 (ledger empty). FX 92.946475 INR per USD already recorded today from open.er-api.com",
-      "since": "2026-12-26T12:29:26.593Z",
+      "state": "done",
+      "task": "Revenue confirmed so far Rs 0; no payments exist in any source",
+      "since": "2026-12-26T13:14:58.960Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T12:14:10.001Z",
-        "action": "Revenue confirmed: Rs 0 (ledger empty). FX 92.946475 INR per USD already recorded today from open.er-api.com"
+        "at": "2026-12-26T13:14:58.960Z",
+        "action": "Revenue confirmed so far Rs 0; no payments exist in any source"
       },
-      "actions": 79
+      "actions": 80
     },
     {
       "id": "legal",
@@ -4036,6 +4036,34 @@
   },
   "log": [
     {
+      "at": "2026-12-26T13:14:59.005Z",
+      "agent": "ceo",
+      "action": "Decision desk 13:20 UTC: no reject comments, no owner-chat; ap-company-2 (WhatsApp) stays carriedOut null because the WhatsApp workflow reports its GitHub secrets missing, 37 messages waiting; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; Meera screens a fresh batch for the empty 3rd pod",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:14:58.960Z",
+      "agent": "finance",
+      "action": "Revenue confirmed so far Rs 0; no payments exist in any source",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:14:58.918Z",
+      "agent": "security",
+      "action": "Secret scan of the repo at 57d9eab: no keys or tokens found",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:14:58.869Z",
+      "agent": "devops",
+      "action": "Lights on 13:18 UTC: HQ, tech-pack and work-order return 200; hq-data alert from 13:03 was a one-off, watchdog.js now reads data 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T13:13:13.898Z",
       "agent": "ops",
       "action": "Standup 13:15 UTC: last cycle 12:29 UTC; 2 pods in 14 day demand tests to 6 Jan 2027 (work-order, Riya: 8 pages live, construction page reviewed; tech-pack, Mahi); 30 ventures killed; checks 160/160 pass; watchdog hq-data alert at 13:03 was a one-off read failure, data 200 now; no blockers",
@@ -4566,35 +4594,7 @@
       "action": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:24:29.544Z",
-      "agent": "ops",
-      "action": "Business queue checked in D1: nothing due for this session",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:24:29.504Z",
-      "agent": "lead-work-order",
-      "action": "Maintenance work order template page live and passed engineer, qa, design, security and legal reviews",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:24:29.460Z",
-      "agent": "lead-tech-pack",
-      "action": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:23:08.304Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall).",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1759
+  "logTotal": 1763
 }
