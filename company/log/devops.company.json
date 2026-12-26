@@ -992,5 +992,12 @@
     "action": "Live check 18:16 UTC: tech-pack, work-order and hq.anchit-tandon.com all return 200",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T19:13:14.787Z",
+    "agent": "devops",
+    "action": "Live check 19:13 UTC: HQ, HQ business, tech-pack and work-order all return 200; watchdog.js only flags HQ books behind until this push",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
