@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:23:31.589Z",
+  "builtAt": "2026-12-26T08:24:39.904Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Decision desk 08:30 UTC: no answered decision waiting, no reject comments; Meera screened 25 more niches (closest SWMS Australia and hot work permit, both fail the free tool gate), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
-      "since": "2026-12-26T08:19:41.818Z",
+      "since": "2026-12-26T08:24:29.625Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 08:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 08:02 UTC, CI green, npm run check passing; no owner-chat issue, no reject comments on decided issues; all three live URLs return 200",
-      "since": "2026-12-26T08:12:41.255Z",
+      "state": "idle",
+      "task": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440",
+      "since": "2026-12-26T08:24:30.988Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:12:41.255Z",
-        "action": "Standup 08:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 08:02 UTC, CI green, npm run check passing; no owner-chat issue, no reject comments on decided issues; all three live URLs return 200"
+        "at": "2026-12-26T08:24:29.587Z",
+        "action": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440"
       },
-      "actions": 378
+      "actions": 380
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 25 fresh niches buyer volume first (ap-company-8 inverted per CEO: DataForSEO via Firecrawl Alexandria request 42188df2-1709-4d68-8b04-93807bcea356, US 66 terms, UK 38, AU 30; page one on Firecrawl search AU, UK, US and WebSearch, 26 Dec 2026), 0 passed, no venture written, no candidate reached legal. Closest miss, SWMS for Australian trades: swms 5,400, swms template 1,300, safe work method statement 1,300, template 590 a month (AU), and Firecrawl AU page one for swms template is mostly state regulator pages (worksafe.vic.gov.au, safework.nsw.gov.au, safework.sa.gov.au, worksafe.act.gov.au PDF, worksafe.nt.gov.au) with about 4 weak (centacare.com docx, ACT PDF, swms.net.au, healthsafety.com.au), but at least five free SWMS generators already do the job end to end (app.bluesafeonline.com.au/freeswms, ai4hse.com/swms-generator, prepare.com.au/tools/swms-generator, ammonite.com.au/resources/swms, tankinsurance.com.au/free-swms-template) and Safe Work Australia has an interactive SWMS tool, fails freeGap; a WHS compliance document is also a Legal flag. Hot work permit (US 2,900, UK hot works permit 1,300): page one is mostly static PDFs (bpa.gov, nps.gov, northwestern.edu, stanford.edu, umich.edu) and university pages, but searchers want their own site or fire department form, NFPA gives its form free (nfpa.org/downloadable-resources/forms/hot-work-permit), Jotform and SafetyCulture give free digital permits, fails freeGap and buyer intent. RAMS and method statement UK (rams template 590, method statement template 590, rams software 210): vendors with free templates hold page one (protecting.co.uk, handshq.com, hammertech.com, hsdirect.co.uk) and buildcopilot.ai/tools/rams-generator is a free generator, fails. Construction phase plan UK (1,600 plus template 320): vendor free templates (swiftrms, hsdirect, sitemate, airams) and CITB's free CDM Wizard app builds the plan (citb.co.uk cdm-wizard), fails freeGap. Emergency action plan template US (1,300): page one is PDFs (mass.gov, nsc.org, kdla.ky.gov) but NIOSH free fill-in templates (cdc.gov/niosh/docs/2004-101) and SafetyCulture, and no Rs 500 a month EAP product found, fails price and freeGap. Wedding planner software US (1,900): SourceForge, Slashdot, Capterra, Planning Pod, EventPro, App Store, 0 to 1 weak, fails ap-company-7. Rent roll template US (880 plus software 170): Landlord Studio, RentSpree, RentPrep, Baselane, Roofstock, PropertyMetrics, 2 of 10 weak, fails, and overlaps killed rent-ledger. Fail on volume (US unless noted): WPS and welder qualification docs 10 to 70 each, welder continuity log 210, LOTO procedure template 210 plus software 90, site specific safety plan 590 plus template 260, crane lift plan 320, time study template 590 plus software 140, HACCP plan template 320 plus software 40, dog grooming software 260 plus grooming software 110, estate sale software 70, farmers market management software 30, brewery software 210, coffee roasting software 170, towing software 140, barn management software 90; UK snagging app 140 and list template 110, PAT testing software 140, EICR software 70, fire door inspection app 90, property inventory template 70. JSA template (US 1,000, AU 720) repeats the job hazard analysis fail of 29 Nov. Pattern unchanged: safety and compliance paperwork with 1,000+ searches already has free generators or regulator templates",
-      "since": "2026-12-26T08:18:40.426Z",
+      "since": "2026-12-26T08:24:31.165Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts: no live product with traffic counters yet; tech-pack and work-order are free tests with no stored counts in the repo, so nothing to verify",
-      "since": "2026-12-26T08:13:31.654Z",
+      "since": "2026-12-26T08:24:29.667Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-26T03:22:56.103Z",
+      "since": "2026-12-26T08:24:31.284Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-26T03:22:56.143Z",
+      "since": "2026-12-26T08:24:31.082Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1821,11 +1821,11 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "done",
+      "state": "idle",
       "task": "Design review passed: maintenance work order template page at 390/820/1440",
-      "since": "2026-12-26T08:21:43.633Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T08:24:29.707Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T08:21:43.633Z",
         "action": "Design review passed: maintenance work order template page at 390/820/1440"
@@ -1840,11 +1840,11 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "done",
+      "state": "idle",
       "task": "Code review: work-order maintenance work order template (43fa8cb) pass. Static HTML, links and anchors resolve, no dashes, no secrets.",
-      "since": "2026-12-26T08:22:00.352Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T08:24:29.788Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T08:22:00.352Z",
         "action": "Code review: work-order maintenance work order template (43fa8cb) pass. Static HTML, links and anchors resolve, no dashes, no secrets."
@@ -1859,11 +1859,11 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall).",
-      "since": "2026-12-26T08:23:08.304Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T08:24:31.123Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T08:23:08.304Z",
         "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall)."
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Cloudflare build for 7d05abe and 43fa8cb is live: blank-tech-pack-template and maintenance-work-order-template both return 200, check run success",
-      "since": "2026-12-26T08:19:41.859Z",
+      "since": "2026-12-26T08:24:29.746Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,11 +1897,11 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good",
-      "since": "2026-12-26T08:21:16.880Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T08:24:31.244Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T08:21:16.880Z",
         "action": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good"
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-26T03:22:56.400Z",
+      "since": "2026-12-26T08:24:29.863Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-26T03:22:56.447Z",
+      "since": "2026-12-26T08:24:31.204Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No customer messages for tech-pack or work-order (no open support issues)",
-      "since": "2026-12-26T08:13:31.686Z",
+      "since": "2026-12-26T08:24:31.324Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue confirmed Rs 0 (no live paid product, ledger empty); USD/INR 92.9465 recorded for 26 Dec from open.er-api.com",
-      "since": "2026-12-26T08:13:31.619Z",
+      "since": "2026-12-26T08:24:29.826Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1992,11 +1992,11 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test",
-      "since": "2026-12-26T08:21:30.830Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T08:24:30.940Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T08:21:30.830Z",
         "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test"
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-26T03:22:56.619Z",
+      "since": "2026-12-26T08:24:31.031Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal for /blank-tech-pack-template/ (commit 7d05abe, plus links on home, what-goes-in-a-tech-pack, tech-pack-example, hoodie-tech-pack and print CSS in style.css); this session cannot launch subagents",
-      "since": "2026-12-26T08:18:05.551Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "state": "idle",
+      "task": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews",
+      "since": "2026-12-26T08:24:30.797Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:18:05.551Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /blank-tech-pack-template/ (commit 7d05abe, plus links on home, what-goes-in-a-tech-pack, tech-pack-example, hoodie-tech-pack and print CSS in style.css); this session cannot launch subagents"
+        "at": "2026-12-26T08:24:29.460Z",
+        "action": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews"
       },
-      "actions": 23
+      "actions": 24
     },
     {
       "id": "lead-work-order",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal for ventures/work-order/maintenance-work-order-template/ (live at https://work-order.anchit-tandon.com/maintenance-work-order-template/ once the Worker build finishes)",
-      "since": "2026-12-26T08:18:25.404Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "state": "idle",
+      "task": "Maintenance work order template page live and passed engineer, qa, design, security and legal reviews",
+      "since": "2026-12-26T08:24:30.898Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T08:18:25.404Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for ventures/work-order/maintenance-work-order-template/ (live at https://work-order.anchit-tandon.com/maintenance-work-order-template/ once the Worker build finishes)"
+        "at": "2026-12-26T08:24:29.504Z",
+        "action": "Maintenance work order template page live and passed engineer, qa, design, security and legal reviews"
       },
-      "actions": 27
+      "actions": 28
     }
   ],
   "ventureTrail": {
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T08:24:29.460Z",
+        "agent": "lead-tech-pack",
+        "action": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews"
+      },
+      {
         "at": "2026-12-26T08:23:08.260Z",
         "agent": "qa",
         "action": "Passed the qa review: Live / and new /blank-tech-pack-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. Template page: wide tables scroll inside keyboard-focusable wrappers, no overlap; print gives exactly the 7 landscape template pages (cover, flats, spec, BOM, construction, colourways, labels), no intro/menu/footer. Keyboard: skip link, links and table wrappers reachable. No price, no dashes. All 14 links 200; home, what-goes-in, tech-pack-example, hoodie-tech-pack and sitemap link to it. Nits: size-grading and bill-of-materials guides do not link to it; cover Summary bottom border uneven in print."
@@ -3463,6 +3468,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T08:24:29.504Z",
+        "agent": "lead-work-order",
+        "action": "Maintenance work order template page live and passed engineer, qa, design, security and legal reviews"
+      },
+      {
         "at": "2026-12-26T08:23:08.304Z",
         "agent": "qa",
         "action": "Passed the qa review: Live / and new /maintenance-work-order-template/: qa-check PASS on both, HTTP 200, 0 product console errors, no sideways scroll at 390/820/1440. No overlap; blank layout and copy-paste textarea fit all sizes. Keyboard reaches skip link, CTA, table wrapper, textarea, all links. No price, no dashes. Internal links 200; home, work-order-template, how-to-write-a-work-order, work-order-vs-invoice and sitemap link to it. Nits: footnote links 16px tall (inline, exempt); gofmx.com source 403s automated fetches (bot wall)."
@@ -3810,6 +3820,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T08:24:29.587Z",
+      "agent": "ops",
+      "action": "Pods reported: tech-pack added /blank-tech-pack-template/ (printable 7 page template), work-order added /maintenance-work-order-template/; both live on the HQ Worker and passed all five reviews, QA 0 console errors at 390/820/1440",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:24:29.544Z",
+      "agent": "ops",
+      "action": "Business queue checked in D1: nothing due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:24:29.504Z",
+      "agent": "lead-work-order",
+      "action": "Maintenance work order template page live and passed engineer, qa, design, security and legal reviews",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:24:29.460Z",
+      "agent": "lead-tech-pack",
+      "action": "Blank tech pack template page live and passed engineer, qa, design, security and legal reviews",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T08:23:08.304Z",
       "agent": "qa",
@@ -4341,35 +4379,7 @@
       "action": "Decision desk: no answered decision waits to be carried out, no reject comments; held the two running demand tests and staffed no new idea (four screening passes today found none clearing ideaScreen and ap-company-7)",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:16.019Z",
-      "agent": "ops",
-      "action": "Business queue checked: nothing due for this session",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:15.986Z",
-      "agent": "support",
-      "action": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:15.952Z",
-      "agent": "finance",
-      "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:14:15.921Z",
-      "agent": "data",
-      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1680
+  "logTotal": 1684
 }
