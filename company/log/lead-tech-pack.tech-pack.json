@@ -215,5 +215,12 @@
     "action": "example picker now fills measurements, materials and construction (T-shirt, hoodie, trousers); keeps typed rows, no duplicates on a second press, status line says what was added; local Playwright 390/820/1440: no overflow, 0 console errors, button 48px, rows persist after reload, print PDF renders",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T13:20:26.548Z",
+    "agent": "lead-tech-pack",
+    "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / (example picker fills materials and construction; commit bb8ce37, in main as f58eb57)",
+    "ventureId": "tech-pack",
+    "kind": "blocked"
   }
 ]
