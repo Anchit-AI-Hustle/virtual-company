@@ -59,6 +59,7 @@ td button { border: 0; min-height: 46px; padding: 8px 12px; text-decoration: und
   .pack { width: 100%; } .page { padding: 8px 0 14px; break-inside: avoid; } legend { font-size: 14pt; margin-bottom: 8px; }
   label { margin: 0; font-size: 8pt; color: var(--soft); }
   .grid { grid-template-columns: 1fr 1fr 1fr; gap: 6px 18px; } .grid .wide { grid-column: 1 / -1; } .sketches { grid-template-columns: 1fr 1fr; } .sketch img { height: 105mm; } .sketch, tr { break-inside: avoid; } .sketch input[type="file"] { display: none; } .sketch .under { padding: 6px; }
+  .pack td .printed { overflow-wrap: break-word; }
   .scroll { overflow: visible; margin-top: 8px; } th { padding: 4px 6px; } td { padding: 2px 6px; } td input[type="color"] { width: 40px; height: 16px; print-color-adjust: exact; } th.base, td.base { print-color-adjust: exact; } td.base { font-weight: 700; } td.fixed { font-weight: 700; color: var(--red); }
 }
 .guide .contents { list-style: none; padding-left: 0; display: grid; gap: 6px; counter-reset: part; } .guide .contents li { counter-increment: part; } .guide .contents a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 0; } .guide .contents a::before { content: counter(part) "."; color: var(--soft); min-width: 1.4em; }

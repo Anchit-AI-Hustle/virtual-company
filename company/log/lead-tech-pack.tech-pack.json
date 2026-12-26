@@ -229,5 +229,12 @@
     "action": "Example picker change reviewed live: all five reviews pass; next fix PDF Stitch column word break; test continues to 6 Jan 2027",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:16:04.709Z",
+    "agent": "lead-tech-pack",
+    "action": "Started: PDF fix: Stitch column breaks Overlock mid-word in the A4 print (engineer nit 26 Dec, reproduced on live with Playwright); print values in tool tables wrap only between words",
+    "ventureId": "tech-pack",
+    "kind": "start"
   }
 ]
