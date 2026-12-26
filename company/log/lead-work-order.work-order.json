@@ -110,5 +110,26 @@
     "action": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:14:27.097Z",
+    "agent": "lead-work-order",
+    "action": "Started: Growth pass: link the three guide pages to each other (work-order-vs-invoice had no links from the other guides)",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T04:15:39.592Z",
+    "agent": "lead-work-order",
+    "action": "Built a More guides block on the 3 guide pages so /work-order-vs-invoice/ gets links from the template and how-to guides (it only had the home FAQ and sitemap). Local check 390/820/1440: no overflow, 0 console errors. Held on local branch lead-wo-guide-links (commit 4a1217f), not live",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:15:39.625Z",
+    "agent": "lead-work-order",
+    "action": "Blocked: needs reviewers: engineer, qa, design (guide cross-links on branch lead-wo-guide-links, commit 4a1217f; session cannot launch subagents, decision ap-company-3)",
+    "ventureId": "work-order",
+    "kind": "blocked"
   }
 ]
