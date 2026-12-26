@@ -14,7 +14,12 @@ appId: com.anchittandon.venturehq
 # A link to another site opens in the phone's browser and leaves HQ where it was.
 - launchApp
 - extendedWaitUntil: { visible: "Decisions", timeout: 240000 }
-- tapOn: "Decisions"
+# The tabs are drawn a moment before the page's script is ready, and a tap in between does nothing.
+- repeat:
+    while: { visible: "Floor plan" }
+    times: 8
+    commands: [tapOn: "Decisions", waitForAnimationToEnd]
+- assertNotVisible: "Floor plan"
 - scrollUntilVisible:
     element: "Open it and comment reject"
     timeout: 240000
