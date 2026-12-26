@@ -236,5 +236,19 @@
     "action": "Started: PDF fix: Stitch column breaks Overlock mid-word in the A4 print (engineer nit 26 Dec, reproduced on live with Playwright); print values in tool tables wrap only between words",
     "ventureId": "tech-pack",
     "kind": "start"
+  },
+  {
+    "at": "2026-12-26T17:18:05.929Z",
+    "agent": "lead-tech-pack",
+    "action": "PDF fix live (5f590e7): tool table values in the A4 print wrap only between words; Playwright on live: Overlock no longer split, long tokens still wrap inside the page, screen layout unchanged",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:18:05.979Z",
+    "agent": "lead-tech-pack",
+    "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)",
+    "ventureId": "tech-pack",
+    "kind": "blocked"
   }
 ]

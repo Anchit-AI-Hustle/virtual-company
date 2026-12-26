@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T17:17:40.349Z",
+  "builtAt": "2026-12-26T17:18:12.432Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2036,16 +2036,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "working",
-      "task": "PDF fix: Stitch column breaks Overlock mid-word in the A4 print (engineer nit 26 Dec, reproduced on live with Playwright); print values in tool tables wrap only between words",
-      "since": "2026-12-26T17:16:04.709Z",
+      "state": "blocked",
+      "task": "needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)",
+      "since": "2026-12-26T17:18:05.979Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T17:16:04.709Z",
-        "action": "Started: PDF fix: Stitch column breaks Overlock mid-word in the A4 print (engineer nit 26 Dec, reproduced on live with Playwright); print values in tool tables wrap only between words"
+        "at": "2026-12-26T17:18:05.979Z",
+        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)"
       },
-      "actions": 34
+      "actions": 36
     },
     {
       "id": "lead-work-order",
@@ -3063,6 +3063,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2026-12-26T17:18:05.979Z",
+        "agent": "lead-tech-pack",
+        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)"
+      },
+      {
+        "at": "2026-12-26T17:18:05.929Z",
+        "agent": "lead-tech-pack",
+        "action": "PDF fix live (5f590e7): tool table values in the A4 print wrap only between words; Playwright on live: Overlock no longer split, long tokens still wrap inside the page, screen layout unchanged"
+      },
       {
         "at": "2026-12-26T17:16:04.709Z",
         "agent": "lead-tech-pack",
@@ -4141,6 +4151,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T17:18:05.979Z",
+      "agent": "lead-tech-pack",
+      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)",
+      "ventureId": "tech-pack",
+      "kind": "blocked"
+    },
+    {
+      "at": "2026-12-26T17:18:05.929Z",
+      "agent": "lead-tech-pack",
+      "action": "PDF fix live (5f590e7): tool table values in the A4 print wrap only between words; Playwright on live: Overlock no longer split, long tokens still wrap inside the page, screen layout unchanged",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T17:17:07.886Z",
       "agent": "lead-work-order",
       "action": "Health pass: all 9 live pages 200, no sideways scroll at 390/820/1440, qa-check.js PASS with 0 product console errors (only the known Cloudflare beacon is blocked), every outbound source link resolves (FTC, CA leginfo and Adobe 403/404 only to bots, 200 via a normal fetch). No defect and no uncovered search term (repair order template is served by the auto repair page), so no page changes; corrected stale nextAction",
@@ -4685,21 +4709,7 @@
       "action": "Business queue checked in D1 12:15 UTC: nothing due for this session",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:14:10.038Z",
-      "agent": "support",
-      "action": "No enquiries on work-order or tech-pack forms (D1 site_counts, 26 Dec); nothing to answer",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:14:10.001Z",
-      "agent": "finance",
-      "action": "Revenue confirmed: Rs 0 (ledger empty). FX 92.946475 INR per USD already recorded today from open.er-api.com",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1810
+  "logTotal": 1812
 }
