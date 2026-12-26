@@ -1,6 +1,6 @@
 {
   "role": "legal",
   "passed": true,
-  "at": "2026-12-26T09:31:45.344Z",
-  "notes": "Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)"
+  "at": "2026-12-26T13:26:01.610Z",
+  "notes": "Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes."
 }

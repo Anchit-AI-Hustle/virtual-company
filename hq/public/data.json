@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:25:56.960Z",
+  "builtAt": "2026-12-26T13:26:18.747Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1992,16 +1992,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Legal pass on construction work order template page",
-      "since": "2026-12-26T12:29:26.659Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes.",
+      "since": "2026-12-26T13:26:01.610Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T12:28:19.751Z",
-        "action": "Legal pass on construction work order template page"
+        "at": "2026-12-26T13:26:01.610Z",
+        "action": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes."
       },
-      "actions": 55
+      "actions": 57
     },
     {
       "id": "people",
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T13:26:01.610Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes."
+      },
+      {
         "at": "2026-12-26T13:25:40.883Z",
         "agent": "security",
         "action": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing)."
@@ -3542,6 +3547,11 @@
       }
     ],
     "work-order": [
+      {
+        "at": "2026-12-26T13:26:01.556Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Reviewed live /work-order-examples/ (200). All five examples say up front they are made up, with placeholder customers ('Name and phone written in'), no amounts, and a note that permits and code depend on trade and place. Both sources opened 26 Dec 2026 and support each claim: Fluke's list of what an effective work order includes, 'shouldn't be overly wordy', and its example's completion notes; Field Nation's verb + noun steps, numbered lists because providers read on phones, tools/materials/parts lists, and 'Mount / Install' and 'Terminal replacement' given as vague titles. Fluke and Field Nation are named only as cited sources, never as ours or as endorsers. Product claims checked against the live home page (numbering, tax, on-screen signature, PDF, browser-only storage, #contact anchor exists), and 'What it does not do yet' is stated plainly. No price, no social proof, free 14 day test label and /privacy/ link (200) intact, no dashes."
+      },
       {
         "at": "2026-12-26T13:25:40.824Z",
         "agent": "security",
@@ -4070,6 +4080,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T13:26:01.610Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Reviewed f58eb57 and live https://tech-pack.anchit-tandon.com/ (live app.js has the new STARTERS). Picker text, the starterSaid status line and the FAQ sentence describe what the code does: it adds example measurement, material and construction rows, keeps rows you typed, and reports what it added. The examples are generic (fabric type, label, thread) with no supplier, brand, price or invented count, and the page tells people to replace them with their own sample's numbers and suppliers. Free 14 day test label, 'We never receive your sketches or measurements' (still true, storage is browser-only) and /privacy/ link (200) intact. No price shown beyond the existing schema price 0, no social proof, no dashes.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:26:01.556Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Reviewed live /work-order-examples/ (200). All five examples say up front they are made up, with placeholder customers ('Name and phone written in'), no amounts, and a note that permits and code depend on trade and place. Both sources opened 26 Dec 2026 and support each claim: Fluke's list of what an effective work order includes, 'shouldn't be overly wordy', and its example's completion notes; Field Nation's verb + noun steps, numbered lists because providers read on phones, tools/materials/parts lists, and 'Mount / Install' and 'Terminal replacement' given as vague titles. Fluke and Field Nation are named only as cited sources, never as ours or as endorsers. Product claims checked against the live home page (numbering, tax, on-screen signature, PDF, browser-only storage, #contact anchor exists), and 'What it does not do yet' is stated plainly. No price, no social proof, free 14 day test label and /privacy/ link (200) intact, no dashes.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T13:25:40.883Z",
       "agent": "security",
@@ -4615,21 +4639,7 @@
       "action": "Passed the engineer review: Code review of /auto-repair-work-order-template/ (commit f6520c8): valid HTML, one h1, all internal links and footnote anchors resolve, only the site's own script, no secrets, no em or en dashes, in registry and sitemap, npm run check 160 of 160, live HTML matches the build",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:18:47.498Z",
-      "agent": "lead-tech-pack",
-      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /jeans-tech-pack/ (commit 67f3848)",
-      "ventureId": "tech-pack",
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-26T09:18:16.461Z",
-      "agent": "lead-tech-pack",
-      "action": "built jeans-tech-pack/ helper page (pants 70, jeans 50, tech pack for jeans 50 US searches, seodata.dev); linked from home FAQ, T-shirt, hoodie and blank template pages and the sitemap; 390/820/1440 no overflow, 0 console errors",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1774
+  "logTotal": 1776
 }
