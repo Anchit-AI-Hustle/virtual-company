@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-  "ventureId": null,
-  "since": "2026-12-26T03:22:56.184Z"
+  "state": "done",
+  "task": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review",
+  "ventureId": "work-order",
+  "since": "2026-12-26T04:25:04.935Z"
 }

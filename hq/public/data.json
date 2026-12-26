@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T04:24:39.781Z",
+  "builtAt": "2026-12-26T04:25:11.487Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -573,7 +573,7 @@
       "reviews": {
         "product": null,
         "engineer": true,
-        "design": null,
+        "design": true,
         "security": true,
         "legal": true
       },
@@ -1394,7 +1394,7 @@
       "reviews": {
         "product": null,
         "engineer": true,
-        "design": null,
+        "design": false,
         "security": true,
         "legal": true
       },
@@ -1821,16 +1821,16 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "idle",
-      "task": "No design work: Seatwise reviewed and passed, no new spec this run",
-      "since": "2026-12-26T03:22:56.184Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review",
+      "since": "2026-12-26T04:25:04.935Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-11-14T07:06:57.282Z",
-        "action": "No design work: Seatwise reviewed and passed, no new spec this run"
+        "at": "2026-12-26T04:25:04.935Z",
+        "action": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review"
       },
-      "actions": 5
+      "actions": 9
     },
     {
       "id": "engineer",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T04:25:04.900Z",
+        "agent": "design",
+        "action": "Design review of two held changes: tech-pack 247c286 (home title, meta, template FAQ) passed at 390/820/1440; work-order 4a1217f (More guides block) failed only on tap targets, 24px stacked links with no gap against the 44px rule; one-line CSS fix given in company/reviews/work-order.design.json"
+      },
+      {
+        "at": "2026-12-26T04:25:04.818Z",
+        "agent": "design",
+        "action": "Passed the design review: Commit 247c286 (home title, meta description, og tags, new FAQ 'Is this a tech pack template?') cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/tech-pack/ locally and opened with Playwright at 390, 820 and 1440 px. No page-level horizontal overflow at any width (the colourway table scrolls inside its own box, as before). New dt/dd use the same 16px/700 question and grey answer style as the other FAQ entries, answer text contrast 7.5:1, FAQ links 5.99:1, every FAQ link reached by Tab with the 3px focus outline. Zero console errors or failed requests. Copy is accurate: the starter menu really offers T-shirt, Hoodie and Trousers and the PDF save exists; no over-promise, no dashes. Title 55 characters, reads naturally."
+      },
+      {
         "at": "2026-12-26T04:24:33.066Z",
         "agent": "engineer",
         "action": "Engineer review: tech-pack 247c286 PASS (title/meta/FAQ template wording, check green, built output matches source)"
@@ -3278,6 +3288,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T04:25:04.935Z",
+        "agent": "design",
+        "action": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review"
+      },
+      {
+        "at": "2026-12-26T04:25:04.858Z",
+        "agent": "design",
+        "action": "Failed the design review: Commit 4a1217f ('More guides' block on the three guide pages) cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/work-order/ locally and opened with Playwright at 390, 820 and 1440 px on /how-to-write-a-work-order/, /work-order-template/ and /work-order-vs-invoice/. Passes: no horizontal overflow, h2 matches the other section headings (28px, brand blue), link contrast 7.67:1 on the page background, both links reachable by Tab with the 3px focus outline, zero console errors, link text and targets correct on all three pages, no dashes. Fails on tap targets: the block is a navigation list whose only job is tapping, but its two links are 24px tall and stacked with 0px between them at 390 px, below the 44px tap target rule in agents/design.md and unlike the site's own footer link lists, which use 44px line height. The class .more-guides has no CSS in ventures/work-order/style.css. Fix: add to style.css '.more-guides ul { list-style: none; padding: 0; } .more-guides li a { display: inline-block; line-height: 44px; }' (or reuse the .foot li a rule), rebuild, and ask again."
+      },
+      {
         "at": "2026-12-26T04:24:33.099Z",
         "agent": "engineer",
         "action": "Engineer review: work-order 4a1217f PASS (More guides links resolve, check green; built _sites files not in commit, push.sh rebuilds them)"
@@ -3475,6 +3495,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T04:25:04.935Z",
+      "agent": "design",
+      "action": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:25:04.900Z",
+      "agent": "design",
+      "action": "Design review of two held changes: tech-pack 247c286 (home title, meta, template FAQ) passed at 390/820/1440; work-order 4a1217f (More guides block) failed only on tap targets, 24px stacked links with no gap against the 44px rule; one-line CSS fix given in company/reviews/work-order.design.json",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:25:04.858Z",
+      "agent": "design",
+      "action": "Failed the design review: Commit 4a1217f ('More guides' block on the three guide pages) cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/work-order/ locally and opened with Playwright at 390, 820 and 1440 px on /how-to-write-a-work-order/, /work-order-template/ and /work-order-vs-invoice/. Passes: no horizontal overflow, h2 matches the other section headings (28px, brand blue), link contrast 7.67:1 on the page background, both links reachable by Tab with the 3px focus outline, zero console errors, link text and targets correct on all three pages, no dashes. Fails on tap targets: the block is a navigation list whose only job is tapping, but its two links are 24px tall and stacked with 0px between them at 390 px, below the 44px tap target rule in agents/design.md and unlike the site's own footer link lists, which use 44px line height. The class .more-guides has no CSS in ventures/work-order/style.css. Fix: add to style.css '.more-guides ul { list-style: none; padding: 0; } .more-guides li a { display: inline-block; line-height: 44px; }' (or reuse the .foot li a rule), rebuild, and ask again.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:25:04.818Z",
+      "agent": "design",
+      "action": "Passed the design review: Commit 247c286 (home title, meta description, og tags, new FAQ 'Is this a tech pack template?') cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/tech-pack/ locally and opened with Playwright at 390, 820 and 1440 px. No page-level horizontal overflow at any width (the colourway table scrolls inside its own box, as before). New dt/dd use the same 16px/700 question and grey answer style as the other FAQ entries, answer text contrast 7.5:1, FAQ links 5.99:1, every FAQ link reached by Tab with the 3px focus outline. Zero console errors or failed requests. Copy is accurate: the starter menu really offers T-shirt, Hoodie and Trousers and the PDF save exists; no over-promise, no dashes. Title 55 characters, reads naturally.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T04:24:33.099Z",
       "agent": "engineer",
@@ -4006,35 +4054,7 @@
       "action": "Repo scanned for keys, tokens and private keys (AKIA, sk-, ghp_, github_pat_, xox, AIza, PEM): none found, no .env files tracked",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:13:54.125Z",
-      "agent": "devops",
-      "action": "Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:13:54.091Z",
-      "agent": "ops",
-      "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; platform alert #45 (red CI, missed sessions 24 and 25 Dec) handled first by DevOps; Research screens a fresh batch so the third pod can be staffed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:13:54.059Z",
-      "agent": "devops",
-      "action": "Red CI on main fixed: four dashes in the web-3d-section skill replaced with hyphens, npm run check passes (158 tests), pushed d54f22a",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-25T21:12:42.474Z",
-      "agent": "devops",
-      "action": "Started: Fix red CI on main: em/en dashes in .claude/skills/web-3d-section/SKILL.md fail the dash check",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1589
+  "logTotal": 1593
 }

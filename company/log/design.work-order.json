@@ -1,0 +1,16 @@
+[
+  {
+    "at": "2026-12-26T04:25:04.858Z",
+    "agent": "design",
+    "action": "Failed the design review: Commit 4a1217f ('More guides' block on the three guide pages) cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/work-order/ locally and opened with Playwright at 390, 820 and 1440 px on /how-to-write-a-work-order/, /work-order-template/ and /work-order-vs-invoice/. Passes: no horizontal overflow, h2 matches the other section headings (28px, brand blue), link contrast 7.67:1 on the page background, both links reachable by Tab with the 3px focus outline, zero console errors, link text and targets correct on all three pages, no dashes. Fails on tap targets: the block is a navigation list whose only job is tapping, but its two links are 24px tall and stacked with 0px between them at 390 px, below the 44px tap target rule in agents/design.md and unlike the site's own footer link lists, which use 44px line height. The class .more-guides has no CSS in ventures/work-order/style.css. Fix: add to style.css '.more-guides ul { list-style: none; padding: 0; } .more-guides li a { display: inline-block; line-height: 44px; }' (or reuse the .foot li a rule), rebuild, and ask again.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:25:04.935Z",
+    "agent": "design",
+    "action": "Design review of work-order 4a1217f More guides block: failed on 24px stacked tap targets, everything else passed; fix is '.more-guides ul{list-style:none;padding:0} .more-guides li a{display:inline-block;line-height:44px}' then rebuild and re-request review",
+    "ventureId": "work-order",
+    "kind": "done"
+  }
+]
