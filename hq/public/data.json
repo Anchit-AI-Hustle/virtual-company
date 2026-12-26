@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T02:17:04.936Z",
+  "builtAt": "2026-12-26T02:17:30.978Z",
   "report": {
     "date": "2026-12-25",
     "text": "# Morning report, 2026-12-25\n\nBuilt from the company's books at 07:59 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: The automatic tests on main are failing since 2026-12-24T07:20 UTC (g). The next work session fixes them before anything else. No agent has worked since 2026-12-23T22:19 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1385,10 +1385,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order); after a signed PDF the page now asks for an enquiry next to the buttons. Watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order added 26 Dec); after a signed PDF the page asks for an enquiry next to the buttons. Watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-25T21:23:14.934Z",
+      "updatedAt": "2026-12-26T02:16:55.076Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2056,16 +2056,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors",
-      "since": "2026-12-25T21:27:08.930Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors",
+      "since": "2026-12-26T02:17:30.159Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-25T21:23:50.323Z",
-        "action": "Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a signed PDF the page now shows an enquiry prompt by the buttons. Tested at 390/820/1440: no overflow, 0 console errors"
+        "at": "2026-12-26T02:17:30.159Z",
+        "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors"
       },
-      "actions": 11
+      "actions": 13
     }
   ],
   "ventureTrail": {
@@ -3238,6 +3238,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T02:17:30.159Z",
+        "agent": "lead-work-order",
+        "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors"
+      },
+      {
+        "at": "2026-12-26T02:14:57.217Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass: work order vs purchase order vs invoice explainer page"
+      },
+      {
         "at": "2026-12-25T21:26:35.285Z",
         "agent": "qa",
         "action": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass"
@@ -3376,6 +3386,13 @@
   },
   "log": [
     {
+      "at": "2026-12-26T02:17:30.159Z",
+      "agent": "lead-work-order",
+      "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T02:16:45.039Z",
       "agent": "lead-tech-pack",
       "action": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors",
@@ -3387,6 +3404,13 @@
       "agent": "lead-tech-pack",
       "action": "Started: growth pass: bill of materials guide page",
       "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T02:14:57.217Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass: work order vs purchase order vs invoice explainer page",
+      "ventureId": "work-order",
       "kind": "start"
     },
     {
@@ -3920,21 +3944,7 @@
       "action": "Screened about 20 fresh niches (WebSearch page one 23 Dec 2026, Firecrawl India page one, DataForSEO via Firecrawl Alexandria requests 7f35a06e-2c5e-4859-b131-e37b9532a1dd US 139 terms, 615d4d03-f6bc-4bf1-a4e4-3ad389d35ca0 US 86 terms, cd61e0c4-69da-486f-97ea-aad247bbd931 India 62 terms), 0 passed, no venture written. Custody schedule maker (US, custody calendar 880): free no-signup makers already do it (smartcalendars.ai/en/custody-schedule-calendar, custodyschedulegenerator.pages.dev, ourfamilywizard.com free calendars). Vacation rental digital guidebook: page one is Hostfully, Guesty, Lodgify, Touch Stay, eviivo (0 to 1 weak). Band EPK template (720): Visme, template.net, Storydoc, Kit, Bandzoogle hold page one. Wedding day timeline (3,600 + template 2,400): The Knot runs a free timeline tool and holds page one with WeddingWire, Zola. Cross stitch pattern maker (12,100): App Store apps and free makers (mymodernmet.com/free-cross-stitch-pattern-maker). Garden planner (8,100): Almanac and GrowVeg under Rs 500 a month, Planner 5D free. AS9102 first article inspection (as9102 1,900, first article inspection 2,400, FAI report 320): page one for as9102 is 6+ PDFs, but first article inspection report is Deltek, Wikipedia, engineering.com (1 to 2 weak) and free or cheap ballooning tools already do it end to end: BalloonForge free exports 3 sheets a day (apps.microsoft.com/detail/9nfjxqnq3q26), BalloonFAI lists a free version, balloonist.io exports AS9102C Excel; 1factory is USD 75 per QC user a month (1factory.com/pricing.html). OMR checker India (omr software 880, omr checker 880, omr sheet scanner 320): page one very weak (IndiaMART, YouTube, Quora, slideserve, small vendors) but EvalBee is a free OMR scanner and grader used by 120,000 teachers (evalbee.com/pricing), so the free gap is closed; also leans toward schools. Other measured terms skipped: album design software India 880 (heavy build), queue management, visitor management, time clock, PTO tracker (SaaS-held page one). omrex.org/pricing could not be fetched (permission not answered). Open ideas stay at 0; the structural problem is unchanged: where buyers pay Rs 500+ and search 1,000+, a free tool or big vendor already holds the job.",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T02:22:23.579Z",
-      "agent": "lead-work-order",
-      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal (session cannot launch subagents; decision ap-company-3)",
-      "ventureId": "work-order",
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-23T02:22:09.608Z",
-      "agent": "lead-work-order",
-      "action": "Built free labelled work order maker (form, parts and labor totals, canvas signature with typed-name fallback, print or save as PDF); self-checked in Playwright at 390, 820, 1440 px: 0 console errors, no horizontal overflow, keyboard reaches print, signature prints",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1536
+  "logTotal": 1538
 }

@@ -79,3 +79,4 @@ output { display: block; min-height: 44px; line-height: 44px; }
   .sum { display: block; } .sum dl { margin-left: auto; width: 270px; } .blank { display: none !important; }
   fieldset { margin-top: 8px; padding-top: 8px; } .signing, .line, .sum { break-inside: avoid; } .pad { height: 90px; margin: 4px 0; border: 0; border-bottom: 1px solid var(--ink); } .pad canvas { object-fit: contain; object-position: left center; } output { min-height: 0; line-height: 1.6; }
 }
+.table-wrap { overflow-x: auto; margin: 12px 0; } .docs { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.95em; } .docs caption { text-align: left; font-weight: 600; padding-bottom: 6px; } .docs th, .docs td { border: 1px solid #C9CFDD; padding: 8px 10px; text-align: left; vertical-align: top; } .docs thead th { background: var(--blue); color: #fff; } .docs tbody th { background: #F1F3F8; }
