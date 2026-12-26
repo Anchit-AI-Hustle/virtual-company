@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T04:16:06.998Z",
+  "builtAt": "2026-12-26T04:22:02.519Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "No new idea staffed (3rd pass, 26 Dec): Meera screened 12 more niches, none cleared every ideaScreen and ap-company-7 gate (closest reptile breeding records: page one about 5 of 10 weak and Husbandry.Pro at CAD 12 a month, but only about 400 non-brand searches a month). Pods stay tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; 3rd pod empty rather than lower the owner's bars",
-      "since": "2026-12-26T03:22:55.938Z",
+      "state": "done",
+      "task": "No new idea staffed (4th pass, 26 Dec): Meera screened 12 more niches and none cleared every ideaScreen and ap-company-7 gate (closest COSHH assessment UK: 2,400 searches and weak template page one, but the main term is held by HSE, BritSafe and Citation); open ideas stay at 0 rather than lower the owner's bars",
+      "since": "2026-12-26T04:21:38.078Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:22:55.830Z",
-        "action": "No new idea staffed (3rd pass, 26 Dec): Meera screened 12 more niches, none cleared every ideaScreen and ap-company-7 gate (closest reptile breeding records: page one about 5 of 10 weak and Husbandry.Pro at CAD 12 a month, but only about 400 non-brand searches a month). Pods stay tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027; 3rd pod empty rather than lower the owner's bars"
+        "at": "2026-12-26T04:21:38.078Z",
+        "action": "No new idea staffed (4th pass, 26 Dec): Meera screened 12 more niches and none cleared every ideaScreen and ap-company-7 gate (closest COSHH assessment UK: 2,400 searches and weak template page one, but the main term is held by HSE, BritSafe and Citation); open ideas stay at 0 rather than lower the owner's bars"
       },
-      "actions": 240
+      "actions": 241
     },
     {
       "id": "ops",
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search job 01a2b05a-e9ef-770a-b1bb-5ea406219279, DataForSEO via Firecrawl Alexandria provider requests 2dd11f3b-0487-416f-9fe2-7cff1f09f005 US and 9ffeb82a-86cb-4936-8c70-759542a9be6b worldwide), 0 passed, no venture written. Closest miss, reptile breeding records: page one is weak on both sources (Firecrawl: community.morphmarket.com x2, reddit.com/r/reptiles, facebook group, plus small single-purpose sites thereptilekeeper.com, reptilescan.com, reptiware.com; WebSearch: anyflip, morphmarket, kingsnake and ball-pythons.net forums, mypetparadise.ca, about 5 of 10), paid price clears (Husbandry.Pro Collector CAD 12 a month with breeding plans, Breeder CAD 24, husbandry.pro; free plan only 5 animals), but buyer volume fails: reptile app 320 worldwide (110 US), reptile tracking app 40, reptile breeding software 10, snake breeding software 10, others null; husbandry pro 590 is a brand term, so about 400 non-brand, under 1,000. Failed page one on WebSearch: window tint software (vendors, cutting software, gitnux/zipdo/worldmetrics lists, 0 to 2 weak; volume 260 US), paintless dent repair software (myquoteiq, mitchell, mobiletechrx, wikipedia, lists, 0 to 1 weak; 10 US), christmas light installation software (Service Autopilot, raftlabs, mixed light show intent; 10 US), meal prep business software (Capterra GoPrep, KitchenFuel, metrobi, bluecart, 0 to 1 weak), church directory software (Capterra, Instant Church Directory, ChurchTrac, Tithely, Breeze, 0 weak), small engine repair shop software (RepairDesk, RepairShopr, Orderry, RO App, 0 weak), tanning salon software (Vagaro, Zenoti, GlossGenius, Fresha, 0 weak), non conformance report software (Intelex, ComplianceQuest, SafetyCulture free to 10 users, 0 weak). Failed free tool: coin collection software (OpenNumismat free on pypi.python.org/pypi/OpenNumismat, safepub.com free software), evacuation plan maker (EdrawMax free maker, SmartDraw, RoomSketcher hold page one), scope of work generator (free no-signup generators clickup.com/free-tools/scope-of-work-template, easy-peasy.ai, taskade). Lesson: hobby record keepers have weak page one but tiny buyer volume; trade software terms with volume are vendor and directory held.",
-      "since": "2026-12-26T03:22:56.020Z",
+      "state": "done",
+      "task": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl UK search 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests befe4dc0-088d-4f4e-b913-6ab4ad77612d US 21 terms and 2fc93797-3d10-4fb0-8456-6e87f3822017 UK 11 terms), 0 passed, no venture written, no candidate reached legal. Fire sprinkler inspection report (US): page one is all city and state PDFs (nj.gov/dca/divisions/dfs/pdf/spkr_form_annual.pdf, phila.gov, portland.gov) but only 10 to 50 searches a month per term and sprinkler inspection software page one is SafetyCulture, BuildOps, Inspect Point, fails volume. Grease trap log (US): page one all municipal PDFs (miamidade.gov grease-trap-maintenance-log.pdf) but 10 to 30 searches, fails volume. Kitchen hood cleaning report and hood cleaning software: 10 to 20 searches, page one how-to articles and vendor listicles, fails. Liquor inventory spreadsheet (170) and restaurant prep list template (170): page one held by Toast, TouchBistro, BevSpot, WISK, Backbar (free Google Sheet), fails ap-company-7 and volume. Menu cost calculator (1,900): free calculators already on page one (squareup.com/gb/en/townsquare/menu-item-cost-tool, supy.io/free-tools/food-cost-calculator), fails freeGap. Allergen matrix (UK, 1,600): free no-signup builders on page one (mydill.co.uk/tools/allergen-matrix, allergenkit.co.uk/allergen-matrix), fails freeGap. CE tracker (US, 1,300; CEU tracker 590): page one is free association trackers (socialworkers.org/cetracker, AANP, aavsb.org/vcet), fails freeGap. Legionella temperature log (UK): page one mostly SafetyCulture library templates, a free-plan app that does the job, and legionella log book only 90 searches, fails. Gas safety certificate app (UK): page one all App Store listings, 40 searches, fails. Key sign out sheet (210) and key log (880): under 1,000 and no clear Rs 500 payer, fails. Closest miss, COSHH assessment (UK): coshh assessment 2,400 and coshh risk assessment 1,300 searches a month (DataForSEO UK), and coshh assessment template page one is weak (gov and university PDFs and Word files: assets.publishing.service.gov.uk MOD form 5011, essex.ac.uk, gre.ac.uk, risk-compliance.co.uk PDF), but the main term coshh assessment is held by hse.gov.uk (2), britsafe.org (2), citation.co.uk, socotec.co.uk, seton.co.uk, with about 3 of 10 weak, under the 4 ap-company-7 needs, so stopped before a paid price check",
+      "since": "2026-12-26T04:21:38.018Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T03:18:39.648Z",
-        "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search job 01a2b05a-e9ef-770a-b1bb-5ea406219279, DataForSEO via Firecrawl Alexandria provider requests 2dd11f3b-0487-416f-9fe2-7cff1f09f005 US and 9ffeb82a-86cb-4936-8c70-759542a9be6b worldwide), 0 passed, no venture written. Closest miss, reptile breeding records: page one is weak on both sources (Firecrawl: community.morphmarket.com x2, reddit.com/r/reptiles, facebook group, plus small single-purpose sites thereptilekeeper.com, reptilescan.com, reptiware.com; WebSearch: anyflip, morphmarket, kingsnake and ball-pythons.net forums, mypetparadise.ca, about 5 of 10), paid price clears (Husbandry.Pro Collector CAD 12 a month with breeding plans, Breeder CAD 24, husbandry.pro; free plan only 5 animals), but buyer volume fails: reptile app 320 worldwide (110 US), reptile tracking app 40, reptile breeding software 10, snake breeding software 10, others null; husbandry pro 590 is a brand term, so about 400 non-brand, under 1,000. Failed page one on WebSearch: window tint software (vendors, cutting software, gitnux/zipdo/worldmetrics lists, 0 to 2 weak; volume 260 US), paintless dent repair software (myquoteiq, mitchell, mobiletechrx, wikipedia, lists, 0 to 1 weak; 10 US), christmas light installation software (Service Autopilot, raftlabs, mixed light show intent; 10 US), meal prep business software (Capterra GoPrep, KitchenFuel, metrobi, bluecart, 0 to 1 weak), church directory software (Capterra, Instant Church Directory, ChurchTrac, Tithely, Breeze, 0 weak), small engine repair shop software (RepairDesk, RepairShopr, Orderry, RO App, 0 weak), tanning salon software (Vagaro, Zenoti, GlossGenius, Fresha, 0 weak), non conformance report software (Intelex, ComplianceQuest, SafetyCulture free to 10 users, 0 weak). Failed free tool: coin collection software (OpenNumismat free on pypi.python.org/pypi/OpenNumismat, safepub.com free software), evacuation plan maker (EdrawMax free maker, SmartDraw, RoomSketcher hold page one), scope of work generator (free no-signup generators clickup.com/free-tools/scope-of-work-template, easy-peasy.ai, taskade). Lesson: hobby record keepers have weak page one but tiny buyer volume; trade software terms with volume are vendor and directory held."
+        "at": "2026-12-26T04:21:38.018Z",
+        "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl UK search 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests befe4dc0-088d-4f4e-b913-6ab4ad77612d US 21 terms and 2fc93797-3d10-4fb0-8456-6e87f3822017 UK 11 terms), 0 passed, no venture written, no candidate reached legal. Fire sprinkler inspection report (US): page one is all city and state PDFs (nj.gov/dca/divisions/dfs/pdf/spkr_form_annual.pdf, phila.gov, portland.gov) but only 10 to 50 searches a month per term and sprinkler inspection software page one is SafetyCulture, BuildOps, Inspect Point, fails volume. Grease trap log (US): page one all municipal PDFs (miamidade.gov grease-trap-maintenance-log.pdf) but 10 to 30 searches, fails volume. Kitchen hood cleaning report and hood cleaning software: 10 to 20 searches, page one how-to articles and vendor listicles, fails. Liquor inventory spreadsheet (170) and restaurant prep list template (170): page one held by Toast, TouchBistro, BevSpot, WISK, Backbar (free Google Sheet), fails ap-company-7 and volume. Menu cost calculator (1,900): free calculators already on page one (squareup.com/gb/en/townsquare/menu-item-cost-tool, supy.io/free-tools/food-cost-calculator), fails freeGap. Allergen matrix (UK, 1,600): free no-signup builders on page one (mydill.co.uk/tools/allergen-matrix, allergenkit.co.uk/allergen-matrix), fails freeGap. CE tracker (US, 1,300; CEU tracker 590): page one is free association trackers (socialworkers.org/cetracker, AANP, aavsb.org/vcet), fails freeGap. Legionella temperature log (UK): page one mostly SafetyCulture library templates, a free-plan app that does the job, and legionella log book only 90 searches, fails. Gas safety certificate app (UK): page one all App Store listings, 40 searches, fails. Key sign out sheet (210) and key log (880): under 1,000 and no clear Rs 500 payer, fails. Closest miss, COSHH assessment (UK): coshh assessment 2,400 and coshh risk assessment 1,300 searches a month (DataForSEO UK), and coshh assessment template page one is weak (gov and university PDFs and Word files: assets.publishing.service.gov.uk MOD form 5011, essex.ac.uk, gre.ac.uk, risk-compliance.co.uk PDF), but the main term coshh assessment is held by hse.gov.uk (2), britsafe.org (2), citation.co.uk, socotec.co.uk, seton.co.uk, with about 3 of 10 weak, under the 4 ap-company-7 needs, so stopped before a paid price check"
       },
-      "actions": 300
+      "actions": 302
     },
     {
       "id": "data",
@@ -3436,6 +3436,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T04:21:38.078Z",
+      "agent": "ceo",
+      "action": "No new idea staffed (4th pass, 26 Dec): Meera screened 12 more niches and none cleared every ideaScreen and ap-company-7 gate (closest COSHH assessment UK: 2,400 searches and weak template page one, but the main term is held by HSE, BritSafe and Citation); open ideas stay at 0 rather than lower the owner's bars",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:21:38.018Z",
+      "agent": "research",
+      "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl UK search 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests befe4dc0-088d-4f4e-b913-6ab4ad77612d US 21 terms and 2fc93797-3d10-4fb0-8456-6e87f3822017 UK 11 terms), 0 passed, no venture written, no candidate reached legal. Fire sprinkler inspection report (US): page one is all city and state PDFs (nj.gov/dca/divisions/dfs/pdf/spkr_form_annual.pdf, phila.gov, portland.gov) but only 10 to 50 searches a month per term and sprinkler inspection software page one is SafetyCulture, BuildOps, Inspect Point, fails volume. Grease trap log (US): page one all municipal PDFs (miamidade.gov grease-trap-maintenance-log.pdf) but 10 to 30 searches, fails volume. Kitchen hood cleaning report and hood cleaning software: 10 to 20 searches, page one how-to articles and vendor listicles, fails. Liquor inventory spreadsheet (170) and restaurant prep list template (170): page one held by Toast, TouchBistro, BevSpot, WISK, Backbar (free Google Sheet), fails ap-company-7 and volume. Menu cost calculator (1,900): free calculators already on page one (squareup.com/gb/en/townsquare/menu-item-cost-tool, supy.io/free-tools/food-cost-calculator), fails freeGap. Allergen matrix (UK, 1,600): free no-signup builders on page one (mydill.co.uk/tools/allergen-matrix, allergenkit.co.uk/allergen-matrix), fails freeGap. CE tracker (US, 1,300; CEU tracker 590): page one is free association trackers (socialworkers.org/cetracker, AANP, aavsb.org/vcet), fails freeGap. Legionella temperature log (UK): page one mostly SafetyCulture library templates, a free-plan app that does the job, and legionella log book only 90 searches, fails. Gas safety certificate app (UK): page one all App Store listings, 40 searches, fails. Key sign out sheet (210) and key log (880): under 1,000 and no clear Rs 500 payer, fails. Closest miss, COSHH assessment (UK): coshh assessment 2,400 and coshh risk assessment 1,300 searches a month (DataForSEO UK), and coshh assessment template page one is weak (gov and university PDFs and Word files: assets.publishing.service.gov.uk MOD form 5011, essex.ac.uk, gre.ac.uk, risk-compliance.co.uk PDF), but the main term coshh assessment is held by hse.gov.uk (2), britsafe.org (2), citation.co.uk, socotec.co.uk, seton.co.uk, with about 3 of 10 weak, under the 4 ap-company-7 needs, so stopped before a paid price check",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T04:15:54.309Z",
       "agent": "lead-tech-pack",
       "action": "Blocked: needs reviewers: engineer, qa, design, legal. Home page now targets tech pack template (title, meta, one FAQ answer), commit 247c286 on local branch lead-tp-template-review in worktree agent-ab0a1f6a6a22899ae; not pushed live because this session cannot launch reviewer subagents. npm run check passes (160/160)",
@@ -3455,6 +3469,13 @@
       "action": "Built a More guides block on the 3 guide pages so /work-order-vs-invoice/ gets links from the template and how-to guides (it only had the home FAQ and sitemap). Local check 390/820/1440: no overflow, 0 console errors. Held on local branch lead-wo-guide-links (commit 4a1217f), not live",
       "ventureId": "work-order",
       "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:15:15.463Z",
+      "agent": "research",
+      "action": "Started: Screen about 12 fresh niches cheapest check first (ap-company-8): fire sprinkler inspection report, kitchen hood cleaning report, liquor inventory, restaurant prep list, CEU tracker, allergen matrix (UK), COSHH assessment (UK), gas safety certificate app (UK), legionella log (UK), grease trap log, key sign out log, menu cost calculator",
+      "ventureId": null,
+      "kind": "start"
     },
     {
       "at": "2026-12-26T04:14:41.722Z",
@@ -3973,28 +3994,7 @@
       "action": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:16:11.605Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass: work order template guide page and a nudge to the enquiry form after signing",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-23T22:16:06.704Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch of about 20 niches cheapest check first (ap-company-8): newspaper hawker billing (India), crochet pattern maker, FF&E schedule, trivia scoring, fishing tournament software, abstract management, call for speakers, dance competition tabulation, dog show entries, rodeo software, car show judging, BBQ contest scoring, disc golf league, photo contest software, sheet music library, county fair entries, marching band drill design, tournament bracket maker",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-23T22:15:01.221Z",
-      "agent": "growth",
-      "action": "Started: Helper page for tech-pack: what goes in a tech pack, a checklist",
-      "ventureId": "tech-pack",
-      "kind": "start"
     }
   ],
-  "logTotal": 1578
+  "logTotal": 1581
 }
