@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:16:39.548Z",
+  "builtAt": "2026-12-26T12:16:56.984Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1385,10 +1385,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance work order template, and auto repair work order template, which passed engineer, qa, design, security and legal reviews and went live in commit 057ffa2), cross-linked with More guides blocks and a Guides block on home. New page built 26 Dec, awaiting reviews and release: /construction-work-order-template/, chosen because the construction and contractor cluster is the largest trade cluster not yet covered: construction work order 90, construction work order template 90, contractor work order 90, contractor work order template 40, handyman work order template 40, handyman work order 10 US searches a month (about 360 in all), against HVAC about 150 (hvac work order template 50, hvac work order 40, hvac service ticket 40, hvac service ticket template 20), electrical about 90, plumbing 70, landscaping 50, cleaning 20 and IT work order template 10 (DataForSEO Google Ads via Firecrawl Alexandria, task 12261015-3093-0367-0000-69915ade67d2, read 26 Dec 2026). Page one for construction and contractor work order template is mostly vendors (ServiceTitan, Smartsheet, Connecteam, Method, Jobber, Typeform, Workyard, Lumiform, Arrivy, template.net, Adobe) but also carries an Oracle product manual page and a BART test server page (WebSearch 26 Dec 2026). Next: engineer, qa, design, security and legal review the page, then the Worker build releases it. Possible next growth pass: repair order template (260 a month) or HVAC work order template. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance work order template, and auto repair work order template, which passed engineer, qa, design, security and legal reviews and went live in commit 057ffa2), cross-linked with More guides blocks and a Guides block on home. New page built 26 Dec: /construction-work-order-template/. Checked 26 Dec: it is already in main (commit 2f20dd7) and already served live with HTTP 200, because the Worker builds on every push to main; the live HTML matches npm run build:sites except the script Cloudflare injects. It has had no engineer, qa, design, security or legal review yet (the reviews in company/reviews/work-order.*.json are for the auto repair page). It was chosen because the construction and contractor cluster is the largest trade cluster not yet covered: construction work order 90, construction work order template 90, contractor work order 90, contractor work order template 40, handyman work order template 40, handyman work order 10 US searches a month (about 360 in all), against HVAC about 150 (hvac work order template 50, hvac work order 40, hvac service ticket 40, hvac service ticket template 20), electrical about 90, plumbing 70, landscaping 50, cleaning 20 and IT work order template 10 (DataForSEO Google Ads via Firecrawl Alexandria, task 12261015-3093-0367-0000-69915ade67d2, read 26 Dec 2026). Page one for construction and contractor work order template is mostly vendors (ServiceTitan, Smartsheet, Connecteam, Method, Jobber, Typeform, Workyard, Lumiform, Arrivy, template.net, Adobe) but also carries an Oracle product manual page and a BART test server page (WebSearch 26 Dec 2026). Next: the Chief of Staff launches engineer, qa, design, security and legal reviewers on the live URL (lead session could not launch subagents); if any fails, the lead fixes or pulls the page from the registry and sitemap. Possible next growth pass: repair order template (260 a month) or HVAC work order template. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-26T09:16:34.803Z",
+      "updatedAt": "2026-12-26T12:16:13.708Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2057,15 +2057,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
       "state": "blocked",
-      "task": "awaiting engineer, qa, design, security and legal reviews for /construction-work-order-template/",
-      "since": "2026-12-26T10:17:55.871Z",
+      "task": "needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents",
+      "since": "2026-12-26T12:16:13.736Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T10:17:55.871Z",
-        "action": "Blocked: awaiting engineer, qa, design, security and legal reviews for /construction-work-order-template/"
+        "at": "2026-12-26T12:16:13.736Z",
+        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents"
       },
-      "actions": 35
+      "actions": 36
     }
   ],
   "ventureTrail": {
@@ -3528,6 +3528,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T12:16:13.736Z",
+        "agent": "lead-work-order",
+        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents"
+      },
+      {
         "at": "2026-12-26T10:17:55.871Z",
         "agent": "lead-work-order",
         "action": "Blocked: awaiting engineer, qa, design, security and legal reviews for /construction-work-order-template/"
@@ -3951,6 +3956,13 @@
       "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
       "ventureId": "tech-pack",
       "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:16:13.736Z",
+      "agent": "lead-work-order",
+      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal. /construction-work-order-template/ is already live unreviewed (in main since 2f20dd7, Worker builds every push); this session cannot launch subagents",
+      "ventureId": "work-order",
+      "kind": "blocked"
     },
     {
       "at": "2026-12-26T12:14:45.785Z",
@@ -4497,14 +4509,7 @@
       "action": "Decision desk 08:30 UTC: no answered decision waiting, no reject comments; Meera screened 25 more niches (closest SWMS Australia and hot work permit, both fail the free tool gate), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:18:40.426Z",
-      "agent": "research",
-      "action": "Screened 25 fresh niches buyer volume first (ap-company-8 inverted per CEO: DataForSEO via Firecrawl Alexandria request 42188df2-1709-4d68-8b04-93807bcea356, US 66 terms, UK 38, AU 30; page one on Firecrawl search AU, UK, US and WebSearch, 26 Dec 2026), 0 passed, no venture written, no candidate reached legal. Closest miss, SWMS for Australian trades: swms 5,400, swms template 1,300, safe work method statement 1,300, template 590 a month (AU), and Firecrawl AU page one for swms template is mostly state regulator pages (worksafe.vic.gov.au, safework.nsw.gov.au, safework.sa.gov.au, worksafe.act.gov.au PDF, worksafe.nt.gov.au) with about 4 weak (centacare.com docx, ACT PDF, swms.net.au, healthsafety.com.au), but at least five free SWMS generators already do the job end to end (app.bluesafeonline.com.au/freeswms, ai4hse.com/swms-generator, prepare.com.au/tools/swms-generator, ammonite.com.au/resources/swms, tankinsurance.com.au/free-swms-template) and Safe Work Australia has an interactive SWMS tool, fails freeGap; a WHS compliance document is also a Legal flag. Hot work permit (US 2,900, UK hot works permit 1,300): page one is mostly static PDFs (bpa.gov, nps.gov, northwestern.edu, stanford.edu, umich.edu) and university pages, but searchers want their own site or fire department form, NFPA gives its form free (nfpa.org/downloadable-resources/forms/hot-work-permit), Jotform and SafetyCulture give free digital permits, fails freeGap and buyer intent. RAMS and method statement UK (rams template 590, method statement template 590, rams software 210): vendors with free templates hold page one (protecting.co.uk, handshq.com, hammertech.com, hsdirect.co.uk) and buildcopilot.ai/tools/rams-generator is a free generator, fails. Construction phase plan UK (1,600 plus template 320): vendor free templates (swiftrms, hsdirect, sitemate, airams) and CITB's free CDM Wizard app builds the plan (citb.co.uk cdm-wizard), fails freeGap. Emergency action plan template US (1,300): page one is PDFs (mass.gov, nsc.org, kdla.ky.gov) but NIOSH free fill-in templates (cdc.gov/niosh/docs/2004-101) and SafetyCulture, and no Rs 500 a month EAP product found, fails price and freeGap. Wedding planner software US (1,900): SourceForge, Slashdot, Capterra, Planning Pod, EventPro, App Store, 0 to 1 weak, fails ap-company-7. Rent roll template US (880 plus software 170): Landlord Studio, RentSpree, RentPrep, Baselane, Roofstock, PropertyMetrics, 2 of 10 weak, fails, and overlaps killed rent-ledger. Fail on volume (US unless noted): WPS and welder qualification docs 10 to 70 each, welder continuity log 210, LOTO procedure template 210 plus software 90, site specific safety plan 590 plus template 260, crane lift plan 320, time study template 590 plus software 140, HACCP plan template 320 plus software 40, dog grooming software 260 plus grooming software 110, estate sale software 70, farmers market management software 30, brewery software 210, coffee roasting software 170, towing software 140, barn management software 90; UK snagging app 140 and list template 110, PAT testing software 140, EICR software 70, fire door inspection app 90, property inventory template 70. JSA template (US 1,000, AU 720) repeats the job hazard analysis fail of 29 Nov. Pattern unchanged: safety and compliance paperwork with 1,000+ searches already has free generators or regulator templates",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1735
+  "logTotal": 1736
 }
