@@ -271,5 +271,12 @@
     "action": "Built /work-order-examples/ (work order example 260 + sample 260 US searches a month, DataForSEO read 26 Dec; page one weak: vendor blogs plus unrelated government orders): five made-up filled-in examples for plumbing, HVAC, electrical, handyman and lawn care, sourced to Fluke and Field Nation; linked from home Guides, every More guides block, registry and sitemap; 390/820/1440 no overflow, 0 console errors locally",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T13:23:34.786Z",
+    "agent": "lead-work-order",
+    "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /work-order-examples/ (commit 8479e64, live 200 on https://work-order.anchit-tandon.com/work-order-examples/ since the Worker builds every push); this session cannot launch subagents",
+    "ventureId": "work-order",
+    "kind": "blocked"
   }
 ]
