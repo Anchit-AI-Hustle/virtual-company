@@ -1,6 +1,6 @@
 {
   "role": "security",
   "passed": true,
-  "at": "2026-12-26T09:25:54.782Z",
-  "notes": "Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages"
+  "at": "2026-12-26T12:26:43.485Z",
+  "notes": "Construction work order template page (/construction-work-order-template/, commit 2f20dd7): static article only, no forms or inputs beyond a readonly textarea, no new personal data (links to the existing /#contact enquiry form). No secrets in source. No scripts added: only first-party /site.js; the one inline script on the live page is Cloudflare's edge challenge injection, also on every sibling page, not in our source, and blocked by the CSP. No inline event handlers. Three external source links (levelset.com, method.me, pressbooks.lib.vt.edu) open in the same tab with no target=_blank, so no tabnabbing; referrer-policy strict-origin-when-cross-origin limits leakage. Route listed in sites/registry.mjs pages; served by sites/router.mjs secure(). Live headers on the page: CSP default-src 'self', object-src 'none', base-uri 'none', form-action 'self', frame-ancestors 'none' (covers framing, no X-Frame-Options needed), X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy. Follow-up, site-wide and pre-existing, not a blocker for this page: no Strict-Transport-Security header from router.mjs secure(); suggest adding max-age=31536000; includeSubDomains."
 }

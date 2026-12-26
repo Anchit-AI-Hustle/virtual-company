@@ -33,5 +33,26 @@
     "action": "Passed the security review: Commit f6520c8: no secrets, no third party scripts, trackers or iframes, no inline handlers, no new data collection; live page sends the same CSP and security headers as the sibling pages",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T12:26:43.437Z",
+    "agent": "security",
+    "action": "Started: Security review of /construction-work-order-template/",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T12:26:43.485Z",
+    "agent": "security",
+    "action": "Passed the security review: Construction work order template page (/construction-work-order-template/, commit 2f20dd7): static article only, no forms or inputs beyond a readonly textarea, no new personal data (links to the existing /#contact enquiry form). No secrets in source. No scripts added: only first-party /site.js; the one inline script on the live page is Cloudflare's edge challenge injection, also on every sibling page, not in our source, and blocked by the CSP. No inline event handlers. Three external source links (levelset.com, method.me, pressbooks.lib.vt.edu) open in the same tab with no target=_blank, so no tabnabbing; referrer-policy strict-origin-when-cross-origin limits leakage. Route listed in sites/registry.mjs pages; served by sites/router.mjs secure(). Live headers on the page: CSP default-src 'self', object-src 'none', base-uri 'none', form-action 'self', frame-ancestors 'none' (covers framing, no X-Frame-Options needed), X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy. Follow-up, site-wide and pre-existing, not a blocker for this page: no Strict-Transport-Security header from router.mjs secure(); suggest adding max-age=31536000; includeSubDomains.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T12:26:43.534Z",
+    "agent": "security",
+    "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

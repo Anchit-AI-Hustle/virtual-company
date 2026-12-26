@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:25:32.364Z",
+  "builtAt": "2026-12-26T12:27:01.691Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan of tracked files: no keys or tokens found",
-      "since": "2026-12-26T12:14:09.929Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)",
+      "since": "2026-12-26T12:26:43.534Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T12:14:09.929Z",
-        "action": "Secret scan of tracked files: no keys or tokens found"
+        "at": "2026-12-26T12:26:43.534Z",
+        "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)"
       },
-      "actions": 176
+      "actions": 179
     },
     {
       "id": "growth",
@@ -3523,6 +3523,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T12:26:43.534Z",
+        "agent": "security",
+        "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)"
+      },
+      {
+        "at": "2026-12-26T12:26:43.485Z",
+        "agent": "security",
+        "action": "Passed the security review: Construction work order template page (/construction-work-order-template/, commit 2f20dd7): static article only, no forms or inputs beyond a readonly textarea, no new personal data (links to the existing /#contact enquiry form). No secrets in source. No scripts added: only first-party /site.js; the one inline script on the live page is Cloudflare's edge challenge injection, also on every sibling page, not in our source, and blocked by the CSP. No inline event handlers. Three external source links (levelset.com, method.me, pressbooks.lib.vt.edu) open in the same tab with no target=_blank, so no tabnabbing; referrer-policy strict-origin-when-cross-origin limits leakage. Route listed in sites/registry.mjs pages; served by sites/router.mjs secure(). Live headers on the page: CSP default-src 'self', object-src 'none', base-uri 'none', form-action 'self', frame-ancestors 'none' (covers framing, no X-Frame-Options needed), X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy. Follow-up, site-wide and pre-existing, not a blocker for this page: no Strict-Transport-Security header from router.mjs secure(); suggest adding max-age=31536000; includeSubDomains."
+      },
+      {
+        "at": "2026-12-26T12:26:43.437Z",
+        "agent": "security",
+        "action": "Started: Security review of /construction-work-order-template/"
+      },
+      {
         "at": "2026-12-26T12:25:14.186Z",
         "agent": "design",
         "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px"
@@ -3995,6 +4010,27 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T12:26:43.534Z",
+      "agent": "security",
+      "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:26:43.485Z",
+      "agent": "security",
+      "action": "Passed the security review: Construction work order template page (/construction-work-order-template/, commit 2f20dd7): static article only, no forms or inputs beyond a readonly textarea, no new personal data (links to the existing /#contact enquiry form). No secrets in source. No scripts added: only first-party /site.js; the one inline script on the live page is Cloudflare's edge challenge injection, also on every sibling page, not in our source, and blocked by the CSP. No inline event handlers. Three external source links (levelset.com, method.me, pressbooks.lib.vt.edu) open in the same tab with no target=_blank, so no tabnabbing; referrer-policy strict-origin-when-cross-origin limits leakage. Route listed in sites/registry.mjs pages; served by sites/router.mjs secure(). Live headers on the page: CSP default-src 'self', object-src 'none', base-uri 'none', form-action 'self', frame-ancestors 'none' (covers framing, no X-Frame-Options needed), X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy. Follow-up, site-wide and pre-existing, not a blocker for this page: no Strict-Transport-Security header from router.mjs secure(); suggest adding max-age=31536000; includeSubDomains.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:26:43.437Z",
+      "agent": "security",
+      "action": "Started: Security review of /construction-work-order-template/",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T12:25:14.186Z",
       "agent": "design",
@@ -4533,28 +4569,7 @@
       "action": "Code review: tech-pack blank template (7d05abe) pass, work-order maintenance template (43fa8cb) pass. Static HTML/CSS only, links and anchors resolve, no dashes, no secrets.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:56.124Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Code review of 43fa8cb (maintenance-work-order-template). Plain static HTML, no new JS, CSS or dependencies; every class used (blank-sheet, bs-*, copy-box, table-wrap, ref, parts, tip, more-guides, cta) already exists in style.css. No secrets. Built and live page balance-checked: no mismatched tags, no duplicate ids, #s1-#s3 footnote anchors and aria-labelledby resolve, textarea has a label. Every internal link on the live page returns 200 including /work-order-template/#word-excel (anchor exists) and /#contact; the four More guides / Guides blocks now link the new page; registry and sitemap updated. The note about the app's missing priority/type/equipment fields matches the home form (Work to be done field exists). Source links: UpKeep and Cornell return 200; FMX returns 403 to an automated client, likely bot protection, not a broken path. No U+2014 or U+2013 in any touched file. Live URL 200.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:56.082Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Code review of 7d05abe (blank-tech-pack-template). Plain static HTML plus 8 lines of CSS in style.css, no JS, no dependencies, no secrets. Built and live page balance-checked: no unclosed or mismatched tags, no duplicate ids, every aria-labelledby and in-page #anchor resolves. Every internal link on the live page returns 200, as do the three source links; the new links from home FAQ, T-shirt and hoodie examples and the checklist all resolve. Registry pages list and sitemap include the new path. Print CSS reuses the existing @page A4 landscape and hides bar and footer, so the claims that landscape is set and only the seven sheets print match the code; the new classes use existing variables (--grid, --soft, --ink). Tables sit in focusable labelled scroll regions with scoped headers. No U+2014 or U+2013 in any file the commit touched. Live URL 200 with the new CSS served.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:43.633Z",
-      "agent": "design",
-      "action": "Design review passed: maintenance work order template page at 390/820/1440",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1749
+  "logTotal": 1752
 }
