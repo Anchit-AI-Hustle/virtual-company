@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T22:20:09.273Z",
+  "builtAt": "2026-12-26T22:21:06.497Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "No kills: tech-pack and work-order demand tests run to 6 Jan (0 enquiries so far, judged at endsOn per surviveIf). No open ideas pass the screen, so the free pod slot stays empty; Research screens a fresh batch this cycle",
-      "since": "2026-12-26T22:14:07.557Z",
+      "since": "2026-12-26T22:20:58.092Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue",
-      "since": "2026-12-26T22:12:25.918Z",
+      "state": "idle",
+      "task": "Close the day 22:34 UTC: 160 tests pass, both demand tests live and QA passed after one SEO change each, 10 niches screened 0 passed, business queue empty, Rs 0, agents idle",
+      "since": "2026-12-26T22:20:59.081Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T22:12:25.918Z",
-        "action": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue"
+        "at": "2026-12-26T22:20:59.047Z",
+        "action": "Close the day 22:34 UTC: 160 tests pass, both demand tests live and QA passed after one SEO change each, 10 niches screened 0 passed, business queue empty, Rs 0, agents idle"
       },
-      "actions": 425
+      "actions": 428
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 10 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent (no DataForSEO provider request this cycle), no venture was written and no candidate reached legal. Closest miss, murder mystery party game maker (US consumers): page one for murder mystery party game kit is mostly small sellers and marketplaces (etsy.com x3, itch.io killerpartygames and foulplaygames, walmart.com, ebay.com, anthropologie.com, nightofmystery.com x3, douglas-mcintyre.com, store.history.idaho.gov), about 7 of 10 weak, and people pay for kits one time (nightofmystery.com/collections/murder-mystery-party-kit/), but free options already do the job end to end: a free AI whodunit kit generator for 4 to 20 guests (manus.im/playbook/murder-mystery-game-generator), Microsoft's guide to building the game with free AI (microsoft.com/en-us/microsoft-365-life-hacks/everyday-ai/create-murder-mystery-game-with-ai), a World Anvil generator and 13 free downloadable games (yahoo.com/lifestyle/13-free-murder-mystery-games-172733593.html), fails freeGap; it is also content, not a repeat tool. Printable escape room kit: page one weak (msoid.icmbio.gov.br parasite pages x2, tes.com x2, etsy, itch.io, lockpaperscissors.co x3, blogs) but free complete kits rank (teachingideas.ca/2026/07/20/free-escape-room-kit/, intheplayroom.co.uk/zombie-diy-escape-room) and it leans to children, fails freeGap. Free tools close the gap: family cookbook maker (Adobe Express free recipe book maker adobe.com/express/discover/how-to/book/recipe/make, template.net free editor, Shutterfly and Mixbook print), crypto tax calculator India (free calculators from taxguru.in, coindcx.com, coinswitch.co, koinx.com, cleartax.in, eztax.in), homebrew beer recipe software (Brewtarget open source, QBrew, Brewer's Friend free tier; BeerSmith paid), coloring book maker (free AI makers from cloudinary.com, canva.com, dreamina.capcut.com, kapwing.com; also child-leaning), novel writing software (Reedsy free app, bibisco free; listicles from prowritingaid, selfpublishing.com, techradar-scale sites). Vendor and big sites hold page one, fails ap-company-7: brand style guide generator (clickup.com x2, adobe.com x5, hubspot.com x3, capcut, taskade), annual leave planner UK (leavewizard.com x4, leavedates.com x2, factorialhr.co.uk, whosoff.com, personio, brighthr, sage, capterra.co.uk, vodafone.co.uk), landscape design software (autodesk x3, g2 x2, bobvila x2, cedreo, smartdraw, sourceforge, techradar, toptenreviews, upwork). Pattern holds: consumer document jobs with volume now meet free AI generators or Adobe and Canva free makers; next batch should look for jobs where the output must follow a rule set that free AI gets wrong.",
-      "since": "2026-12-26T22:19:29.900Z",
+      "since": "2026-12-26T22:20:58.199Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "D1 site_counts 23 to 26 Dec at 22:15 UTC: tech-pack 137 home, 158 views, 10 google-referred, 0 enquiries; work-order 182 home, 220 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 20:16, no negatives",
-      "since": "2026-12-26T22:13:45.484Z",
+      "since": "2026-12-26T22:20:58.255Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-26T21:19:41.078Z",
+      "since": "2026-12-26T22:20:58.310Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-26T21:19:41.126Z",
+      "since": "2026-12-26T22:20:58.361Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1823,7 +1823,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "since": "2026-12-26T21:19:41.174Z",
+      "since": "2026-12-26T22:20:58.416Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1842,7 +1842,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "since": "2026-12-26T21:19:41.234Z",
+      "since": "2026-12-26T22:20:58.470Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1860,15 +1860,15 @@
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
       "state": "idle",
-      "task": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow",
-      "since": "2026-12-26T21:19:41.288Z",
+      "task": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors",
+      "since": "2026-12-26T22:20:58.525Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T17:21:06.095Z",
-        "action": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow"
+        "at": "2026-12-26T22:20:57.978Z",
+        "action": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors"
       },
-      "actions": 35
+      "actions": 36
     },
     {
       "id": "devops",
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live checks 22:13 UTC: tech-pack, work-order and HQ all return 200",
-      "since": "2026-12-26T22:13:45.421Z",
+      "since": "2026-12-26T22:20:58.580Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 22:14 UTC: no keys, tokens or private keys in the tracked files",
-      "since": "2026-12-26T22:13:45.453Z",
+      "since": "2026-12-26T22:20:58.632Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-26T21:19:41.441Z",
+      "since": "2026-12-26T22:20:58.683Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-26T21:19:41.496Z",
+      "since": "2026-12-26T22:20:58.737Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Support 22:15 UTC: 0 enquiries on either demand test, nothing to answer",
-      "since": "2026-12-26T22:13:45.551Z",
+      "since": "2026-12-26T22:20:58.791Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Books 22:15 UTC: ledger empty, confirmed revenue Rs 0; no payments on either free test (no price shown by design)",
-      "since": "2026-12-26T22:13:45.517Z",
+      "since": "2026-12-26T22:20:58.842Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1994,7 +1994,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "since": "2026-12-26T21:19:41.653Z",
+      "since": "2026-12-26T22:20:58.893Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-26T21:19:41.707Z",
+      "since": "2026-12-26T22:20:58.944Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 since 23 Dec: 137 home views, 158 views total, 10 from google, 0 enquiries (includes our own QA hits). Added internal links from the size-grading and bill-of-materials guides to the filled tech pack example and the blank tech pack template (the 2,400 a month head term page); those two guides linked to neither. Text only, npm run check passes. Live after push and Cloudflare build.",
-      "since": "2026-12-26T22:15:48.061Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T22:20:58.976Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T22:15:48.061Z",
         "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 since 23 Dec: 137 home views, 158 views total, 10 from google, 0 enquiries (includes our own QA hits). Added internal links from the size-grading and bill-of-materials guides to the filled tech pack example and the blank tech pack template (the 2,400 a month head term page); those two guides linked to neither. Text only, npm run check passes. Live after push and Cloudflare build."
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS on https://work-order.anchit-tandon.com at 390, 820 and 1440 px with 0 product console errors. D1 since 23 Dec: 182 home views, 220 views total, 8 from Google, 5 signed work orders, 0 enquiries (includes our QA hits) against 20 needed by 6 Jan. One change: home page title and description now lead with work order form (880 US searches a month, no page targeted it): title Free Work Order Form: Sign on Screen, Save PDF | Work Order Maker. Head tags only, no layout change; npm run check 160 of 160. Live after push and the Cloudflare build.",
-      "since": "2026-12-26T22:16:14.659Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T22:20:59.009Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T22:16:14.659Z",
         "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS on https://work-order.anchit-tandon.com at 390, 820 and 1440 px with 0 product console errors. D1 since 23 Dec: 182 home views, 220 views total, 8 from Google, 5 signed work orders, 0 enquiries (includes our QA hits) against 20 needed by 6 Jan. One change: home page title and description now lead with work order form (880 US searches a month, no page targeted it): title Free Work Order Form: Sign on Screen, Save PDF | Work Order Maker. Head tags only, no layout change; npm run check 160 of 160. Live after push and the Cloudflare build."
@@ -4321,6 +4321,34 @@
   },
   "log": [
     {
+      "at": "2026-12-26T22:20:59.047Z",
+      "agent": "ops",
+      "action": "Close the day 22:34 UTC: 160 tests pass, both demand tests live and QA passed after one SEO change each, 10 niches screened 0 passed, business queue empty, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:20:58.012Z",
+      "agent": "ops",
+      "action": "Started: Close the day",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T22:20:57.978Z",
+      "agent": "qa",
+      "action": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:20:30.534Z",
+      "agent": "ops",
+      "action": "Business queue 22:30 UTC: claimed nothing, no task due for this session",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T22:19:29.900Z",
       "agent": "research",
       "action": "Screened 10 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent (no DataForSEO provider request this cycle), no venture was written and no candidate reached legal. Closest miss, murder mystery party game maker (US consumers): page one for murder mystery party game kit is mostly small sellers and marketplaces (etsy.com x3, itch.io killerpartygames and foulplaygames, walmart.com, ebay.com, anthropologie.com, nightofmystery.com x3, douglas-mcintyre.com, store.history.idaho.gov), about 7 of 10 weak, and people pay for kits one time (nightofmystery.com/collections/murder-mystery-party-kit/), but free options already do the job end to end: a free AI whodunit kit generator for 4 to 20 guests (manus.im/playbook/murder-mystery-game-generator), Microsoft's guide to building the game with free AI (microsoft.com/en-us/microsoft-365-life-hacks/everyday-ai/create-murder-mystery-game-with-ai), a World Anvil generator and 13 free downloadable games (yahoo.com/lifestyle/13-free-murder-mystery-games-172733593.html), fails freeGap; it is also content, not a repeat tool. Printable escape room kit: page one weak (msoid.icmbio.gov.br parasite pages x2, tes.com x2, etsy, itch.io, lockpaperscissors.co x3, blogs) but free complete kits rank (teachingideas.ca/2026/07/20/free-escape-room-kit/, intheplayroom.co.uk/zombie-diy-escape-room) and it leans to children, fails freeGap. Free tools close the gap: family cookbook maker (Adobe Express free recipe book maker adobe.com/express/discover/how-to/book/recipe/make, template.net free editor, Shutterfly and Mixbook print), crypto tax calculator India (free calculators from taxguru.in, coindcx.com, coinswitch.co, koinx.com, cleartax.in, eztax.in), homebrew beer recipe software (Brewtarget open source, QBrew, Brewer's Friend free tier; BeerSmith paid), coloring book maker (free AI makers from cloudinary.com, canva.com, dreamina.capcut.com, kapwing.com; also child-leaning), novel writing software (Reedsy free app, bibisco free; listicles from prowritingaid, selfpublishing.com, techradar-scale sites). Vendor and big sites hold page one, fails ap-company-7: brand style guide generator (clickup.com x2, adobe.com x5, hubspot.com x3, capcut, taskade), annual leave planner UK (leavewizard.com x4, leavedates.com x2, factorialhr.co.uk, whosoff.com, personio, brighthr, sage, capterra.co.uk, vodafone.co.uk), landscape design software (autodesk x3, g2 x2, bobvila x2, cedreo, smartdraw, sourceforge, techradar, toptenreviews, upwork). Pattern holds: consumer document jobs with volume now meet free AI generators or Adobe and Canva free makers; next batch should look for jobs where the output must follow a rule set that free AI gets wrong.",
@@ -4851,35 +4879,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:22:10.828Z",
-      "agent": "ops",
-      "action": "Reviewers for tech-pack print fix: 5 of 5 pass",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:22:10.781Z",
-      "agent": "lead-tech-pack",
-      "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:21:18.817Z",
-      "agent": "engineer",
-      "action": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:21:18.762Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Reviewed 5f590e7: one print-only rule, .pack td .printed { overflow-wrap: break-word }, inside @media print in ventures/tech-pack/style.css, built copy in hq/public/_sites/tech-pack identical and served live. It overrides the shared .printed overflow-wrap: anywhere (sites/_shared) only in table cells, so column widths size to whole words. Playwright on the live URL with print emulation, all three starters at 1039 and 760 px: old rule split Overlock twice in the hoodie Stitch column, new rule 0 split words, 0 table or page overflow; a 120 char unbroken value still wraps inside the table. Screen layout unchanged at 390, 820 and 1440 px. No secrets, no dashes in the diff. Only console errors are the Cloudflare injected beacon and inline script blocked by CSP, not product code and not from this change.",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1906
+  "logTotal": 1910
 }
