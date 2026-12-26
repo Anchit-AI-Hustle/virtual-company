@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T22:15:48.687Z",
+  "builtAt": "2026-12-26T22:16:22.417Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed.",
-      "since": "2026-12-26T21:19:41.830Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS on https://work-order.anchit-tandon.com at 390, 820 and 1440 px with 0 product console errors. D1 since 23 Dec: 182 home views, 220 views total, 8 from Google, 5 signed work orders, 0 enquiries (includes our QA hits) against 20 needed by 6 Jan. One change: home page title and description now lead with work order form (880 US searches a month, no page targeted it): title Free Work Order Form: Sign on Screen, Save PDF | Work Order Maker. Head tags only, no layout change; npm run check 160 of 160. Live after push and the Cloudflare build.",
+      "since": "2026-12-26T22:16:14.659Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T21:16:12.530Z",
-        "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed."
+        "at": "2026-12-26T22:16:14.659Z",
+        "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS on https://work-order.anchit-tandon.com at 390, 820 and 1440 px with 0 product console errors. D1 since 23 Dec: 182 home views, 220 views total, 8 from Google, 5 signed work orders, 0 enquiries (includes our QA hits) against 20 needed by 6 Jan. One change: home page title and description now lead with work order form (880 US searches a month, no page targeted it): title Free Work Order Form: Sign on Screen, Save PDF | Work Order Maker. Head tags only, no layout change; npm run check 160 of 160. Live after push and the Cloudflare build."
       },
-      "actions": 50
+      "actions": 52
     }
   ],
   "ventureTrail": {
@@ -3713,6 +3713,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T22:16:14.659Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS on https://work-order.anchit-tandon.com at 390, 820 and 1440 px with 0 product console errors. D1 since 23 Dec: 182 home views, 220 views total, 8 from Google, 5 signed work orders, 0 enquiries (includes our QA hits) against 20 needed by 6 Jan. One change: home page title and description now lead with work order form (880 US searches a month, no page targeted it): title Free Work Order Form: Sign on Screen, Save PDF | Work Order Maker. Head tags only, no layout change; npm run check 160 of 160. Live after push and the Cloudflare build."
+      },
+      {
+        "at": "2026-12-26T22:14:54.383Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass 22:20 UTC"
+      },
+      {
         "at": "2026-12-26T21:16:12.530Z",
         "agent": "lead-work-order",
         "action": "Growth pass 26 Dec 21:20 UTC: home, 7 helper pages, sitemap and robots all 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec: 219 page views (181 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries against the 20 needed by 6 Jan. Nothing broken, no code changed."
@@ -4311,6 +4321,13 @@
   },
   "log": [
     {
+      "at": "2026-12-26T22:16:14.659Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS on https://work-order.anchit-tandon.com at 390, 820 and 1440 px with 0 product console errors. D1 since 23 Dec: 182 home views, 220 views total, 8 from Google, 5 signed work orders, 0 enquiries (includes our QA hits) against 20 needed by 6 Jan. One change: home page title and description now lead with work order form (880 US searches a month, no page targeted it): title Free Work Order Form: Sign on Screen, Save PDF | Work Order Maker. Head tags only, no layout change; npm run check 160 of 160. Live after push and the Cloudflare build.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T22:15:48.061Z",
       "agent": "lead-tech-pack",
       "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 since 23 Dec: 137 home views, 158 views total, 10 from google, 0 enquiries (includes our own QA hits). Added internal links from the size-grading and bill-of-materials guides to the filled tech pack example and the blank tech pack template (the 2,400 a month head term page); those two guides linked to neither. Text only, npm run check passes. Live after push and Cloudflare build.",
@@ -4322,6 +4339,13 @@
       "agent": "lead-tech-pack",
       "action": "Started: Growth pass 22:20 UTC",
       "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T22:14:54.383Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass 22:20 UTC",
+      "ventureId": "work-order",
       "kind": "start"
     },
     {
@@ -4855,21 +4879,7 @@
       "action": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:21:06.040Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live retest after 5f590e7. qa-check: HTTP 200, 0 product console errors at 390, 820, 1440 px. Hoodie example (9 measurements, 9 materials, 7 construction rows) printed via preparePrint + print media: 1699 characters in 166 printed values measured, 0 mid-word line breaks, 0 elements past the A4 content width (portrait 710px and landscape 1039px), td .printed computes overflow-wrap: break-word. page.pdf A4 gives 2 pages, all hoodie words intact in pdftotext, Overlock whole in the Stitch column, no clipped columns on visual check. Only console errors seen outside qa-check were the two Cloudflare-injected scripts blocked by CSP.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:20:00.933Z",
-      "agent": "legal",
-      "action": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1900
+  "logTotal": 1902
 }
