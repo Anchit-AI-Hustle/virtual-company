@@ -16,6 +16,25 @@
     hoodie: [['Chest, 2.5 cm below armhole', 58, 2.5, 1], ['Body length from shoulder', 70, 2, 1], ['Shoulder to shoulder', 50, 1.5, 0.5], ['Sleeve length from shoulder', 63, 1.5, 1], ['Cuff width', 9, 0.5, 0.5], ['Cuff height', 6, 0, 0.5], ['Hood height', 35, 0.5, 0.5], ['Hood width', 25, 0.5, 0.5], ['Bottom rib width', 48, 2.5, 1]],
     trousers: [['Waist, relaxed', 40, 2.5, 1], ['Hip, 20 cm below waist', 52, 2.5, 1], ['Front rise', 27, 0.75, 0.5], ['Back rise', 38, 0.75, 0.5], ['Inseam', 78, 0.5, 1], ['Thigh at crotch', 31, 1.25, 0.5], ['Knee', 22, 0.75, 0.5], ['Leg opening', 18, 0.5, 0.5]]
   };
+  // Example materials (item, description, use per garment, where used) and construction (area,
+  // how it is made, stitch). They say what to specify, never a supplier, price or count we cannot know.
+  var STARTERS = {
+    tee: {
+      name: 'T-shirt',
+      bom: [['Main fabric', 'Cotton single jersey: weight in GSM, width and colour reference as approved', 'From the factory\'s marker', 'Body, sleeves'], ['Rib', 'Cotton rib, colour matched to body', 'As marked', 'Neckband'], ['Neck tape', 'Self fabric or cotton tape', '1 piece', 'Back neck'], ['Thread', 'Type and colour matched to the approved swatch', 'As needed', 'All seams'], ['Neck label', 'Woven or printed brand label, size stated', '1 piece', 'Centre back neck'], ['Care and content label', 'Fibre content and care wording', '1 piece', 'Left side seam'], ['Poly bag', 'Bag size stated', '1 piece', 'Packing']],
+      build: [['Shoulder seams', 'Seam type and any tape for stability', 'Overlock'], ['Side and sleeve seams', 'Overlocked; state the seam allowance', 'Overlock'], ['Neckband', 'How the rib is joined and topstitched', ''], ['Sleeve and body hems', 'Hem depth and stitch type', 'Coverstitch'], ['Finishing', 'No raw edges showing, threads trimmed, pressed', '']]
+    },
+    hoodie: {
+      name: 'hoodie',
+      bom: [['Main fabric', 'Cotton fleece: weight in GSM, width and colour reference as approved', 'From the factory\'s marker', 'Body, sleeves, hood, pocket'], ['Hood lining', 'Self fabric or a lighter jersey, colour stated', 'As marked', 'Inner hood'], ['Rib', 'Cotton rib, colour matched to body', 'As marked', 'Cuffs, bottom hem'], ['Drawcord', 'Cord type, width, length and end finish stated', '1 piece', 'Hood'], ['Eyelets', 'Metal or embroidered, size and finish stated', '2 pieces', 'Hood front'], ['Thread', 'Type and colour matched to the approved swatch', 'As needed', 'All seams'], ['Neck label', 'Woven or printed brand label, size stated', '1 piece', 'Centre back neck'], ['Care and content label', 'Fibre content and care wording', '1 piece', 'Left side seam'], ['Hang tag and poly bag', 'Tag artwork and bag size stated', '1 each', 'Packing']],
+      build: [['Kangaroo pocket', 'Position from a fixed point, opening finish, how it is stitched to the front; it goes on before the side seams are closed', ''], ['Shoulder seams', 'Seam type and any tape for stability', 'Overlock'], ['Sleeves', 'Set into the armhole; state the seam type', ''], ['Hood', 'Outer and lining sewn as two layers and joined at the face opening; drawcord channel width and eyelet positions; how the hood ends overlap at the front neck', ''], ['Side and sleeve seams', 'Sewn in one pass from sleeve hem to bottom hem; seam type and allowance', 'Overlock'], ['Cuffs and bottom rib', 'Rib folded in half, joined into a loop and attached; finished height', ''], ['Finishing', 'No raw edges showing, threads trimmed, cord ends finished, pressed', '']]
+    },
+    trousers: {
+      name: 'trousers',
+      bom: [['Main fabric', 'Woven fabric such as cotton twill or denim: weight, width, rigid or stretch, colour reference as approved', 'From the factory\'s marker', 'Legs, waistband, pockets, belt loops'], ['Pocketing', 'Woven pocket bag fabric, colour stated', 'As marked', 'Front pocket bags'], ['Waistband interlining', 'Fusible interlining, type and weight stated', 'As marked', 'Waistband'], ['Zipper', 'Zipper type, length, tape colour and puller finish stated', '1 piece', 'Fly'], ['Waistband button', 'Size, material and finish stated', '1 piece', 'Waistband'], ['Thread', 'Weight and colour for topstitch and for seams, stated separately', 'As needed', 'All seams and topstitching'], ['Care and content label', 'Fibre content and care wording', '1 piece', 'Inside waistband or side seam'], ['Hang tag and poly bag', 'Tag artwork and bag size stated', '1 each', 'Packing']],
+      build: [['Front', 'Front pockets, fly and zipper, front rise seam', ''], ['Back', 'Back pockets with their position, then back rise seam', ''], ['Inseam', 'Seam type, for example overlocked and topstitched or flat-felled', ''], ['Outseam', 'Seam type, for example overlocked or pressed open, and any topstitch', ''], ['Waistband and belt loops', 'Waistband width, how it is joined, belt loop count, length and positions, bartacks at each loop', ''], ['Hem', 'Finished hem depth and stitch type', ''], ['Trims and finishing', 'Button and buttonhole as in the flats, threads trimmed, pressed', '']]
+    }
+  };
   var TABLES = {
     bom: { add: 'addBom', cols: [['item', 'Item', 'w'], ['detail', 'Description', 'w'], ['supplier', 'Supplier', 'm'], ['colour', 'Colour', 'm'], ['qty', 'Use per garment', 'm'], ['place', 'Where used', 'm']] },
     build: { add: 'addBuild', cols: [['area', 'Area', 'm'], ['method', 'How it is made', 'w'], ['stitch', 'Stitch', 'm'], ['spi', 'Stitches per inch', ''], ['thread', 'Thread', 'm']] },
@@ -139,7 +158,7 @@
   }
   function show() {
     Array.prototype.forEach.call(form.elements, function (e) { if (e.name && e.name !== 'base') e.value = pack[e.name] || ''; });
-    drawSpec(); Object.keys(TABLES).forEach(drawTable); drawSketches(); listPacks();
+    $('starterSaid').textContent = ''; drawSpec(); Object.keys(TABLES).forEach(drawTable); drawSketches(); listPacks();
   }
   form.addEventListener('input', function (ev) { if (ev.target.name && ['sizes', 'base', 'unit'].indexOf(ev.target.name) < 0) { pack[ev.target.name] = ev.target.value; save(); } });
   form.addEventListener('change', function (ev) {
@@ -185,10 +204,21 @@
   $('addPom').addEventListener('click', function () { pack.pom.push({}); drawSpec(); save(); $('spec').tBodies[0].lastChild.querySelector('input').focus(); });
   Object.keys(TABLES).forEach(function (id) { $(TABLES[id].add).addEventListener('click', function () { pack[id].push(id === 'colours' ? { hex: '#1d1d1b' } : {}); drawTable(id); save(); $(id).tBodies[0].lastChild.querySelector('input').focus(); }); });
   $('useStarter').addEventListener('click', function () {
-    var k = pack.unit === 'in' ? 1 / 2.54 : 1;
-    var own = pack.pom.filter(function (r) { return r.name || r.base; });
-    pack.pom = own.concat(EXAMPLES[$('starter').value].map(function (e) { return { name: e[0], base: tidy(e[1] * k), grade: tidy(e[2] * k), tol: tidy(e[3] * k) }; }));
-    drawSpec(); save();
+    var k = pack.unit === 'in' ? 1 / 2.54 : 1, pick = $('starter').value, s = STARTERS[pick];
+    // Keep every row with something typed in it, and add only example rows whose name is not already there.
+    var filled = function (r) { return Object.keys(r).some(function (key) { return key !== 'hex' && key !== 'other' && key !== 'fixed' && String(r[key] || '').trim(); }); };
+    function merge(rows, key, extra) {
+      var own = rows.filter(filled), have = own.map(function (r) { return String(r[key] || '').trim().toLowerCase(); });
+      var add = extra.filter(function (r) { return have.indexOf(r[key].toLowerCase()) < 0; });
+      return { rows: own.concat(add), added: add.length };
+    }
+    var m = merge(pack.pom, 'name', EXAMPLES[pick].map(function (e) { return { name: e[0], base: tidy(e[1] * k), grade: tidy(e[2] * k), tol: tidy(e[3] * k) }; }));
+    var b = merge(pack.bom, 'item', s.bom.map(function (e) { return { item: e[0], detail: e[1], qty: e[2], place: e[3] }; }));
+    var c = merge(pack.build, 'area', s.build.map(function (e) { return { area: e[0], method: e[1], stitch: e[2] }; }));
+    var n = function (x, w) { return x + ' ' + w + (x === 1 ? '' : 's'); };
+    [['pom', m], ['bom', b], ['build', c]].forEach(function (x) { pack[x[0]] = x[1].rows.length ? x[1].rows : [{}]; });
+    drawSpec(); drawTable('bom'); drawTable('build'); save();
+    $('starterSaid').textContent = m.added + b.added + c.added ? 'Added ' + n(m.added, 'measurement') + ', ' + n(b.added, 'material') + ' and ' + n(c.added, 'construction row') + ' from the ' + s.name + ' example. Replace them with your own.' : 'The ' + s.name + ' example rows are already in your tables.';
   });
   $('new').addEventListener('click', function () { if (unsaved) save(true); pack = blank(); show(); save(true); $('style').focus(); });
   $('packs').addEventListener('change', function (ev) { var id = ev.target.value; if (unsaved) save(true); open(id); });

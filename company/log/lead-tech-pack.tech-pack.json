@@ -201,5 +201,19 @@
     "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T13:16:13.781Z",
+    "agent": "lead-tech-pack",
+    "action": "Started: tool improvement: the example picker also fills the materials and construction tables (T-shirt, hoodie, trousers), with no duplicate rows when pressed twice",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T13:19:48.030Z",
+    "agent": "lead-tech-pack",
+    "action": "example picker now fills measurements, materials and construction (T-shirt, hoodie, trousers); keeps typed rows, no duplicates on a second press, status line says what was added; local Playwright 390/820/1440: no overflow, 0 console errors, button 48px, rows persist after reload, print PDF renders",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]
