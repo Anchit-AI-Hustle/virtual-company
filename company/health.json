@@ -1,6 +1,11 @@
 {
-  "status": "ok",
-  "since": "2026-12-26T12:18:11.139Z",
-  "problems": [],
+  "status": "problem",
+  "since": "2026-12-26T13:03:16.403Z",
+  "problems": [
+    {
+      "id": "hq-data",
+      "text": "HQ could not read its data from GitHub, so the office would look empty."
+    }
+  ],
   "lastRedeployAt": "2026-12-05T03:50:42.828Z"
 }
