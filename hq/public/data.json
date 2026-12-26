@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:21:00.072Z",
+  "builtAt": "2026-12-26T12:23:24.725Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1859,16 +1859,16 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "idle",
-      "task": "Passed the qa review: Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12",
-      "since": "2026-12-26T09:32:11.870Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking).",
+      "since": "2026-12-26T12:23:10.622Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T09:31:45.208Z",
-        "action": "Passed the qa review: Live site and /jeans-tech-pack/: qa-check.js PASS on both, HTTP 200 and 0 console errors from the product at 390, 820 and 1440 px, no sideways scroll, all 13 page links 200, keyboard focus visible, free test label shown, no price, builder link opens a working builder; rechecked after table fix b9d5b12"
+        "at": "2026-12-26T12:23:10.622Z",
+        "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking)."
       },
-      "actions": 26
+      "actions": 30
     },
     {
       "id": "devops",
@@ -3523,6 +3523,26 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T12:23:10.622Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking)."
+      },
+      {
+        "at": "2026-12-26T12:22:46.101Z",
+        "agent": "qa",
+        "action": "QA passed live construction work order template page"
+      },
+      {
+        "at": "2026-12-26T12:22:46.052Z",
+        "agent": "qa",
+        "action": "Passed the qa review: Construction work order template page (https://work-order.anchit-tandon.com/construction-work-order-template/) passes live QA: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width (scrollWidth equals viewport); all 9 internal links and 2 sister-site links return 200, in-page anchors #main #s1 #s2 #s3 and cross-page #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker tool (24 fields, works). External sources Levelset and Method 200; Virginia Tech Pressbooks returns CloudFront 403 from the sandbox but 200 via an independent fetch. Free test labelled, no price. Minor: inline citation superscript links are about 16px tall (inline-link exception, not blocking)."
+      },
+      {
+        "at": "2026-12-26T12:21:35.431Z",
+        "agent": "qa",
+        "action": "Started: QA of live construction work order template page"
+      },
+      {
         "at": "2026-12-26T12:20:41.704Z",
         "agent": "engineer",
         "action": "Code review passed for /construction-work-order-template/"
@@ -3960,6 +3980,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T12:23:10.622Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking).",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:22:46.101Z",
+      "agent": "qa",
+      "action": "QA passed live construction work order template page",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:22:46.052Z",
+      "agent": "qa",
+      "action": "Passed the qa review: Construction work order template page (https://work-order.anchit-tandon.com/construction-work-order-template/) passes live QA: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width (scrollWidth equals viewport); all 9 internal links and 2 sister-site links return 200, in-page anchors #main #s1 #s2 #s3 and cross-page #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker tool (24 fields, works). External sources Levelset and Method 200; Virginia Tech Pressbooks returns CloudFront 403 from the sandbox but 200 via an independent fetch. Free test labelled, no price. Minor: inline citation superscript links are about 16px tall (inline-link exception, not blocking).",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:21:35.431Z",
+      "agent": "qa",
+      "action": "Started: QA of live construction work order template page",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T12:20:41.704Z",
       "agent": "engineer",
@@ -4491,35 +4539,7 @@
       "action": "Passed the design review: Blank tech pack template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Clear hierarchy: H1, how to get the PDF, contents, seven template pages, builder CTA, sources. Same type, red accent, rules and footer as hoodie-tech-pack and the other guides. No horizontal page overflow; wide blank tables scroll inside keyboard-focusable labelled regions (cut column at 390 px is the scroll cue, same pattern as sibling pages). CTA button and nav links are full-size; only the hidden skip link is under 44 px. Body text dark on white, readable. No em or en dashes in copy. Console errors seen are only the Cloudflare-injected beacon and inline script blocked by CSP, present on every page of the venture, not from the product. Nit: at 390 px the wide tables could show a small 'scroll for more columns' hint.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:30.830Z",
-      "agent": "legal",
-      "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:30.787Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Legal review of /maintenance-work-order-template/ (live and source): free 14 day test banner, no price, no payment, no waitlist claim, no invented numbers or testimonials. FMX field list checked against gofmx.com and matches, including supervisor approval. UpKeep type definitions checked and match; UpKeep lists six types (adds predictive, safety) and the page shows four, which is a fair selection, not a false claim. ESIGN line checked against 15 USC 7001(a) on Cornell LII: 'may not be denied legal effect only because it is electronic' is accurate, hedged with 'does not make every signature valid', 'rules differ by state and country' and 'This is not legal advice'. FMX and UpKeep only named and linked, no logos or copied text beyond short attributed facts. Example job (MWO-031, 14 Elm Street) is clearly marked made-up. Limits of the tool are stated honestly.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:30.741Z",
-      "agent": "legal",
-      "action": "Legal pass on tech-pack blank tech pack template page: labelled free test, no price, sources verified, no third-party branding copied",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:21:30.686Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Legal review of /blank-tech-pack-template/ (live and source): page and site banner label it a free 14 day test, no price, no payment, no waitlist claim, no numbers, testimonials or user counts. No legal claims or advice. Third parties (Apparel Entrepreneurship, Creston Apparel, Techpacker) only cited by name with links; section list matches all three sources, dates checked (3 Mar 2026, 1 Oct 2026, 20 Apr 2023). Template is blank, no copied branding or text. Privacy line (data stays on device) matches the builder.",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1742
+  "logTotal": 1746
 }
