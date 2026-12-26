@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T07:32:43.990Z",
+  "builtAt": "2026-12-26T07:33:21.989Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/ and tech-pack-example/ (added 26 Dec, targets \"tech pack example\", 590 US searches a month per seodata.dev, page one led by Scribd, Fiverr and Gumroad listings per WebSearch 26 Dec). Next growth pass: a hoodie tech pack or tech pack template page. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ and hoodie-tech-pack/ (added 26 Dec for tech pack hoodie, 480 US searches a month, and hoodie tech pack, 390, per seodata.dev; page one led by shops and paid Gumroad templates per WebSearch 26 Dec). Contents lists now have 44 px tap targets. Next growth pass: a sweatshirt or jacket tech pack page or a tech pack template download page. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-26T03:17:05.306Z",
+      "updatedAt": "2026-12-26T07:33:11.912Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, now with a layout to paste into Word, Excel or Google Docs and the formulas, added 26 Dec for the search 'work order template word', 4,400 a month in the US per seodata.dev; how to write a work order; work order vs invoice vs purchase order). After signing, the enquiry ask is now a clear button that puts the cursor in the form. Watchdog checks the site; on the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide with a layout for Word, Excel or Google Docs; how to write a work order; work order vs invoice vs purchase order), now cross-linked with More guides blocks on every guide and a Guides block on home (44 px tap targets, released 26 Dec). 5 signed work orders, 0 enquiries so far. Next growth pass: a page for a high-volume template search not yet covered. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-26T03:17:43.216Z",
+      "updatedAt": "2026-12-26T07:33:11.912Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Decision desk: no answered decision waits to be carried out, no reject comments; held the two running demand tests and staffed no new idea (four screening passes today found none clearing ideaScreen and ap-company-7)",
-      "since": "2026-12-26T07:14:16.052Z",
+      "since": "2026-12-26T07:33:12.109Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Business queue checked: nothing due for this session",
-      "since": "2026-12-26T07:14:16.019Z",
+      "state": "idle",
+      "task": "Pods reported: tech-pack added /hoodie-tech-pack/ and fixed contents-list tap targets, work-order rebuilt its lost guide cross-links; both released and QA passed live",
+      "since": "2026-12-26T07:33:13.185Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:14:16.019Z",
-        "action": "Business queue checked: nothing due for this session"
+        "at": "2026-12-26T07:33:12.049Z",
+        "action": "Pods reported: tech-pack added /hoodie-tech-pack/ and fixed contents-list tap targets, work-order rebuilt its lost guide cross-links; both released and QA passed live"
       },
-      "actions": 375
+      "actions": 376
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl UK search 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests befe4dc0-088d-4f4e-b913-6ab4ad77612d US 21 terms and 2fc93797-3d10-4fb0-8456-6e87f3822017 UK 11 terms), 0 passed, no venture written, no candidate reached legal. Fire sprinkler inspection report (US): page one is all city and state PDFs (nj.gov/dca/divisions/dfs/pdf/spkr_form_annual.pdf, phila.gov, portland.gov) but only 10 to 50 searches a month per term and sprinkler inspection software page one is SafetyCulture, BuildOps, Inspect Point, fails volume. Grease trap log (US): page one all municipal PDFs (miamidade.gov grease-trap-maintenance-log.pdf) but 10 to 30 searches, fails volume. Kitchen hood cleaning report and hood cleaning software: 10 to 20 searches, page one how-to articles and vendor listicles, fails. Liquor inventory spreadsheet (170) and restaurant prep list template (170): page one held by Toast, TouchBistro, BevSpot, WISK, Backbar (free Google Sheet), fails ap-company-7 and volume. Menu cost calculator (1,900): free calculators already on page one (squareup.com/gb/en/townsquare/menu-item-cost-tool, supy.io/free-tools/food-cost-calculator), fails freeGap. Allergen matrix (UK, 1,600): free no-signup builders on page one (mydill.co.uk/tools/allergen-matrix, allergenkit.co.uk/allergen-matrix), fails freeGap. CE tracker (US, 1,300; CEU tracker 590): page one is free association trackers (socialworkers.org/cetracker, AANP, aavsb.org/vcet), fails freeGap. Legionella temperature log (UK): page one mostly SafetyCulture library templates, a free-plan app that does the job, and legionella log book only 90 searches, fails. Gas safety certificate app (UK): page one all App Store listings, 40 searches, fails. Key sign out sheet (210) and key log (880): under 1,000 and no clear Rs 500 payer, fails. Closest miss, COSHH assessment (UK): coshh assessment 2,400 and coshh risk assessment 1,300 searches a month (DataForSEO UK), and coshh assessment template page one is weak (gov and university PDFs and Word files: assets.publishing.service.gov.uk MOD form 5011, essex.ac.uk, gre.ac.uk, risk-compliance.co.uk PDF), but the main term coshh assessment is held by hse.gov.uk (2), britsafe.org (2), citation.co.uk, socotec.co.uk, seton.co.uk, with about 3 of 10 weak, under the 4 ap-company-7 needs, so stopped before a paid price check",
-      "since": "2026-12-26T04:21:38.018Z",
+      "since": "2026-12-26T07:33:13.365Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 141 page views (10 from Google), 0 enquiries; work-order 186 page views (5 from Google), 5 signed work orders, 0 enquiries",
-      "since": "2026-12-26T07:14:15.921Z",
+      "since": "2026-12-26T07:33:12.170Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1821,11 +1821,11 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed tech-pack hoodie page re-review at 02f5e6d",
-      "since": "2026-12-26T07:25:16.631Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T07:33:12.229Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T07:25:16.631Z",
         "action": "Passed tech-pack hoodie page re-review at 02f5e6d"
@@ -1840,11 +1840,11 @@
       "color": "#0B7A5E",
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
-      "state": "done",
+      "state": "idle",
       "task": "Reviewed lead-wo-guide-links: pass",
-      "since": "2026-12-26T07:20:36.945Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T07:33:12.350Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T07:20:36.945Z",
         "action": "Reviewed lead-wo-guide-links: pass"
@@ -1859,11 +1859,11 @@
       "color": "#2E9C7E",
       "trait": "Independent. Trusts screenshots, not claims.",
       "charter": "agents/qa.md",
-      "state": "done",
+      "state": "idle",
       "task": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200.",
-      "since": "2026-12-26T07:32:38.772Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T07:33:13.301Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T07:32:38.772Z",
         "action": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200."
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "working",
-      "task": "Release tech-pack hoodie tech pack page and work-order More guides blocks (engineer, design, legal passed; QA local pass)",
-      "since": "2026-12-26T07:25:46.507Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "state": "idle",
+      "task": "Released c403717: tech-pack /hoodie-tech-pack/ and work-order More guides blocks live (Cloudflare Workers build, both 200); QA passed both live at 390, 820, 1440 with 0 console errors",
+      "since": "2026-12-26T07:33:12.289Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:25:46.507Z",
-        "action": "Started: Release tech-pack hoodie tech pack page and work-order More guides blocks (engineer, design, legal passed; QA local pass)"
+        "at": "2026-12-26T07:33:11.931Z",
+        "action": "Released c403717: tech-pack /hoodie-tech-pack/ and work-order More guides blocks live (Cloudflare Workers build, both 200); QA passed both live at 390, 820, 1440 with 0 console errors"
       },
-      "actions": 139
+      "actions": 140
     },
     {
       "id": "security",
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only",
-      "since": "2026-12-26T07:25:54.844Z",
+      "since": "2026-12-26T07:33:13.458Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "No customer messages for either test: 0 enquiries for tech-pack or work-order in the business database",
-      "since": "2026-12-26T07:14:15.986Z",
+      "since": "2026-12-26T07:33:13.536Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend; fx stays at 92.9547 INR per USD (open.er-api.com, 25 Dec)",
-      "since": "2026-12-26T07:14:15.952Z",
+      "since": "2026-12-26T07:33:12.411Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1992,11 +1992,11 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "done",
+      "state": "idle",
       "task": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)",
-      "since": "2026-12-26T07:20:21.551Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T07:33:13.123Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T07:20:21.551Z",
         "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)"
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
-      "task": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px",
-      "since": "2026-12-26T07:23:30.671Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "state": "idle",
+      "task": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed",
+      "since": "2026-12-26T07:33:12.974Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:23:30.671Z",
-        "action": "design fix: contents list links on /hoodie-tech-pack/ and /tech-pack-example/ now block, min-height 44px, no bullets, 6px gap; Playwright 390/820/1440: no overflow, 0 console errors, all contents links >= 44px"
+        "at": "2026-12-26T07:33:11.975Z",
+        "action": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed"
       },
-      "actions": 19
+      "actions": 20
     },
     {
       "id": "lead-work-order",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)",
-      "since": "2026-12-26T07:16:38.835Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "state": "idle",
+      "task": "More guides cross-links live on all guide pages and home of https://work-order.anchit-tandon.com after engineer, design, legal and live QA passed",
+      "since": "2026-12-26T07:33:13.060Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T07:16:38.835Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, legal (branch lead-wo-guide-links, commit 69539ca)"
+        "at": "2026-12-26T07:33:12.012Z",
+        "action": "More guides cross-links live on all guide pages and home of https://work-order.anchit-tandon.com after engineer, design, legal and live QA passed"
       },
-      "actions": 23
+      "actions": 24
     }
   ],
   "ventureTrail": {
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T07:33:11.975Z",
+        "agent": "lead-tech-pack",
+        "action": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed"
+      },
+      {
         "at": "2026-12-26T07:32:38.695Z",
         "agent": "qa",
         "action": "Passed the qa review: Live: / , /hoodie-tech-pack/ (new), /tech-pack-example/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. All 8 contents-list anchors resolve; every internal link on the three pages returns 200; home builder renders (44 fields) and site.js/app.js load 200."
@@ -3388,6 +3393,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T07:33:12.012Z",
+        "agent": "lead-work-order",
+        "action": "More guides cross-links live on all guide pages and home of https://work-order.anchit-tandon.com after engineer, design, legal and live QA passed"
+      },
+      {
         "at": "2026-12-26T07:32:38.772Z",
         "agent": "qa",
         "action": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200."
@@ -3660,6 +3670,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T07:33:12.049Z",
+      "agent": "ops",
+      "action": "Pods reported: tech-pack added /hoodie-tech-pack/ and fixed contents-list tap targets, work-order rebuilt its lost guide cross-links; both released and QA passed live",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:33:12.012Z",
+      "agent": "lead-work-order",
+      "action": "More guides cross-links live on all guide pages and home of https://work-order.anchit-tandon.com after engineer, design, legal and live QA passed",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:33:11.975Z",
+      "agent": "lead-tech-pack",
+      "action": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:33:11.931Z",
+      "agent": "devops",
+      "action": "Released c403717: tech-pack /hoodie-tech-pack/ and work-order More guides blocks live (Cloudflare Workers build, both 200); QA passed both live at 390, 820, 1440 with 0 console errors",
+      "ventureId": null,
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T07:32:38.772Z",
       "agent": "qa",
@@ -4191,35 +4229,7 @@
       "action": "tech-pack-example live: https://tech-pack.anchit-tandon.com/tech-pack-example/ returns 200, in sitemap; qa-check.js PASS at 390/820/1440 with 0 product console errors (Cloudflare built commit 0ee36b2 within 4 minutes)",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:19:13.975Z",
-      "agent": "lead-work-order",
-      "action": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:18:39.648Z",
-      "agent": "research",
-      "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search job 01a2b05a-e9ef-770a-b1bb-5ea406219279, DataForSEO via Firecrawl Alexandria provider requests 2dd11f3b-0487-416f-9fe2-7cff1f09f005 US and 9ffeb82a-86cb-4936-8c70-759542a9be6b worldwide), 0 passed, no venture written. Closest miss, reptile breeding records: page one is weak on both sources (Firecrawl: community.morphmarket.com x2, reddit.com/r/reptiles, facebook group, plus small single-purpose sites thereptilekeeper.com, reptilescan.com, reptiware.com; WebSearch: anyflip, morphmarket, kingsnake and ball-pythons.net forums, mypetparadise.ca, about 5 of 10), paid price clears (Husbandry.Pro Collector CAD 12 a month with breeding plans, Breeder CAD 24, husbandry.pro; free plan only 5 animals), but buyer volume fails: reptile app 320 worldwide (110 US), reptile tracking app 40, reptile breeding software 10, snake breeding software 10, others null; husbandry pro 590 is a brand term, so about 400 non-brand, under 1,000. Failed page one on WebSearch: window tint software (vendors, cutting software, gitnux/zipdo/worldmetrics lists, 0 to 2 weak; volume 260 US), paintless dent repair software (myquoteiq, mitchell, mobiletechrx, wikipedia, lists, 0 to 1 weak; 10 US), christmas light installation software (Service Autopilot, raftlabs, mixed light show intent; 10 US), meal prep business software (Capterra GoPrep, KitchenFuel, metrobi, bluecart, 0 to 1 weak), church directory software (Capterra, Instant Church Directory, ChurchTrac, Tithely, Breeze, 0 weak), small engine repair shop software (RepairDesk, RepairShopr, Orderry, RO App, 0 weak), tanning salon software (Vagaro, Zenoti, GlossGenius, Fresha, 0 weak), non conformance report software (Intelex, ComplianceQuest, SafetyCulture free to 10 users, 0 weak). Failed free tool: coin collection software (OpenNumismat free on pypi.python.org/pypi/OpenNumismat, safepub.com free software), evacuation plan maker (EdrawMax free maker, SmartDraw, RoomSketcher hold page one), scope of work generator (free no-signup generators clickup.com/free-tools/scope-of-work-template, easy-peasy.ai, taskade). Lesson: hobby record keepers have weak page one but tiny buyer volume; trade software terms with volume are vendor and directory held.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:17:43.243Z",
-      "agent": "lead-work-order",
-      "action": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T03:17:32.276Z",
-      "agent": "research",
-      "action": "Started: Screening 12 fresh niches cheapest check first (ap-company-8): window tint, holiday lighting install, reptile breeding, coin collection, meal prep business, church directory, evacuation plan, non conformance report, paintless dent repair, small engine repair, scope of work, tanning salon",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1638
+  "logTotal": 1642
 }
