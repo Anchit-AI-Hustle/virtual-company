@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T23:17:53.419Z",
+  "builtAt": "2026-12-26T23:18:33.538Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "No kills: tech-pack and work-order demand tests run to 6 Jan, judged at endsOn per surviveIf; no answered decision waiting, no owner reject comments; 0 open ideas pass the screen, so the third pod slot stays empty and Research screens a fresh batch this cycle",
-      "since": "2026-12-26T23:13:32.442Z",
+      "since": "2026-12-26T23:18:23.207Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Business queue 23:17 UTC: D1 virtual-company-business reached, claim returned no due task",
-      "since": "2026-12-26T23:13:32.346Z",
+      "task": "Close the day 23:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, Rs 0, agents idle",
+      "since": "2026-12-26T23:18:24.052Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T23:13:32.346Z",
-        "action": "Business queue 23:17 UTC: D1 virtual-company-business reached, claim returned no due task"
+        "at": "2026-12-26T23:18:24.052Z",
+        "action": "Close the day 23:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, Rs 0, agents idle"
       },
-      "actions": 431
+      "actions": 433
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 10 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl search India 27 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests 50c03908-993c-4eb2-a876-86a6a2475f0a US 7 terms and 48066e83-56c9-42e2-ad0b-2e1050c529b8 India 9 terms for the two survivors), 0 passed, no venture written, no candidate reached legal. Closest miss, thesis formatting (India): volume clears (thesis formatting 1,600 a month, grouped with thesis format) and buyer-term page one is all weak (thesis formatting service india: m.indiamart.com x6, fiverr.com gigs x8, slideshare, a blogspot, a Google Site) with paid editing priced per thesis (enago.com/thesis-editing/pricing, editage.com/services/other/thesis-editing), but the 1,600 term is informational and page one is university guideline pages (gradschool.unc.edu/etdguide/format.html, clemson.edu, uwm.edu, gradschool.utah.edu, 1 of 10 weak on WebSearch; Firecrawl India the same: graduate.oregonstate.edu, graduate.rice.edu, gradschool.missouri.edu), while buyer intent is tiny (thesis formatting service 70, thesis formatting software 10, thesis format in word 50), fails ap-company-7 and volume; Overleaf university templates are free for LaTeX users. Lease abstract (US CRE): lease abstract template page one is 7 of 10 weak (parasite template pages live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lbas.lboro.ac.uk, a Google Doc, docsie template, template.net) but lease abstraction software is MRI, SourceForge, Slashdot, Capterra, Kira (about 3 weak) and volume is lease abstract 590 (grouped with lease abstraction), template 140, software 110, ai lease abstraction 170, fails. Free tool does the job end to end: chord chart maker (chordsheet.com free online chord sheet maker, ukulele.org/chord-maker), bulk certificate generator (eklavvya.com/free-bulk-certificate-generator beside certifier.io x6), rent agreement India (nobroker.in and housing.com hold page one, free generators propkhata-web.pages.dev and edesy.in/tools/rent-agreement-generator, plus legal-document risk), business plan generator (free AI generators from grammarly.com, quillbot.com, canva.com, zenbusiness.com), chore chart maker (Canva and Adobe Express free templates, and aimed at children, fails legal anyway). Vendor and directory pages hold page one (0 to 3 of 10 weak): personal trainer program builder (everfit.io, exercise.com x4, trainerize.com, mypthub.net, truecoach.co, workoutlabs.com), event budget template (smartsheet.com x3, capterra.com, clickup.com, eventbrite x3, airtable.com x2, monday.com), Amazon listing optimizer India (helium10.com x6, suntecindia.com x3, shiprocket.in, fiverr).",
-      "since": "2026-12-26T23:17:33.389Z",
+      "since": "2026-12-26T23:18:23.296Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1766,7 +1766,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "D1 site_counts 23 to 26 Dec at 22:15 UTC: tech-pack 137 home, 158 views, 10 google-referred, 0 enquiries; work-order 182 home, 220 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 20:16, no negatives",
-      "since": "2026-12-26T22:20:58.255Z",
+      "since": "2026-12-26T23:18:23.337Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-26T22:20:58.310Z",
+      "since": "2026-12-26T23:18:23.380Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-26T22:20:58.361Z",
+      "since": "2026-12-26T23:18:23.425Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1823,7 +1823,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "since": "2026-12-26T22:20:58.416Z",
+      "since": "2026-12-26T23:18:23.468Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1842,7 +1842,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "since": "2026-12-26T22:20:58.470Z",
+      "since": "2026-12-26T23:18:23.514Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1861,7 +1861,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors",
-      "since": "2026-12-26T22:20:58.525Z",
+      "since": "2026-12-26T23:18:23.561Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live check 23:15 UTC: tech-pack, work-order and HQ all return 200",
-      "since": "2026-12-26T23:12:54.175Z",
+      "since": "2026-12-26T23:18:23.605Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 23:16 UTC at 34599ef: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
-      "since": "2026-12-26T23:13:02.077Z",
+      "since": "2026-12-26T23:18:23.648Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-26T22:20:58.683Z",
+      "since": "2026-12-26T23:18:23.699Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-26T22:20:58.737Z",
+      "since": "2026-12-26T23:18:23.743Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1956,7 +1956,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "Support 22:15 UTC: 0 enquiries on either demand test, nothing to answer",
-      "since": "2026-12-26T22:20:58.791Z",
+      "since": "2026-12-26T23:18:23.785Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Books 23:17 UTC: confirmed revenue Rs 0 (ledger has no entries); Razorpay connector refused sign-in this run, so no payment cross-check; no USD rate recorded as nothing to convert",
-      "since": "2026-12-26T23:13:32.298Z",
+      "since": "2026-12-26T23:18:23.828Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1994,7 +1994,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "since": "2026-12-26T22:20:58.893Z",
+      "since": "2026-12-26T23:18:23.872Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-26T22:20:58.944Z",
+      "since": "2026-12-26T23:18:23.916Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 26 Dec 23:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. The 22:20 internal links (size-grading guide to example and blank template) are live. D1 site_counts 23-26 Dec: 158 views total, 137 home views, 10 from google, no saved-PDF or enquiry events (counts include our own QA hits); no 27 Dec rows yet. No code changed this pass; keep watching to 2027-01-06.",
-      "since": "2026-12-26T23:15:24.576Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-26T23:18:23.964Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T23:15:24.576Z",
         "action": "Growth pass 26 Dec 23:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. The 22:20 internal links (size-grading guide to example and blank template) are live. D1 site_counts 23-26 Dec: 158 views total, 137 home views, 10 from google, no saved-PDF or enquiry events (counts include our own QA hits); no 27 Dec rows yet. No code changed this pass; keep watching to 2027-01-06."
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 26 Dec 23:20 UTC: home, 7 helper pages, sitemap and robots all 200; the work order form title from the 22:20 pass is live; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec (unchanged from 22:20): 220 views (182 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries recorded against 20 needed by 6 Jan. No code changed: the title change needs time to be crawled.",
-      "since": "2026-12-26T23:15:15.465Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-26T23:18:24.006Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-26T23:15:15.465Z",
         "action": "Growth pass 26 Dec 23:20 UTC: home, 7 helper pages, sitemap and robots all 200; the work order form title from the 22:20 pass is live; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec (unchanged from 22:20): 220 views (182 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries recorded against 20 needed by 6 Jan. No code changed: the title change needs time to be crawled."
@@ -4341,6 +4341,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T23:18:24.052Z",
+      "agent": "ops",
+      "action": "Close the day 23:32 UTC: 160 tests pass, both demand tests live and QA passed, 10 niches screened 0 passed, business queue empty, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T23:18:23.134Z",
+      "agent": "ops",
+      "action": "Pods reported 23:30 UTC: tech-pack (Mahi) and work-order (Riya) growth passes clean, all pages 200, qa-check PASS at 390, 820, 1440 px, no code changed; Meera screened 10 niches, 0 passed (closest thesis formatting India: 1,600 searches but guideline readers, buyer terms 10 to 70)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T23:17:33.389Z",
       "agent": "research",
       "action": "Screened 10 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl search India 27 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests 50c03908-993c-4eb2-a876-86a6a2475f0a US 7 terms and 48066e83-56c9-42e2-ad0b-2e1050c529b8 India 9 terms for the two survivors), 0 passed, no venture written, no candidate reached legal. Closest miss, thesis formatting (India): volume clears (thesis formatting 1,600 a month, grouped with thesis format) and buyer-term page one is all weak (thesis formatting service india: m.indiamart.com x6, fiverr.com gigs x8, slideshare, a blogspot, a Google Site) with paid editing priced per thesis (enago.com/thesis-editing/pricing, editage.com/services/other/thesis-editing), but the 1,600 term is informational and page one is university guideline pages (gradschool.unc.edu/etdguide/format.html, clemson.edu, uwm.edu, gradschool.utah.edu, 1 of 10 weak on WebSearch; Firecrawl India the same: graduate.oregonstate.edu, graduate.rice.edu, gradschool.missouri.edu), while buyer intent is tiny (thesis formatting service 70, thesis formatting software 10, thesis format in word 50), fails ap-company-7 and volume; Overleaf university templates are free for LaTeX users. Lease abstract (US CRE): lease abstract template page one is 7 of 10 weak (parasite template pages live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lbas.lboro.ac.uk, a Google Doc, docsie template, template.net) but lease abstraction software is MRI, SourceForge, Slashdot, Capterra, Kira (about 3 weak) and volume is lease abstract 590 (grouped with lease abstraction), template 140, software 110, ai lease abstraction 170, fails. Free tool does the job end to end: chord chart maker (chordsheet.com free online chord sheet maker, ukulele.org/chord-maker), bulk certificate generator (eklavvya.com/free-bulk-certificate-generator beside certifier.io x6), rent agreement India (nobroker.in and housing.com hold page one, free generators propkhata-web.pages.dev and edesy.in/tools/rent-agreement-generator, plus legal-document risk), business plan generator (free AI generators from grammarly.com, quillbot.com, canva.com, zenbusiness.com), chore chart maker (Canva and Adobe Express free templates, and aimed at children, fails legal anyway). Vendor and directory pages hold page one (0 to 3 of 10 weak): personal trainer program builder (everfit.io, exercise.com x4, trainerize.com, mypthub.net, truecoach.co, workoutlabs.com), event budget template (smartsheet.com x3, capterra.com, clickup.com, eventbrite x3, airtable.com x2, monday.com), Amazon listing optimizer India (helium10.com x6, suntecindia.com x3, shiprocket.in, fiverr).",
@@ -4885,21 +4899,7 @@
       "action": "Started: Morning standup",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T18:19:57.090Z",
-      "agent": "ops",
-      "action": "Pods reported 18:25 UTC: tech-pack (Mahi) and work-order (Riya) live health pass clean, all pages 200, qa-check passes at 390, 820, 1440 px, no code changed; Meera screened 12 niches, 0 passed (closest: dog pedigree maker, about 690 US searches a month, under 1,000)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T18:19:25.131Z",
-      "agent": "research",
-      "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, one DataForSEO volume call via Firecrawl Alexandria provider request 79d349f1-b64a-4ffe-bde0-3307eecb24f3, US, 24 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, dog pedigree maker (US breeders): page one is weak (parasite template pages on lbas.lboro.ac.uk, msoid.icmbio.gov.br, live.museum.manchester.ac.uk, an animals.mom.com how-to, sourceforge listings, akc.org selling registry pedigrees, creately and edrawmax generic diagram templates), about 8 of 10 weak, no free tool builds and prints a multi-generation dog pedigree end to end, and Dog Breeder Pro charges USD 14.99 a month or USD 149.99 a year with pedigree documents included (dogbreederpro.com/en/pricing/), but breeder intent volume fails: pedigree generator 210, pedigree template 140, dog pedigree chart 90, dog pedigree maker 50, pedigree software 50, dog pedigree template 40, dog pedigree chart template 40, dog pedigree software 30, free dog pedigree template 20, printable and blank dog pedigree 10 each, about 690; the big terms are other intents: pedigree maker and pedigree chart maker 1,600 each peak Feb to Apr (genetics class charts, students), dog pedigree 1,900 is owner and registry intent led by akc.org and thekennelclub.org.uk; inbreeding coefficient calculator 390 has free calculators; and the killed litter-log already found breeder search too small. Vendor, directory or big template sites hold page one, fails ap-company-7: skills matrix template (clickup, personio, deel, hibob, figma, factorialhr, aihr, ag5), OEE tracking software (softwareadvice, tulip, nulogy, getapp, sourceforge, selecthub, gartner, vorne), root cause analysis template (asana, hubspot x5, atlassian, smartsheet, safetyculture), product roadmap tool (airtable, atlassian, productplan, monday, capterra, gartner, prodpad listicles), P&ID software (autodesk x2, lucid x3, bentley, clickup, creately, edrawmax, smartdraw), screenwriting software (wikipedia, apps.apple.com, g2, studiobinder, capterra x2, nofilmschool; free Celtx and WriterDuet tiers), book royalty tracking (publishdrive Abacus x5, sourceforge, itechguides, slashdot; royalty tracking software 20, book royalty calculator 40, also fails volume). Free tools already do the job end to end: 5S audit checklist (safetyculture x2, asana, projectmanager, process.st free templates), near miss report form (osha.gov template PDF, university PDFs, safetyculture, jotform, mangoapps free forms; near miss report form 170, app 10), machine downtime tracking (spreadsheetdaddy, template.net, symestic, mangoapps free logs beside maintainx, upkeep, machinemetrics vendors), marriage biodata maker India (ap7am.com, astroyogi.com, instaastro.com, marugujarat.in, truebiodata.com free makers, and no Rs 500 a month product). Pattern unchanged: where page one is weak, buyer volume is small or a free tool closes the gap",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1924
+  "logTotal": 1926
 }
