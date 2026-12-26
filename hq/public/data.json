@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:13:32.307Z",
+  "builtAt": "2026-12-26T08:17:49.068Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ and hoodie-tech-pack/ (added 26 Dec for tech pack hoodie, 480 US searches a month, and hoodie tech pack, 390, per seodata.dev; page one led by shops and paid Gumroad templates per WebSearch 26 Dec). Contents lists now have 44 px tap targets. Next growth pass: a sweatshirt or jacket tech pack page or a tech pack template download page. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ and hoodie-tech-pack/. Added 26 Dec, awaiting engineer, qa, design, security and legal reviews: blank-tech-pack-template/, a printable blank template (seven pages, prints alone in A4 landscape) for free tech pack template 590 US searches a month, tech pack template free 480, tech pack template free download 140, blank tech pack template 70 and tech pack template pdf 50 (seodata.dev, read 26 Dec); page one for free tech pack template is template.net editors and spam mirrors (WebSearch 26 Dec). Chosen over sweatshirt tech pack (480, but seodata lists the hoodie terms as its nearest group, which hoodie-tech-pack/ already targets) and jacket tech pack (50). Next growth pass: a trousers or jeans tech pack page if search data supports it. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-26T07:33:11.912Z",
+      "updatedAt": "2026-12-26T08:17:26.000Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed",
-      "since": "2026-12-26T07:33:12.974Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "added /blank-tech-pack-template/ (printable blank tech pack, 7 pages, prints alone in A4 landscape), linked from home FAQ, checklist, T-shirt and hoodie examples, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors; print PDF 7 pages",
+      "since": "2026-12-26T08:17:26.465Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T07:33:11.975Z",
-        "action": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed"
+        "at": "2026-12-26T08:17:26.465Z",
+        "action": "added /blank-tech-pack-template/ (printable blank tech pack, 7 pages, prints alone in A4 landscape), linked from home FAQ, checklist, T-shirt and hoodie examples, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors; print PDF 7 pages"
       },
-      "actions": 20
+      "actions": 22
     },
     {
       "id": "lead-work-order",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T08:17:26.465Z",
+        "agent": "lead-tech-pack",
+        "action": "added /blank-tech-pack-template/ (printable blank tech pack, 7 pages, prints alone in A4 landscape), linked from home FAQ, checklist, T-shirt and hoodie examples, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors; print PDF 7 pages"
+      },
+      {
+        "at": "2026-12-26T08:15:45.633Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: growth pass: printable blank tech pack template page (/blank-tech-pack-template/), chosen over sweatshirt (480, but seodata groups it with the hoodie terms the hoodie page already targets) and jacket (50)"
+      },
+      {
         "at": "2026-12-26T07:33:11.975Z",
         "agent": "lead-tech-pack",
         "action": "Hoodie tech pack page live at https://tech-pack.anchit-tandon.com/hoodie-tech-pack/ after engineer, design (re-review), legal and live QA passed"
@@ -3671,6 +3681,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T08:17:26.465Z",
+      "agent": "lead-tech-pack",
+      "action": "added /blank-tech-pack-template/ (printable blank tech pack, 7 pages, prints alone in A4 landscape), linked from home FAQ, checklist, T-shirt and hoodie examples, in sitemap; Playwright 390/820/1440: no overflow, 0 console errors; print PDF 7 pages",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:15:45.633Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: growth pass: printable blank tech pack template page (/blank-tech-pack-template/), chosen over sweatshirt (480, but seodata groups it with the hoodie terms the hoodie page already targets) and jacket (50)",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T08:13:31.686Z",
       "agent": "support",
       "action": "No customer messages for tech-pack or work-order (no open support issues)",
@@ -4215,21 +4239,7 @@
       "action": "No customer messages for either test: 0 enquiries in the business database",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:13:08.162Z",
-      "agent": "finance",
-      "action": "Ledger and business database checked: 0 payments, Rs 0 revenue, no paid spend",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:13:08.128Z",
-      "agent": "data",
-      "action": "Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8 from Google), 5 signed work orders, 0 enquiries; unchanged since 03:13 UTC",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1649
+  "logTotal": 1651
 }

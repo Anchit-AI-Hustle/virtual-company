@@ -62,3 +62,11 @@ td button { border: 0; min-height: 46px; padding: 8px 12px; text-decoration: und
   .scroll { overflow: visible; margin-top: 8px; } th { padding: 4px 6px; } td { padding: 2px 6px; } td input[type="color"] { width: 40px; height: 16px; print-color-adjust: exact; } th.base, td.base { print-color-adjust: exact; } td.base { font-weight: 700; } td.fixed { font-weight: 700; color: var(--red); }
 }
 .guide .contents { list-style: none; padding-left: 0; display: grid; gap: 6px; counter-reset: part; } .guide .contents li { counter-increment: part; } .guide .contents a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 0; } .guide .contents a::before { content: counter(part) "."; color: var(--soft); min-width: 1.4em; }
+.guide .sheet { margin-top: 28px; } .guide .sheet .hint { margin-top: 8px; color: var(--soft); } .guide .sheet td { min-width: 5.5rem; height: 2.75rem; } .guide .sheet td.tall { height: 6rem; } .guide .sheet tbody th { white-space: normal; min-width: 9rem; }
+.guide .frames { display: grid; gap: 16px; margin-top: 16px; } .guide .frame { position: relative; height: 240px; border: 1.5px solid var(--ink); background: linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 20px 20px, linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 20px 20px; } .guide .frame span { position: absolute; top: 0; left: 0; padding: 4px 10px; background: var(--ink); color: #fff; font-weight: 700; font-size: 0.875rem; }
+@media (min-width: 700px) { .guide .frames { grid-template-columns: 1fr 1fr; } }
+@media print {
+  .guide.template { width: 100%; max-width: none; padding: 0; } .guide.template > :not(.sheet) { display: none !important; }
+  .guide .sheet { margin: 0; } .guide .sheet + .sheet { break-before: page; } .guide .sheet h2 { border-top: 0; padding-top: 0; font-size: 14pt; }
+  .guide .sheet td { height: 9mm; } .guide .sheet td.tall { height: 30mm; } .guide .frame { height: 95mm; print-color-adjust: exact; } .guide .frame span { print-color-adjust: exact; } .guide .frames { grid-template-columns: 1fr 1fr; margin-top: 8px; }
+}
