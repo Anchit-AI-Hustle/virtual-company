@@ -54,5 +54,12 @@
     "action": "Passed security review of /construction-work-order-template/ (follow-up: add HSTS site-wide)",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T13:25:40.824Z",
+    "agent": "security",
+    "action": "Passed the security review: Reviewed /work-order-examples/ (8479e64, e6805b9): static HTML, no inline script, no form, no new third-party requests (only shared same-origin /site.js; two outbound source links to Fluke and Field Nation are plain hyperlinks, nothing loaded). Examples use placeholders ('Name and phone written in'), no real personal data. No secrets in tracked diff. Live headers on https://work-order.anchit-tandon.com/work-order-examples/: CSP default-src 'self' with object-src none, frame-ancestors none, base-uri none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live page matches commit. Note: no HSTS header (pre-existing, site-wide).",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

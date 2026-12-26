@@ -1,6 +1,6 @@
 {
   "role": "security",
   "passed": true,
-  "at": "2026-12-26T09:31:45.300Z",
-  "notes": "Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/"
+  "at": "2026-12-26T13:25:40.883Z",
+  "notes": "Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing)."
 }

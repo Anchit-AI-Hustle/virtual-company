@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:24:17.703Z",
+  "builtAt": "2026-12-26T13:25:56.960Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan of the repo at 57d9eab: no keys or tokens found",
-      "since": "2026-12-26T13:14:58.918Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing).",
+      "since": "2026-12-26T13:25:40.883Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T13:14:58.918Z",
-        "action": "Secret scan of the repo at 57d9eab: no keys or tokens found"
+        "at": "2026-12-26T13:25:40.883Z",
+        "action": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing)."
       },
-      "actions": 180
+      "actions": 182
     },
     {
       "id": "growth",
@@ -3059,6 +3059,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T13:25:40.883Z",
+        "agent": "security",
+        "action": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing)."
+      },
+      {
         "at": "2026-12-26T13:20:26.548Z",
         "agent": "lead-tech-pack",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / (example picker fills materials and construction; commit bb8ce37, in main as f58eb57)"
@@ -3537,6 +3542,11 @@
       }
     ],
     "work-order": [
+      {
+        "at": "2026-12-26T13:25:40.824Z",
+        "agent": "security",
+        "action": "Passed the security review: Reviewed /work-order-examples/ (8479e64, e6805b9): static HTML, no inline script, no form, no new third-party requests (only shared same-origin /site.js; two outbound source links to Fluke and Field Nation are plain hyperlinks, nothing loaded). Examples use placeholders ('Name and phone written in'), no real personal data. No secrets in tracked diff. Live headers on https://work-order.anchit-tandon.com/work-order-examples/: CSP default-src 'self' with object-src none, frame-ancestors none, base-uri none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live page matches commit. Note: no HSTS header (pre-existing, site-wide)."
+      },
       {
         "at": "2026-12-26T13:23:34.786Z",
         "agent": "lead-work-order",
@@ -4060,6 +4070,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T13:25:40.883Z",
+      "agent": "security",
+      "action": "Passed the security review: Reviewed f58eb57 (app.js, index.html): example picker merges hardcoded STARTERS rows into pack.bom/pack.build; rows render through drawTable/cell as input values, no innerHTML with user or example data (only innerHTML is a constant 'Remove' span). Status message uses textContent. No network calls added, no new third-party requests, data stays in localStorage, no new personal data. No secrets. Live headers on https://tech-pack.anchit-tandon.com/ and /app.js: CSP default-src 'self', object-src none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live app.js contains the change. Note: no HSTS header (pre-existing).",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T13:25:40.824Z",
+      "agent": "security",
+      "action": "Passed the security review: Reviewed /work-order-examples/ (8479e64, e6805b9): static HTML, no inline script, no form, no new third-party requests (only shared same-origin /site.js; two outbound source links to Fluke and Field Nation are plain hyperlinks, nothing loaded). Examples use placeholders ('Name and phone written in'), no real personal data. No secrets in tracked diff. Live headers on https://work-order.anchit-tandon.com/work-order-examples/: CSP default-src 'self' with object-src none, frame-ancestors none, base-uri none; nosniff; strict-origin-when-cross-origin; permissions-policy. Live page matches commit. Note: no HSTS header (pre-existing, site-wide).",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T13:24:17.206Z",
       "agent": "ops",
@@ -4605,21 +4629,7 @@
       "action": "built jeans-tech-pack/ helper page (pants 70, jeans 50, tech pack for jeans 50 US searches, seodata.dev); linked from home FAQ, T-shirt, hoodie and blank template pages and the sitemap; 390/820/1440 no overflow, 0 console errors",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:17:09.217Z",
-      "agent": "lead-work-order",
-      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /auto-repair-work-order-template/ (commit f6520c8)",
-      "ventureId": "work-order",
-      "kind": "blocked"
-    },
-    {
-      "at": "2026-12-26T09:17:03.667Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: growth pass: jeans tech pack helper page (jeans-tech-pack/)",
-      "ventureId": "tech-pack",
-      "kind": "start"
     }
   ],
-  "logTotal": 1772
+  "logTotal": 1774
 }
