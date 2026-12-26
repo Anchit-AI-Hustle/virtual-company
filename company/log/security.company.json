@@ -1111,5 +1111,12 @@
     "action": "Secret scan 07:15 UTC: no key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files beyond earlier log text",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:25:54.844Z",
+    "agent": "security",
+    "action": "Secret and script scan of lead-tp-hoodie (02f5e6d) and lead-wo-guide-links (fdfd9e8) diffs: no keys, no third-party scripts, static pages only",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
