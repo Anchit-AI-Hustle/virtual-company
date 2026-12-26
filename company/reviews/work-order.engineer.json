@@ -1,6 +1,6 @@
 {
   "role": "engineer",
   "passed": true,
-  "at": "2026-12-26T04:24:33.027Z",
-  "notes": "Reviewed commit 4a1217f (branch lead-wo-guide-links): one nav.more-guides block on each of the three guide pages, each linking to the other two. Minimal (3 lines), valid HTML (nav with aria-label, h2, ul/li balanced), sits inside .prose so existing h2/ul styles apply. All targets resolve: /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ exist in source, in sites/registry.mjs pages and in hq/public/_sites/work-order; link text matches each page h1. Cherry-picked onto origin/main 0b48192: npm run check exit 0, 160/160 tests. Finding: the commit does not include the built files; build:sites changes the three hq/public/_sites/work-order guide pages by exactly the same added line. Not blocking because scripts/push.sh lines 41-42 rebuild and stage hq/public/_sites before pushing, but the lead must publish only through push.sh. No secrets, no em or en dashes, copy is plain link text with no claims."
+  "at": "2026-12-26T07:20:36.903Z",
+  "notes": "Branch lead-wo-guide-links @ fdfd9e8 vs main 84386fd: diff touches only ventures/work-order (3 guides, home, style.css), hq/public/_sites/work-order and the lead's own log/activity. Added nav blocks are plain HTML with unique ids, CSS gives 44 px tap targets, no scripts or external assets. Every link points to a page in the registry and resolves in _sites/work-order (6 files, 0 broken links or anchors, no duplicate ids, tags balanced). No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/work-order unchanged (only hq/public/ideas/work-order trail regenerates from the new log entry). npm run check exit 0, 160/160 tests."
 }

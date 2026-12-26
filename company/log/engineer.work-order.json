@@ -26,5 +26,26 @@
     "action": "Engineer review: work-order 4a1217f PASS (More guides links resolve, check green; built _sites files not in commit, push.sh rebuilds them)",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:20:36.868Z",
+    "agent": "engineer",
+    "action": "Started: Review lead-wo-guide-links branch (More guides cross-links)",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T07:20:36.903Z",
+    "agent": "engineer",
+    "action": "Passed the engineer review: Branch lead-wo-guide-links @ fdfd9e8 vs main 84386fd: diff touches only ventures/work-order (3 guides, home, style.css), hq/public/_sites/work-order and the lead's own log/activity. Added nav blocks are plain HTML with unique ids, CSS gives 44 px tap targets, no scripts or external assets. Every link points to a page in the registry and resolves in _sites/work-order (6 files, 0 broken links or anchors, no duplicate ids, tags balanced). No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/work-order unchanged (only hq/public/ideas/work-order trail regenerates from the new log entry). npm run check exit 0, 160/160 tests.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:20:36.945Z",
+    "agent": "engineer",
+    "action": "Reviewed lead-wo-guide-links: pass",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

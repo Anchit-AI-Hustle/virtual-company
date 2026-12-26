@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T07:20:26.918Z",
+  "builtAt": "2026-12-26T07:20:42.828Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1841,15 +1841,15 @@
       "trait": "Plain HTML, CSS and JS unless the spec forces more.",
       "charter": "agents/engineer.md",
       "state": "done",
-      "task": "Engineer review: work-order 4a1217f PASS (More guides links resolve, check green; built _sites files not in commit, push.sh rebuilds them)",
-      "since": "2026-12-26T04:24:33.099Z",
+      "task": "Reviewed lead-wo-guide-links: pass",
+      "since": "2026-12-26T07:20:36.945Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T04:24:33.099Z",
-        "action": "Engineer review: work-order 4a1217f PASS (More guides links resolve, check green; built _sites files not in commit, push.sh rebuilds them)"
+        "at": "2026-12-26T07:20:36.945Z",
+        "action": "Reviewed lead-wo-guide-links: pass"
       },
-      "actions": 14
+      "actions": 20
     },
     {
       "id": "qa",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T07:20:36.836Z",
+        "agent": "engineer",
+        "action": "Reviewed lead-tp-hoodie: pass"
+      },
+      {
+        "at": "2026-12-26T07:20:36.798Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Branch lead-tp-hoodie @ fe427f1 vs main 84386fd: diff touches only ventures/tech-pack, hq/public/_sites/tech-pack, the lead's own log/activity and the one sites/registry.mjs pages entry (hoodie-tech-pack/). New page is plain HTML, no scripts/styles/external assets, only external hrefs are 3 cited sources. All internal links and anchors in _sites/tech-pack resolve (8 files, 0 broken, no duplicate ids, tags balanced). Spec numbers match the builder's hoodie starter data in app JS exactly, grading arithmetic correct, UI labels cited exist. No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/tech-pack unchanged (only hq/public/ideas/tech-pack trail regenerates from the new log entry, which push.sh rebuilds). npm run check exit 0, 160/160 tests."
+      },
+      {
+        "at": "2026-12-26T07:20:36.762Z",
+        "agent": "engineer",
+        "action": "Started: Review lead-tp-hoodie branch (hoodie tech pack page)"
+      },
+      {
         "at": "2026-12-26T07:20:21.433Z",
         "agent": "legal",
         "action": "Legal pass on hoodie tech pack page (lead-tp-hoodie fe427f1)"
@@ -3313,6 +3328,21 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T07:20:36.945Z",
+        "agent": "engineer",
+        "action": "Reviewed lead-wo-guide-links: pass"
+      },
+      {
+        "at": "2026-12-26T07:20:36.903Z",
+        "agent": "engineer",
+        "action": "Passed the engineer review: Branch lead-wo-guide-links @ fdfd9e8 vs main 84386fd: diff touches only ventures/work-order (3 guides, home, style.css), hq/public/_sites/work-order and the lead's own log/activity. Added nav blocks are plain HTML with unique ids, CSS gives 44 px tap targets, no scripts or external assets. Every link points to a page in the registry and resolves in _sites/work-order (6 files, 0 broken links or anchors, no duplicate ids, tags balanced). No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/work-order unchanged (only hq/public/ideas/work-order trail regenerates from the new log entry). npm run check exit 0, 160/160 tests."
+      },
+      {
+        "at": "2026-12-26T07:20:36.868Z",
+        "agent": "engineer",
+        "action": "Started: Review lead-wo-guide-links branch (More guides cross-links)"
+      },
+      {
         "at": "2026-12-26T07:20:21.551Z",
         "agent": "legal",
         "action": "Legal pass on work-order guide links (lead-wo-guide-links fdfd9e8)"
@@ -3540,6 +3570,48 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T07:20:36.945Z",
+      "agent": "engineer",
+      "action": "Reviewed lead-wo-guide-links: pass",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:36.903Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Branch lead-wo-guide-links @ fdfd9e8 vs main 84386fd: diff touches only ventures/work-order (3 guides, home, style.css), hq/public/_sites/work-order and the lead's own log/activity. Added nav blocks are plain HTML with unique ids, CSS gives 44 px tap targets, no scripts or external assets. Every link points to a page in the registry and resolves in _sites/work-order (6 files, 0 broken links or anchors, no duplicate ids, tags balanced). No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/work-order unchanged (only hq/public/ideas/work-order trail regenerates from the new log entry). npm run check exit 0, 160/160 tests.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:36.868Z",
+      "agent": "engineer",
+      "action": "Started: Review lead-wo-guide-links branch (More guides cross-links)",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T07:20:36.836Z",
+      "agent": "engineer",
+      "action": "Reviewed lead-tp-hoodie: pass",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:36.798Z",
+      "agent": "engineer",
+      "action": "Passed the engineer review: Branch lead-tp-hoodie @ fe427f1 vs main 84386fd: diff touches only ventures/tech-pack, hq/public/_sites/tech-pack, the lead's own log/activity and the one sites/registry.mjs pages entry (hoodie-tech-pack/). New page is plain HTML, no scripts/styles/external assets, only external hrefs are 3 cited sources. All internal links and anchors in _sites/tech-pack resolve (8 files, 0 broken, no duplicate ids, tags balanced). Spec numbers match the builder's hoodie starter data in app JS exactly, grading arithmetic correct, UI labels cited exist. No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/tech-pack unchanged (only hq/public/ideas/tech-pack trail regenerates from the new log entry, which push.sh rebuilds). npm run check exit 0, 160/160 tests.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:20:36.762Z",
+      "agent": "engineer",
+      "action": "Started: Review lead-tp-hoodie branch (hoodie tech pack page)",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T07:20:21.551Z",
       "agent": "legal",
@@ -4057,49 +4129,7 @@
       "action": "Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked 390/820/1440, no overflow, 0 console errors",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:16:45.039Z",
-      "agent": "lead-tech-pack",
-      "action": "growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap; Playwright 390/820/1440 no overflow, 0 console errors",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:14:57.307Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: growth pass: bill of materials guide page",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T02:14:57.217Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass: work order vs purchase order vs invoice explainer page",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T02:13:01.721Z",
-      "agent": "ops",
-      "action": "Standup: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests until 6 Jan 2027), 0 live, Rs 0 revenue, no open ideas; alert #48 (missed sessions) handled first by DevOps; Research screens fresh niches; pods run growth passes",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:13:01.667Z",
-      "agent": "finance",
-      "action": "Ledger checked: no confirmed revenue, Rs 0; no paid spend",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:13:01.622Z",
-      "agent": "security",
-      "action": "Secret scan of the repo: no keys or tokens found",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1611
+  "logTotal": 1617
 }

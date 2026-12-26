@@ -1,6 +1,6 @@
 {
   "role": "engineer",
   "passed": true,
-  "at": "2026-12-26T04:24:32.984Z",
-  "notes": "Reviewed commit 247c286 (branch lead-tp-template-review): home title, meta description, og:title, og:description and source front-matter now say tech pack template; one new FAQ dt/dd. Diff is minimal (2 files, source plus built). Cherry-picked onto origin/main 0b48192: npm run check exit 0, 160/160 tests, and build:sites regenerated hq/public/_sites/tech-pack with zero diff, so built output matches source. Valid HTML: dl now 7 dt and 7 dd, tags balanced. No new links (existing ones resolve). FAQ claim checked: the T-shirt, hoodie and trousers starters exist in index.html and app.js; PDF save and on-device storage match the product. No secrets, no em or en dashes, no invented numbers. Nit: JSON-LD description still uses the registry text (builder, not template), accurate so not blocking."
+  "at": "2026-12-26T07:20:36.798Z",
+  "notes": "Branch lead-tp-hoodie @ fe427f1 vs main 84386fd: diff touches only ventures/tech-pack, hq/public/_sites/tech-pack, the lead's own log/activity and the one sites/registry.mjs pages entry (hoodie-tech-pack/). New page is plain HTML, no scripts/styles/external assets, only external hrefs are 3 cited sources. All internal links and anchors in _sites/tech-pack resolve (8 files, 0 broken, no duplicate ids, tags balanced). Spec numbers match the builder's hoodie starter data in app JS exactly, grading arithmetic correct, UI labels cited exist. No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/tech-pack unchanged (only hq/public/ideas/tech-pack trail regenerates from the new log entry, which push.sh rebuilds). npm run check exit 0, 160/160 tests."
 }
