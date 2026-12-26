@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:29:39.235Z",
+  "builtAt": "2026-12-26T14:13:07.813Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Ran 5 independent reviewers: work-order /work-order-examples/ and tech-pack example picker both pass engineer, qa, design, security and legal. Nits: tech-pack PDF Stitch column breaks Overlock mid-word; site-wide HSTS header missing",
-      "since": "2026-12-26T13:29:28.282Z",
+      "state": "done",
+      "task": "Standup 14:12 UTC: platform ok (watchdog 14:03 success, no platform-alert, no owner-chat issue, no owner comments since 25 Dec); pods tech-pack (Mahi) and work-order (Riya) in demand tests to 6 Jan 2027, last cycle's examples page and example picker passed all 5 reviews and are live (200); 3rd pod empty, Research screens again; open nits: tech-pack PDF Stitch column wraps Overlock mid-word, HSTS header missing",
+      "since": "2026-12-26T14:12:42.709Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T13:29:28.093Z",
-        "action": "Ran 5 independent reviewers: work-order /work-order-examples/ and tech-pack example picker both pass engineer, qa, design, security and legal. Nits: tech-pack PDF Stitch column breaks Overlock mid-word; site-wide HSTS header missing"
+        "at": "2026-12-26T14:12:42.709Z",
+        "action": "Standup 14:12 UTC: platform ok (watchdog 14:03 success, no platform-alert, no owner-chat issue, no owner comments since 25 Dec); pods tech-pack (Mahi) and work-order (Riya) in demand tests to 6 Jan 2027, last cycle's examples page and example picker passed all 5 reviews and are live (200); 3rd pod empty, Research screens again; open nits: tech-pack PDF Stitch column wraps Overlock mid-word, HSTS header missing"
       },
-      "actions": 397
+      "actions": 399
     },
     {
       "id": "research",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Lights on 13:18 UTC: HQ, tech-pack and work-order return 200; hq-data alert from 13:03 was a one-off, watchdog.js now reads data 200",
-      "since": "2026-12-26T13:29:28.626Z",
+      "state": "done",
+      "task": "Lights on 14:13 UTC: HQ, HQ business, tech-pack, work-order and /work-order-examples/ all return 200",
+      "since": "2026-12-26T14:12:42.754Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T13:14:58.869Z",
-        "action": "Lights on 13:18 UTC: HQ, tech-pack and work-order return 200; hq-data alert from 13:03 was a one-off, watchdog.js now reads data 200"
+        "at": "2026-12-26T14:12:42.754Z",
+        "action": "Lights on 14:13 UTC: HQ, HQ business, tech-pack, work-order and /work-order-examples/ all return 200"
       },
-      "actions": 147
+      "actions": 148
     },
     {
       "id": "security",
@@ -4121,6 +4121,27 @@
   },
   "log": [
     {
+      "at": "2026-12-26T14:12:42.754Z",
+      "agent": "devops",
+      "action": "Lights on 14:13 UTC: HQ, HQ business, tech-pack, work-order and /work-order-examples/ all return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T14:12:42.709Z",
+      "agent": "ops",
+      "action": "Standup 14:12 UTC: platform ok (watchdog 14:03 success, no platform-alert, no owner-chat issue, no owner comments since 25 Dec); pods tech-pack (Mahi) and work-order (Riya) in demand tests to 6 Jan 2027, last cycle's examples page and example picker passed all 5 reviews and are live (200); 3rd pod empty, Research screens again; open nits: tech-pack PDF Stitch column wraps Overlock mid-word, HSTS header missing",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T14:12:10.810Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T13:29:28.182Z",
       "agent": "lead-tech-pack",
       "action": "Example picker change reviewed live: all five reviews pass; next fix PDF Stitch column word break; test continues to 6 Jan 2027",
@@ -4658,28 +4679,7 @@
       "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:31:45.344Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Labelled free test, no price, no social proof, example marked as an illustration; every claim credited to Deepwear and Denimhunters is in those articles and paraphrased; product claims match the builder code; thigh label now matches the builder (fix b9d5b12)",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:31:45.300Z",
-      "agent": "security",
-      "action": "Passed the security review: Commit 67f3848: no secrets, no third party scripts, trackers or iframes, no inline handlers, no target blank links, no new data collection; live page sends the same CSP and security headers as /hoodie-tech-pack/",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:31:45.255Z",
-      "agent": "design",
-      "action": "Passed the design review: Re-review after fix b9d5b12 by a fresh reviewer: jeans page matches the hoodie page, spec table fits the 603 px column at 820 and 1440 px and shows S and M without swiping at 390 px, WCAG AA contrast, no overflow or clipping; other tech-pack pages unchanged. First review failed the too wide point of measure column",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1786
+  "logTotal": 1789
 }
