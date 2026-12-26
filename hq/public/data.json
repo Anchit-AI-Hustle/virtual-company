@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:18:21.715Z",
+  "builtAt": "2026-12-26T12:18:34.458Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 22 fresh niches with DataForSEO volumes, price pages and page one counts; none passed (volume under 1,000 for niche B2B terms, free tools for every hobby term above it)",
-      "since": "2026-12-26T09:32:11.614Z",
+      "state": "done",
+      "task": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India job 01a2b249-56a4-708b-b242-9f989789613b), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent and no venture was written. Vendor and directory held page one (0 to 2 of 10 weak), fails ap-company-7: TDS return software India (g2.com TDSMAN, slashdot and sourceforge GenTDS, kpmg.com, cleartax.in, indiamart, softwaresuggest, techjockey, saginfotech), church presentation software (capterra x6, g2, sourceforge, slashdot, churchtrac; capterra lists free tools), modular kitchen design software (sourceforge x4, compusoftgroup, cyncly, chiefarchitect, smartdraw, bobvila), photo culling software (sourceforge, digitalcameraworld, petapixel, fstoppers, aftershoot, narrative.so), liability waiver software (jotform, capterra, smartwaiver, slashdot, softwareadvice, getapp, pandadoc), gift voucher software UK (getapp, slashdot, sourceforge x3, capterra, sumup.com). Trading journal: page one is brokers and publishers (forex.com, ig.com, axi.com, fxcm.com, tradingview, tastylive), plus a finance flag. Free tools already do the job end to end: book formatting (reedsy.com/studio/format-a-book free app, kindlepreneur and selfpublishing.com listicles), raffle ticket template (canva.com/create/tickets/raffle, create.microsoft.com, zeffy.com and donorbox.org free templates), family tree maker (wikipedia, mackiev.com brand, smartdraw free maker, familysearch free), handwriting font maker (arcade.pirillo.com/fontcrafter.html free, Microsoft Font Maker free, App Store), guitar tab software (Guitar Pro brand, TuxGuitar free, App Store, wikipedia list), sewing pattern drafting (freesewing.eu and flathub.org Seamly2D free), wedding invitation video maker India (canva.com, adobe.com/express, invideo.io free makers, invitecrafter.com). Closest miss, cut list optimizer: page one is mostly small sites and forums (miniwebtool.com, raw.org, rogueengineer.com x2, madegooddesigns.com, docs.rs, lib.rs, finewoodworking, sawmillcreek, alternativeto), about 8 of 10 weak, but at least four of those are free optimizers that already do the job end to end, fails freeGap. Pattern unchanged: paid desktop and creator tools either have vendor held page ones or a free tool that already closes the gap.",
+      "since": "2026-12-26T12:18:19.349Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T09:31:45.467Z",
-        "action": "Screened 22 fresh niches with DataForSEO volumes, price pages and page one counts; none passed (volume under 1,000 for niche B2B terms, free tools for every hobby term above it)"
+        "at": "2026-12-26T12:18:19.349Z",
+        "action": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India job 01a2b249-56a4-708b-b242-9f989789613b), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent and no venture was written. Vendor and directory held page one (0 to 2 of 10 weak), fails ap-company-7: TDS return software India (g2.com TDSMAN, slashdot and sourceforge GenTDS, kpmg.com, cleartax.in, indiamart, softwaresuggest, techjockey, saginfotech), church presentation software (capterra x6, g2, sourceforge, slashdot, churchtrac; capterra lists free tools), modular kitchen design software (sourceforge x4, compusoftgroup, cyncly, chiefarchitect, smartdraw, bobvila), photo culling software (sourceforge, digitalcameraworld, petapixel, fstoppers, aftershoot, narrative.so), liability waiver software (jotform, capterra, smartwaiver, slashdot, softwareadvice, getapp, pandadoc), gift voucher software UK (getapp, slashdot, sourceforge x3, capterra, sumup.com). Trading journal: page one is brokers and publishers (forex.com, ig.com, axi.com, fxcm.com, tradingview, tastylive), plus a finance flag. Free tools already do the job end to end: book formatting (reedsy.com/studio/format-a-book free app, kindlepreneur and selfpublishing.com listicles), raffle ticket template (canva.com/create/tickets/raffle, create.microsoft.com, zeffy.com and donorbox.org free templates), family tree maker (wikipedia, mackiev.com brand, smartdraw free maker, familysearch free), handwriting font maker (arcade.pirillo.com/fontcrafter.html free, Microsoft Font Maker free, App Store), guitar tab software (Guitar Pro brand, TuxGuitar free, App Store, wikipedia list), sewing pattern drafting (freesewing.eu and flathub.org Seamly2D free), wedding invitation video maker India (canva.com, adobe.com/express, invideo.io free makers, invitecrafter.com). Closest miss, cut list optimizer: page one is mostly small sites and forums (miniwebtool.com, raw.org, rogueengineer.com x2, madegooddesigns.com, docs.rs, lib.rs, finewoodworking, sawmillcreek, alternativeto), about 8 of 10 weak, but at least four of those are free optimizers that already do the job end to end, fails freeGap. Pattern unchanged: paid desktop and creator tools either have vendor held page ones or a free tool that already closes the gap."
       },
-      "actions": 304
+      "actions": 306
     },
     {
       "id": "data",
@@ -3946,6 +3946,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T12:18:19.349Z",
+      "agent": "research",
+      "action": "Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India job 01a2b249-56a4-708b-b242-9f989789613b), 0 passed at page one or the free tool check, so no paid price or volume lookups were spent and no venture was written. Vendor and directory held page one (0 to 2 of 10 weak), fails ap-company-7: TDS return software India (g2.com TDSMAN, slashdot and sourceforge GenTDS, kpmg.com, cleartax.in, indiamart, softwaresuggest, techjockey, saginfotech), church presentation software (capterra x6, g2, sourceforge, slashdot, churchtrac; capterra lists free tools), modular kitchen design software (sourceforge x4, compusoftgroup, cyncly, chiefarchitect, smartdraw, bobvila), photo culling software (sourceforge, digitalcameraworld, petapixel, fstoppers, aftershoot, narrative.so), liability waiver software (jotform, capterra, smartwaiver, slashdot, softwareadvice, getapp, pandadoc), gift voucher software UK (getapp, slashdot, sourceforge x3, capterra, sumup.com). Trading journal: page one is brokers and publishers (forex.com, ig.com, axi.com, fxcm.com, tradingview, tastylive), plus a finance flag. Free tools already do the job end to end: book formatting (reedsy.com/studio/format-a-book free app, kindlepreneur and selfpublishing.com listicles), raffle ticket template (canva.com/create/tickets/raffle, create.microsoft.com, zeffy.com and donorbox.org free templates), family tree maker (wikipedia, mackiev.com brand, smartdraw free maker, familysearch free), handwriting font maker (arcade.pirillo.com/fontcrafter.html free, Microsoft Font Maker free, App Store), guitar tab software (Guitar Pro brand, TuxGuitar free, App Store, wikipedia list), sewing pattern drafting (freesewing.eu and flathub.org Seamly2D free), wedding invitation video maker India (canva.com, adobe.com/express, invideo.io free makers, invitecrafter.com). Closest miss, cut list optimizer: page one is mostly small sites and forums (miniwebtool.com, raw.org, rogueengineer.com x2, madegooddesigns.com, docs.rs, lib.rs, finewoodworking, sawmillcreek, alternativeto), about 8 of 10 weak, but at least four of those are free optimizers that already do the job end to end, fails freeGap. Pattern unchanged: paid desktop and creator tools either have vendor held page ones or a free tool that already closes the gap.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T12:17:38.459Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch of about 15 niches cheapest check first (ap-company-8): TDS return software (India), trading journal, church presentation software, modular kitchen design software (India), photo culling software, book formatting software, raffle ticket maker, family tree maker, liability waiver software, gift voucher software (UK), handwriting font maker, guitar tab software, sewing pattern software, wedding invitation video maker (India), cut list optimizer",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T12:16:16.596Z",
       "agent": "lead-tech-pack",
       "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
@@ -4490,21 +4504,7 @@
       "action": "Passed the security review: Reviewed 7d05abe blank-tech-pack-template (index.html, style.css print rules, registry pages entry, link edits). Static HTML and CSS only: no new script, no inline JS, no event handlers, no iframe, no form, no third-party asset or tracker; site.js unchanged (no innerHTML sinks, first-party /api/event and existing /api/enquiry only). No secrets in diff. No target=_blank; external links are three plain source links. No new personal data collected. Live https://tech-pack.anchit-tandon.com/blank-tech-pack-template/ 200 with CSP default-src 'self' (no unsafe-inline script), object-src none, base-uri none, frame-ancestors none, nosniff, strict-origin-when-cross-origin, Permissions-Policy camera/mic/geo off. Note: Cloudflare edge injects its own challenge-platform inline script zone-wide; not from this commit and blocked by the CSP.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:19:41.859Z",
-      "agent": "devops",
-      "action": "Cloudflare build for 7d05abe and 43fa8cb is live: blank-tech-pack-template and maintenance-work-order-template both return 200, check run success",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:19:41.818Z",
-      "agent": "ceo",
-      "action": "Decision desk 08:30 UTC: no answered decision waiting, no reject comments; Meera screened 25 more niches (closest SWMS Australia and hot work permit, both fail the free tool gate), so the 3rd pod stays empty rather than lower the owner's Rs 500 and 1,000 search bars; tech-pack (Mahi) and work-order (Riya) keep their free tests to 6 Jan 2027",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1736
+  "logTotal": 1738
 }
