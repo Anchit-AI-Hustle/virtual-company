@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T07:21:02.686Z",
+  "builtAt": "2026-12-26T07:25:22.567Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -573,7 +573,7 @@
       "reviews": {
         "product": null,
         "engineer": true,
-        "design": false,
+        "design": true,
         "security": true,
         "legal": true
       },
@@ -1822,15 +1822,15 @@
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
       "state": "done",
-      "task": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass",
-      "since": "2026-12-26T07:20:43.635Z",
+      "task": "Passed tech-pack hoodie page re-review at 02f5e6d",
+      "since": "2026-12-26T07:25:16.631Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T07:20:43.635Z",
-        "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass"
+        "at": "2026-12-26T07:25:16.631Z",
+        "action": "Passed tech-pack hoodie page re-review at 02f5e6d"
       },
-      "actions": 13
+      "actions": 16
     },
     {
       "id": "engineer",
@@ -3059,6 +3059,21 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T07:25:16.631Z",
+        "agent": "design",
+        "action": "Passed tech-pack hoodie page re-review at 02f5e6d"
+      },
+      {
+        "at": "2026-12-26T07:25:16.590Z",
+        "agent": "design",
+        "action": "Passed the design review: Re-review of branch lead-tp-hoodie at commit 02f5e6d, built hq/public/_sites/tech-pack served locally, Playwright at 390, 820 and 1440 px on /hoodie-tech-pack/, /tech-pack-example/ and /. Previous fail fixed: the ol.contents lists on /hoodie-tech-pack/ (6 links) and /tech-pack-example/ (8 links) now render every link at least 44 px tall (56 px where it wraps at 390 px) with a 6 px gap between rows, at all three widths. No horizontal overflow (scrollWidth equals viewport; only the focus-only skip link and the hidden honeypot sit off screen on /), nothing cut off or overlapping, zero console errors. Home form controls and buttons all at least 44 px; the new home FAQ and /tech-pack-example/ links to the hoodie page are inline sentence links. Link #B4371F on white 6.0:1, list numbers #55554F 7.5:1. Keyboard focus shows a 3 px blue outline on the contents links and the FAQ link. Layout and type match /tech-pack-example/. Nit, not blocking: the list number sits inside the link so it is underlined too."
+      },
+      {
+        "at": "2026-12-26T07:25:16.545Z",
+        "agent": "design",
+        "action": "Started: Re-review tech-pack hoodie example page at 02f5e6d"
+      },
+      {
         "at": "2026-12-26T07:20:43.635Z",
         "agent": "design",
         "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass"
@@ -3590,6 +3605,27 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T07:25:16.631Z",
+      "agent": "design",
+      "action": "Passed tech-pack hoodie page re-review at 02f5e6d",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:25:16.590Z",
+      "agent": "design",
+      "action": "Passed the design review: Re-review of branch lead-tp-hoodie at commit 02f5e6d, built hq/public/_sites/tech-pack served locally, Playwright at 390, 820 and 1440 px on /hoodie-tech-pack/, /tech-pack-example/ and /. Previous fail fixed: the ol.contents lists on /hoodie-tech-pack/ (6 links) and /tech-pack-example/ (8 links) now render every link at least 44 px tall (56 px where it wraps at 390 px) with a 6 px gap between rows, at all three widths. No horizontal overflow (scrollWidth equals viewport; only the focus-only skip link and the hidden honeypot sit off screen on /), nothing cut off or overlapping, zero console errors. Home form controls and buttons all at least 44 px; the new home FAQ and /tech-pack-example/ links to the hoodie page are inline sentence links. Link #B4371F on white 6.0:1, list numbers #55554F 7.5:1. Keyboard focus shows a 3 px blue outline on the contents links and the FAQ link. Layout and type match /tech-pack-example/. Nit, not blocking: the list number sits inside the link so it is underlined too.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T07:25:16.545Z",
+      "agent": "design",
+      "action": "Started: Re-review tech-pack hoodie example page at 02f5e6d",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T07:20:43.635Z",
       "agent": "design",
@@ -4128,28 +4164,7 @@
       "action": "Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors at 390/820/1440",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:21:50.520Z",
-      "agent": "ops",
-      "action": "Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:21:50.474Z",
-      "agent": "ceo",
-      "action": "No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate (closest turf booking software India: page one 6 of 10 weak but owner searches under 100; pay stub and biodata makers already free); pods stay tech-pack (Mahi) and work-order (Riya), 3rd pod empty rather than lower the screen",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T02:21:50.425Z",
-      "agent": "support",
-      "action": "Support checked: no customer messages and no enquiries on tech-pack or work-order",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1621
+  "logTotal": 1624
 }

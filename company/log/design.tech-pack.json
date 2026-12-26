@@ -33,5 +33,26 @@
     "action": "Design review: tech-pack fail (hoodie page contents list links under 44 px), work-order pass",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:25:16.545Z",
+    "agent": "design",
+    "action": "Started: Re-review tech-pack hoodie example page at 02f5e6d",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T07:25:16.590Z",
+    "agent": "design",
+    "action": "Passed the design review: Re-review of branch lead-tp-hoodie at commit 02f5e6d, built hq/public/_sites/tech-pack served locally, Playwright at 390, 820 and 1440 px on /hoodie-tech-pack/, /tech-pack-example/ and /. Previous fail fixed: the ol.contents lists on /hoodie-tech-pack/ (6 links) and /tech-pack-example/ (8 links) now render every link at least 44 px tall (56 px where it wraps at 390 px) with a 6 px gap between rows, at all three widths. No horizontal overflow (scrollWidth equals viewport; only the focus-only skip link and the hidden honeypot sit off screen on /), nothing cut off or overlapping, zero console errors. Home form controls and buttons all at least 44 px; the new home FAQ and /tech-pack-example/ links to the hoodie page are inline sentence links. Link #B4371F on white 6.0:1, list numbers #55554F 7.5:1. Keyboard focus shows a 3 px blue outline on the contents links and the FAQ link. Layout and type match /tech-pack-example/. Nit, not blocking: the list number sits inside the link so it is underlined too.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:25:16.631Z",
+    "agent": "design",
+    "action": "Passed tech-pack hoodie page re-review at 02f5e6d",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]
