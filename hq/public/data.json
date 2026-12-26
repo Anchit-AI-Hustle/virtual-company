@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T12:14:46.291Z",
+  "builtAt": "2026-12-26T12:16:39.548Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -564,10 +564,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/ and blank-tech-pack-template/. Added 26 Dec, awaiting engineer, qa, design, security and legal reviews: jeans-tech-pack/, a worked jeans and trousers example built on the builder trousers preset, for pants tech pack 70 US searches a month, jeans tech pack 50, tech pack for jeans 50, cargo pants tech pack 40, jean tech pack 30, denim tech pack 20 and tech pack pants 20 (seodata.dev, read 26 Dec; trousers tech pack and tech pack for pants show 0). Page one is weak: for jeans tech pack only a Scribd document and a Coroflot sketch are tech pack results, the rest are shops selling tech jeans; pants tech pack is all shops selling tech pants (WebSearch 26 Dec), so part of that 70 is shoppers. Chosen over t-shirt tech pack (260, already targeted by tech-pack-example/) and how to make a tech pack (260, close to what-goes-in-a-tech-pack/). Next growth pass: only if a term of 200 or more with weak page one is left uncovered; otherwise stop adding pages and watch enquiries. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-26T09:18:16.424Z",
+      "updatedAt": "2026-12-26T12:16:16.569Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2036,16 +2036,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews",
-      "since": "2026-12-26T09:32:12.270Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
+      "since": "2026-12-26T12:16:16.596Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T09:31:45.388Z",
-        "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews"
+        "at": "2026-12-26T12:16:16.596Z",
+        "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06"
       },
-      "actions": 28
+      "actions": 29
     },
     {
       "id": "lead-work-order",
@@ -3064,6 +3064,11 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T12:16:16.596Z",
+        "agent": "lead-tech-pack",
+        "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06"
+      },
+      {
         "at": "2026-12-26T09:31:45.388Z",
         "agent": "lead-tech-pack",
         "action": "Jeans tech pack page live and passed engineer, qa, design (after table fix), security and legal reviews"
@@ -3941,6 +3946,13 @@
   },
   "log": [
     {
+      "at": "2026-12-26T12:16:16.596Z",
+      "agent": "lead-tech-pack",
+      "action": "Confirmed jeans-tech-pack/ is in main, live (200) and passed all five reviews; growth pass found no uncovered 200+ term with weak page one, so no new page; watching enquiries until 2027-01-06",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T12:14:45.785Z",
       "agent": "ceo",
       "action": "Decision desk 12:20 UTC: no answered decision waiting, no reject comments, no owner-chat comments; hold tech-pack (Mahi) and work-order (Riya) tests to 6 Jan 2027; Meera screens a fresh batch of niches for the empty 3rd pod",
@@ -4492,14 +4504,7 @@
       "action": "Screened 25 fresh niches buyer volume first (ap-company-8 inverted per CEO: DataForSEO via Firecrawl Alexandria request 42188df2-1709-4d68-8b04-93807bcea356, US 66 terms, UK 38, AU 30; page one on Firecrawl search AU, UK, US and WebSearch, 26 Dec 2026), 0 passed, no venture written, no candidate reached legal. Closest miss, SWMS for Australian trades: swms 5,400, swms template 1,300, safe work method statement 1,300, template 590 a month (AU), and Firecrawl AU page one for swms template is mostly state regulator pages (worksafe.vic.gov.au, safework.nsw.gov.au, safework.sa.gov.au, worksafe.act.gov.au PDF, worksafe.nt.gov.au) with about 4 weak (centacare.com docx, ACT PDF, swms.net.au, healthsafety.com.au), but at least five free SWMS generators already do the job end to end (app.bluesafeonline.com.au/freeswms, ai4hse.com/swms-generator, prepare.com.au/tools/swms-generator, ammonite.com.au/resources/swms, tankinsurance.com.au/free-swms-template) and Safe Work Australia has an interactive SWMS tool, fails freeGap; a WHS compliance document is also a Legal flag. Hot work permit (US 2,900, UK hot works permit 1,300): page one is mostly static PDFs (bpa.gov, nps.gov, northwestern.edu, stanford.edu, umich.edu) and university pages, but searchers want their own site or fire department form, NFPA gives its form free (nfpa.org/downloadable-resources/forms/hot-work-permit), Jotform and SafetyCulture give free digital permits, fails freeGap and buyer intent. RAMS and method statement UK (rams template 590, method statement template 590, rams software 210): vendors with free templates hold page one (protecting.co.uk, handshq.com, hammertech.com, hsdirect.co.uk) and buildcopilot.ai/tools/rams-generator is a free generator, fails. Construction phase plan UK (1,600 plus template 320): vendor free templates (swiftrms, hsdirect, sitemate, airams) and CITB's free CDM Wizard app builds the plan (citb.co.uk cdm-wizard), fails freeGap. Emergency action plan template US (1,300): page one is PDFs (mass.gov, nsc.org, kdla.ky.gov) but NIOSH free fill-in templates (cdc.gov/niosh/docs/2004-101) and SafetyCulture, and no Rs 500 a month EAP product found, fails price and freeGap. Wedding planner software US (1,900): SourceForge, Slashdot, Capterra, Planning Pod, EventPro, App Store, 0 to 1 weak, fails ap-company-7. Rent roll template US (880 plus software 170): Landlord Studio, RentSpree, RentPrep, Baselane, Roofstock, PropertyMetrics, 2 of 10 weak, fails, and overlaps killed rent-ledger. Fail on volume (US unless noted): WPS and welder qualification docs 10 to 70 each, welder continuity log 210, LOTO procedure template 210 plus software 90, site specific safety plan 590 plus template 260, crane lift plan 320, time study template 590 plus software 140, HACCP plan template 320 plus software 40, dog grooming software 260 plus grooming software 110, estate sale software 70, farmers market management software 30, brewery software 210, coffee roasting software 170, towing software 140, barn management software 90; UK snagging app 140 and list template 110, PAT testing software 140, EICR software 70, fire door inspection app 90, property inventory template 70. JSA template (US 1,000, AU 720) repeats the job hazard analysis fail of 29 Nov. Pattern unchanged: safety and compliance paperwork with 1,000+ searches already has free generators or regulator templates",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:18:25.404Z",
-      "agent": "lead-work-order",
-      "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for ventures/work-order/maintenance-work-order-template/ (live at https://work-order.anchit-tandon.com/maintenance-work-order-template/ once the Worker build finishes)",
-      "ventureId": "work-order",
-      "kind": "blocked"
     }
   ],
-  "logTotal": 1734
+  "logTotal": 1735
 }
