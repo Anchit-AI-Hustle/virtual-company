@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T17:21:48.248Z",
+  "builtAt": "2026-12-26T17:22:25.584Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "working",
-      "task": "Launch reviewers for tech-pack print fix 5f590e7 (ap-company-3)",
-      "since": "2026-12-26T17:18:37.580Z",
+      "state": "done",
+      "task": "Reviewers for tech-pack print fix: 5 of 5 pass",
+      "since": "2026-12-26T17:22:10.828Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T17:18:37.580Z",
-        "action": "Started: Launch reviewers for tech-pack print fix 5f590e7 (ap-company-3)"
+        "at": "2026-12-26T17:22:10.828Z",
+        "action": "Reviewers for tech-pack print fix: 5 of 5 pass"
       },
-      "actions": 404
+      "actions": 405
     },
     {
       "id": "research",
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "blocked",
-      "task": "needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)",
-      "since": "2026-12-26T17:18:05.979Z",
+      "state": "done",
+      "task": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked",
+      "since": "2026-12-26T17:22:10.781Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T17:18:05.979Z",
-        "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / print CSS (commit 5f590e7)"
+        "at": "2026-12-26T17:22:10.781Z",
+        "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked"
       },
-      "actions": 36
+      "actions": 37
     },
     {
       "id": "lead-work-order",
@@ -3058,6 +3058,11 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2026-12-26T17:22:10.781Z",
+        "agent": "lead-tech-pack",
+        "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked"
+      },
       {
         "at": "2026-12-26T17:21:18.817Z",
         "agent": "engineer",
@@ -4221,6 +4226,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T17:22:10.828Z",
+      "agent": "ops",
+      "action": "Reviewers for tech-pack print fix: 5 of 5 pass",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:22:10.781Z",
+      "agent": "lead-tech-pack",
+      "action": "Reviews of PDF wrap fix 5f590e7 all pass (engineer, qa, design, security, legal); lead unblocked",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T17:21:18.817Z",
       "agent": "engineer",
       "action": "Engineer review of 5f590e7 tech-pack print fix: pass",
@@ -4765,21 +4784,7 @@
       "action": "Passed the security review: Construction work order template page (/construction-work-order-template/, commit 2f20dd7): static article only, no forms or inputs beyond a readonly textarea, no new personal data (links to the existing /#contact enquiry form). No secrets in source. No scripts added: only first-party /site.js; the one inline script on the live page is Cloudflare's edge challenge injection, also on every sibling page, not in our source, and blocked by the CSP. No inline event handlers. Three external source links (levelset.com, method.me, pressbooks.lib.vt.edu) open in the same tab with no target=_blank, so no tabnabbing; referrer-policy strict-origin-when-cross-origin limits leakage. Route listed in sites/registry.mjs pages; served by sites/router.mjs secure(). Live headers on the page: CSP default-src 'self', object-src 'none', base-uri 'none', form-action 'self', frame-ancestors 'none' (covers framing, no X-Frame-Options needed), X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy. Follow-up, site-wide and pre-existing, not a blocker for this page: no Strict-Transport-Security header from router.mjs secure(); suggest adding max-age=31536000; includeSubDomains.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:26:43.437Z",
-      "agent": "security",
-      "action": "Started: Security review of /construction-work-order-template/",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T12:25:14.186Z",
-      "agent": "design",
-      "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1828
+  "logTotal": 1830
 }
