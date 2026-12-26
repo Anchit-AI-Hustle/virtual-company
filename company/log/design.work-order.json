@@ -19,5 +19,19 @@
     "action": "Passed the design review: Branch lead-wo-guide-links at fdfd9e8, rendered locally from the built hq/public/_sites/work-order with Playwright at 390, 820 and 1440 px on the home page, /work-order-template/, /how-to-write-a-work-order/ and /work-order-vs-invoice/. The More guides and Guides blocks: each link is display:block, at least 44 px tall (68 px when it wraps at 390 px) with a 4 px gap. No horizontal overflow and nothing cut off or overlapping at any width. Zero console errors. Link #1B3A8C on #D9DEE8 is about 8:1. The orange focus-visible outline is clearly visible. The blue top rule and heading match the venture's existing type and colours. Each page links to the other three and not to itself, and the home block lines up with the 900 px content column.",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T08:21:43.583Z",
+    "agent": "design",
+    "action": "Passed the design review: Maintenance work order template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Strong hierarchy: H1, short lead, primary CTA above the fold, fields list, types table, blank layout card, plain-text copy box, filled example, ESIGN note, phone CTA, sources. Matches work-order-template in palette, type, header test badge, More guides and footer. No horizontal page overflow; blank layout reflows cleanly from 3 columns to 1; nothing cut or overlapping. Primary buttons are 44 px plus. Navy on pale blue reads well. No em or en dashes in copy. Console errors are only the Cloudflare beacon and injected inline script blocked by CSP, on every page of the venture. Nit: citation superscript links (1, 2, 3) are about 16 px tall, under the 44 px tap guide, same as the existing work-order-template page; consider larger hit areas later.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T08:21:43.633Z",
+    "agent": "design",
+    "action": "Design review passed: maintenance work order template page at 390/820/1440",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]

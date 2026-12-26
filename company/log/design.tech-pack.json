@@ -54,5 +54,19 @@
     "action": "Passed tech-pack hoodie page re-review at 02f5e6d",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T08:21:43.479Z",
+    "agent": "design",
+    "action": "Passed the design review: Blank tech pack template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Clear hierarchy: H1, how to get the PDF, contents, seven template pages, builder CTA, sources. Same type, red accent, rules and footer as hoodie-tech-pack and the other guides. No horizontal page overflow; wide blank tables scroll inside keyboard-focusable labelled regions (cut column at 390 px is the scroll cue, same pattern as sibling pages). CTA button and nav links are full-size; only the hidden skip link is under 44 px. Body text dark on white, readable. No em or en dashes in copy. Console errors seen are only the Cloudflare-injected beacon and inline script blocked by CSP, present on every page of the venture, not from the product. Nit: at 390 px the wide tables could show a small 'scroll for more columns' hint.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T08:21:43.534Z",
+    "agent": "design",
+    "action": "Design review passed: blank tech pack template page at 390/820/1440",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

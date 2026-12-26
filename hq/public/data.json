@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:21:47.016Z",
+  "builtAt": "2026-12-26T08:22:01.525Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1821,16 +1821,16 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "idle",
-      "task": "Passed tech-pack hoodie page re-review at 02f5e6d",
-      "since": "2026-12-26T07:33:12.229Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Design review passed: maintenance work order template page at 390/820/1440",
+      "since": "2026-12-26T08:21:43.633Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T07:25:16.631Z",
-        "action": "Passed tech-pack hoodie page re-review at 02f5e6d"
+        "at": "2026-12-26T08:21:43.633Z",
+        "action": "Design review passed: maintenance work order template page at 390/820/1440"
       },
-      "actions": 16
+      "actions": 20
     },
     {
       "id": "engineer",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T08:21:43.534Z",
+        "agent": "design",
+        "action": "Design review passed: blank tech pack template page at 390/820/1440"
+      },
+      {
+        "at": "2026-12-26T08:21:43.479Z",
+        "agent": "design",
+        "action": "Passed the design review: Blank tech pack template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Clear hierarchy: H1, how to get the PDF, contents, seven template pages, builder CTA, sources. Same type, red accent, rules and footer as hoodie-tech-pack and the other guides. No horizontal page overflow; wide blank tables scroll inside keyboard-focusable labelled regions (cut column at 390 px is the scroll cue, same pattern as sibling pages). CTA button and nav links are full-size; only the hidden skip link is under 44 px. Body text dark on white, readable. No em or en dashes in copy. Console errors seen are only the Cloudflare-injected beacon and inline script blocked by CSP, present on every page of the venture, not from the product. Nit: at 390 px the wide tables could show a small 'scroll for more columns' hint."
+      },
+      {
         "at": "2026-12-26T08:21:30.741Z",
         "agent": "legal",
         "action": "Legal pass on tech-pack blank tech pack template page: labelled free test, no price, sources verified, no third-party branding copied"
@@ -3428,6 +3438,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T08:21:43.633Z",
+        "agent": "design",
+        "action": "Design review passed: maintenance work order template page at 390/820/1440"
+      },
+      {
+        "at": "2026-12-26T08:21:43.583Z",
+        "agent": "design",
+        "action": "Passed the design review: Maintenance work order template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Strong hierarchy: H1, short lead, primary CTA above the fold, fields list, types table, blank layout card, plain-text copy box, filled example, ESIGN note, phone CTA, sources. Matches work-order-template in palette, type, header test badge, More guides and footer. No horizontal page overflow; blank layout reflows cleanly from 3 columns to 1; nothing cut or overlapping. Primary buttons are 44 px plus. Navy on pale blue reads well. No em or en dashes in copy. Console errors are only the Cloudflare beacon and injected inline script blocked by CSP, on every page of the venture. Nit: citation superscript links (1, 2, 3) are about 16 px tall, under the 44 px tap guide, same as the existing work-order-template page; consider larger hit areas later."
+      },
+      {
         "at": "2026-12-26T08:21:30.830Z",
         "agent": "legal",
         "action": "Legal pass on work-order maintenance work order template page: ESIGN note accurate and hedged, FMX/UpKeep/LII claims verified, example marked made-up, labelled free test"
@@ -3740,6 +3760,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T08:21:43.633Z",
+      "agent": "design",
+      "action": "Design review passed: maintenance work order template page at 390/820/1440",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:43.583Z",
+      "agent": "design",
+      "action": "Passed the design review: Maintenance work order template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Strong hierarchy: H1, short lead, primary CTA above the fold, fields list, types table, blank layout card, plain-text copy box, filled example, ESIGN note, phone CTA, sources. Matches work-order-template in palette, type, header test badge, More guides and footer. No horizontal page overflow; blank layout reflows cleanly from 3 columns to 1; nothing cut or overlapping. Primary buttons are 44 px plus. Navy on pale blue reads well. No em or en dashes in copy. Console errors are only the Cloudflare beacon and injected inline script blocked by CSP, on every page of the venture. Nit: citation superscript links (1, 2, 3) are about 16 px tall, under the 44 px tap guide, same as the existing work-order-template page; consider larger hit areas later.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:43.534Z",
+      "agent": "design",
+      "action": "Design review passed: blank tech pack template page at 390/820/1440",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:43.479Z",
+      "agent": "design",
+      "action": "Passed the design review: Blank tech pack template page checked live at 390, 820 and 1440 px (Playwright full-page screenshots). Clear hierarchy: H1, how to get the PDF, contents, seven template pages, builder CTA, sources. Same type, red accent, rules and footer as hoodie-tech-pack and the other guides. No horizontal page overflow; wide blank tables scroll inside keyboard-focusable labelled regions (cut column at 390 px is the scroll cue, same pattern as sibling pages). CTA button and nav links are full-size; only the hidden skip link is under 44 px. Body text dark on white, readable. No em or en dashes in copy. Console errors seen are only the Cloudflare-injected beacon and inline script blocked by CSP, present on every page of the venture, not from the product. Nit: at 390 px the wide tables could show a small 'scroll for more columns' hint.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T08:21:30.830Z",
       "agent": "legal",
@@ -4271,35 +4319,7 @@
       "action": "Failed the design review: Commit 4a1217f ('More guides' block on the three guide pages) cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/work-order/ locally and opened with Playwright at 390, 820 and 1440 px on /how-to-write-a-work-order/, /work-order-template/ and /work-order-vs-invoice/. Passes: no horizontal overflow, h2 matches the other section headings (28px, brand blue), link contrast 7.67:1 on the page background, both links reachable by Tab with the 3px focus outline, zero console errors, link text and targets correct on all three pages, no dashes. Fails on tap targets: the block is a navigation list whose only job is tapping, but its two links are 24px tall and stacked with 0px between them at 390 px, below the 44px tap target rule in agents/design.md and unlike the site's own footer link lists, which use 44px line height. The class .more-guides has no CSS in ventures/work-order/style.css. Fix: add to style.css '.more-guides ul { list-style: none; padding: 0; } .more-guides li a { display: inline-block; line-height: 44px; }' (or reuse the .foot li a rule), rebuild, and ask again.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:25:04.818Z",
-      "agent": "design",
-      "action": "Passed the design review: Commit 247c286 (home title, meta description, og tags, new FAQ 'Is this a tech pack template?') cherry-picked on origin/main, built with npm run build:sites, served hq/public/_sites/tech-pack/ locally and opened with Playwright at 390, 820 and 1440 px. No page-level horizontal overflow at any width (the colourway table scrolls inside its own box, as before). New dt/dd use the same 16px/700 question and grey answer style as the other FAQ entries, answer text contrast 7.5:1, FAQ links 5.99:1, every FAQ link reached by Tab with the 3px focus outline. Zero console errors or failed requests. Copy is accurate: the starter menu really offers T-shirt, Hoodie and Trousers and the PDF save exists; no over-promise, no dashes. Title 55 characters, reads naturally.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:24:33.099Z",
-      "agent": "engineer",
-      "action": "Engineer review: work-order 4a1217f PASS (More guides links resolve, check green; built _sites files not in commit, push.sh rebuilds them)",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:24:33.066Z",
-      "agent": "engineer",
-      "action": "Engineer review: tech-pack 247c286 PASS (title/meta/FAQ template wording, check green, built output matches source)",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:24:33.027Z",
-      "agent": "engineer",
-      "action": "Passed the engineer review: Reviewed commit 4a1217f (branch lead-wo-guide-links): one nav.more-guides block on each of the three guide pages, each linking to the other two. Minimal (3 lines), valid HTML (nav with aria-label, h2, ul/li balanced), sits inside .prose so existing h2/ul styles apply. All targets resolve: /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ exist in source, in sites/registry.mjs pages and in hq/public/_sites/work-order; link text matches each page h1. Cherry-picked onto origin/main 0b48192: npm run check exit 0, 160/160 tests. Finding: the commit does not include the built files; build:sites changes the three hq/public/_sites/work-order guide pages by exactly the same added line. Not blocking because scripts/push.sh lines 41-42 rebuild and stage hq/public/_sites before pushing, but the lead must publish only through push.sh. No secrets, no em or en dashes, copy is plain link text with no claims.",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1666
+  "logTotal": 1670
 }
