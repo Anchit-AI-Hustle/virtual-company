@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T10:13:39.112Z",
+  "builtAt": "2026-12-26T10:17:40.064Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1380,7 +1380,7 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance work order template), cross-linked with More guides blocks and a Guides block on home. New page built 26 Dec, awaiting reviews and release: /auto-repair-work-order-template/, chosen because the auto repair cluster is the largest trade cluster left: auto repair work order template 140, mechanic work order template 140, automotive work order 140, automotive work order template 110, mechanic work order 110, auto repair order form 90 US searches a month (DataForSEO Google Ads via Firecrawl Alexandria, task 12260914-3093-0367-0000-90289efcb5f5, read 26 Dec 2026). Page one is mostly form vendors (Jotform, Formstack, SafetyCulture, Tekmetric, Method) but also carries unrelated pages on university, museum and transit domains and a game script guide (WebSearch 26 Dec 2026). Next: engineer, qa, design, security and legal review the page, then the Worker build releases it. Possible next growth pass: repair order template (260 a month, same source). On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06: helper pages live (work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance work order template, and auto repair work order template, which passed engineer, qa, design, security and legal reviews and went live in commit 057ffa2), cross-linked with More guides blocks and a Guides block on home. New page built 26 Dec, awaiting reviews and release: /construction-work-order-template/, chosen because the construction and contractor cluster is the largest trade cluster not yet covered: construction work order 90, construction work order template 90, contractor work order 90, contractor work order template 40, handyman work order template 40, handyman work order 10 US searches a month (about 360 in all), against HVAC about 150 (hvac work order template 50, hvac work order 40, hvac service ticket 40, hvac service ticket template 20), electrical about 90, plumbing 70, landscaping 50, cleaning 20 and IT work order template 10 (DataForSEO Google Ads via Firecrawl Alexandria, task 12261015-3093-0367-0000-69915ade67d2, read 26 Dec 2026). Page one for construction and contractor work order template is mostly vendors (ServiceTitan, Smartsheet, Connecteam, Method, Jobber, Typeform, Workyard, Lumiform, Arrivy, template.net, Adobe) but also carries an Oracle product manual page and a BART test server page (WebSearch 26 Dec 2026). Next: engineer, qa, design, security and legal review the page, then the Worker build releases it. Possible next growth pass: repair order template (260 a month) or HVAC work order template. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
       "updatedAt": "2026-12-26T09:16:34.803Z",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Auto repair work order template page live and passed engineer, qa, design, security and legal reviews",
-      "since": "2026-12-26T09:32:12.313Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Built /construction-work-order-template/ (construction and contractor cluster, about 360 US searches a month), linked from home and every More guides block; nextAction records the auto repair page as live after five reviews",
+      "since": "2026-12-26T10:17:33.035Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T09:25:59.954Z",
-        "action": "Auto repair work order template page live and passed engineer, qa, design, security and legal reviews"
+        "at": "2026-12-26T10:17:33.035Z",
+        "action": "Built /construction-work-order-template/ (construction and contractor cluster, about 360 US searches a month), linked from home and every More guides block; nextAction records the auto repair page as live after five reviews"
       },
-      "actions": 32
+      "actions": 34
     }
   ],
   "ventureTrail": {
@@ -3518,6 +3518,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T10:17:33.035Z",
+        "agent": "lead-work-order",
+        "action": "Built /construction-work-order-template/ (construction and contractor cluster, about 360 US searches a month), linked from home and every More guides block; nextAction records the auto repair page as live after five reviews"
+      },
+      {
+        "at": "2026-12-26T10:14:51.533Z",
+        "agent": "lead-work-order",
+        "action": "Started: Update nextAction for live auto repair page; research and build next trade helper page"
+      },
+      {
         "at": "2026-12-26T09:26:26.708Z",
         "agent": "qa",
         "action": "Passed the qa review: Live site and new /auto-repair-work-order-template/: qa-check.js PASS on both, HTTP 200, no sideways scroll and 0 console errors at 390, 820 and 1440 px, keyboard focus visible, free test label shown, no price, form opens and accepts input; 13 of 14 page links 200, the leginfo.legislature.ca.gov citation answers a 403 bot check to headless clients"
@@ -3920,6 +3930,20 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T10:17:33.035Z",
+      "agent": "lead-work-order",
+      "action": "Built /construction-work-order-template/ (construction and contractor cluster, about 360 US searches a month), linked from home and every More guides block; nextAction records the auto repair page as live after five reviews",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:14:51.533Z",
+      "agent": "lead-work-order",
+      "action": "Started: Update nextAction for live auto repair page; research and build next trade helper page",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
     {
       "at": "2026-12-26T10:13:38.430Z",
       "agent": "ops",
@@ -4465,21 +4489,7 @@
       "action": "Standup 08:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 08:02 UTC, CI green, npm run check passing; no owner-chat issue, no reject comments on decided issues; all three live URLs return 200",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T08:12:41.219Z",
-      "agent": "ops",
-      "action": "Started: Morning standup",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T07:33:12.049Z",
-      "agent": "ops",
-      "action": "Pods reported: tech-pack added /hoodie-tech-pack/ and fixed contents-list tap targets, work-order rebuilt its lost guide cross-links; both released and QA passed live",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1721
+  "logTotal": 1723
 }
