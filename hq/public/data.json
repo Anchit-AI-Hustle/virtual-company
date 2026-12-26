@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T13:20:32.296Z",
+  "builtAt": "2026-12-26T13:21:42.157Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates. The construction page went live on push before review (the Worker builds every push to main); engineer, qa, design, security and legal all passed it on the live URL on 26 Dec 2026 (company/reviews/work-order.*.json). Possible next growth pass: repair order template (260 a month) or HVAC work order template, reviewed before or immediately after push. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates. New on 26 Dec 2026: /work-order-examples/ (work order example 260 + work order sample 260 US searches a month, DataForSEO read 26 Dec, request 0366d7df-2790-428e-9c81-296b07b9806f; page one has vendor blogs plus unrelated government orders), five made-up filled-in examples by trade with Fluke and Field Nation sources; it goes live on push and needs engineer, qa, design, security and legal reviews on the live URL. Possible next growth pass: repair order template (260 a month). On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-26T12:29:00.749Z",
+      "updatedAt": "2026-12-26T13:21:23.350Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027",
-      "since": "2026-12-26T12:29:26.782Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Built /work-order-examples/ (work order example 260 + sample 260 US searches a month, DataForSEO read 26 Dec; page one weak: vendor blogs plus unrelated government orders): five made-up filled-in examples for plumbing, HVAC, electrical, handyman and lawn care, sourced to Fluke and Field Nation; linked from home Guides, every More guides block, registry and sitemap; 390/820/1440 no overflow, 0 console errors locally",
+      "since": "2026-12-26T13:21:23.377Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T12:29:00.772Z",
-        "action": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027"
+        "at": "2026-12-26T13:21:23.377Z",
+        "action": "Built /work-order-examples/ (work order example 260 + sample 260 US searches a month, DataForSEO read 26 Dec; page one weak: vendor blogs plus unrelated government orders): five made-up filled-in examples for plumbing, HVAC, electrical, handyman and lawn care, sourced to Fluke and Field Nation; linked from home Guides, every More guides block, registry and sitemap; 390/820/1440 no overflow, 0 console errors locally"
       },
-      "actions": 37
+      "actions": 39
     }
   ],
   "ventureTrail": {
@@ -3538,6 +3538,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T13:21:23.377Z",
+        "agent": "lead-work-order",
+        "action": "Built /work-order-examples/ (work order example 260 + sample 260 US searches a month, DataForSEO read 26 Dec; page one weak: vendor blogs plus unrelated government orders): five made-up filled-in examples for plumbing, HVAC, electrical, handyman and lawn care, sourced to Fluke and Field Nation; linked from home Guides, every More guides block, registry and sitemap; 390/820/1440 no overflow, 0 console errors locally"
+      },
+      {
+        "at": "2026-12-26T13:15:59.365Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass: check search demand and page one for HVAC and other trade work order templates, build the strongest helper page"
+      },
+      {
         "at": "2026-12-26T12:29:00.772Z",
         "agent": "lead-work-order",
         "action": "Construction work order page reviewed live: engineer, qa, design, security and legal all pass; test continues to 6 Jan 2027"
@@ -4046,6 +4056,13 @@
   },
   "log": [
     {
+      "at": "2026-12-26T13:21:23.377Z",
+      "agent": "lead-work-order",
+      "action": "Built /work-order-examples/ (work order example 260 + sample 260 US searches a month, DataForSEO read 26 Dec; page one weak: vendor blogs plus unrelated government orders): five made-up filled-in examples for plumbing, HVAC, electrical, handyman and lawn care, sourced to Fluke and Field Nation; linked from home Guides, every More guides block, registry and sitemap; 390/820/1440 no overflow, 0 console errors locally",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T13:20:26.548Z",
       "agent": "lead-tech-pack",
       "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for the home tool page / (example picker fills materials and construction; commit bb8ce37, in main as f58eb57)",
@@ -4078,6 +4095,13 @@
       "agent": "lead-tech-pack",
       "action": "Started: tool improvement: the example picker also fills the materials and construction tables (T-shirt, hoodie, trousers), with no duplicate rows when pressed twice",
       "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T13:15:59.365Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass: check search demand and page one for HVAC and other trade work order templates, build the strongest helper page",
+      "ventureId": "work-order",
       "kind": "start"
     },
     {
@@ -4590,21 +4614,7 @@
       "action": "Started: growth pass: reconfirm auto repair work order searches and page one, build the helper page if it holds",
       "ventureId": "work-order",
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T09:13:13.375Z",
-      "agent": "security",
-      "action": "Secret scan 09:15 UTC: no key patterns in tracked files beyond earlier log text",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T09:13:13.337Z",
-      "agent": "finance",
-      "action": "Books: Rs 0 revenue in ledger.json; Razorpay connector refused authentication this run, so no payment data read; fx Rs 92.95 per USD from open.er-api.com (26 Dec)",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1768
+  "logTotal": 1770
 }

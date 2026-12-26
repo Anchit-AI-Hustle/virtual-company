@@ -18,7 +18,7 @@ export const SITES = [
     id: 'work-order', name: 'Work Order Maker', dir: 'ventures/work-order', kind: 'test', keeps: 'customer names, prices and signatures', ideaId: 'work-order',
     blurb: 'Fill in a work order on your phone, get it signed on screen, save it as a PDF.',
     description: 'Free work order maker for small service businesses. Fill it in on your phone, get the customer to sign on screen and save a PDF. No signup.',
-    pages: ['', 'work-order-template/', 'how-to-write-a-work-order/', 'work-order-vs-invoice/', 'maintenance-work-order-template/', 'auto-repair-work-order-template/', 'construction-work-order-template/', 'privacy/'], theme: '#1B3A8C', refPrefix: 'WO',
+    pages: ['', 'work-order-template/', 'how-to-write-a-work-order/', 'work-order-vs-invoice/', 'maintenance-work-order-template/', 'auto-repair-work-order-template/', 'construction-work-order-template/', 'work-order-examples/', 'privacy/'], theme: '#1B3A8C', refPrefix: 'WO',
     fonts: ['sofia-sans-condensed-latin-wght-normal.woff2', 'instrument-sans-latin-wght-normal.woff2'],
     form: { link: 'Tell us what is missing', button: 'Send', message: 'What should it do that it does not do yet?' }
   },

@@ -86,3 +86,5 @@ output { display: block; min-height: 44px; line-height: 44px; }
 .more-guides ul { list-style: none; padding: 0; margin: 8px 0 0; } .more-guides li + li { margin-top: 4px; }
 .more-guides a { display: block; min-height: 44px; padding: 10px 0; line-height: 24px; font-weight: 600; overflow-wrap: anywhere; }
 .more-guides.home { width: min(100% - 32px, 900px); margin: 56px auto 0; }
+.ex { margin-top: 14px; padding: 18px 16px; background: #fff; border-top: 8px solid var(--blue); } .ex dl { display: grid; gap: 4px 16px; margin: 0; } .ex dt { margin-top: 8px; font-weight: 600; font-size: 0.875rem; color: var(--blue); } .ex dt:first-child { margin-top: 0; } .ex dd { margin: 0; min-width: 0; overflow-wrap: anywhere; } .ex ol, .ex ul { margin: 0; padding-left: 1.3em; } .ex li + li { margin-top: 4px; }
+@media (min-width: 700px) { .ex { padding: 22px 28px; } .ex dl { grid-template-columns: 170px 1fr; gap: 10px 20px; } .ex dt { margin-top: 0; } }
