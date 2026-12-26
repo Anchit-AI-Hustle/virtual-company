@@ -26,5 +26,19 @@
     "action": "Live re-check of tech-pack.anchit-tandon.com/ and /size-grading/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll (wide tables scroll inside labelled focusable wrappers). All 7 internal links return 200. No price shown. Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every builder control (print, new, packs, all fields, starter, table inputs, add buttons) with a visible focus ring. Result: pass",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:32:38.658Z",
+    "agent": "qa",
+    "action": "Live QA of tech-pack: home, new /hoodie-tech-pack/ and /tech-pack-example/ (changed contents list) pass at 390/820/1440 px, 0 product console errors, all internal links 200, builder loads",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:32:38.695Z",
+    "agent": "qa",
+    "action": "Passed the qa review: Live: / , /hoodie-tech-pack/ (new), /tech-pack-example/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. All 8 contents-list anchors resolve; every internal link on the three pages returns 200; home builder renders (44 fields) and site.js/app.js load 200.",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

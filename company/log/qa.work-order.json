@@ -19,5 +19,19 @@
     "action": "Live re-check of work-order.anchit-tandon.com/ and /how-to-write-a-work-order/: qa-check.js PASS at 390, 820 and 1440 px, HTTP 200, 0 product console errors, no sideways scroll. All 7 internal links return 200. No product price shown (only the user's own line item totals, 0.00 by default, and guide text about pricing a job). Labelled 'Free 14 day test, until 6 January 2027'. No em or en dashes in visible text. Keyboard: Tab reaches every maker control (print, new, jobs, all fields, line items, add, currency, tax, notes, signature pad, signer) with a visible focus ring. Result: pass",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:32:38.735Z",
+    "agent": "qa",
+    "action": "Live QA of work-order: home and 3 guide pages pass at 390/820/1440 px, 0 product console errors, every link in the new More guides blocks returns 200, builder loads",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T07:32:38.772Z",
+    "agent": "qa",
+    "action": "Passed the qa review: Live: / , /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. Each page has its More guides / Guides block linking the other three pages; all 4 targets return 200. Home builder renders (26 fields) and site.js/app.js load 200.",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]
