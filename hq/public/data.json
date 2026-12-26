@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T03:18:53.710Z",
+  "builtAt": "2026-12-26T03:19:14.605Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2052,15 +2052,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
       "state": "done",
-      "task": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product",
-      "since": "2026-12-26T03:17:43.243Z",
+      "task": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors",
+      "since": "2026-12-26T03:19:13.975Z",
       "ventureId": "work-order",
       "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T03:17:43.243Z",
-        "action": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product"
+        "at": "2026-12-26T03:19:13.975Z",
+        "action": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors"
       },
-      "actions": 15
+      "actions": 16
     }
   ],
   "ventureTrail": {
@@ -3243,6 +3243,11 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T03:19:13.975Z",
+        "agent": "lead-work-order",
+        "action": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors"
+      },
+      {
         "at": "2026-12-26T03:17:43.243Z",
         "agent": "lead-work-order",
         "action": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product"
@@ -3400,6 +3405,13 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T03:19:13.975Z",
+      "agent": "lead-work-order",
+      "action": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T03:18:39.648Z",
       "agent": "research",
@@ -3952,14 +3964,7 @@
       "action": "Carried out ap-company-11: WordPress Care Plan at Rs 3,999 is queued in the business database for the owner's click at /business; Gmail drafts only, nothing sent",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T17:14:06.227Z",
-      "agent": "ops",
-      "action": "Standup: 30 ventures killed, 2 validated (tech-pack lead Mahi, work-order lead Riya) awaiting demand-test tools by 6 Jan; 0 live; Rs 0 revenue; HQ alert fixed (false positive); last session missed since 02:31 UTC",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1553
+  "logTotal": 1554
 }

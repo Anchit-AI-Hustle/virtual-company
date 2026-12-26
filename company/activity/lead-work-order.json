@@ -1,6 +1,6 @@
 {
   "state": "done",
-  "task": "Added a Word, Excel or Google Docs section to /work-order-template/ (paste-ready layout, spreadsheet formulas, Microsoft sources) for the search 'work order template word', 4,400 a month US (https://api.seodata.dev/v1/keyword?q=work+order+template+word&country=us, read 26 Dec; 'work order template excel' 480); home FAQ links to it. After signing, the enquiry ask is now a button that jumps to the form and focuses the name box. Checked 390/820/1440: no overflow, 0 console errors from the product",
+  "task": "Live check after Cloudflare build (commit 49d052a): / and /work-order-template/ return 200 with the new section and enquiry button; qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors",
   "ventureId": "work-order",
-  "since": "2026-12-26T03:17:43.243Z"
+  "since": "2026-12-26T03:19:13.975Z"
 }
