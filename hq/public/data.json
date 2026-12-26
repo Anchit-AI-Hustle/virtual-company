@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T08:19:42.395Z",
+  "builtAt": "2026-12-26T08:21:34.513Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1898,15 +1898,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan of the repo: no keys or tokens found",
-      "since": "2026-12-26T08:13:31.584Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "task": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good",
+      "since": "2026-12-26T08:21:16.880Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T08:13:31.584Z",
-        "action": "Secret scan of the repo: no keys or tokens found"
+        "at": "2026-12-26T08:21:16.880Z",
+        "action": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good"
       },
-      "actions": 167
+      "actions": 171
     },
     {
       "id": "growth",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T08:21:16.782Z",
+        "agent": "security",
+        "action": "Security review of blank tech pack template page (7d05abe): pass, static page, no scripts, no trackers, headers good"
+      },
+      {
+        "at": "2026-12-26T08:21:16.732Z",
+        "agent": "security",
+        "action": "Passed the security review: Reviewed 7d05abe blank-tech-pack-template (index.html, style.css print rules, registry pages entry, link edits). Static HTML and CSS only: no new script, no inline JS, no event handlers, no iframe, no form, no third-party asset or tracker; site.js unchanged (no innerHTML sinks, first-party /api/event and existing /api/enquiry only). No secrets in diff. No target=_blank; external links are three plain source links. No new personal data collected. Live https://tech-pack.anchit-tandon.com/blank-tech-pack-template/ 200 with CSP default-src 'self' (no unsafe-inline script), object-src none, base-uri none, frame-ancestors none, nosniff, strict-origin-when-cross-origin, Permissions-Policy camera/mic/geo off. Note: Cloudflare edge injects its own challenge-platform inline script zone-wide; not from this commit and blocked by the CSP."
+      },
+      {
         "at": "2026-12-26T08:18:05.551Z",
         "agent": "lead-tech-pack",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for /blank-tech-pack-template/ (commit 7d05abe, plus links on home, what-goes-in-a-tech-pack, tech-pack-example, hoodie-tech-pack and print CSS in style.css); this session cannot launch subagents"
@@ -3408,6 +3418,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T08:21:16.880Z",
+        "agent": "security",
+        "action": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good"
+      },
+      {
+        "at": "2026-12-26T08:21:16.827Z",
+        "agent": "security",
+        "action": "Passed the security review: Reviewed 43fa8cb maintenance-work-order-template (index.html, registry pages entry, More guides link edits). Static HTML only: copy box is a readonly textarea with fixed text and no JS; no new script, inline handler, iframe, form or third-party asset; site.js unchanged (no innerHTML sinks). No secrets. No target=_blank; external links are three plain source links (gofmx, upkeep, cornell). Example job is made-up with no real personal data; no new data collected beyond the existing enquiry form. Live https://work-order.anchit-tandon.com/maintenance-work-order-template/ 200 with CSP default-src 'self', object-src none, base-uri none, form-action self, frame-ancestors none, nosniff, strict-origin-when-cross-origin, Permissions-Policy camera/mic/geo off. Note: Cloudflare edge challenge-platform inline script is zone-wide, not from this commit, blocked by CSP."
+      },
+      {
         "at": "2026-12-26T08:18:25.404Z",
         "agent": "lead-work-order",
         "action": "Blocked: needs reviewers: engineer, qa, design, security, legal for ventures/work-order/maintenance-work-order-template/ (live at https://work-order.anchit-tandon.com/maintenance-work-order-template/ once the Worker build finishes)"
@@ -3700,6 +3720,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T08:21:16.880Z",
+      "agent": "security",
+      "action": "Security review of maintenance work order template page (43fa8cb): pass, static page, readonly copy box, no trackers, headers good",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:16.827Z",
+      "agent": "security",
+      "action": "Passed the security review: Reviewed 43fa8cb maintenance-work-order-template (index.html, registry pages entry, More guides link edits). Static HTML only: copy box is a readonly textarea with fixed text and no JS; no new script, inline handler, iframe, form or third-party asset; site.js unchanged (no innerHTML sinks). No secrets. No target=_blank; external links are three plain source links (gofmx, upkeep, cornell). Example job is made-up with no real personal data; no new data collected beyond the existing enquiry form. Live https://work-order.anchit-tandon.com/maintenance-work-order-template/ 200 with CSP default-src 'self', object-src none, base-uri none, form-action self, frame-ancestors none, nosniff, strict-origin-when-cross-origin, Permissions-Policy camera/mic/geo off. Note: Cloudflare edge challenge-platform inline script is zone-wide, not from this commit, blocked by CSP.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:16.782Z",
+      "agent": "security",
+      "action": "Security review of blank tech pack template page (7d05abe): pass, static page, no scripts, no trackers, headers good",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T08:21:16.732Z",
+      "agent": "security",
+      "action": "Passed the security review: Reviewed 7d05abe blank-tech-pack-template (index.html, style.css print rules, registry pages entry, link edits). Static HTML and CSS only: no new script, no inline JS, no event handlers, no iframe, no form, no third-party asset or tracker; site.js unchanged (no innerHTML sinks, first-party /api/event and existing /api/enquiry only). No secrets in diff. No target=_blank; external links are three plain source links. No new personal data collected. Live https://tech-pack.anchit-tandon.com/blank-tech-pack-template/ 200 with CSP default-src 'self' (no unsafe-inline script), object-src none, base-uri none, frame-ancestors none, nosniff, strict-origin-when-cross-origin, Permissions-Policy camera/mic/geo off. Note: Cloudflare edge injects its own challenge-platform inline script zone-wide; not from this commit and blocked by the CSP.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T08:19:41.859Z",
       "agent": "devops",
@@ -4231,35 +4279,7 @@
       "action": "Passed the legal review: Commit 4a1217f (lead-wo-guide-links): 'More guides' nav added to the three guide pages. Only internal links; all three targets exist in ventures/work-order and each label matches the target page's h1 and title. No new claims, no price, no brand use, no legal or regulated advice added, existing sources and free test labelling untouched, no em or en dashes.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:23:38.220Z",
-      "agent": "legal",
-      "action": "Passed the legal review: Commit 247c286 (lead-tp-template-review): new title, meta and og description, FAQ 'Is this a tech pack template?' in ventures/tech-pack/index.html and hq/public/_sites/tech-pack/index.html. Every claim verified against the tool: T-shirt, hoodie and trousers starters exist (index.html starter select, app.js tee/hoodie/trousers), sizes grade from the sample size, flat sketches, materials and construction fields exist, PDF via Save as PDF or print (window.print). 'Template you fill in online' is accurate. No price, no waitlist claim, no third-party brand, no regulated advice, 14 day free test FAQ intact, no em or en dashes.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:21:38.078Z",
-      "agent": "ceo",
-      "action": "No new idea staffed (4th pass, 26 Dec): Meera screened 12 more niches and none cleared every ideaScreen and ap-company-7 gate (closest COSHH assessment UK: 2,400 searches and weak template page one, but the main term is held by HSE, BritSafe and Citation); open ideas stay at 0 rather than lower the owner's bars",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:21:38.018Z",
-      "agent": "research",
-      "action": "Screened 12 fresh niches cheapest check first (ap-company-8; WebSearch page one and Firecrawl UK search 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider requests befe4dc0-088d-4f4e-b913-6ab4ad77612d US 21 terms and 2fc93797-3d10-4fb0-8456-6e87f3822017 UK 11 terms), 0 passed, no venture written, no candidate reached legal. Fire sprinkler inspection report (US): page one is all city and state PDFs (nj.gov/dca/divisions/dfs/pdf/spkr_form_annual.pdf, phila.gov, portland.gov) but only 10 to 50 searches a month per term and sprinkler inspection software page one is SafetyCulture, BuildOps, Inspect Point, fails volume. Grease trap log (US): page one all municipal PDFs (miamidade.gov grease-trap-maintenance-log.pdf) but 10 to 30 searches, fails volume. Kitchen hood cleaning report and hood cleaning software: 10 to 20 searches, page one how-to articles and vendor listicles, fails. Liquor inventory spreadsheet (170) and restaurant prep list template (170): page one held by Toast, TouchBistro, BevSpot, WISK, Backbar (free Google Sheet), fails ap-company-7 and volume. Menu cost calculator (1,900): free calculators already on page one (squareup.com/gb/en/townsquare/menu-item-cost-tool, supy.io/free-tools/food-cost-calculator), fails freeGap. Allergen matrix (UK, 1,600): free no-signup builders on page one (mydill.co.uk/tools/allergen-matrix, allergenkit.co.uk/allergen-matrix), fails freeGap. CE tracker (US, 1,300; CEU tracker 590): page one is free association trackers (socialworkers.org/cetracker, AANP, aavsb.org/vcet), fails freeGap. Legionella temperature log (UK): page one mostly SafetyCulture library templates, a free-plan app that does the job, and legionella log book only 90 searches, fails. Gas safety certificate app (UK): page one all App Store listings, 40 searches, fails. Key sign out sheet (210) and key log (880): under 1,000 and no clear Rs 500 payer, fails. Closest miss, COSHH assessment (UK): coshh assessment 2,400 and coshh risk assessment 1,300 searches a month (DataForSEO UK), and coshh assessment template page one is weak (gov and university PDFs and Word files: assets.publishing.service.gov.uk MOD form 5011, essex.ac.uk, gre.ac.uk, risk-compliance.co.uk PDF), but the main term coshh assessment is held by hse.gov.uk (2), britsafe.org (2), citation.co.uk, socotec.co.uk, seton.co.uk, with about 3 of 10 weak, under the 4 ap-company-7 needs, so stopped before a paid price check",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T04:15:54.309Z",
-      "agent": "lead-tech-pack",
-      "action": "Blocked: needs reviewers: engineer, qa, design, legal. Home page now targets tech pack template (title, meta, one FAQ answer), commit 247c286 on local branch lead-tp-template-review in worktree agent-ab0a1f6a6a22899ae; not pushed live because this session cannot launch reviewer subagents. npm run check passes (160/160)",
-      "ventureId": "tech-pack",
-      "kind": "blocked"
     }
   ],
-  "logTotal": 1658
+  "logTotal": 1662
 }
