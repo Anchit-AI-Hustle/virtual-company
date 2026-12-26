@@ -313,5 +313,19 @@
     "action": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06.",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T22:14:58.167Z",
+    "agent": "lead-tech-pack",
+    "action": "Started: Growth pass 22:20 UTC",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T22:15:48.061Z",
+    "agent": "lead-tech-pack",
+    "action": "Growth pass 26 Dec 22:20 UTC: qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 since 23 Dec: 137 home views, 158 views total, 10 from google, 0 enquiries (includes our own QA hits). Added internal links from the size-grading and bill-of-materials guides to the filled tech pack example and the blank tech pack template (the 2,400 a month head term page); those two guides linked to neither. Text only, npm run check passes. Live after push and Cloudflare build.",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]
