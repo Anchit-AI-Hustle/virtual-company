@@ -1,6 +1,6 @@
 {
   "role": "engineer",
   "passed": true,
-  "at": "2026-12-26T07:20:36.903Z",
-  "notes": "Branch lead-wo-guide-links @ fdfd9e8 vs main 84386fd: diff touches only ventures/work-order (3 guides, home, style.css), hq/public/_sites/work-order and the lead's own log/activity. Added nav blocks are plain HTML with unique ids, CSS gives 44 px tap targets, no scripts or external assets. Every link points to a page in the registry and resolves in _sites/work-order (6 files, 0 broken links or anchors, no duplicate ids, tags balanced). No secrets, no U+2013/U+2014. npm run build:sites on the branch leaves _sites/work-order unchanged (only hq/public/ideas/work-order trail regenerates from the new log entry). npm run check exit 0, 160/160 tests."
+  "at": "2026-12-26T08:21:56.124Z",
+  "notes": "Code review of 43fa8cb (maintenance-work-order-template). Plain static HTML, no new JS, CSS or dependencies; every class used (blank-sheet, bs-*, copy-box, table-wrap, ref, parts, tip, more-guides, cta) already exists in style.css. No secrets. Built and live page balance-checked: no mismatched tags, no duplicate ids, #s1-#s3 footnote anchors and aria-labelledby resolve, textarea has a label. Every internal link on the live page returns 200 including /work-order-template/#word-excel (anchor exists) and /#contact; the four More guides / Guides blocks now link the new page; registry and sitemap updated. The note about the app's missing priority/type/equipment fields matches the home form (Work to be done field exists). Source links: UpKeep and Cornell return 200; FMX returns 403 to an automated client, likely bot protection, not a broken path. No U+2014 or U+2013 in any touched file. Live URL 200."
 }
