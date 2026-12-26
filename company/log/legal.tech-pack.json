@@ -12,5 +12,19 @@
     "action": "Passed the legal review: Live re-check 23 Dec of https://tech-pack.anchit-tandon.com/ and /privacy/ (served files match ventures/tech-pack and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names on the page. Claims hold in the browser: the starter fills a graded table and is labelled as example numbers to replace, and sketches are shrunk with a canvas and kept in localStorage. The only network calls are page assets and POST /api/event. The production FAQ says only that a pack is enough to ask for a quote and a sample. The privacy page matches the code: the work stays in the browser; the form keeps name, email, message, consent time, ref and page in Cloudflare KV (no IP); visits are daily totals by known source with no cookie or IP; unreadable leads expire after 90 days; the form shows the ref the deletion steps ask for. B2B apparel documents, not a regulated category. No em or en dashes in the HTML, JS, CSS or SVG. No cookies were set. Note for devops: Cloudflare injects its Web Analytics beacon and bot script into the page. CSP blocks both today, so the privacy page stays true, but if CSP is loosened that page needs updating or the injection turned off. Not a check against any specific privacy law.",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:23:38.220Z",
+    "agent": "legal",
+    "action": "Passed the legal review: Commit 247c286 (lead-tp-template-review): new title, meta and og description, FAQ 'Is this a tech pack template?' in ventures/tech-pack/index.html and hq/public/_sites/tech-pack/index.html. Every claim verified against the tool: T-shirt, hoodie and trousers starters exist (index.html starter select, app.js tee/hoodie/trousers), sizes grade from the sample size, flat sketches, materials and construction fields exist, PDF via Save as PDF or print (window.print). 'Template you fill in online' is accurate. No price, no waitlist claim, no third-party brand, no regulated advice, 14 day free test FAQ intact, no em or en dashes.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:23:38.297Z",
+    "agent": "legal",
+    "action": "Legal review of two unreleased copy changes: tech-pack 247c286 (template title, meta, FAQ) pass; work-order 4a1217f (More guides links) pass",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

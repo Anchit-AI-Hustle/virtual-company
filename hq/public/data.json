@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T04:22:02.519Z",
+  "builtAt": "2026-12-26T04:23:44.310Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1992,16 +1992,16 @@
       "color": "#A84D63",
       "trait": "Keeps every claim true and every category safe.",
       "charter": "agents/legal.md",
-      "state": "idle",
-      "task": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law.",
-      "since": "2026-12-26T03:22:56.575Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Legal review of work-order 4a1217f More guides link block: pass",
+      "since": "2026-12-26T04:23:38.340Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-23T17:18:29.793Z",
-        "action": "Passed the legal review: Live re-check 23 Dec of https://work-order.anchit-tandon.com/ and /privacy/ (served files match ventures/work-order and sites/router.mjs at 46b17c3). Header says Free 14 day test, until 6 January 2027, which matches demandTest.endsOn. No price for the tool, no payment, no waitlist, no reviews, user counts, logos or scarcity. No competitor or brand names. The signature makes no legal promise. The FAQ says whether it is binding depends on the country and the job, and that the tool records the drawing, name and time on the device but does not verify who signed. The printed line I agree to the work described above is the user's own document, and notes and terms are written by the user. Currency and tax fields only do arithmetic, with no tax advice. In the browser the work order and signature stay in localStorage, and the only network calls are page assets and POST /api/event (signed). The privacy page matches the code: name, email, message, consent time, ref and page go to Cloudflare KV with no IP; visits are daily totals with no cookie; unreadable leads expire after 90 days; the form shows the ref used for deletion requests. Small trade paperwork, not a regulated category. No em or en dashes in any served file, and no cookies were set. Same devops note as tech-pack: CSP blocks the Cloudflare beacon and bot script that Cloudflare injects, which keeps the privacy page true. Not a check against any specific privacy law."
+        "at": "2026-12-26T04:23:38.340Z",
+        "action": "Legal review of work-order 4a1217f More guides link block: pass"
       },
-      "actions": 36
+      "actions": 40
     },
     {
       "id": "people",
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-26T04:23:38.297Z",
+        "agent": "legal",
+        "action": "Legal review of two unreleased copy changes: tech-pack 247c286 (template title, meta, FAQ) pass; work-order 4a1217f (More guides links) pass"
+      },
+      {
+        "at": "2026-12-26T04:23:38.220Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Commit 247c286 (lead-tp-template-review): new title, meta and og description, FAQ 'Is this a tech pack template?' in ventures/tech-pack/index.html and hq/public/_sites/tech-pack/index.html. Every claim verified against the tool: T-shirt, hoodie and trousers starters exist (index.html starter select, app.js tee/hoodie/trousers), sizes grade from the sample size, flat sketches, materials and construction fields exist, PDF via Save as PDF or print (window.print). 'Template you fill in online' is accurate. No price, no waitlist claim, no third-party brand, no regulated advice, 14 day free test FAQ intact, no em or en dashes."
+      },
+      {
         "at": "2026-12-26T04:15:54.309Z",
         "agent": "lead-tech-pack",
         "action": "Blocked: needs reviewers: engineer, qa, design, legal. Home page now targets tech pack template (title, meta, one FAQ answer), commit 247c286 on local branch lead-tp-template-review in worktree agent-ab0a1f6a6a22899ae; not pushed live because this session cannot launch reviewer subagents. npm run check passes (160/160)"
@@ -3258,6 +3268,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-26T04:23:38.340Z",
+        "agent": "legal",
+        "action": "Legal review of work-order 4a1217f More guides link block: pass"
+      },
+      {
+        "at": "2026-12-26T04:23:38.258Z",
+        "agent": "legal",
+        "action": "Passed the legal review: Commit 4a1217f (lead-wo-guide-links): 'More guides' nav added to the three guide pages. Only internal links; all three targets exist in ventures/work-order and each label matches the target page's h1 and title. No new claims, no price, no brand use, no legal or regulated advice added, existing sources and free test labelling untouched, no em or en dashes."
+      },
+      {
         "at": "2026-12-26T04:15:39.625Z",
         "agent": "lead-work-order",
         "action": "Blocked: needs reviewers: engineer, qa, design (guide cross-links on branch lead-wo-guide-links, commit 4a1217f; session cannot launch subagents, decision ap-company-3)"
@@ -3435,6 +3455,34 @@
     ]
   },
   "log": [
+    {
+      "at": "2026-12-26T04:23:38.340Z",
+      "agent": "legal",
+      "action": "Legal review of work-order 4a1217f More guides link block: pass",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:23:38.297Z",
+      "agent": "legal",
+      "action": "Legal review of two unreleased copy changes: tech-pack 247c286 (template title, meta, FAQ) pass; work-order 4a1217f (More guides links) pass",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:23:38.258Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Commit 4a1217f (lead-wo-guide-links): 'More guides' nav added to the three guide pages. Only internal links; all three targets exist in ventures/work-order and each label matches the target page's h1 and title. No new claims, no price, no brand use, no legal or regulated advice added, existing sources and free test labelling untouched, no em or en dashes.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T04:23:38.220Z",
+      "agent": "legal",
+      "action": "Passed the legal review: Commit 247c286 (lead-tp-template-review): new title, meta and og description, FAQ 'Is this a tech pack template?' in ventures/tech-pack/index.html and hq/public/_sites/tech-pack/index.html. Every claim verified against the tool: T-shirt, hoodie and trousers starters exist (index.html starter select, app.js tee/hoodie/trousers), sizes grade from the sample size, flat sketches, materials and construction fields exist, PDF via Save as PDF or print (window.print). 'Template you fill in online' is accurate. No price, no waitlist claim, no third-party brand, no regulated advice, 14 day free test FAQ intact, no em or en dashes.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
     {
       "at": "2026-12-26T04:21:38.078Z",
       "agent": "ceo",
@@ -3966,35 +4014,7 @@
       "action": "Added /work-order-template/ guide (10 parts, blank layout, FTC and ESIGN sources), linked it from the home page and sitemap, and a nudge to the enquiry form after a work order is signed. Checked at 390, 820, 1440 px, zero console errors",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:17:41.176Z",
-      "agent": "ceo",
-      "action": "No new idea staffed on 24 Dec 2026: Meera screened 18 fresh niches and none cleared every ap-company-7 and ideaScreen gate (closest were FF&E schedules, weak page one but 110 searches a month, and crochet pattern maker, 2,400 searches but the paid leader is USD 4.99 a month with a free plan). Open ideas stay at 0 and the free pod stays empty rather than staffing an idea that fails the owner's Rs 500 and 1,000 search bars; tech-pack and work-order keep running their demand tests, and the next research cycle should look at jobs with 1,000+ buyer searches first and page one second.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:17:41.137Z",
-      "agent": "research",
-      "action": "Screened 18 fresh niches cheapest check first (ap-company-8; WebSearch page one 24 Dec 2026, Firecrawl search 01a2a4fa-7009-729d-a53a-1885eecdad8e, DataForSEO via Firecrawl Alexandria request 0bcd1e92-28e4-4c39-adfe-e78be309c8a9, provider requests e08cbc34-bbdd-4b2f-b763-ee74c51702c4 US 31 terms and 61edc627-c364-4534-8a6d-93b2f5adcc52 India 6 terms), 0 passed, no venture written. One volume batch was bought for the whole set because most page ones were vendor or directory lists. FF&E schedule (US interior designers): page one for ffe schedule template is 10 of 10 weak on both sources (Pinterest, Etsy templates at USD 9 to 24, spam template pages, glistendevelopment.com free Excel), but ffe software is Programa and Fohlio (programa.design, fohlio.com) with SourceForge and Slashdot, and volume fails: ff&e schedule 110, ffe schedule 70, ff&e software 30, ff&e template 30, ffe schedule template 10. Crochet pattern maker (2,400, crochet pattern software 210): page one weak, but Stitch Fiddle is free for 15 charts and Premium is USD 4.99 a month or USD 26.95 a year, under Rs 500 (stitchfiddle.com/pricing), fails paid price and free gap. Tournament bracket maker (49,500): free makers do it end to end (brackethq.com/maker, scoreleader.com/online-tournament-bracket, commentpicker.com/tournament-bracket-generator.php), CPC USD 0.32. Newspaper hawker billing (India): vyaparapp.in/free/billing-software-for-retail-shop/newspaper is free on page one, and newspaper billing software 10 a month. Disc golf league: UDisc runs a free league tool (udisc.com/f/leagues), volume null. Fail on volume and page one: fishing tournament app 90 and software 20 (vendors FishDonkey, R2 Sports, Reeltime), dance competition software 20 (dancecompgenie.com, list sites), trivia scoring app 10 and host app 20 (App Store apps, taskade), abstract management software 70 (Cvent, Exordo, 0 to 2 weak), call for speakers software null (Swoogo, Sched, Sessionboard), car show software 30 and judging sheet 210 (Car Show Pro on Capterra), dog show software 10, rodeo software 30 (directories), BBQ judging software null, photo contest software 10 (Submittable, Gleam, Award Force), sheet music library software 10, fair entry software 10 (FairEntry, mostly 4-H youth, also a children flag), drill design software 20 and marching band drill software 170 (Pyware, DrillQuest). Pattern unchanged: niche event and hobby jobs with weak page ones have tiny search volume, and the high-volume ones have free tools.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:16:51.099Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass: shipped sourced guide What goes in a tech pack, a checklist, linking to the free builder",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-23T22:16:51.066Z",
-      "agent": "growth",
-      "action": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1581
+  "logTotal": 1585
 }
