@@ -600,5 +600,12 @@
     "action": "Books 22:15 UTC: ledger empty, confirmed revenue Rs 0; no payments on either free test (no price shown by design)",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T23:13:32.298Z",
+    "agent": "finance",
+    "action": "Books 23:17 UTC: confirmed revenue Rs 0 (ledger has no entries); Razorpay connector refused sign-in this run, so no payment cross-check; no USD rate recorded as nothing to convert",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
