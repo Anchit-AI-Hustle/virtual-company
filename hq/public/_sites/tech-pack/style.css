@@ -70,3 +70,4 @@ td button { border: 0; min-height: 46px; padding: 8px 12px; text-decoration: und
   .guide .sheet { margin: 0; } .guide .sheet + .sheet { break-before: page; } .guide .sheet h2 { border-top: 0; padding-top: 0; font-size: 14pt; }
   .guide .sheet td { height: 9mm; } .guide .sheet td.tall { height: 30mm; } .guide .frame { height: 95mm; print-color-adjust: exact; } .guide .frame span { print-color-adjust: exact; } .guide .frames { grid-template-columns: 1fr 1fr; margin-top: 8px; }
 }
+.guide table.spec tbody th { white-space: normal; min-width: 6.5em; } .guide table.spec td, .guide table.spec thead th { padding-inline: 8px; }
