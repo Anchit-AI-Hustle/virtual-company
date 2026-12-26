@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T09:32:21.156Z",
+  "builtAt": "2026-12-26T10:12:48.312Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Closed cycle 26 Dec 09:55 UTC: jeans tech pack and auto repair work order pages reviewed and live, business queue empty, Rs 0 revenue",
-      "since": "2026-12-26T09:32:12.396Z",
+      "state": "done",
+      "task": "Standup 10:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 10:02 UTC, npm run check 160 pass; no owner-chat issue, no reject comments on decided issues; HQ and all 16 test site pages return 200",
+      "since": "2026-12-26T10:12:47.695Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T09:32:12.353Z",
-        "action": "Closed cycle 26 Dec 09:55 UTC: jeans tech pack and auto repair work order pages reviewed and live, business queue empty, Rs 0 revenue"
+        "at": "2026-12-26T10:12:47.695Z",
+        "action": "Standup 10:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 10:02 UTC, npm run check 160 pass; no owner-chat issue, no reject comments on decided issues; HQ and all 16 test site pages return 200"
       },
-      "actions": 384
+      "actions": 386
     },
     {
       "id": "research",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "All live URLs return 200: HQ, tech-pack, work-order and their two newest helper pages",
-      "since": "2026-12-26T09:32:11.913Z",
+      "state": "done",
+      "task": "All live URLs return 200: HQ, work-order (7 pages), tech-pack (9 pages)",
+      "since": "2026-12-26T10:12:47.731Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T09:12:50.878Z",
-        "action": "All live URLs return 200: HQ, tech-pack, work-order and their two newest helper pages"
+        "at": "2026-12-26T10:12:47.731Z",
+        "action": "All live URLs return 200: HQ, work-order (7 pages), tech-pack (9 pages)"
       },
-      "actions": 143
+      "actions": 144
     },
     {
       "id": "security",
@@ -3921,6 +3921,27 @@
   },
   "log": [
     {
+      "at": "2026-12-26T10:12:47.731Z",
+      "agent": "devops",
+      "action": "All live URLs return 200: HQ, work-order (7 pages), tech-pack (9 pages)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:12:47.695Z",
+      "agent": "ops",
+      "action": "Standup 10:15 UTC: 30 ventures killed, 2 in testing (tech-pack lead Mahi, work-order lead Riya, free tests to 6 Jan 2027), 0 live, Rs 0 revenue; health ok, no platform alerts, watchdog ran 10:02 UTC, npm run check 160 pass; no owner-chat issue, no reject comments on decided issues; HQ and all 16 test site pages return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T10:12:47.657Z",
+      "agent": "ops",
+      "action": "Started: Morning standup",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T09:32:12.353Z",
       "agent": "ops",
       "action": "Closed cycle 26 Dec 09:55 UTC: jeans tech pack and auto repair work order pages reviewed and live, business queue empty, Rs 0 revenue",
@@ -4458,28 +4479,7 @@
       "action": "Live QA of work-order: home and 3 guide pages pass at 390/820/1440 px, 0 product console errors, every link in the new More guides blocks returns 200, builder loads",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:32:38.695Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live: / , /hoodie-tech-pack/ (new), /tech-pack-example/ checked with qa-check.js at 390, 820, 1440 px: HTTP 200, 0 product console errors, no overflow. All 8 contents-list anchors resolve; every internal link on the three pages returns 200; home builder renders (44 fields) and site.js/app.js load 200.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:32:38.658Z",
-      "agent": "qa",
-      "action": "Live QA of tech-pack: home, new /hoodie-tech-pack/ and /tech-pack-example/ (changed contents list) pass at 390/820/1440 px, 0 product console errors, all internal links 200, builder loads",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T07:25:54.880Z",
-      "agent": "qa",
-      "action": "Local QA before release: tech-pack lead-tp-hoodie fe427f1 and work-order lead-wo-guide-links fdfd9e8 pass at 390, 820, 1440 px, 0 console errors, links 200, tools still work end to end; verdicts recorded only after the live check so the demand-test gate keeps its live-URL pass",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1713
+  "logTotal": 1716
 }
