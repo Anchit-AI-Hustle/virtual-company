@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T22:19:43.987Z",
+  "builtAt": "2026-12-26T22:20:09.273Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries each so far; work-order has 5 signed work orders, tech-pack 0 saved PDFs), no answered decision left to carry out, no owner reject comments; Meera screened 10 more niches, 0 passed (trade software terms sit at 10 to 50 searches a month), so the third pod stays empty",
-      "since": "2026-12-26T21:19:40.870Z",
+      "state": "done",
+      "task": "No kills: tech-pack and work-order demand tests run to 6 Jan (0 enquiries so far, judged at endsOn per surviveIf). No open ideas pass the screen, so the free pod slot stays empty; Research screens a fresh batch this cycle",
+      "since": "2026-12-26T22:14:07.557Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T21:19:40.783Z",
-        "action": "No kills or moves: tech-pack and work-order tests run to 6 Jan (0 of 20 enquiries each so far; work-order has 5 signed work orders, tech-pack 0 saved PDFs), no answered decision left to carry out, no owner reject comments; Meera screened 10 more niches, 0 passed (trade software terms sit at 10 to 50 searches a month), so the third pod stays empty"
+        "at": "2026-12-26T22:14:07.557Z",
+        "action": "No kills: tech-pack and work-order demand tests run to 6 Jan (0 enquiries so far, judged at endsOn per surviveIf). No open ideas pass the screen, so the free pod slot stays empty; Research screens a fresh batch this cycle"
       },
-      "actions": 253
+      "actions": 255
     },
     {
       "id": "ops",
@@ -4363,6 +4363,20 @@
       "kind": "start"
     },
     {
+      "at": "2026-12-26T22:14:07.557Z",
+      "agent": "ceo",
+      "action": "No kills: tech-pack and work-order demand tests run to 6 Jan (0 enquiries so far, judged at endsOn per surviveIf). No open ideas pass the screen, so the free pod slot stays empty; Research screens a fresh batch this cycle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:14:07.525Z",
+      "agent": "ceo",
+      "action": "Started: Kill rules and staffing 22:17 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T22:13:45.551Z",
       "agent": "support",
       "action": "Support 22:15 UTC: 0 enquiries on either demand test, nothing to answer",
@@ -4865,21 +4879,7 @@
       "action": "Passed the engineer review: Reviewed 5f590e7: one print-only rule, .pack td .printed { overflow-wrap: break-word }, inside @media print in ventures/tech-pack/style.css, built copy in hq/public/_sites/tech-pack identical and served live. It overrides the shared .printed overflow-wrap: anywhere (sites/_shared) only in table cells, so column widths size to whole words. Playwright on the live URL with print emulation, all three starters at 1039 and 760 px: old rule split Overlock twice in the hoodie Stitch column, new rule 0 split words, 0 table or page overflow; a 120 char unbroken value still wraps inside the table. Screen layout unchanged at 390, 820 and 1440 px. No secrets, no dashes in the diff. Only console errors are the Cloudflare injected beacon and inline script blocked by CSP, not product code and not from this change.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:21:18.712Z",
-      "agent": "engineer",
-      "action": "Started: Reviewing 5f590e7 print CSS fix for tech-pack PDF table word splitting",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:21:09.036Z",
-      "agent": "design",
-      "action": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 1904
+  "logTotal": 1906
 }
