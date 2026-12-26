@@ -12,5 +12,19 @@
     "action": "Passed the engineer review: Code review 23 Dec 2026 at 46b17c3 of ventures/work-order (index.html, app.js, style.css, README.md) plus shared sites/_shared/site.js. Live https://work-order.anchit-tandon.com serves byte-identical HTML, privacy page, app.js, site.js, style.css and base.css to hq/public/_sites/work-order once Cloudflare's injected script is removed; npm run build:sites reproduces it with no diff. Flow run on the live URL with Playwright at 390 px: lines 2 x 450.10 and 1 x 0.1 with 18 percent tax give 900.30, 162.05, 1,062.35 (money summed in whole cents); tax above 100 is clamped; Sign with typed name without a name shows a plain prompt; a drawn signature inks the canvas and stamps the time; editing after signing marks it Edited after signing; all survives reload; Save as PDF calls print and the A4 output carries business, customer, job, lines, totals, the signature drawing, signer and time; New work order numbers WO-002 and carries the business details; two-tap delete works. localStorage failures are caught and shown. No secrets, no third-party requests or trackers from the code (CSP default-src self), plain HTML/CSS/JS, no em or en dashes, no price or waitlist claim, README says how to build and check. qa-check: 0 product console errors at 390, 820 and 1440, no overflow. Nits, not blocking: printed Tax line runs the percent and the amount together (18 $162.05); currency guesses from browser locale so an en-US browser starts in USD; Cloudflare zone injects its Web Analytics beacon, blocked by our CSP, which is hosting noise in the raw console.",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:24:33.027Z",
+    "agent": "engineer",
+    "action": "Passed the engineer review: Reviewed commit 4a1217f (branch lead-wo-guide-links): one nav.more-guides block on each of the three guide pages, each linking to the other two. Minimal (3 lines), valid HTML (nav with aria-label, h2, ul/li balanced), sits inside .prose so existing h2/ul styles apply. All targets resolve: /work-order-template/, /how-to-write-a-work-order/, /work-order-vs-invoice/ exist in source, in sites/registry.mjs pages and in hq/public/_sites/work-order; link text matches each page h1. Cherry-picked onto origin/main 0b48192: npm run check exit 0, 160/160 tests. Finding: the commit does not include the built files; build:sites changes the three hq/public/_sites/work-order guide pages by exactly the same added line. Not blocking because scripts/push.sh lines 41-42 rebuild and stage hq/public/_sites before pushing, but the lead must publish only through push.sh. No secrets, no em or en dashes, copy is plain link text with no claims.",
+    "ventureId": "work-order",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T04:24:33.099Z",
+    "agent": "engineer",
+    "action": "Engineer review: work-order 4a1217f PASS (More guides links resolve, check green; built _sites files not in commit, push.sh rebuilds them)",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]
