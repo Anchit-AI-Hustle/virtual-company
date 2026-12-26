@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T22:13:05.709Z",
+  "builtAt": "2026-12-26T22:13:53.201Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "D1 site_counts 23 to 26 Dec at 20:16 UTC: tech-pack 136 home, 157 views, 10 google-referred, 0 enquiries; work-order 181 home, 219 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 18:17",
-      "since": "2026-12-26T21:19:41.016Z",
+      "state": "done",
+      "task": "D1 site_counts 23 to 26 Dec at 22:15 UTC: tech-pack 137 home, 158 views, 10 google-referred, 0 enquiries; work-order 182 home, 220 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 20:16, no negatives",
+      "since": "2026-12-26T22:13:45.484Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.237Z",
-        "action": "D1 site_counts 23 to 26 Dec at 20:16 UTC: tech-pack 136 home, 157 views, 10 google-referred, 0 enquiries; work-order 181 home, 219 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 18:17"
+        "at": "2026-12-26T22:13:45.484Z",
+        "action": "D1 site_counts 23 to 26 Dec at 22:15 UTC: tech-pack 137 home, 158 views, 10 google-referred, 0 enquiries; work-order 182 home, 220 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 20:16, no negatives"
       },
-      "actions": 38
+      "actions": 39
     },
     {
       "id": "sizing",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live check 21:20 UTC: tech-pack, work-order and HQ return 200; watchdog 21:13 UTC success",
-      "since": "2026-12-26T21:19:41.340Z",
+      "state": "done",
+      "task": "Live checks 22:13 UTC: tech-pack, work-order and HQ all return 200",
+      "since": "2026-12-26T22:13:45.421Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T21:19:40.657Z",
-        "action": "Live check 21:20 UTC: tech-pack, work-order and HQ return 200; watchdog 21:13 UTC success"
+        "at": "2026-12-26T22:13:45.421Z",
+        "action": "Live checks 22:13 UTC: tech-pack, work-order and HQ all return 200"
       },
-      "actions": 154
+      "actions": 155
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan of tracked files (key, token and private key patterns): none found",
-      "since": "2026-12-26T21:19:41.390Z",
+      "state": "done",
+      "task": "Secret scan 22:14 UTC: no keys, tokens or private keys in the tracked files",
+      "since": "2026-12-26T22:13:45.453Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.200Z",
-        "action": "Secret scan of tracked files (key, token and private key patterns): none found"
+        "at": "2026-12-26T22:13:45.453Z",
+        "action": "Secret scan 22:14 UTC: no keys, tokens or private keys in the tracked files"
       },
-      "actions": 191
+      "actions": 192
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "No enquiries on either demand test (D1 counts 0), nothing to answer",
-      "since": "2026-12-26T21:19:41.543Z",
+      "state": "done",
+      "task": "Support 22:15 UTC: 0 enquiries on either demand test, nothing to answer",
+      "since": "2026-12-26T22:13:45.551Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.317Z",
-        "action": "No enquiries on either demand test (D1 counts 0), nothing to answer"
+        "at": "2026-12-26T22:13:45.551Z",
+        "action": "Support 22:15 UTC: 0 enquiries on either demand test, nothing to answer"
       },
-      "actions": 47
+      "actions": 48
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue confirmed so far: Rs 0 (ledger empty, no payments taken; no exchange rate recorded today since nothing to convert)",
-      "since": "2026-12-26T21:19:41.595Z",
+      "state": "done",
+      "task": "Books 22:15 UTC: ledger empty, confirmed revenue Rs 0; no payments on either free test (no price shown by design)",
+      "since": "2026-12-26T22:13:45.517Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-26T20:13:57.275Z",
-        "action": "Revenue confirmed so far: Rs 0 (ledger empty, no payments taken; no exchange rate recorded today since nothing to convert)"
+        "at": "2026-12-26T22:13:45.517Z",
+        "action": "Books 22:15 UTC: ledger empty, confirmed revenue Rs 0; no payments on either free test (no price shown by design)"
       },
-      "actions": 85
+      "actions": 86
     },
     {
       "id": "legal",
@@ -4301,6 +4301,41 @@
   },
   "log": [
     {
+      "at": "2026-12-26T22:13:45.551Z",
+      "agent": "support",
+      "action": "Support 22:15 UTC: 0 enquiries on either demand test, nothing to answer",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:13:45.517Z",
+      "agent": "finance",
+      "action": "Books 22:15 UTC: ledger empty, confirmed revenue Rs 0; no payments on either free test (no price shown by design)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:13:45.484Z",
+      "agent": "data",
+      "action": "D1 site_counts 23 to 26 Dec at 22:15 UTC: tech-pack 137 home, 158 views, 10 google-referred, 0 enquiries; work-order 182 home, 220 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 20:16, no negatives",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:13:45.453Z",
+      "agent": "security",
+      "action": "Secret scan 22:14 UTC: no keys, tokens or private keys in the tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T22:13:45.421Z",
+      "agent": "devops",
+      "action": "Live checks 22:13 UTC: tech-pack, work-order and HQ all return 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T22:12:25.918Z",
       "agent": "ops",
       "action": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue",
@@ -4824,42 +4859,7 @@
       "action": "Started: Legal review of 5f590e7 print CSS change and live demand test rules",
       "ventureId": "tech-pack",
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:19:52.626Z",
-      "agent": "security",
-      "action": "Security review of 5f590e7: pass, print-only CSS, headers unchanged",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:19:52.536Z",
-      "agent": "security",
-      "action": "Passed the security review: Reviewed 5f590e7: one print-only CSS rule (.pack td .printed { overflow-wrap: break-word; }) in ventures/tech-pack/style.css and its HQ copy; no secrets, no new external resources (no url(), @import or http), no JS or form change, no new data collection. Live https://tech-pack.anchit-tandon.com/style.css matches the repo byte for byte. Live headers unchanged: CSP default-src 'self' with object-src none, base-uri none, frame-ancestors none; nosniff; strict-origin-when-cross-origin; permissions-policy camera/mic/geo off. Commit touches no worker, router, registry or header files.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:19:37.330Z",
-      "agent": "qa",
-      "action": "Started: Live print/PDF word-wrap check of tech-pack after 5f590e7",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:19:30.784Z",
-      "agent": "security",
-      "action": "Started: Security review of 5f590e7 print CSS change",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:19:27.264Z",
-      "agent": "design",
-      "action": "Started: Reviewing tech-pack print/PDF table wrapping (5f590e7) and screen at 390/820/1440",
-      "ventureId": "tech-pack",
-      "kind": "start"
     }
   ],
-  "logTotal": 1893
+  "logTotal": 1898
 }
