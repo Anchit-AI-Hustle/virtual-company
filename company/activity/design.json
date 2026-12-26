@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice.",
-  "ventureId": null,
-  "since": "2026-12-26T13:29:28.497Z"
+  "state": "done",
+  "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
+  "ventureId": "tech-pack",
+  "since": "2026-12-26T17:21:09.036Z"
 }

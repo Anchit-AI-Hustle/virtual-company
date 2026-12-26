@@ -89,5 +89,26 @@
     "action": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice.",
     "ventureId": "tech-pack",
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:19:27.264Z",
+    "agent": "design",
+    "action": "Started: Reviewing tech-pack print/PDF table wrapping (5f590e7) and screen at 390/820/1440",
+    "ventureId": "tech-pack",
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-26T17:21:08.983Z",
+    "agent": "design",
+    "action": "Passed the design review: Checked live https://tech-pack.anchit-tandon.com after 5f590e7 (print-only rule .pack td .printed overflow-wrap: break-word, overriding the shared anywhere). Screen at 390, 820, 1440 px unchanged: no horizontal overflow, layout and contrast as before; only console errors are the Cloudflare-injected beacon and inline script blocked by CSP, not the product. Print/PDF (Chromium, A4 landscape) of T-shirt, trousers and hoodie examples: 308 filled table cells measured, zero mid-word breaks; Overlock and Coverstitch stay whole, long descriptions wrap between words, columns align, M column highlight prints, headers readable. Stress test with 14 sizes and a long unbroken supplier name: tables stay within the page width (1038 of 1040 px), nothing clipped.",
+    "ventureId": "tech-pack",
+    "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:21:09.036Z",
+    "agent": "design",
+    "action": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
+    "ventureId": "tech-pack",
+    "kind": "done"
   }
 ]

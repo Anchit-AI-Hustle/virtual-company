@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T17:21:24.876Z",
+  "builtAt": "2026-12-26T17:21:48.248Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1821,16 +1821,16 @@
       "color": "#1C93B5",
       "trait": "Designs for a thumb on a 390 px screen first.",
       "charter": "agents/design.md",
-      "state": "idle",
-      "task": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice.",
-      "since": "2026-12-26T13:29:28.497Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
+      "since": "2026-12-26T17:21:09.036Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T13:26:06.424Z",
-        "action": "Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px tall (full width at 390, inline beside the select from 820), select 46-48px, 3px blue focus ring visible. Help text and role=status line in #55554f on #f3f5f6 at 15px, well above 4.5:1. Status reads 'Added 9 measurements, 9 materials and 7 construction rows from the hoodie example' and the tables fill (9 materials, 7 construction rows). No page overflow; wide spec table scrolls inside its own region. No em or en dashes. Copy says the examples show the format and to replace them, so no over-promise. Only console errors are the Cloudflare beacon blocked by CSP. Nit: the status line looks the same as the help text; a little weight or a tick would make it easier to notice."
+        "at": "2026-12-26T17:21:09.036Z",
+        "action": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words"
       },
-      "actions": 28
+      "actions": 31
     },
     {
       "id": "engineer",
@@ -3074,6 +3074,16 @@
         "action": "Started: Reviewing 5f590e7 print CSS fix for tech-pack PDF table word splitting"
       },
       {
+        "at": "2026-12-26T17:21:09.036Z",
+        "agent": "design",
+        "action": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words"
+      },
+      {
+        "at": "2026-12-26T17:21:08.983Z",
+        "agent": "design",
+        "action": "Passed the design review: Checked live https://tech-pack.anchit-tandon.com after 5f590e7 (print-only rule .pack td .printed overflow-wrap: break-word, overriding the shared anywhere). Screen at 390, 820, 1440 px unchanged: no horizontal overflow, layout and contrast as before; only console errors are the Cloudflare-injected beacon and inline script blocked by CSP, not the product. Print/PDF (Chromium, A4 landscape) of T-shirt, trousers and hoodie examples: 308 filled table cells measured, zero mid-word breaks; Overlock and Coverstitch stay whole, long descriptions wrap between words, columns align, M column highlight prints, headers readable. Stress test with 14 sizes and a long unbroken supplier name: tables stay within the page width (1038 of 1040 px), nothing clipped."
+      },
+      {
         "at": "2026-12-26T17:21:06.095Z",
         "agent": "qa",
         "action": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow"
@@ -3117,6 +3127,11 @@
         "at": "2026-12-26T17:19:30.784Z",
         "agent": "security",
         "action": "Started: Security review of 5f590e7 print CSS change"
+      },
+      {
+        "at": "2026-12-26T17:19:27.264Z",
+        "agent": "design",
+        "action": "Started: Reviewing tech-pack print/PDF table wrapping (5f590e7) and screen at 390/820/1440"
       },
       {
         "at": "2026-12-26T17:18:05.979Z",
@@ -4227,6 +4242,20 @@
       "kind": "start"
     },
     {
+      "at": "2026-12-26T17:21:09.036Z",
+      "agent": "design",
+      "action": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T17:21:08.983Z",
+      "agent": "design",
+      "action": "Passed the design review: Checked live https://tech-pack.anchit-tandon.com after 5f590e7 (print-only rule .pack td .printed overflow-wrap: break-word, overriding the shared anywhere). Screen at 390, 820, 1440 px unchanged: no horizontal overflow, layout and contrast as before; only console errors are the Cloudflare-injected beacon and inline script blocked by CSP, not the product. Print/PDF (Chromium, A4 landscape) of T-shirt, trousers and hoodie examples: 308 filled table cells measured, zero mid-word breaks; Overlock and Coverstitch stay whole, long descriptions wrap between words, columns align, M column highlight prints, headers readable. Stress test with 14 sizes and a long unbroken supplier name: tables stay within the page width (1038 of 1040 px), nothing clipped.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2026-12-26T17:21:06.095Z",
       "agent": "qa",
       "action": "Live print/PDF word-wrap check of tech-pack passed: no mid-word splits, no overflow",
@@ -4286,6 +4315,13 @@
       "at": "2026-12-26T17:19:30.784Z",
       "agent": "security",
       "action": "Started: Security review of 5f590e7 print CSS change",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T17:19:27.264Z",
+      "agent": "design",
+      "action": "Started: Reviewing tech-pack print/PDF table wrapping (5f590e7) and screen at 390/820/1440",
       "ventureId": "tech-pack",
       "kind": "start"
     },
@@ -4743,28 +4779,7 @@
       "action": "Design review passed for /construction-work-order-template/ at 390, 820, 1440 px",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:25:14.130Z",
-      "agent": "design",
-      "action": "Passed the design review: Live /construction-work-order-template/ checked at 390, 820 and 1440 px (Playwright, DPR 1): no horizontal overflow (scrollWidth = viewport at all three), nothing cut off or overlapping. Clear hierarchy: H1, one-line intro, single primary CTA above the fold on a phone, then H2 sections in a logical order (who, why, fields, work vs change order, blank layout, paste text, filled example, phone form, sources). Same header, test badge, type, colours, blank-layout card, plain-text box, More guides and footer as /auto-repair-work-order-template/, so it reads as one site. Body text dark navy on light grey and white card, readable contrast; buttons are 44+ px tall. Only sub-44 px targets are inline footnote numbers (24x16), same as the sibling guide and exempt as inline links. Copy is honest about what the free form does not do yet. Console errors seen are the Cloudflare-injected beacon and its inline script blocked by CSP, present identically on the auto-repair page, not product code. Nits, not blocking: in the blank layout the Signature label sits lower than Printed name and Date (shared with the auto-repair page), and a tall unlabeled gap above Scope of work reads as writing space without a cue.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T12:24:08.361Z",
-      "agent": "design",
-      "action": "Started: Visual review of live /construction-work-order-template/ at 390, 820, 1440 px",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-26T12:23:10.622Z",
-      "agent": "qa",
-      "action": "Passed the qa review: Live site plus new /construction-work-order-template/ page. Construction page: qa-check HTTP 200 and 0 product console errors at 390, 820 and 1440 px; no horizontal overflow at any width; all 9 internal links and 2 sister-site links return 200, anchors #main #s1 #s2 #s3, #contact and #word-excel exist; Tab reaches all 19 distinct links with a visible focus ring; no text under WCAG AA contrast, no body text under 14px, no en or em dashes; 'Fill in a work order now, free' opens the Work Order Maker (24 fields). Sources: Levelset and Method 200; Virginia Tech Pressbooks gives CloudFront 403 to the sandbox but 200 via an independent fetch. Root https://work-order.anchit-tandon.com: qa-check PASS, 0 console errors at all three widths. Free test labelled, no price. Minor: inline citation superscripts are about 16px tall (inline-link exception, not blocking).",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 1825
+  "logTotal": 1828
 }
