@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T21:14:24.588Z",
+  "builtAt": "2026-12-26T21:16:22.361Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2036,16 +2036,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors.",
-      "since": "2026-12-26T20:26:23.694Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06.",
+      "since": "2026-12-26T21:16:05.523Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2026-12-26T20:23:03.118Z",
-        "action": "Funnel read 27 Dec (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries. Added a 'See it with a T-shirt example' button to the tool's first screen that fills the buried example rows and scrolls to them (4ed2900). Live, qa-check.js PASS at 390, 820, 1440 px, 0 product console errors."
+        "at": "2026-12-26T21:16:05.523Z",
+        "action": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06."
       },
-      "actions": 43
+      "actions": 45
     },
     {
       "id": "lead-work-order",
@@ -3063,6 +3063,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2026-12-26T21:16:05.523Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06."
+      },
+      {
+        "at": "2026-12-26T21:15:29.337Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass"
+      },
       {
         "at": "2026-12-26T20:23:03.118Z",
         "agent": "lead-tech-pack",
@@ -4286,6 +4296,20 @@
   },
   "log": [
     {
+      "at": "2026-12-26T21:16:05.523Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass 26 Dec 21:20 UTC: home and all 7 helper pages return HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts read: still 157 views (10 from google), 0 saved PDFs, 0 enquiries, no rows yet after the one-tap example button (4ed2900). Nothing broken, no code changed; keep watching to 2027-01-06.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-26T21:15:29.337Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-26T21:14:23.711Z",
       "agent": "ops",
       "action": "Standup 21:16 UTC: health ok, watchdog 21:04 and 21:13 UTC success, CI green, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered decision waiting, 160 tests pass; 2 demand tests running (tech-pack Mahi, work-order Riya, end 6 Jan), 0 open ideas, third pod empty",
@@ -4830,21 +4854,7 @@
       "action": "Started: Decision desk",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T17:13:05.966Z",
-      "agent": "ops",
-      "action": "Business queue 17:16 UTC: D1 reachable, no task due for this session",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T17:12:54.428Z",
-      "agent": "support",
-      "action": "No enquiries on work-order or tech-pack forms (D1 site_counts, 26 Dec); nothing to answer",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1881
+  "logTotal": 1883
 }
