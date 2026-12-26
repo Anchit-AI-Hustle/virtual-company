@@ -565,5 +565,12 @@
     "action": "Revenue confirmed so far Rs 0: no price is shown in either demand test and the ledger is empty; the Razorpay connector refused this session (authentication failed), so no payment source was readable beyond the books",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-26T17:12:54.385Z",
+    "agent": "finance",
+    "action": "Revenue confirmed so far Rs 0: ledger empty, no price shown in either test; Razorpay connector refused again (authentication failed)",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
