@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T00:13:19.511Z",
+  "builtAt": "2026-12-27T00:14:44.480Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/ (reviewed live 26 Dec 2026). Health pass 26 Dec 2026: all 9 pages return 200 with no sideways scroll at 390, 820 and 1440 px, qa-check.js passes with 0 product console errors, and every outbound source link resolves. Repair order template is already served by the auto repair page, so no new page is planned. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 00:14 UTC: home, all 7 helper pages, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session, so they stay null. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-26T13:21:23.350Z",
+      "updatedAt": "2026-12-27T00:14:33.665Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 26 Dec 23:20 UTC: home, 7 helper pages, sitemap and robots all 200; the work order form title from the 22:20 pass is live; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec (unchanged from 22:20): 220 views (182 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries recorded against 20 needed by 6 Jan. No code changed: the title change needs time to be crawled.",
-      "since": "2026-12-26T23:18:24.006Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed",
+      "since": "2026-12-27T00:14:33.683Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2026-12-26T23:15:15.465Z",
-        "action": "Growth pass 26 Dec 23:20 UTC: home, 7 helper pages, sitemap and robots all 200; the work order form title from the 22:20 pass is live; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec (unchanged from 22:20): 220 views (182 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries recorded against 20 needed by 6 Jan. No code changed: the title change needs time to be crawled."
+        "at": "2026-12-27T00:14:33.683Z",
+        "action": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed"
       },
-      "actions": 54
+      "actions": 56
     }
   ],
   "ventureTrail": {
@@ -3723,6 +3723,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-27T00:14:33.683Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed"
+      },
+      {
+        "at": "2026-12-27T00:14:07.900Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass"
+      },
+      {
         "at": "2026-12-26T23:15:15.465Z",
         "agent": "lead-work-order",
         "action": "Growth pass 26 Dec 23:20 UTC: home, 7 helper pages, sitemap and robots all 200; the work order form title from the 22:20 pass is live; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. D1 site_counts since 23 Dec (unchanged from 22:20): 220 views (182 home, 24 helper pages, 14 privacy), 8 from Google, 5 signed work orders, 0 enquiries recorded against 20 needed by 6 Jan. No code changed: the title change needs time to be crawled."
@@ -4341,6 +4351,20 @@
   },
   "log": [
     {
+      "at": "2026-12-27T00:14:33.683Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T00:14:07.900Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-27T00:13:13.275Z",
       "agent": "ceo",
       "action": "No kill or staffing change: tech-pack and work-order tests run to 6 Jan, 0 open ideas so Research screens a fresh batch for the third pod",
@@ -4885,21 +4909,7 @@
       "action": "Started: Launch pods tech-pack (Mahi), work-order (Riya) and a Research screen",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T19:14:06.421Z",
-      "agent": "ceo",
-      "action": "Decision desk 19:16 UTC: no answered approvals left to carry out, no reject comments on decided issues, no owner-chat issue; hold tech-pack (Mahi) and work-order (Riya) to 6 Jan 2027 (no kill rule applies before endsOn); 0 open ideas, so Meera screens another fresh batch cheapest check first (ap-company-8); third pod stays empty until an idea clears the screen",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T19:14:06.385Z",
-      "agent": "ops",
-      "action": "Business queue 19:16 UTC: D1 reachable, claim returned no task due for this session",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1933
+  "logTotal": 1935
 }
