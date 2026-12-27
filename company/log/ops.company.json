@@ -3120,5 +3120,19 @@
     "action": "Close the day 02:30 UTC: checks pass, both demand tests live, 9 niches screened 0 passed, business queue empty, Rs 0, agents idle",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2026-12-27T03:12:36.997Z",
+    "agent": "ops",
+    "action": "Started: Morning standup 03:12 UTC: health ok, no platform alerts, no owner-chat, watchdog ran 03:04",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2026-12-27T03:13:10.889Z",
+    "agent": "ops",
+    "action": "Standup 03:12 UTC: all 5 live URLs 200, secret scan clean, business queue empty, ledger Rs 0, Razorpay connector auth failed (read only check skipped)",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
