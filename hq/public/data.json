@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T01:16:57.198Z",
+  "builtAt": "2026-12-27T01:20:53.908Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1380,7 +1380,7 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 01:20 UTC: home, all 7 helper pages, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session, so they stay null. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 00:14 UTC: home, all 7 helper pages, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session, so they stay null. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
       "updatedAt": "2026-12-27T00:14:33.665Z",
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 8 fresh niches cheapest check first (Firecrawl page one 27 Dec, then one DataForSEO Google Ads volume call through Firecrawl Alexandria, India 2356 and US 2840), 0 passed, no venture written. Failed page one: backflow testing software US (vendors InspectPoint, Syncta, SwiftComply, BSI backflow.com, wsOne, BMI hold 0 of 10 weak, and thecomplianceengine.com/backflow is free; volume 40 US); online election software for associations (ElectionBuddy, eBallot, OpaVote, Simply Voting, POLYAS, GetApp, 0 of 10 weak, electionrunner.com free to 20 voters; volume null US and India); digital signage software (digitalsignage.com free to 3 screens, Yodeck free plan, Gartner and TechRadar, 1 of 10 weak; 1,600 US, 720 India but owned by free plans). Failed free tool: landed cost calculator (free end to end calculators landedcostcalc.com, stocksmith.io, dutify.com on page one; 320 US, 210 India); corrugated box costing India (free quicksafa.com/tools/box-cost-calculator and packman.co.in/boxcalculator plus free Play apps do the costing; corrugated box costing software 10, corrugated box calculator 90 India). Passed page one but failed volume: AC service management software India (7 of 10 small sites like voracrm.in, eccrm.in, karyaflow.in, but 10 a month India); JCB hire billing India (6+ of 10 small sites billenix.com, rebota.in, fastfee.in, gstbillpdf.in free maker, but jcb billing software null and jcb bill format 170 India); self-drive car rental software India (small vendor sites webnox.in, rocketflow.in, cabsware.com, but 10 a month, car rental software 260 India). Lesson: the remaining Indian SME niches with weak page one are under 200 searches a month; consider widening to US or global terms with 1,000+ volume first, then check page one.",
-      "since": "2026-12-27T00:18:44.465Z",
+      "state": "done",
+      "task": "Screened 7 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026 and Firecrawl search jobs 01a2b515-23b6-718e-b8db-cfe1396cb712, 01a2b515-2768-7691-858b-1ba8fdcfc549, 01a2b515-6a2f-70fd-bfdc-3e6f5b88b3b4), 0 passed, so no DataForSEO volume call was spent, no venture was written and no candidate reached legal. Closest miss, open to buy planning for independent retailers (US): open to buy template page one is weak on both sources (WebSearch about 7 of 10: wps.com how-to, techcommunity.microsoft.com forum x2, parasite template pages live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lbas.lboro.ac.uk, a docs.google.com sheet; Firecrawl 5 of 10: retaildogma.com x2, cashmarginpartners.com listicle, scribd PDF, YouTube) and a paid browser OTB tool costs USD 39.95 a month (Retail Owners Institute SPEEDY forecaster, per cashmarginpartners.com/blog/7-best-open-to-buy-templates; retailowner.com/About-BUYING-PLAN-Forecaster), but open to buy software is vendors on both sources (slimstock, board.com, retalon, davinciretail, management-one, safiosolutions, shopify, quickbooks; about 3 of 10 weak, fails ap-company-7) and free end to end OTB calculators already rank (lowercaseonline.pages.dev/open-to-buy-calculator, cloudbridal.com/tools/open-to-buy-planner, vcalc.com, free no sign-up Fit Small Business sheet fitsmallbusiness.com/open-to-buy-planning/), fails freeGap. Oil change reminder stickers for auto shops (US): page one about 4 to 5 of 10 weak (autoshopowner.com forum, YouTube, facebook answers, bobistheoilguy.com and ford-trucks.com forums), but the software comes bundled with sticker printers (mcauleylabels.com, oilabel.com) and inside shop management systems (Tekmetric, Shopmonkey, ROWriter, Omnique help pages), and the one standalone product publishes no price (myoilsticker.com/pricing redirects to a contact form), fails paid price and freeGap. Vendors or big publishers hold page one, fails ap-company-7: disaster recovery plan template (techtarget.com x7, atlassian, monday, smartsheet, clickup; 2 of 10 weak, educause docx and cohesity PDF), job leveling matrix template (deel x2, clickup x2, lattice x3, paylocity, carta; about 1 of 10 weak), RFP response template (salesforce, hubspot x2, spendflo, secureframe, pipedrive, visme, qwilr, responsive; 1 to 2 of 10 weak). Free tools do the job end to end: home maintenance app (free App Store apps and Upkept on page one, apps.apple.com/app/id588127107, apartmenttherapy.com/upkept-app-home-maintenance-37050053), online memorial website (Ever Loved free memorial sites everloved.com, ForeverMissed free tier forevermissed.com, wix.com guides). Lesson: US template terms with weak page one keep having a free calculator or sheet that closes the gap; the open slot stays empty rather than lower the bars.",
+      "since": "2026-12-27T01:20:41.102Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T00:17:40.517Z",
-        "action": "Screened 8 fresh niches cheapest check first (Firecrawl page one 27 Dec, then one DataForSEO Google Ads volume call through Firecrawl Alexandria, India 2356 and US 2840), 0 passed, no venture written. Failed page one: backflow testing software US (vendors InspectPoint, Syncta, SwiftComply, BSI backflow.com, wsOne, BMI hold 0 of 10 weak, and thecomplianceengine.com/backflow is free; volume 40 US); online election software for associations (ElectionBuddy, eBallot, OpaVote, Simply Voting, POLYAS, GetApp, 0 of 10 weak, electionrunner.com free to 20 voters; volume null US and India); digital signage software (digitalsignage.com free to 3 screens, Yodeck free plan, Gartner and TechRadar, 1 of 10 weak; 1,600 US, 720 India but owned by free plans). Failed free tool: landed cost calculator (free end to end calculators landedcostcalc.com, stocksmith.io, dutify.com on page one; 320 US, 210 India); corrugated box costing India (free quicksafa.com/tools/box-cost-calculator and packman.co.in/boxcalculator plus free Play apps do the costing; corrugated box costing software 10, corrugated box calculator 90 India). Passed page one but failed volume: AC service management software India (7 of 10 small sites like voracrm.in, eccrm.in, karyaflow.in, but 10 a month India); JCB hire billing India (6+ of 10 small sites billenix.com, rebota.in, fastfee.in, gstbillpdf.in free maker, but jcb billing software null and jcb bill format 170 India); self-drive car rental software India (small vendor sites webnox.in, rocketflow.in, cabsware.com, but 10 a month, car rental software 260 India). Lesson: the remaining Indian SME niches with weak page one are under 200 searches a month; consider widening to US or global terms with 1,000+ volume first, then check page one."
+        "at": "2026-12-27T01:20:41.102Z",
+        "action": "Screened 7 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026 and Firecrawl search jobs 01a2b515-23b6-718e-b8db-cfe1396cb712, 01a2b515-2768-7691-858b-1ba8fdcfc549, 01a2b515-6a2f-70fd-bfdc-3e6f5b88b3b4), 0 passed, so no DataForSEO volume call was spent, no venture was written and no candidate reached legal. Closest miss, open to buy planning for independent retailers (US): open to buy template page one is weak on both sources (WebSearch about 7 of 10: wps.com how-to, techcommunity.microsoft.com forum x2, parasite template pages live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lbas.lboro.ac.uk, a docs.google.com sheet; Firecrawl 5 of 10: retaildogma.com x2, cashmarginpartners.com listicle, scribd PDF, YouTube) and a paid browser OTB tool costs USD 39.95 a month (Retail Owners Institute SPEEDY forecaster, per cashmarginpartners.com/blog/7-best-open-to-buy-templates; retailowner.com/About-BUYING-PLAN-Forecaster), but open to buy software is vendors on both sources (slimstock, board.com, retalon, davinciretail, management-one, safiosolutions, shopify, quickbooks; about 3 of 10 weak, fails ap-company-7) and free end to end OTB calculators already rank (lowercaseonline.pages.dev/open-to-buy-calculator, cloudbridal.com/tools/open-to-buy-planner, vcalc.com, free no sign-up Fit Small Business sheet fitsmallbusiness.com/open-to-buy-planning/), fails freeGap. Oil change reminder stickers for auto shops (US): page one about 4 to 5 of 10 weak (autoshopowner.com forum, YouTube, facebook answers, bobistheoilguy.com and ford-trucks.com forums), but the software comes bundled with sticker printers (mcauleylabels.com, oilabel.com) and inside shop management systems (Tekmetric, Shopmonkey, ROWriter, Omnique help pages), and the one standalone product publishes no price (myoilsticker.com/pricing redirects to a contact form), fails paid price and freeGap. Vendors or big publishers hold page one, fails ap-company-7: disaster recovery plan template (techtarget.com x7, atlassian, monday, smartsheet, clickup; 2 of 10 weak, educause docx and cohesity PDF), job leveling matrix template (deel x2, clickup x2, lattice x3, paylocity, carta; about 1 of 10 weak), RFP response template (salesforce, hubspot x2, spendflo, secureframe, pipedrive, visme, qwilr, responsive; 1 to 2 of 10 weak). Free tools do the job end to end: home maintenance app (free App Store apps and Upkept on page one, apps.apple.com/app/id588127107, apartmenttherapy.com/upkept-app-home-maintenance-37050053), online memorial website (Ever Loved free memorial sites everloved.com, ForeverMissed free tier forevermissed.com, wix.com guides). Lesson: US template terms with weak page one keep having a free calculator or sheet that closes the gap; the open slot stays empty rather than lower the bars."
       },
-      "actions": 324
+      "actions": 326
     },
     {
       "id": "data",
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
-      "task": "Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed.",
-      "since": "2026-12-27T01:15:29.516Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "state": "idle",
+      "task": "Growth pass 27 Dec 00:15 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed.",
+      "since": "2026-12-27T00:18:44.868Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T01:15:29.516Z",
-        "action": "Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
+        "at": "2026-12-27T00:14:49.493Z",
+        "action": "Growth pass 27 Dec 00:15 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
       },
-      "actions": 53
+      "actions": 51
     },
     {
       "id": "lead-work-order",
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
-      "task": "Growth pass 27 Dec 2026 01:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null.",
-      "since": "2026-12-27T01:15:17.737Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "state": "idle",
+      "task": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed",
+      "since": "2026-12-27T00:18:44.896Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T01:15:17.737Z",
-        "action": "Growth pass 27 Dec 2026 01:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null."
+        "at": "2026-12-27T00:14:33.683Z",
+        "action": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed"
       },
-      "actions": 58
+      "actions": 56
     }
   ],
   "ventureTrail": {
@@ -3059,16 +3059,6 @@
     ],
     "tech-pack": [
       {
-        "at": "2026-12-27T01:15:29.516Z",
-        "agent": "lead-tech-pack",
-        "action": "Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
-      },
-      {
-        "at": "2026-12-27T01:14:52.948Z",
-        "agent": "lead-tech-pack",
-        "action": "Started: Growth pass 01:20 UTC"
-      },
-      {
         "at": "2026-12-27T00:14:49.493Z",
         "agent": "lead-tech-pack",
         "action": "Growth pass 27 Dec 00:15 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
@@ -3743,16 +3733,6 @@
     ],
     "work-order": [
       {
-        "at": "2026-12-27T01:15:17.737Z",
-        "agent": "lead-work-order",
-        "action": "Growth pass 27 Dec 2026 01:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null."
-      },
-      {
-        "at": "2026-12-27T01:14:48.131Z",
-        "agent": "lead-work-order",
-        "action": "Started: Growth pass 01:20 UTC"
-      },
-      {
         "at": "2026-12-27T00:14:33.683Z",
         "agent": "lead-work-order",
         "action": "Growth pass 00:14 UTC 27 Dec: all 8 pages plus sitemap and robots 200, qa-check PASS at 390/820/1440 with 0 product console errors, no fixes needed"
@@ -4381,31 +4361,17 @@
   },
   "log": [
     {
-      "at": "2026-12-27T01:15:29.516Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed.",
-      "ventureId": "tech-pack",
+      "at": "2026-12-27T01:20:41.102Z",
+      "agent": "research",
+      "action": "Screened 7 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026 and Firecrawl search jobs 01a2b515-23b6-718e-b8db-cfe1396cb712, 01a2b515-2768-7691-858b-1ba8fdcfc549, 01a2b515-6a2f-70fd-bfdc-3e6f5b88b3b4), 0 passed, so no DataForSEO volume call was spent, no venture was written and no candidate reached legal. Closest miss, open to buy planning for independent retailers (US): open to buy template page one is weak on both sources (WebSearch about 7 of 10: wps.com how-to, techcommunity.microsoft.com forum x2, parasite template pages live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lbas.lboro.ac.uk, a docs.google.com sheet; Firecrawl 5 of 10: retaildogma.com x2, cashmarginpartners.com listicle, scribd PDF, YouTube) and a paid browser OTB tool costs USD 39.95 a month (Retail Owners Institute SPEEDY forecaster, per cashmarginpartners.com/blog/7-best-open-to-buy-templates; retailowner.com/About-BUYING-PLAN-Forecaster), but open to buy software is vendors on both sources (slimstock, board.com, retalon, davinciretail, management-one, safiosolutions, shopify, quickbooks; about 3 of 10 weak, fails ap-company-7) and free end to end OTB calculators already rank (lowercaseonline.pages.dev/open-to-buy-calculator, cloudbridal.com/tools/open-to-buy-planner, vcalc.com, free no sign-up Fit Small Business sheet fitsmallbusiness.com/open-to-buy-planning/), fails freeGap. Oil change reminder stickers for auto shops (US): page one about 4 to 5 of 10 weak (autoshopowner.com forum, YouTube, facebook answers, bobistheoilguy.com and ford-trucks.com forums), but the software comes bundled with sticker printers (mcauleylabels.com, oilabel.com) and inside shop management systems (Tekmetric, Shopmonkey, ROWriter, Omnique help pages), and the one standalone product publishes no price (myoilsticker.com/pricing redirects to a contact form), fails paid price and freeGap. Vendors or big publishers hold page one, fails ap-company-7: disaster recovery plan template (techtarget.com x7, atlassian, monday, smartsheet, clickup; 2 of 10 weak, educause docx and cohesity PDF), job leveling matrix template (deel x2, clickup x2, lattice x3, paylocity, carta; about 1 of 10 weak), RFP response template (salesforce, hubspot x2, spendflo, secureframe, pipedrive, visme, qwilr, responsive; 1 to 2 of 10 weak). Free tools do the job end to end: home maintenance app (free App Store apps and Upkept on page one, apps.apple.com/app/id588127107, apartmenttherapy.com/upkept-app-home-maintenance-37050053), online memorial website (Ever Loved free memorial sites everloved.com, ForeverMissed free tier forevermissed.com, wix.com guides). Lesson: US template terms with weak page one keep having a free calculator or sheet that closes the gap; the open slot stays empty rather than lower the bars.",
+      "ventureId": null,
       "kind": "done"
     },
     {
-      "at": "2026-12-27T01:15:17.737Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 27 Dec 2026 01:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T01:14:52.948Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: Growth pass 01:20 UTC",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T01:14:48.131Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 01:20 UTC",
-      "ventureId": "work-order",
+      "at": "2026-12-27T01:19:26.930Z",
+      "agent": "research",
+      "action": "Started: Screen 7 fresh niches cheapest check first (ap-company-8, ap-company-7), starting from buyer terms expected above 1,000 a month: open to buy planning (US retail), disaster recovery plan (US SMB IT), job leveling and salary bands (HR), home maintenance tracker (US homeowners), online memorial website (US), RFP template and response (B2B), oil change reminder stickers (US auto shops)",
+      "ventureId": null,
       "kind": "start"
     },
     {
@@ -4939,7 +4905,21 @@
       "action": "Screened 11 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026, Firecrawl search jobs 01a2b400-b996-7097-b90e-1f1d5a50dbe5 UK, 01a2b400-bd7f-7038-a7d3-9a4664ab1f50 India, 01a2b401-57c2-7789-8eaa-cae69befed13 and 01a2b401-5bbf-72ba-a112-770671664fc2 US), 0 passed at page one or the free tool check, so no volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, audio to sheet music: a paid product clears price (Songscription Plus USD 9.99 a month, free plan only 30 seconds a song, songscription.ai/pricing) and WebSearch page one is weak (windowsreport.com listicles x3, musescore.org forum x2, arxiv, a Google Doc, github, npm, App Store), but Firecrawl page one has free tools that do the job end to end: MuScriptor, free and open source, mp3 to MIDI, sheet music PDF and tabs (muscriptor.kyutai.org) and convert.town/audio-to-sheet-music (free in browser, PDF or MusicXML), plus Klangio and Melody Scanner free tries; fails freeGap, and a transcription model is a heavy build. CIS deduction statements (UK): cis calculator page one is 10 of 10 free calculators (hartshaw.co.uk, tradecalcs.co.uk, paycis.co.uk/cis-calculator, invo.digital and others), the statement term is held by gov.uk and vendor help pages (FreeAgent, Sage, BrightPay, Clear Books, Zoho), and PayCIS is free up to 5 subcontractors with statements and HMRC returns (paycis.co.uk/pricing, Standard GBP 19 a month), fails freeGap. UPSC mains answer evaluation (India): page one is small AI evaluators, but SuperKalam gives 3 free AI evaluations a month (superkalam.com/upsc-mains-evaluation) and Prepp 2 free (evaluation.prepp.in), fails freeGap. Used car Buyers Guide (US): the FTC fillable Buyers Guide holds page one (ftc.gov/business-guidance/resources/buyers-guide-fillable-form), free gap closed. Real estate CMA (US): page one is template pages (process.st x6, clickup, template.net, paperform, hubspot, zillow), but comps come from MLS data we cannot get and MLS systems include CMA tools, fails. Startup financial model template: free templates from hubspot.com, smartsheet.com, slidebean.com, fullstack.com.au hold page one, fails. CLRA contract labour registers (India): page one is weak (scribd x2, labour.delhi.gov.in, deskera blog, deccanlawhouse) but calcguru.in gives free Excel registers under the Code on Wages Rules 2026 and keka.com free forms, and it overlaps the failed Factories Act registers screen, fails. Vendor or directory held page one, fails ap-company-7: museum collection management (capterra x2, g2 x3, sourceforge x3, slashdot, getapp, fitgap), club membership dues (wildapricot x4, memberclicks x2, softr, slashdot x2, softwareadvice, getapp, joinit), dog training business software (sourceforge x6, slashdot x3, gingrapp x3, pocketsuite x2, honeybook, propetware), referee assigning software (arbiter, assignr x2, refassist, zebraweb, gotsport, refereeschedule; also youth sports, a children flag). Pattern unchanged: where page one is weak, a free tool already does the job.",
       "ventureId": null,
       "kind": "done"
+    },
+    {
+      "at": "2026-12-26T20:17:24.558Z",
+      "agent": "research",
+      "action": "Started: Screen a fresh batch of 11 niches cheapest check first (ap-company-8): CIS deduction statements (UK), used car Buyers Guide and window sticker maker (US), real estate CMA report (US), museum collection management, audio to sheet music, club membership dues tracker, startup financial model template, CLRA contract labour registers (India), referee assigning software (US), dog training business software (US), UPSC answer evaluation (India)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-26T20:15:53.653Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass: one-tap T-shirt example on the tool's first screen (0 saved PDFs from 157 views)",
+      "ventureId": "tech-pack",
+      "kind": "start"
     }
   ],
-  "logTotal": 1954
+  "logTotal": 1952
 }
