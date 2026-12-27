@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T01:12:26.586Z",
+  "builtAt": "2026-12-27T01:13:29.048Z",
   "report": {
     "date": "2026-12-26",
     "text": "# Morning report, 2026-12-26\n\nBuilt from the company's books at 08:02 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Pods reported: tech-pack added /bill-of-materials/ guide, work-order added /work-order-vs-invoice/ guide, both 200 live, 0 console errors...; Kabir: Business queue checked: nothing due for this session; the WordPress Care Plan offer still waits for the owner at /business; Arya: No new idea staffed on 26 Dec 2026 (2nd pass): Meera screened 15 more niches and none cleared every ideaScreen and ap-company-7 gate...\n- Strategy and Data: Anaya: Demand test counts from D1 site_counts since 23 Dec: tech-pack 136 page views (10 from Google), 0 enquiries; work-order 188 page views (8...; Meera: Screened 15 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, DataForSEO via Firecrawl Alexandria provider...; Meera: Screened 19 fresh niches cheapest check first (ap-company-8; WebSearch page one 26 Dec 2026, Firecrawl search India...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan of the repo: no keys or tokens found; Neel: Live URLs checked: tech-pack, work-order, HQ and HQ business page all return 200; Neel: Platform alert #48 (missed sessions 25 to 26 Dec) cleared by this session working; watchdog check: HQ 200, CI green, products 200, stale...\n- Growth, Sales and Support: Priya: Support checked: no customer messages and no enquiries on tech-pack or work-order; Priya: No customer messages: 0 enquiries stored for either demand test\n- Finance, Legal and People: Nikhil: Ledger checked: no confirmed revenue, Rs 0; no paid spend; Nikhil: Revenue confirmed: Rs 0 (0 payments in the business database, ledger empty). USD to INR 92.9547 recorded for 25 Dec from open.er-api.com\n- Venture leads: Riya on work-order: Added /work-order-vs-invoice/ explainer (work order vs invoice vs purchase order, 4 sources), linked from home FAQ and sitemap; checked...; Mahi on tech-pack: growth pass: added /bill-of-materials/ guide (sourced: Makers Row, Techpacker, NetSuite), linked from home, checklist and sitemap;...; Riya on work-order: Added /how-to-write-a-work-order/ guide (8 sourced steps, worked example), linked from home FAQ, template guide and sitemap; after a...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -74,8 +74,8 @@
     "costUSD": 0,
     "netUSD": 0,
     "fx": {
-      "usdInr": 92.946475,
-      "asOf": "2026-12-26",
+      "usdInr": 92.951312,
+      "asOf": "2026-12-27",
       "source": "https://open.er-api.com/v6/latest/USD"
     },
     "monthlyCapINR": 0
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live check 00:15 UTC: HQ, data.json, tech-pack and work-order all 200; watchdog check clean apart from books awaiting this push",
-      "since": "2026-12-27T00:18:44.653Z",
+      "state": "done",
+      "task": "Lights 01:16 UTC: hq, hq/business, tech-pack and work-order all return 200; watchdog.js all checks passed",
+      "since": "2026-12-27T01:13:28.447Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T00:13:13.164Z",
-        "action": "Live check 00:15 UTC: HQ, data.json, tech-pack and work-order all 200; watchdog check clean apart from books awaiting this push"
+        "at": "2026-12-27T01:13:28.447Z",
+        "action": "Lights 01:16 UTC: hq, hq/business, tech-pack and work-order all return 200; watchdog.js all checks passed"
       },
-      "actions": 157
+      "actions": 158
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 00:16 UTC: no key patterns (ghp_, sk_live, AKIA, private key) in tracked files beyond earlier log text",
-      "since": "2026-12-27T00:18:44.684Z",
+      "state": "done",
+      "task": "Secret scan 01:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
+      "since": "2026-12-27T01:13:28.485Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T00:13:13.191Z",
-        "action": "Secret scan 00:16 UTC: no key patterns (ghp_, sk_live, AKIA, private key) in tracked files beyond earlier log text"
+        "at": "2026-12-27T01:13:28.485Z",
+        "action": "Secret scan 01:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names"
       },
-      "actions": 194
+      "actions": 195
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "Support 00:16 UTC: no owner-chat issue, no customer messages for tech-pack or work-order",
-      "since": "2026-12-27T00:18:44.762Z",
+      "state": "done",
+      "task": "Support 01:16 UTC: no owner-chat issue open, no customer messages in the repo channels; enquiry forms on both tests are read by the growth passes",
+      "since": "2026-12-27T01:13:28.573Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T00:13:13.248Z",
-        "action": "Support 00:16 UTC: no owner-chat issue, no customer messages for tech-pack or work-order"
+        "at": "2026-12-27T01:13:28.573Z",
+        "action": "Support 01:16 UTC: no owner-chat issue open, no customer messages in the repo channels; enquiry forms on both tests are read by the growth passes"
       },
-      "actions": 49
+      "actions": 50
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Books 00:16 UTC: ledger empty, confirmed revenue Rs 0; no paid product live, no rate recorded",
-      "since": "2026-12-27T00:18:44.790Z",
+      "state": "done",
+      "task": "Revenue confirmed Rs 0 (no payment rail, demand tests show no price); USD/INR 92.951312 as of 27 Dec 2026 from open.er-api.com recorded in config",
+      "since": "2026-12-27T01:13:28.526Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T00:13:13.219Z",
-        "action": "Books 00:16 UTC: ledger empty, confirmed revenue Rs 0; no paid product live, no rate recorded"
+        "at": "2026-12-27T01:13:28.526Z",
+        "action": "Revenue confirmed Rs 0 (no payment rail, demand tests show no price); USD/INR 92.951312 as of 27 Dec 2026 from open.er-api.com recorded in config"
       },
-      "actions": 88
+      "actions": 89
     },
     {
       "id": "legal",
@@ -4361,6 +4361,34 @@
   },
   "log": [
     {
+      "at": "2026-12-27T01:13:28.573Z",
+      "agent": "support",
+      "action": "Support 01:16 UTC: no owner-chat issue open, no customer messages in the repo channels; enquiry forms on both tests are read by the growth passes",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T01:13:28.526Z",
+      "agent": "finance",
+      "action": "Revenue confirmed Rs 0 (no payment rail, demand tests show no price); USD/INR 92.951312 as of 27 Dec 2026 from open.er-api.com recorded in config",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T01:13:28.485Z",
+      "agent": "security",
+      "action": "Secret scan 01:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T01:13:28.447Z",
+      "agent": "devops",
+      "action": "Lights 01:16 UTC: hq, hq/business, tech-pack and work-order all return 200; watchdog.js all checks passed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-27T01:12:26.023Z",
       "agent": "ops",
       "action": "Standup 01:15 UTC: health ok, watchdog 01:04 UTC success, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered decision waiting, 160 tests pass; 2 demand tests running (tech-pack Mahi, work-order Riya, end 6 Jan), 0 open ideas, third pod slot empty; Research screens a fresh batch from 1,000+ volume terms this cycle",
@@ -4891,35 +4919,7 @@
       "action": "No enquiries on either demand test (D1 counts 0), nothing to answer",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T20:13:57.275Z",
-      "agent": "finance",
-      "action": "Revenue confirmed so far: Rs 0 (ledger empty, no payments taken; no exchange rate recorded today since nothing to convert)",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T20:13:57.237Z",
-      "agent": "data",
-      "action": "D1 site_counts 23 to 26 Dec at 20:16 UTC: tech-pack 136 home, 157 views, 10 google-referred, 0 enquiries; work-order 181 home, 219 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 18:17",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T20:13:57.200Z",
-      "agent": "security",
-      "action": "Secret scan of tracked files (key, token and private key patterns): none found",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T20:13:57.160Z",
-      "agent": "devops",
-      "action": "Live URLs 200: hq, hq/business, tech-pack, work-order (20:13 UTC); watchdog.js only flags HQ books behind this session's own new lines",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1945
+  "logTotal": 1949
 }
