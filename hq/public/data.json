@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T04:15:47.500Z",
+  "builtAt": "2026-12-27T04:16:24.699Z",
   "report": {
     "date": "2026-12-27",
     "text": "# Morning report, 2026-12-27\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Standup 02:15 UTC: health ok, watchdog 02:04 UTC, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered...; Kabir: Close the day 01:31 UTC: 160 tests pass, validate.js valid, both demand tests live, 7 niches screened 0 passed, business queue empty, Rs...; Kabir: Pods reported 01:30 UTC: tech-pack (Mahi) and work-order (Riya) growth passes clean, all pages 200, qa-check PASS at 390, 820, 1440 px, no...\n- Strategy and Data: Meera: Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via...; Meera: Screened 7 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026 and Firecrawl search jobs...; Anaya: Counts 00:20 UTC: tech-pack D1 site_counts 23 to 26 Dec 158 views (10 from Google), 0 saved PDFs, 0 enquiries; work-order counts not read...\n- Product and Design: Zoya: Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words; Zoya: Passed the design review: Checked live https://tech-pack.anchit-tandon.com after 5f590e7 (print-only rule .pack td .printed overflow-wrap:...; Zoya: Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px...\n- Engineering: Tara: Secret scan 02:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports...; Neel: Live check 02:15 UTC: hq, tech-pack and work-order return 200; watchdog.js finds only the expected stale-books note before this push; Tara: Secret scan 01:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports...\n- Growth, Sales and Support: Priya: Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads; Priya: Support 01:16 UTC: no owner-chat issue open, no customer messages in the repo channels; enquiry forms on both tests are read by the growth...; Priya: Support 00:16 UTC: no owner-chat issue, no customer messages for tech-pack or work-order\n- Finance, Legal and People: Nikhil: Books 02:15 UTC: ledger empty, confirmed revenue Rs 0; fx 92.95 INR per USD as of 27 Dec from open.er-api.com already recorded; Nikhil: Revenue confirmed Rs 0 (no payment rail, demand tests show no price); USD/INR 92.951312 as of 27 Dec 2026 from open.er-api.com recorded in...; Nikhil: Books 00:16 UTC: ledger empty, confirmed revenue Rs 0; no paid product live, no rate recorded\n- Venture leads: Mahi on tech-pack: Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product...; Riya on work-order: Growth pass 27 Dec 2026 02:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes...; Mahi on tech-pack: Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. 27 Dec funnel read (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries, so first use is the weakest step; the home intro now has a one-tap T-shirt example button (4ed2900). Watch whether saved_pdf rises. Growth pass 27 Dec 02:20 UTC: home and all 7 helper pages 200, qa-check.js PASS; D1 site_counts 23 to 26 Dec unchanged at 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. 27 Dec funnel read (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries, so first use is the weakest step; the home intro now has a one-tap T-shirt example button (4ed2900). Watch whether saved_pdf rises. Growth pass 27 Dec 02:20 UTC: home and all 7 helper pages 200, qa-check.js PASS; D1 site_counts 23 to 26 Dec unchanged at 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet. Growth pass 27 Dec 04:15 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts still 158 views 23 to 26 Dec (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet; no code change. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2026-12-27T02:14:51.311Z",
+      "updatedAt": "2026-12-27T04:14:42.112Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -1380,10 +1380,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 03:15 UTC: home, all 7 helper pages, privacy, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Latest real counts are from the data agent log (D1 site_counts, 23 to 26 Dec at 22:15 UTC): 182 home views, 220 views in all, 8 Google-referred, 5 signed, 0 enquiries, including our own QA checks. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 04:15 UTC: home, all 7 helper pages, privacy, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Latest real counts are still from the data agent log (D1 site_counts, 23 to 26 Dec at 22:15 UTC): 182 home views, 220 views in all, 8 Google-referred, 5 signed, 0 enquiries, including our own QA checks. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2026-12-27T03:14:30.874Z",
+      "updatedAt": "2026-12-27T04:14:32.403Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2032,15 +2032,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
       "state": "idle",
-      "task": "Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed.",
-      "since": "2026-12-27T02:19:59.760Z",
+      "task": "Growth pass: home, privacy and 7 helper pages 200, qa-check PASS at 390/820/1440 px with 0 product errors; D1 counts unchanged at 158 views 23 to 26 Dec, 0 saved PDFs, 0 enquiries; no code change",
+      "since": "2026-12-27T04:14:46.385Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T02:14:51.339Z",
-        "action": "Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
+        "at": "2026-12-27T04:14:46.335Z",
+        "action": "Growth pass: home, privacy and 7 helper pages 200, qa-check PASS at 390/820/1440 px with 0 product errors; D1 counts unchanged at 158 views 23 to 26 Dec, 0 saved PDFs, 0 enquiries; no code change"
       },
-      "actions": 55
+      "actions": 57
     },
     {
       "id": "lead-work-order",
@@ -2052,15 +2052,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
       "state": "idle",
-      "task": "Growth pass 03:15 UTC: all 9 sitemap pages plus robots, sitemap and assets return 200; qa-check PASS at 390, 820, 1440 px with 0 product console errors. No code changed. Data log (D1, to 26 Dec 22:15 UTC): 182 home views, 220 in all, 8 from Google, 5 signed, 0 enquiries of the 20 needed by 6 Jan.",
-      "since": "2026-12-27T03:19:11.085Z",
+      "task": "Growth pass 04:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all return 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors; no code change; newest real counts still the data agent D1 read of 26 Dec 22:15 UTC (182 home views, 220 views, 8 Google-referred, 5 signed, 0 enquiries), no newer read",
+      "since": "2026-12-27T04:14:32.482Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T03:14:35.242Z",
-        "action": "Growth pass 03:15 UTC: all 9 sitemap pages plus robots, sitemap and assets return 200; qa-check PASS at 390, 820, 1440 px with 0 product console errors. No code changed. Data log (D1, to 26 Dec 22:15 UTC): 182 home views, 220 in all, 8 from Google, 5 signed, 0 enquiries of the 20 needed by 6 Jan."
+        "at": "2026-12-27T04:14:32.433Z",
+        "action": "Growth pass 04:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all return 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors; no code change; newest real counts still the data agent D1 read of 26 Dec 22:15 UTC (182 home views, 220 views, 8 Google-referred, 5 signed, 0 enquiries), no newer read"
       },
-      "actions": 62
+      "actions": 64
     }
   ],
   "ventureTrail": {
@@ -3059,6 +3059,16 @@
     ],
     "tech-pack": [
       {
+        "at": "2026-12-27T04:14:46.335Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass: home, privacy and 7 helper pages 200, qa-check PASS at 390/820/1440 px with 0 product errors; D1 counts unchanged at 158 views 23 to 26 Dec, 0 saved PDFs, 0 enquiries; no code change"
+      },
+      {
+        "at": "2026-12-27T04:13:57.279Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass 04:15 UTC"
+      },
+      {
         "at": "2026-12-27T02:14:51.339Z",
         "agent": "lead-tech-pack",
         "action": "Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
@@ -3753,6 +3763,16 @@
     ],
     "work-order": [
       {
+        "at": "2026-12-27T04:14:32.433Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 04:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all return 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors; no code change; newest real counts still the data agent D1 read of 26 Dec 22:15 UTC (182 home views, 220 views, 8 Google-referred, 5 signed, 0 enquiries), no newer read"
+      },
+      {
+        "at": "2026-12-27T04:13:59.471Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass 04:15 UTC"
+      },
+      {
         "at": "2026-12-27T03:14:35.242Z",
         "agent": "lead-work-order",
         "action": "Growth pass 03:15 UTC: all 9 sitemap pages plus robots, sitemap and assets return 200; qa-check PASS at 390, 820, 1440 px with 0 product console errors. No code changed. Data log (D1, to 26 Dec 22:15 UTC): 182 home views, 220 in all, 8 from Google, 5 signed, 0 enquiries of the 20 needed by 6 Jan."
@@ -4425,6 +4445,34 @@
       "kind": "start"
     },
     {
+      "at": "2026-12-27T04:14:46.335Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass: home, privacy and 7 helper pages 200, qa-check PASS at 390/820/1440 px with 0 product errors; D1 counts unchanged at 158 views 23 to 26 Dec, 0 saved PDFs, 0 enquiries; no code change",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T04:14:32.433Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 04:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all return 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors; no code change; newest real counts still the data agent D1 read of 26 Dec 22:15 UTC (182 home views, 220 views, 8 Google-referred, 5 signed, 0 enquiries), no newer read",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T04:13:59.471Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass 04:15 UTC",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
+    {
+      "at": "2026-12-27T04:13:57.279Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass 04:15 UTC",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2026-12-27T04:12:56.981Z",
       "agent": "ops",
       "action": "Standup 04:13 UTC: lights on, business queue empty (D1 claim returned no row), Rs 0, pods unchanged (tech-pack, work-order in demand test)",
@@ -4941,35 +4989,7 @@
       "action": "Started: Kill rules and staffing 23:18 UTC",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-26T23:13:32.346Z",
-      "agent": "ops",
-      "action": "Business queue 23:17 UTC: D1 virtual-company-business reached, claim returned no due task",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T23:13:32.298Z",
-      "agent": "finance",
-      "action": "Books 23:17 UTC: confirmed revenue Rs 0 (ledger has no entries); Razorpay connector refused sign-in this run, so no payment cross-check; no USD rate recorded as nothing to convert",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T23:13:02.077Z",
-      "agent": "security",
-      "action": "Secret scan 23:16 UTC at 34599ef: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T23:12:54.175Z",
-      "agent": "devops",
-      "action": "Live check 23:15 UTC: tech-pack, work-order and HQ all return 200",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 1992
+  "logTotal": 1996
 }
