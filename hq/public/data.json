@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T02:20:10.829Z",
+  "builtAt": "2026-12-27T02:20:22.897Z",
   "report": {
     "date": "2026-12-27",
     "text": "# Morning report, 2026-12-27\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Standup 02:15 UTC: health ok, watchdog 02:04 UTC, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered...; Kabir: Close the day 01:31 UTC: 160 tests pass, validate.js valid, both demand tests live, 7 niches screened 0 passed, business queue empty, Rs...; Kabir: Pods reported 01:30 UTC: tech-pack (Mahi) and work-order (Riya) growth passes clean, all pages 200, qa-check PASS at 390, 820, 1440 px, no...\n- Strategy and Data: Meera: Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via...; Meera: Screened 7 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026 and Firecrawl search jobs...; Anaya: Counts 00:20 UTC: tech-pack D1 site_counts 23 to 26 Dec 158 views (10 from Google), 0 saved PDFs, 0 enquiries; work-order counts not read...\n- Product and Design: Zoya: Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words; Zoya: Passed the design review: Checked live https://tech-pack.anchit-tandon.com after 5f590e7 (print-only rule .pack td .printed overflow-wrap:...; Zoya: Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px...\n- Engineering: Tara: Secret scan 02:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports...; Neel: Live check 02:15 UTC: hq, tech-pack and work-order return 200; watchdog.js finds only the expected stale-books note before this push; Tara: Secret scan 01:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports...\n- Growth, Sales and Support: Priya: Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads; Priya: Support 01:16 UTC: no owner-chat issue open, no customer messages in the repo channels; enquiry forms on both tests are read by the growth...; Priya: Support 00:16 UTC: no owner-chat issue, no customer messages for tech-pack or work-order\n- Finance, Legal and People: Nikhil: Books 02:15 UTC: ledger empty, confirmed revenue Rs 0; fx 92.95 INR per USD as of 27 Dec from open.er-api.com already recorded; Nikhil: Revenue confirmed Rs 0 (no payment rail, demand tests show no price); USD/INR 92.951312 as of 27 Dec 2026 from open.er-api.com recorded in...; Nikhil: Books 00:16 UTC: ledger empty, confirmed revenue Rs 0; no paid product live, no rate recorded\n- Venture leads: Mahi on tech-pack: Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product...; Riya on work-order: Growth pass 27 Dec 2026 02:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes...; Mahi on tech-pack: Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1708,15 +1708,15 @@
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
       "state": "idle",
-      "task": "CEO 01:18 UTC: no answered decision waiting, no owner reject comments; kill rules: tech-pack and work-order tests run to 6 Jan, nothing past a window; 0 open ideas so Research screens a fresh batch starting from buyer terms already above 1,000 searches a month; third pod slot stays empty until an idea clears the screen",
-      "since": "2026-12-27T01:22:29.435Z",
+      "task": "Pods 02:25 UTC: no kill rule met (both demand tests end 6 Jan), no answered decision waiting, no owner reject comments; Meera screened 9 niches, 0 passed (closest volleyball rotation sheet, failed on free apps and no Rs 500 paid product), so the third pod slot stays empty rather than staffing an idea that fails the screen",
+      "since": "2026-12-27T02:19:59.026Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T01:13:54.896Z",
-        "action": "CEO 01:18 UTC: no answered decision waiting, no owner reject comments; kill rules: tech-pack and work-order tests run to 6 Jan, nothing past a window; 0 open ideas so Research screens a fresh batch starting from buyer terms already above 1,000 searches a month; third pod slot stays empty until an idea clears the screen"
+        "at": "2026-12-27T02:19:53.283Z",
+        "action": "Pods 02:25 UTC: no kill rule met (both demand tests end 6 Jan), no answered decision waiting, no owner reject comments; Meera screened 9 niches, 0 passed (closest volleyball rotation sheet, failed on free apps and no Rs 500 paid product), so the third pod slot stays empty rather than staffing an idea that fails the screen"
       },
-      "actions": 259
+      "actions": 260
     },
     {
       "id": "ops",
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 02:15 UTC: health ok, watchdog 02:04 UTC, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered decision waiting, 160 tests pass; 2 demand tests running (tech-pack Mahi, work-order Riya, end 6 Jan), 0 open ideas, third pod slot empty; Research screens a fresh batch this cycle",
-      "since": "2026-12-27T02:13:18.587Z",
+      "state": "idle",
+      "task": "Close the day 02:30 UTC: checks pass, both demand tests live, 9 niches screened 0 passed, business queue empty, Rs 0, agents idle",
+      "since": "2026-12-27T02:19:59.070Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T02:13:18.587Z",
-        "action": "Standup 02:15 UTC: health ok, watchdog 02:04 UTC, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered decision waiting, 160 tests pass; 2 demand tests running (tech-pack Mahi, work-order Riya, end 6 Jan), 0 open ideas, third pod slot empty; Research screens a fresh batch this cycle"
+        "at": "2026-12-27T02:19:58.987Z",
+        "action": "Close the day 02:30 UTC: checks pass, both demand tests live, 9 niches screened 0 passed, business queue empty, Rs 0, agents idle"
       },
-      "actions": 445
+      "actions": 448
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via Firecrawl Alexandria provider request 18d9aca1-8b49-44e4-8fe3-d62b5b2b39da, US, 14 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, volleyball rotation sheet (US coaches): volume clears (volleyball rotation sheet 1,300 a month, peaks 2,900 in August; volleyball rotation app 260) and page one is 10 of 10 weak (wordlayouts.com, tes.com PDFs x2, secondslide.io, parasite template pages on live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lx.iriss.org.uk, lbas.lboro.ac.uk, my-test.valpo.edu, dochub), but free apps and tools already do the rotation end to end (Rotaboard apps.apple.com/app/id6830718951, Volleyball Rotations apps.apple.com/us/app/id1440107449, taskade.com/app/volleyball-rotation-c5ob58pqs4ztj2rd, github.com/mlamchamkee/volleylineup), no paid product at Rs 500 a month was found, and much of the audience is youth teams, fails freeGap and price. Stained glass pattern software: page one is mostly thin listicles (windowsreport.com, mspoweruser.com, fixthephoto.com, wifitalents.com, gitnux.org, zipdo.co) and Glass Eye 2000 is paid (delphiglass.com/books-patterns-dvds/dvds-software/glass-eye-2000-software), but free generators exist (magichour.ai/tools/ai-stained-glass-pattern-generator, aaglassstudio.com free pattern resizer) and volume fails (stained glass pattern maker 140, design software 110, pattern generator 110, glass eye 2000 210, pattern software 30). Fire risk assessment (UK): template page one is about 7 of 10 council PDFs and Word files (gloucestershire.gov.uk, london-fire.gov.uk docx, southampton.gov.uk, surreycc.gov.uk, cotswold.gov.uk, northantsfire.gov.uk) plus SafetyCulture x3, but SafetyCulture does it end to end free for teams up to 10 (safetyculture.com/app/fire-risk-assessment-software), fire risk assessment software page one is vendors (FlowForma, Capterra FireCheckr, PlanRadar, G-Cloud listings), and it is a life safety document, fails freeGap and page one. Nanny payroll (US): page one is ADP, Gusto, Care.com HomePay, SurePayroll, GTM, FreshBooks and FitSmallBusiness lists, 0 to 1 weak, volume nanny payroll service 210, nanny tax calculator 480, fails. Making Tax Digital for landlords (UK): QuickBooks, Sage, gov.uk x3, ANNA, Landlord Studio, NRLA, and gov.uk lists free compatible software (gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-income-tax), fails page one and freeGap. Party wall notice (UK): Rocket Lawyer makes the notice free (rocketlawyer.com/gb/en/documents/party-wall-notice), gov.uk publishes example letters, plus legal document risk, fails. Model release form app: page one is mature App Store apps (Easy Release apps.apple.com/us/app/id360835268, SnapSign, Snap & Release) and Jotform free model release app template (jotform.com/app-templates/model-release-app), volume model release app 30, form app 10, fails. Theatre light plot software: Vectorworks, Wikipedia and university pages hold page one, light plot software 70, fails. Artwork inventory for artists: skipped, already logged at art inventory software 140 a month.",
-      "since": "2026-12-27T02:18:49.021Z",
+      "since": "2026-12-27T02:19:59.108Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1766,7 +1766,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "Counts 00:20 UTC: tech-pack D1 site_counts 23 to 26 Dec 158 views (10 from Google), 0 saved PDFs, 0 enquiries; work-order counts not read this pass (null)",
-      "since": "2026-12-27T00:18:44.492Z",
+      "since": "2026-12-27T02:19:59.151Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-27T00:18:44.519Z",
+      "since": "2026-12-27T02:19:59.200Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-27T00:18:44.545Z",
+      "since": "2026-12-27T02:19:59.251Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1823,7 +1823,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "since": "2026-12-27T00:18:44.571Z",
+      "since": "2026-12-27T02:19:59.300Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1842,7 +1842,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "since": "2026-12-27T00:18:44.598Z",
+      "since": "2026-12-27T02:19:59.340Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1861,7 +1861,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors",
-      "since": "2026-12-27T00:18:44.626Z",
+      "since": "2026-12-27T02:19:59.375Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live check 02:15 UTC: hq, tech-pack and work-order return 200; watchdog.js finds only the expected stale-books note before this push",
-      "since": "2026-12-27T02:13:18.631Z",
+      "since": "2026-12-27T02:19:59.412Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 02:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
-      "since": "2026-12-27T02:13:18.668Z",
+      "since": "2026-12-27T02:19:59.451Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-27T00:18:44.709Z",
+      "since": "2026-12-27T02:19:59.495Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-27T00:18:44.737Z",
+      "since": "2026-12-27T02:19:59.540Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads",
-      "since": "2026-12-27T02:13:18.756Z",
+      "since": "2026-12-27T02:19:59.581Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Books 02:15 UTC: ledger empty, confirmed revenue Rs 0; fx 92.95 INR per USD as of 27 Dec from open.er-api.com already recorded",
-      "since": "2026-12-27T02:13:18.714Z",
+      "since": "2026-12-27T02:19:59.626Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1994,7 +1994,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "since": "2026-12-27T00:18:44.816Z",
+      "since": "2026-12-27T02:19:59.668Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-27T00:18:44.842Z",
+      "since": "2026-12-27T02:19:59.713Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed.",
-      "since": "2026-12-27T02:14:51.339Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2026-12-27T02:19:59.760Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-27T02:14:51.339Z",
         "action": "Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed."
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 27 Dec 2026 02:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null.",
-      "since": "2026-12-27T02:14:36.339Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2026-12-27T02:19:59.808Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2026-12-27T02:14:36.339Z",
         "action": "Growth pass 27 Dec 2026 02:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null."
@@ -4401,6 +4401,34 @@
   },
   "log": [
     {
+      "at": "2026-12-27T02:19:58.987Z",
+      "agent": "ops",
+      "action": "Close the day 02:30 UTC: checks pass, both demand tests live, 9 niches screened 0 passed, business queue empty, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T02:19:53.329Z",
+      "agent": "ops",
+      "action": "Pods reported 02:25 UTC: tech-pack (Mahi) and work-order (Riya) growth passes clean, all pages 200, qa-check PASS at 390, 820, 1440 px, no code changed; tech-pack site_counts 158 views 23 to 26 Dec, 10 from Google, 0 enquiries; research 9 niches 0 passed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T02:19:53.283Z",
+      "agent": "ceo",
+      "action": "Pods 02:25 UTC: no kill rule met (both demand tests end 6 Jan), no answered decision waiting, no owner reject comments; Meera screened 9 niches, 0 passed (closest volleyball rotation sheet, failed on free apps and no Rs 500 paid product), so the third pod slot stays empty rather than staffing an idea that fails the screen",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2026-12-27T02:19:53.228Z",
+      "agent": "ops",
+      "action": "Business queue 02:25 UTC: D1 virtual-company-business reached, claim returned no due task",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-27T02:18:49.021Z",
       "agent": "research",
       "action": "Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via Firecrawl Alexandria provider request 18d9aca1-8b49-44e4-8fe3-d62b5b2b39da, US, 14 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, volleyball rotation sheet (US coaches): volume clears (volleyball rotation sheet 1,300 a month, peaks 2,900 in August; volleyball rotation app 260) and page one is 10 of 10 weak (wordlayouts.com, tes.com PDFs x2, secondslide.io, parasite template pages on live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lx.iriss.org.uk, lbas.lboro.ac.uk, my-test.valpo.edu, dochub), but free apps and tools already do the rotation end to end (Rotaboard apps.apple.com/app/id6830718951, Volleyball Rotations apps.apple.com/us/app/id1440107449, taskade.com/app/volleyball-rotation-c5ob58pqs4ztj2rd, github.com/mlamchamkee/volleylineup), no paid product at Rs 500 a month was found, and much of the audience is youth teams, fails freeGap and price. Stained glass pattern software: page one is mostly thin listicles (windowsreport.com, mspoweruser.com, fixthephoto.com, wifitalents.com, gitnux.org, zipdo.co) and Glass Eye 2000 is paid (delphiglass.com/books-patterns-dvds/dvds-software/glass-eye-2000-software), but free generators exist (magichour.ai/tools/ai-stained-glass-pattern-generator, aaglassstudio.com free pattern resizer) and volume fails (stained glass pattern maker 140, design software 110, pattern generator 110, glass eye 2000 210, pattern software 30). Fire risk assessment (UK): template page one is about 7 of 10 council PDFs and Word files (gloucestershire.gov.uk, london-fire.gov.uk docx, southampton.gov.uk, surreycc.gov.uk, cotswold.gov.uk, northantsfire.gov.uk) plus SafetyCulture x3, but SafetyCulture does it end to end free for teams up to 10 (safetyculture.com/app/fire-risk-assessment-software), fire risk assessment software page one is vendors (FlowForma, Capterra FireCheckr, PlanRadar, G-Cloud listings), and it is a life safety document, fails freeGap and page one. Nanny payroll (US): page one is ADP, Gusto, Care.com HomePay, SurePayroll, GTM, FreshBooks and FitSmallBusiness lists, 0 to 1 weak, volume nanny payroll service 210, nanny tax calculator 480, fails. Making Tax Digital for landlords (UK): QuickBooks, Sage, gov.uk x3, ANNA, Landlord Studio, NRLA, and gov.uk lists free compatible software (gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-income-tax), fails page one and freeGap. Party wall notice (UK): Rocket Lawyer makes the notice free (rocketlawyer.com/gb/en/documents/party-wall-notice), gov.uk publishes example letters, plus legal document risk, fails. Model release form app: page one is mature App Store apps (Easy Release apps.apple.com/us/app/id360835268, SnapSign, Snap & Release) and Jotform free model release app template (jotform.com/app-templates/model-release-app), volume model release app 30, form app 10, fails. Theatre light plot software: Vectorworks, Wikipedia and university pages hold page one, light plot software 70, fails. Artwork inventory for artists: skipped, already logged at art inventory software 140 a month.",
@@ -4931,35 +4959,7 @@
       "action": "D1 site_counts 23 to 26 Dec at 22:15 UTC: tech-pack 137 home, 158 views, 10 google-referred, 0 enquiries; work-order 182 home, 220 views, 8 google-referred, 5 signed, 0 enquiries (includes our QA checks); plausible, +1 home each since 20:16, no negatives",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T22:13:45.453Z",
-      "agent": "security",
-      "action": "Secret scan 22:14 UTC: no keys, tokens or private keys in the tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T22:13:45.421Z",
-      "agent": "devops",
-      "action": "Live checks 22:13 UTC: tech-pack, work-order and HQ all return 200",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T22:12:25.918Z",
-      "agent": "ops",
-      "action": "Standup 22:12 UTC: platform ok, 0 platform alerts, watchdog ran 22:04, 160 tests pass. Two demand tests live (tech-pack, work-order, end 6 Jan). No approvals to carry out. Today: live checks, growth passes on both tests, CEO screen, business queue",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-26T22:12:25.886Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 22:12 UTC",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1971
+  "logTotal": 1975
 }
