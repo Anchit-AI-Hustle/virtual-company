@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T04:16:55.108Z",
+  "builtAt": "2026-12-27T04:18:20.428Z",
   "report": {
     "date": "2026-12-27",
     "text": "# Morning report, 2026-12-27\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Standup 02:15 UTC: health ok, watchdog 02:04 UTC, no platform-alert, no owner-chat issue, no owner comments on decided issues, no answered...; Kabir: Close the day 01:31 UTC: 160 tests pass, validate.js valid, both demand tests live, 7 niches screened 0 passed, business queue empty, Rs...; Kabir: Pods reported 01:30 UTC: tech-pack (Mahi) and work-order (Riya) growth passes clean, all pages 200, qa-check PASS at 390, 820, 1440 px, no...\n- Strategy and Data: Meera: Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via...; Meera: Screened 7 fresh niches cheapest check first (ap-company-8; WebSearch page one 27 Dec 2026 and Firecrawl search jobs...; Anaya: Counts 00:20 UTC: tech-pack D1 site_counts 23 to 26 Dec 158 views (10 from Google), 0 saved PDFs, 0 enquiries; work-order counts not read...\n- Product and Design: Zoya: Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words; Zoya: Passed the design review: Checked live https://tech-pack.anchit-tandon.com after 5f590e7 (print-only rule .pack td .printed overflow-wrap:...; Zoya: Passed the design review: Live home at 390, 820, 1440, example picker after choosing Hoodie and pressing Enter on the button: button 48px...\n- Engineering: Tara: Secret scan 02:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports...; Neel: Live check 02:15 UTC: hq, tech-pack and work-order return 200; watchdog.js finds only the expected stale-books note before this push; Tara: Secret scan 01:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports...\n- Growth, Sales and Support: Priya: Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads; Priya: Support 01:16 UTC: no owner-chat issue open, no customer messages in the repo channels; enquiry forms on both tests are read by the growth...; Priya: Support 00:16 UTC: no owner-chat issue, no customer messages for tech-pack or work-order\n- Finance, Legal and People: Nikhil: Books 02:15 UTC: ledger empty, confirmed revenue Rs 0; fx 92.95 INR per USD as of 27 Dec from open.er-api.com already recorded; Nikhil: Revenue confirmed Rs 0 (no payment rail, demand tests show no price); USD/INR 92.951312 as of 27 Dec 2026 from open.er-api.com recorded in...; Nikhil: Books 00:16 UTC: ledger empty, confirmed revenue Rs 0; no paid product live, no rate recorded\n- Venture leads: Mahi on tech-pack: Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product...; Riya on work-order: Growth pass 27 Dec 2026 02:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes...; Mahi on tech-pack: Growth pass 27 Dec 01:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product...\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1727,15 +1727,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 04:13 UTC: lights on, business queue empty (D1 claim returned no row), Rs 0, pods unchanged (tech-pack, work-order in demand test)",
-      "since": "2026-12-27T04:12:56.981Z",
+      "task": "Pods 04:15 UTC: tech-pack and work-order growth passes clean (all pages 200, qa-check PASS); research screened 8 fresh niches, 0 passed; parallel worktrees shared main and reverted each other, restored by 453eaf5; RUNBOOK step 3 now tells pods to work detached, never on main",
+      "since": "2026-12-27T04:18:11.235Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T04:12:56.981Z",
-        "action": "Standup 04:13 UTC: lights on, business queue empty (D1 claim returned no row), Rs 0, pods unchanged (tech-pack, work-order in demand test)"
+        "at": "2026-12-27T04:18:11.235Z",
+        "action": "Pods 04:15 UTC: tech-pack and work-order growth passes clean (all pages 200, qa-check PASS); research screened 8 fresh niches, 0 passed; parallel worktrees shared main and reverted each other, restored by 453eaf5; RUNBOOK step 3 now tells pods to work detached, never on main"
       },
-      "actions": 452
+      "actions": 453
     },
     {
       "id": "research",
@@ -4431,6 +4431,13 @@
   },
   "log": [
     {
+      "at": "2026-12-27T04:18:11.235Z",
+      "agent": "ops",
+      "action": "Pods 04:15 UTC: tech-pack and work-order growth passes clean (all pages 200, qa-check PASS); research screened 8 fresh niches, 0 passed; parallel worktrees shared main and reverted each other, restored by 453eaf5; RUNBOOK step 3 now tells pods to work detached, never on main",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2026-12-27T04:15:32.383Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch page one 27 Dec 2026), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Hotel rooming list template (event and group travel planners): page one is hotel PMS help pages (docs.oracle.com x4, mews.com x3, myfrontdesk.cloudbeds.com, help.rguest.com) and free templates (roommaster.com/template/rooming-list-template, smartorder.ai), about 2 of 10 weak, fails ap-company-7 and freeGap. Wire harness drawing software: vendors siemens.com x5, altium.com x4, zuken.com, te.com, rapidharness.com, about 2 of 10 weak (guideflow.com blog, hpacademy.com, a parasite page lx.iriss.org.uk), fails. Etsy SEO keyword tool: sourceforge.net x4, Chrome extensions, influencermarketinghub.com and printify.com lists, and eRank has a free plan that does keyword research end to end (help.erank.com/blog/etsy-marketplace-insights-tool/), fails freeGap. Vehicle wrap pricing calculator: page one is free end to end calculators (paperform.co template, raccoon.co.uk/resources/vehicle-wrap-pricing-calculator, calculators.sg, totalcalchub.com, vehicle-wrap-calculator.pages.dev) and mostly consumer cost intent (kbb.com), fails freeGap. Janitorial bidding calculator: free calculators connecteam.com/free-tools/janitorial-bidding-calculator, janitorialmanager.com commercial cleaning calculator, sweptworks.com cleaning job costing calculator beside Jobber, Housecall Pro, Service Autopilot, fails freeGap and ap-company-7. Engineering change order template: clickup.com x2, typeform.com x2, docs.oracle.com x5, learn.microsoft.com, surveysparrow.com, 0 to 1 of 10 weak, fails. Schedule of values template (construction): clickup.com, projectmanager.com, procore.com, docs.oracle.com x3, servicetitan.com and levelset.com free templates beside template.net x2 thin pages, about 2 of 10 weak, fails ap-company-7 and freeGap. BOM software for small manufacturers: mrpeasy.com x2, capterra.com, getapp.com x5, sourceforge.net x2, slashdot.org x2, craftybase.com, 0 of 10 weak, fails. Lesson: niches with a weak page one keep turning out to have a free calculator or template that already does the job; the open pod stays empty rather than lower the bars.",
@@ -4982,14 +4989,7 @@
       "action": "No kills: tech-pack and work-order demand tests run to 6 Jan, judged at endsOn per surviveIf; no answered decision waiting, no owner reject comments; 0 open ideas pass the screen, so the third pod slot stays empty and Research screens a fresh batch this cycle",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-26T23:13:32.398Z",
-      "agent": "ceo",
-      "action": "Started: Kill rules and staffing 23:18 UTC",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 1996
+  "logTotal": 1997
 }

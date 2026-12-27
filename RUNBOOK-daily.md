@@ -49,7 +49,12 @@ each with `isolation: "worktree"` so each has its own copy of the repo. Give eac
 > exactly. For reviews, launch separate subagents, one at a time, for `product` (spec), then
 > `engineer`, `qa`, `design`, `security` and `legal` (build), none of which have seen your work. Releases follow agents/devops.md. Report
 > through act.js, publish with `bash scripts/push.sh` after each finished stage, and end
-> with a three-line report.
+> with a three-line report. In your worktree, work on its own branch or detached at the latest
+> main (`git fetch origin main && git checkout --detach origin/main`); never check out `main`
+> itself, because every worktree shares that branch and a commit in one moves the others.
+
+Never tell a pod to run `git checkout -B main` in a worktree: on 27 Dec 2026 that let parallel
+sessions commit each other's stale files and revert brain entries (fixed by hand in 453eaf5).
 
 While the pods run, the Chief of Staff keeps the shared departments going (step 1 work that
 is left, `growth` and `sales` on live products). When every pod has reported, pull `main`.
