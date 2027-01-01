@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T21:22:13.881Z",
+  "builtAt": "2027-01-01T22:13:37.668Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 21:47 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each), 8 niches screened 0 passed, Rs 0, agents idle",
-      "since": "2027-01-01T21:19:40.736Z",
+      "state": "done",
+      "task": "Standup 22:18 UTC: health ok, lights on, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue, no new owner comments on decided issues, no answered decision waiting, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open",
+      "since": "2027-01-01T22:13:27.780Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T21:19:40.404Z",
-        "action": "Close the day 21:47 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each), 8 niches screened 0 passed, Rs 0, agents idle"
+        "at": "2027-01-01T22:13:27.780Z",
+        "action": "Standup 22:18 UTC: health ok, lights on, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue, no new owner comments on decided issues, no answered decision waiting, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open"
       },
-      "actions": 470
+      "actions": 472
     },
     {
       "id": "research",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Lights on 21:15 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, apex); watchdog ran 21:06 UTC success; cycle-missed alert clears with this session's work",
-      "since": "2027-01-01T21:19:40.561Z",
+      "state": "done",
+      "task": "Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no platform-alert issue",
+      "since": "2027-01-01T22:13:27.739Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T21:14:20.373Z",
-        "action": "Lights on 21:15 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, apex); watchdog ran 21:06 UTC success; cycle-missed alert clears with this session's work"
+        "at": "2027-01-01T22:13:27.739Z",
+        "action": "Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no platform-alert issue"
       },
-      "actions": 167
+      "actions": 168
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 21:16 UTC: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
-      "since": "2027-01-01T21:19:40.823Z",
+      "state": "done",
+      "task": "Secret scan 22:17 UTC: 0 real key or token matches in tracked files (only log text naming the patterns)",
+      "since": "2027-01-01T22:13:27.695Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T21:14:20.420Z",
-        "action": "Secret scan 21:16 UTC: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files"
+        "at": "2027-01-01T22:13:27.695Z",
+        "action": "Secret scan 22:17 UTC: 0 real key or token matches in tracked files (only log text naming the patterns)"
       },
-      "actions": 203
+      "actions": 204
     },
     {
       "id": "growth",
@@ -4511,6 +4511,34 @@
   },
   "log": [
     {
+      "at": "2027-01-01T22:13:27.780Z",
+      "agent": "ops",
+      "action": "Standup 22:18 UTC: health ok, lights on, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue, no new owner comments on decided issues, no answered decision waiting, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T22:13:27.739Z",
+      "agent": "devops",
+      "action": "Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no platform-alert issue",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T22:13:27.695Z",
+      "agent": "security",
+      "action": "Secret scan 22:17 UTC: 0 real key or token matches in tracked files (only log text naming the patterns)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T22:12:44.503Z",
+      "agent": "ops",
+      "action": "Started: Standup 22:15 UTC: open the office, health, lights",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-01T21:19:40.404Z",
       "agent": "ops",
       "action": "Close the day 21:47 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each), 8 niches screened 0 passed, Rs 0, agents idle",
@@ -5041,35 +5069,7 @@
       "action": "Started: Morning standup 04:12 UTC",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-27T03:16:33.839Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, Firecrawl search UK jobs 01a2b57f-7248-70fe-8ef3-76f38da4ff31 and 01a2b57f-75c1-7152-aa06-77cc01b655bc), 0 passed page one or the free tool check, so no paid price or DataForSEO volume lookups were spent, no venture was written and no candidate reached legal. Court bundle software (UK): WebSearch court bundle template is about 4 of 10 weak (G-Cloud service PDF, payhip.com, fiverr.com, etsy.com, sites.google.com, skool.com, beside judiciary.uk x2, ulster.ac.uk, resolution.org.uk, supremecourt.uk) and court bundle software about 3 of 10 (issuu, linkedin x2 beside bundledocs.com, opus2.com, zylpha.com, legalfutures.co.uk, slashdot, canon.co.uk); Firecrawl UK shows vendors bundledocs.com, zylpha.com, hyperlaw.co.uk, trialview.com, lawsyst.co.uk and a free end to end bundle maker buntool.co.uk at position 4 (reported by lawgazette.co.uk/news/city-solicitor-builds-free-tool-for-speedy-court-bundles/5126510.article), fails freeGap and ap-company-7. Property inventory report (UK lettings): Firecrawl UK property inventory app is 0 to 1 of 10 weak (reports2go.co.uk free app, inventorybase.co.uk, inventoryhive.co.uk, thepropertyai.co.uk, smarterinventories.com, letcompliance.com, nrla.org.uk) and WebSearch inventory report template landlord carries free templates and a free maker (rocketlawyer.com/gb/en/documents/inventory, simplybusiness.co.uk, landlordstudio.com/uk/resources/landlord-inventory-template), fails ap-company-7 and freeGap. Permit to work software: DNV, Wolters Kluwer Enablon, SafetyCulture, G2, Capterra, SourceForge, EcoOnline, Intelex, Sphera, 0 to 1 of 10 weak, fails. NDIS provider invoicing (AU): ndis invoice template page one has parasite pages (certtest.bart.gov x2, capig.goto.com) but free vendor templates and a free generator do it end to end (carevo.com.au/blog/ndis-invoice-template-free-download-guide, leapin.com.au/for-providers/provider-invoice-template/, shiftcare.com/go/free-invoice-template-download, reckon.com/au/small-business-resources/ndis-invoice-template/), and disability support is a sensitive category, fails freeGap. MOT reminders for garages (UK): page one is DVSA blogs and toolkit PDFs, apps and motmanager.co.uk (about 5 of 10 weak), but the free gov.uk service already sends MOT reminders to every motorist (gov.uk/mot-reminder) and garage reminders come inside garage systems (motmanager.co.uk/features/, softwareadvice.co.uk Garage Reminders), fails freeGap. Tachograph analysis (UK): Descartes x2, Eurowag x2, Webfleet x2, Wialon, FleetGO, TachoMaster, 1 to 2 of 10 weak, and it needs card reader hardware, fails. Lone worker app: OK Alone, LoneAlert, Peoplesafe, SoloProtect, AlertMedia, SafetyCulture, Connecteam, 0 of 10 weak, fails. Kayak and paddleboard rental booking (US): Bokun, Booqable x2, Checkfront, Reservety, Rezgo, Peek Pro, Bookspot, Twice, Roverd, 0 of 10 weak, fails. Lesson: UK trade and compliance niches are vendor held or have free government or free tools; Firecrawl daily credits are low, refresh in about 19 hours.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T03:15:39.437Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7): court bundle software (UK), property inventory report app (UK lettings), permit to work software, NDIS provider invoicing (AU), MOT reminder for garages (UK), tachograph analysis (UK), lone worker app (UK), kayak and paddleboard rental booking (US)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T03:14:35.242Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 03:15 UTC: all 9 sitemap pages plus robots, sitemap and assets return 200; qa-check PASS at 390, 820, 1440 px with 0 product console errors. No code changed. Data log (D1, to 26 Dec 22:15 UTC): 182 home views, 220 in all, 8 from Google, 5 signed, 0 enquiries of the 20 needed by 6 Jan.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T03:13:56.015Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 03:15 UTC",
-      "ventureId": "work-order",
-      "kind": "start"
     }
   ],
-  "logTotal": 2061
+  "logTotal": 2065
 }
