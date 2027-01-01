@@ -22,6 +22,7 @@ appId: com.anchittandon.venturehq
 - assertNotVisible: "Floor plan"
 - scrollUntilVisible:
     element: "Open it and comment reject"
+    centerElement: true # not under the bar at the bottom, where a tap lands on a tab
     timeout: 240000
 - tapOn: "Open it and comment reject"
 - extendedWaitUntil: { notVisible: "Decisions", timeout: 240000 }

@@ -6,4 +6,6 @@ appId: com.anchittandon.venturehq
 - takeScreenshot: alerts-2-closed-app
 - tapOn: "1 thing to approve"
 - extendedWaitUntil: { visible: "App test offer", timeout: 240000 }
+- waitForAnimationToEnd
+- assertVisible: "App test offer"
 - takeScreenshot: alerts-3-tapped
