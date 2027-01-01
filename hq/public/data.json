@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T22:13:56.837Z",
+  "builtAt": "2027-01-01T22:15:38.981Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 2 Jan: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 console errors, no code changed; 23 Dec to 1 Jan: 342 home views, 461 total, 5 signed, 0 enquiries",
-      "since": "2027-01-01T21:19:40.692Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change",
+      "since": "2027-01-01T22:15:24.646Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2027-01-01T21:15:58.227Z",
-        "action": "Growth pass 2 Jan: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 console errors, no code changed; 23 Dec to 1 Jan: 342 home views, 461 total, 5 signed, 0 enquiries"
+        "at": "2027-01-01T22:15:24.646Z",
+        "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change"
       },
-      "actions": 72
+      "actions": 74
     }
   ],
   "ventureTrail": {
@@ -3803,6 +3803,16 @@
     ],
     "work-order": [
       {
+        "at": "2027-01-01T22:15:24.646Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change"
+      },
+      {
+        "at": "2027-01-01T22:14:46.383Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass 22:20 UTC"
+      },
+      {
         "at": "2027-01-01T21:15:58.227Z",
         "agent": "lead-work-order",
         "action": "Growth pass 2 Jan: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 console errors, no code changed; 23 Dec to 1 Jan: 342 home views, 461 total, 5 signed, 0 enquiries"
@@ -4511,6 +4521,20 @@
   },
   "log": [
     {
+      "at": "2027-01-01T22:15:24.646Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T22:14:46.383Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass 22:20 UTC",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
+    {
       "at": "2027-01-01T22:13:56.341Z",
       "agent": "ceo",
       "action": "Pods 22:20 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, so Meera screens a fresh batch starting from buyer terms with 1,000 plus searches, per the last lesson",
@@ -5055,21 +5079,7 @@
       "action": "Ledger Rs 0 confirmed revenue; fx 92.95 INR/USD already recorded today (open.er-api.com); Razorpay connector auth failed, read only check skipped",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:12:56.868Z",
-      "agent": "security",
-      "action": "Secret scan 04:13 UTC: no real key patterns in tracked files; matches are earlier scan reports quoting pattern names",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:12:56.821Z",
-      "agent": "devops",
-      "action": "Live check 04:13 UTC: HQ, /business, /ideas, tech-pack and work-order all 200; health ok, watchdog ran 04:04 UTC success, no platform-alert issues",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2066
+  "logTotal": 2068
 }
