@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T02:20:17.586Z",
+  "builtAt": "2027-01-01T21:14:21.499Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1732,15 +1732,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 08:13 UTC: lights on (6 URLs 200), secret scan clean, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue open, no new comments on decided issues, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open",
-      "since": "2026-12-27T08:13:22.839Z",
+      "task": "Standup 21:18 UTC: company idle 27 Dec to 1 Jan (missed sessions); lights on, scan clean, npm run check 160 pass, Rs 0, business queue has no task for this session, 55 service-lane approvals wait on HQ /business, pods: tech-pack (Mahi) and work-order (Riya) demand tests end 6 Jan with 0 enquiries, third slot open, 0 open ideas",
+      "since": "2027-01-01T21:14:20.595Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T08:13:22.839Z",
-        "action": "Standup 08:13 UTC: lights on (6 URLs 200), secret scan clean, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue open, no new comments on decided issues, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open"
+        "at": "2027-01-01T21:14:20.595Z",
+        "action": "Standup 21:18 UTC: company idle 27 Dec to 1 Jan (missed sessions); lights on, scan clean, npm run check 160 pass, Rs 0, business queue has no task for this session, 55 service-lane approvals wait on HQ /business, pods: tech-pack (Mahi) and work-order (Riya) demand tests end 6 Jan with 0 enquiries, third slot open, 0 open ideas"
       },
-      "actions": 466
+      "actions": 468
     },
     {
       "id": "research",
@@ -1769,16 +1769,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Counts 00:20 UTC: tech-pack D1 site_counts 23 to 26 Dec 158 views (10 from Google), 0 saved PDFs, 0 enquiries; work-order counts not read this pass (null)",
-      "since": "2026-12-27T02:19:59.151Z",
+      "state": "done",
+      "task": "Counts read 21:17 UTC (D1 site_counts, 23 Dec to 1 Jan): tech-pack 225 home views, 297 views in all, 0 enquiries; work-order 342 home views, 461 views in all, 5 signed, 0 enquiries; both include our own QA checks",
+      "since": "2027-01-01T21:14:20.467Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T00:18:39.202Z",
-        "action": "Counts 00:20 UTC: tech-pack D1 site_counts 23 to 26 Dec 158 views (10 from Google), 0 saved PDFs, 0 enquiries; work-order counts not read this pass (null)"
+        "at": "2027-01-01T21:14:20.467Z",
+        "action": "Counts read 21:17 UTC (D1 site_counts, 23 Dec to 1 Jan): tech-pack 225 home views, 297 views in all, 0 enquiries; work-order 342 home views, 461 views in all, 5 signed, 0 enquiries; both include our own QA checks"
       },
-      "actions": 40
+      "actions": 41
     },
     {
       "id": "sizing",
@@ -1884,15 +1884,15 @@
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
       "state": "done",
-      "task": "Lights on 08:13 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 08:05 UTC, no platform-alert issues",
-      "since": "2026-12-27T08:13:22.765Z",
+      "task": "Lights on 21:15 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, apex); watchdog ran 21:06 UTC success; cycle-missed alert clears with this session's work",
+      "since": "2027-01-01T21:14:20.373Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T08:13:22.765Z",
-        "action": "Lights on 08:13 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 08:05 UTC, no platform-alert issues"
+        "at": "2027-01-01T21:14:20.373Z",
+        "action": "Lights on 21:15 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, apex); watchdog ran 21:06 UTC success; cycle-missed alert clears with this session's work"
       },
-      "actions": 165
+      "actions": 167
     },
     {
       "id": "security",
@@ -1903,15 +1903,15 @@
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
       "state": "done",
-      "task": "Secret scan 08:13 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, AIza) in tracked files; matches are earlier scan reports quoting pattern names",
-      "since": "2026-12-27T08:13:22.803Z",
+      "task": "Secret scan 21:16 UTC: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
+      "since": "2027-01-01T21:14:20.420Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T08:13:22.803Z",
-        "action": "Secret scan 08:13 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, AIza) in tracked files; matches are earlier scan reports quoting pattern names"
+        "at": "2027-01-01T21:14:20.420Z",
+        "action": "Secret scan 21:16 UTC: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files"
       },
-      "actions": 202
+      "actions": 203
     },
     {
       "id": "growth",
@@ -1959,16 +1959,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads",
-      "since": "2026-12-27T02:19:59.581Z",
+      "state": "done",
+      "task": "Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer",
+      "since": "2027-01-01T21:14:20.551Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T02:13:18.756Z",
-        "action": "Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads"
+        "at": "2027-01-01T21:14:20.551Z",
+        "action": "Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer"
       },
-      "actions": 51
+      "actions": 52
     },
     {
       "id": "finance",
@@ -1978,16 +1978,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Books 07:13 UTC: confirmed revenue Rs 0, no price shown on either demand test, ledger unchanged",
-      "since": "2026-12-27T07:25:13.338Z",
+      "state": "done",
+      "task": "Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com (27 Dec)",
+      "since": "2027-01-01T21:14:20.508Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T07:13:44.859Z",
-        "action": "Books 07:13 UTC: confirmed revenue Rs 0, no price shown on either demand test, ledger unchanged"
+        "at": "2027-01-01T21:14:20.508Z",
+        "action": "Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com (27 Dec)"
       },
-      "actions": 95
+      "actions": 96
     },
     {
       "id": "legal",
@@ -4496,6 +4496,62 @@
   },
   "log": [
     {
+      "at": "2027-01-01T21:14:20.595Z",
+      "agent": "ops",
+      "action": "Standup 21:18 UTC: company idle 27 Dec to 1 Jan (missed sessions); lights on, scan clean, npm run check 160 pass, Rs 0, business queue has no task for this session, 55 service-lane approvals wait on HQ /business, pods: tech-pack (Mahi) and work-order (Riya) demand tests end 6 Jan with 0 enquiries, third slot open, 0 open ideas",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:14:20.551Z",
+      "agent": "support",
+      "action": "Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:14:20.508Z",
+      "agent": "finance",
+      "action": "Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com (27 Dec)",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:14:20.467Z",
+      "agent": "data",
+      "action": "Counts read 21:17 UTC (D1 site_counts, 23 Dec to 1 Jan): tech-pack 225 home views, 297 views in all, 0 enquiries; work-order 342 home views, 461 views in all, 5 signed, 0 enquiries; both include our own QA checks",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:14:20.420Z",
+      "agent": "security",
+      "action": "Secret scan 21:16 UTC: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:14:20.373Z",
+      "agent": "devops",
+      "action": "Lights on 21:15 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, apex); watchdog ran 21:06 UTC success; cycle-missed alert clears with this session's work",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:12:36.365Z",
+      "agent": "devops",
+      "action": "Started: Fix platform alert: cycle missed since 27 Dec",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2027-01-01T21:12:36.313Z",
+      "agent": "ops",
+      "action": "Started: Morning standup: company idle since 27 Dec, reopening the office",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2026-12-27T08:13:22.839Z",
       "agent": "ops",
       "action": "Standup 08:13 UTC: lights on (6 URLs 200), secret scan clean, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue open, no new comments on decided issues, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open",
@@ -4998,63 +5054,7 @@
       "action": "Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via Firecrawl Alexandria provider request 18d9aca1-8b49-44e4-8fe3-d62b5b2b39da, US, 14 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, volleyball rotation sheet (US coaches): volume clears (volleyball rotation sheet 1,300 a month, peaks 2,900 in August; volleyball rotation app 260) and page one is 10 of 10 weak (wordlayouts.com, tes.com PDFs x2, secondslide.io, parasite template pages on live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lx.iriss.org.uk, lbas.lboro.ac.uk, my-test.valpo.edu, dochub), but free apps and tools already do the rotation end to end (Rotaboard apps.apple.com/app/id6830718951, Volleyball Rotations apps.apple.com/us/app/id1440107449, taskade.com/app/volleyball-rotation-c5ob58pqs4ztj2rd, github.com/mlamchamkee/volleylineup), no paid product at Rs 500 a month was found, and much of the audience is youth teams, fails freeGap and price. Stained glass pattern software: page one is mostly thin listicles (windowsreport.com, mspoweruser.com, fixthephoto.com, wifitalents.com, gitnux.org, zipdo.co) and Glass Eye 2000 is paid (delphiglass.com/books-patterns-dvds/dvds-software/glass-eye-2000-software), but free generators exist (magichour.ai/tools/ai-stained-glass-pattern-generator, aaglassstudio.com free pattern resizer) and volume fails (stained glass pattern maker 140, design software 110, pattern generator 110, glass eye 2000 210, pattern software 30). Fire risk assessment (UK): template page one is about 7 of 10 council PDFs and Word files (gloucestershire.gov.uk, london-fire.gov.uk docx, southampton.gov.uk, surreycc.gov.uk, cotswold.gov.uk, northantsfire.gov.uk) plus SafetyCulture x3, but SafetyCulture does it end to end free for teams up to 10 (safetyculture.com/app/fire-risk-assessment-software), fire risk assessment software page one is vendors (FlowForma, Capterra FireCheckr, PlanRadar, G-Cloud listings), and it is a life safety document, fails freeGap and page one. Nanny payroll (US): page one is ADP, Gusto, Care.com HomePay, SurePayroll, GTM, FreshBooks and FitSmallBusiness lists, 0 to 1 weak, volume nanny payroll service 210, nanny tax calculator 480, fails. Making Tax Digital for landlords (UK): QuickBooks, Sage, gov.uk x3, ANNA, Landlord Studio, NRLA, and gov.uk lists free compatible software (gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-income-tax), fails page one and freeGap. Party wall notice (UK): Rocket Lawyer makes the notice free (rocketlawyer.com/gb/en/documents/party-wall-notice), gov.uk publishes example letters, plus legal document risk, fails. Model release form app: page one is mature App Store apps (Easy Release apps.apple.com/us/app/id360835268, SnapSign, Snap & Release) and Jotform free model release app template (jotform.com/app-templates/model-release-app), volume model release app 30, form app 10, fails. Theatre light plot software: Vectorworks, Wikipedia and university pages hold page one, light plot software 70, fails. Artwork inventory for artists: skipped, already logged at art inventory software 140 a month.",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:17:45.440Z",
-      "agent": "research",
-      "action": "Started: Screen a fresh batch of 9 niches cheapest check first (ap-company-8, ap-company-7): fire risk assessment (UK), nanny tax and household payroll (US), Making Tax Digital income tax software (UK), party wall notice (UK), model release form app (photographers), artwork inventory for artists, volleyball rotation sheet, stained glass pattern software, theatre light plot software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T02:14:51.339Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 27 Dec 02:20 UTC: home, 7 helper pages, sitemap and robots all HTTP 200; qa-check.js PASS at 390, 820, 1440 px, 0 product console errors. D1 site_counts 23 to 26 Dec unchanged: 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no 27 Dec rows yet. Nothing broken, no code changed.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:14:36.339Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 27 Dec 2026 02:20 UTC: home, all 7 helper pages, sitemap.xml, robots.txt, app.js and style.css return 200; qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Visit and enquiry counts are not readable from a real source in this session (enquiries go to the private business database), so they stay null.",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:14:23.825Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: Growth pass 02:20 UTC",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T02:14:20.028Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 02:20 UTC",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T02:13:18.756Z",
-      "agent": "support",
-      "action": "Support 02:15 UTC: no live paid product; demand tests carry no support inbox beyond the enquiry form, handled by the leads",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:13:18.714Z",
-      "agent": "finance",
-      "action": "Books 02:15 UTC: ledger empty, confirmed revenue Rs 0; fx 92.95 INR per USD as of 27 Dec from open.er-api.com already recorded",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:13:18.668Z",
-      "agent": "security",
-      "action": "Secret scan 02:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key) in tracked files; matches are earlier scan reports quoting pattern names",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2042
+  "logTotal": 2050
 }
