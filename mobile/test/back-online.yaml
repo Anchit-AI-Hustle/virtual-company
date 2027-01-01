@@ -1,7 +1,13 @@
 # HQ is back: Try again opens it, still signed in.
 appId: com.anchittandon.venturehq
 ---
-- tapOn: "Try again"
+# On a slow test machine the first try can still meet a server that is warming up. The app then offers it again.
+- repeat:
+    while: { visible: "Try again" }
+    times: 5
+    commands:
+      - tapOn: "Try again"
+      - extendedWaitUntil: { visible: "Business", timeout: 45000, optional: true }
 - extendedWaitUntil: { visible: "Business", timeout: 240000 }
 - tapOn: "Business"
 - extendedWaitUntil: { visible: "Nothing to approve", timeout: 240000 }

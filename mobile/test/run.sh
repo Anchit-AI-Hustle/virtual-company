@@ -62,4 +62,4 @@ pkill -f 'wrangler.* dev --port 8787' || true; pkill -f workerd || true; sleep 3
 flow offline
 bash "$here/server.sh" "$WORK"
 if [ "$platform" = android ]; then adb reverse tcp:8787 tcp:8787; fi
-flow back-online
+flow back-online || { tail -40 "$WORK/server.log"; exit 1; }
