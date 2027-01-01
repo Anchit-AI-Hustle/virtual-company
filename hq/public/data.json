@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T22:16:03.753Z",
+  "builtAt": "2027-01-01T22:18:13.910Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one Firecrawl search job 01a2d31e-36c5-73fd-b67e-1886acfe1b24), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, DOT driver qualification file (US trucking, 49 CFR 391.51): driver qualification file checklist page one is about 7 of 10 static gov PDFs (dot.ny.gov, csa.fmcsa.dot.gov checklist PDF x2, wsp.wa.gov forms, pamms.dhs.ga.gov, site.utah.gov, csp.colorado.gov) beside jjkeller.com and foleyservices.com, but the software term driver qualification file software is vendors on both sources (WebSearch: capterra, gomotive, jjkeller, fadv, foleyservices, getapp, cdlsuite, about 1 of 10 weak; Firecrawl: straitdispatch, dotdriverfiles, cdlpowersuite, foley.io, dotracompliance, plenumapps, syncfleet, verticalidentity, dqid, digitalpermitbook, 0 of 10) and dotdriverfiles.com has a free 0 dollar plan, so it fails ap-company-7. Product mockup generator fails freeGap: free end to end generators hold page one (printify.com/mockup-generator/t-shirts, picsart.com/ai-mockup-generator/t-shirt, canva.com/create/t-shirt-mockups, fotor.com). Golf tee sheet software: vendors (lightspeedhq.com x3, tee-on.com, golfnowbusiness.com, getapp, g2, totaleintegrated.com), about 1 of 10 weak (gcma.org.uk PDF). Emergency lighting log book (UK): page one is PDFs and printed log books, but a free online fire safety log book covers it (safelincs.co.uk/blog/tag/free-logbook) and emergency lighting testing app is ABB, Signify, Acuity and app store listings, fails freeGap. Dog walking software: vendors (getjobber.com, timetopet.com, servgrow.com, roapp.io, fieldpie.com, getomnify.com), about 1 of 10 weak. Arborist report software: directories and vendors (capterra x many, softwareadvice x2, arbostar.com, slashdot, sourceforge, civica.com), about 1 of 10 weak (arboristsite.com thread). FSMA 204 food traceability: FSMA 204 traceability plan template is fda.gov pages and PDFs with free FDA templates (fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods), and the software term is vendors and directories (softwareconnect.com x7, nulogy.com, fooddocs.com, ibm.com), about 2 of 10 weak, plus compliance promise risk. Batch record and lot tracking for small soap and cosmetic makers fails freeGap: a free batch record web tool and free apps are on page one (alexeysamosadov.github.io/soaplog, apps.apple.com Saponora and Lot Tracker) and the cosmetic term is craftybase.com, batchmaster.com, softwareconnect.com. Lesson repeated: vertical software terms are vendor held, template terms have free templates; next batch should start from buyer terms with 1,000 plus volume first.",
-      "since": "2027-01-01T21:19:40.780Z",
+      "state": "done",
+      "task": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only cached terms measured, no DataForSEO spend; WebSearch standard page one 2 Jan 2027), 0 passed, no venture written. Dropped on volume under 1,000 buyer searches: security guard daily activity report (70, related terms 140 each, api.seodata.dev/v1/keyword?q=security%20guard%20daily%20activity%20report&country=us), door schedule for architects (720 mostly informational plus door hardware schedule 110), tool tracking software for contractors (390), menu engineering for restaurants (480 plus restaurant menu engineering 170 and 140; engineering menu 590 is unrelated intent), document transmittal (110; transmittal 2,900 is meaning lookups). Failed ap-company-7: self storage software (2,900 a month, api.seodata.dev/v1/keyword?q=storage%20unit%20software&country=us) page one is g2.com x5, capterra.com x2, sourceforge.net x5, softwareadvice.com x2, storagepug.com, storagecafe.com, insideselfstorage.com, 0 of 10 weak; on call schedule (880 plus template 260 and 210) page one is smartsuite.com, bamboohr.com, wheniwork.com, venngage.com, servicenow.com docs, betterstack.com, pagerduty.com, datadoghq.com, agendrix.com, template.net, about 1 of 10 weak. Failed freeGap: sign up sheet (12,100 a month plus template 8,100) where free end to end tools hold page one (signup.com/signup-sheet, signupgenius.com/sign-ups, jotform.com, fillout.com, limesurvey.org). Closest miss: on call schedule, real paid market (PagerDuty, OnPage) and about 1,490 combined searches, but vendor and HR software blogs hold page one. Lesson repeated: 1,000+ buyer terms are vendor or free tool held; terms with weak page one sit under 1,000.",
+      "since": "2027-01-01T22:17:58.667Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T21:18:37.094Z",
-        "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one Firecrawl search job 01a2d31e-36c5-73fd-b67e-1886acfe1b24), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, DOT driver qualification file (US trucking, 49 CFR 391.51): driver qualification file checklist page one is about 7 of 10 static gov PDFs (dot.ny.gov, csa.fmcsa.dot.gov checklist PDF x2, wsp.wa.gov forms, pamms.dhs.ga.gov, site.utah.gov, csp.colorado.gov) beside jjkeller.com and foleyservices.com, but the software term driver qualification file software is vendors on both sources (WebSearch: capterra, gomotive, jjkeller, fadv, foleyservices, getapp, cdlsuite, about 1 of 10 weak; Firecrawl: straitdispatch, dotdriverfiles, cdlpowersuite, foley.io, dotracompliance, plenumapps, syncfleet, verticalidentity, dqid, digitalpermitbook, 0 of 10) and dotdriverfiles.com has a free 0 dollar plan, so it fails ap-company-7. Product mockup generator fails freeGap: free end to end generators hold page one (printify.com/mockup-generator/t-shirts, picsart.com/ai-mockup-generator/t-shirt, canva.com/create/t-shirt-mockups, fotor.com). Golf tee sheet software: vendors (lightspeedhq.com x3, tee-on.com, golfnowbusiness.com, getapp, g2, totaleintegrated.com), about 1 of 10 weak (gcma.org.uk PDF). Emergency lighting log book (UK): page one is PDFs and printed log books, but a free online fire safety log book covers it (safelincs.co.uk/blog/tag/free-logbook) and emergency lighting testing app is ABB, Signify, Acuity and app store listings, fails freeGap. Dog walking software: vendors (getjobber.com, timetopet.com, servgrow.com, roapp.io, fieldpie.com, getomnify.com), about 1 of 10 weak. Arborist report software: directories and vendors (capterra x many, softwareadvice x2, arbostar.com, slashdot, sourceforge, civica.com), about 1 of 10 weak (arboristsite.com thread). FSMA 204 food traceability: FSMA 204 traceability plan template is fda.gov pages and PDFs with free FDA templates (fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods), and the software term is vendors and directories (softwareconnect.com x7, nulogy.com, fooddocs.com, ibm.com), about 2 of 10 weak, plus compliance promise risk. Batch record and lot tracking for small soap and cosmetic makers fails freeGap: a free batch record web tool and free apps are on page one (alexeysamosadov.github.io/soaplog, apps.apple.com Saponora and Lot Tracker) and the cosmetic term is craftybase.com, batchmaster.com, softwareconnect.com. Lesson repeated: vertical software terms are vendor held, template terms have free templates; next batch should start from buyer terms with 1,000 plus volume first."
+        "at": "2027-01-01T22:17:58.667Z",
+        "action": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only cached terms measured, no DataForSEO spend; WebSearch standard page one 2 Jan 2027), 0 passed, no venture written. Dropped on volume under 1,000 buyer searches: security guard daily activity report (70, related terms 140 each, api.seodata.dev/v1/keyword?q=security%20guard%20daily%20activity%20report&country=us), door schedule for architects (720 mostly informational plus door hardware schedule 110), tool tracking software for contractors (390), menu engineering for restaurants (480 plus restaurant menu engineering 170 and 140; engineering menu 590 is unrelated intent), document transmittal (110; transmittal 2,900 is meaning lookups). Failed ap-company-7: self storage software (2,900 a month, api.seodata.dev/v1/keyword?q=storage%20unit%20software&country=us) page one is g2.com x5, capterra.com x2, sourceforge.net x5, softwareadvice.com x2, storagepug.com, storagecafe.com, insideselfstorage.com, 0 of 10 weak; on call schedule (880 plus template 260 and 210) page one is smartsuite.com, bamboohr.com, wheniwork.com, venngage.com, servicenow.com docs, betterstack.com, pagerduty.com, datadoghq.com, agendrix.com, template.net, about 1 of 10 weak. Failed freeGap: sign up sheet (12,100 a month plus template 8,100) where free end to end tools hold page one (signup.com/signup-sheet, signupgenius.com/sign-ups, jotform.com, fillout.com, limesurvey.org). Closest miss: on call schedule, real paid market (PagerDuty, OnPage) and about 1,490 combined searches, but vendor and HR software blogs hold page one. Lesson repeated: 1,000+ buyer terms are vendor or free tool held; terms with weak page one sit under 1,000."
       },
-      "actions": 341
+      "actions": 343
     },
     {
       "id": "data",
@@ -4531,6 +4531,20 @@
   },
   "log": [
     {
+      "at": "2027-01-01T22:17:58.667Z",
+      "agent": "research",
+      "action": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only cached terms measured, no DataForSEO spend; WebSearch standard page one 2 Jan 2027), 0 passed, no venture written. Dropped on volume under 1,000 buyer searches: security guard daily activity report (70, related terms 140 each, api.seodata.dev/v1/keyword?q=security%20guard%20daily%20activity%20report&country=us), door schedule for architects (720 mostly informational plus door hardware schedule 110), tool tracking software for contractors (390), menu engineering for restaurants (480 plus restaurant menu engineering 170 and 140; engineering menu 590 is unrelated intent), document transmittal (110; transmittal 2,900 is meaning lookups). Failed ap-company-7: self storage software (2,900 a month, api.seodata.dev/v1/keyword?q=storage%20unit%20software&country=us) page one is g2.com x5, capterra.com x2, sourceforge.net x5, softwareadvice.com x2, storagepug.com, storagecafe.com, insideselfstorage.com, 0 of 10 weak; on call schedule (880 plus template 260 and 210) page one is smartsuite.com, bamboohr.com, wheniwork.com, venngage.com, servicenow.com docs, betterstack.com, pagerduty.com, datadoghq.com, agendrix.com, template.net, about 1 of 10 weak. Failed freeGap: sign up sheet (12,100 a month plus template 8,100) where free end to end tools hold page one (signup.com/signup-sheet, signupgenius.com/sign-ups, jotform.com, fillout.com, limesurvey.org). Closest miss: on call schedule, real paid market (PagerDuty, OnPage) and about 1,490 combined searches, but vendor and HR software blogs hold page one. Lesson repeated: 1,000+ buyer terms are vendor or free tool held; terms with weak page one sit under 1,000.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T22:17:20.917Z",
+      "agent": "research",
+      "action": "Started: Screen fresh niches 22:20 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-01T22:15:48.898Z",
       "agent": "lead-tech-pack",
       "action": "qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change",
@@ -5075,21 +5089,7 @@
       "action": "Growth pass 04:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all return 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors; no code change; newest real counts still the data agent D1 read of 26 Dec 22:15 UTC (182 home views, 220 views, 8 Google-referred, 5 signed, 0 enquiries), no newer read",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:13:59.471Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 04:15 UTC",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T04:13:57.279Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: Growth pass 04:15 UTC",
-      "ventureId": "tech-pack",
-      "kind": "start"
     }
   ],
-  "logTotal": 2070
+  "logTotal": 2072
 }
