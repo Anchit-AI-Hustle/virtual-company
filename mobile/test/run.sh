@@ -44,6 +44,19 @@ sleep 10
 if [ "$platform" = android ]; then adb exec-out screencap -p > "$OUT/download.png"; else xcrun simctl io "$device" screenshot "$OUT/download.png"; fi
 [ -n "$saved" ] || { echo "The export was not saved"; exit 1; }
 flow after-download
+if [ "$platform" = android ]; then
+  sql() { (cd "$here/../.." && npx --yes wrangler@4.177.0 d1 execute virtual-company-business --local --persist-to "$WORK/state" --command "$1" > /dev/null); }
+  arrived() { for _ in $(seq 84); do adb shell dumpsys notification --noredact | grep -q "$1" && { echo "Alert shown: $1"; return 0; }; sleep 5; done; echo "No alert: $1"; adb logcat -d | grep -iE "UP-FCMD|FirebaseReceiver|UnifiedPush|GCM" | tail -40; tail -30 "$WORK/server.log"; return 1; }
+  flow alerts
+  arrived "Alerts are on"
+  # Closed the way Android closes an app to save memory. HQ's clock looks for new approvals every 5 minutes.
+  adb shell am kill $app; sleep 3
+  ! adb shell pidof $app || { echo "The app is still running"; exit 1; }
+  sql "INSERT INTO approvals (id, kind, ref_table, ref_id, title, snapshot) VALUES ('ap-apptest', 'integration', 'tests', 'x', 'App test offer', 'Only for the app test')"
+  arrived "1 thing to approve"
+  flow alert-tap
+  sql "UPDATE approvals SET status = 'withdrawn' WHERE id = 'ap-apptest'"
+fi
 pkill -f 'wrangler.* dev --port 8787' || true; pkill -f workerd || true; sleep 3
 flow offline
 bash "$here/server.sh" "$WORK"

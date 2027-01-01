@@ -126,7 +126,13 @@ const v4 = [
   `CREATE TABLE pairings (code TEXT PRIMARY KEY, key_hash TEXT NOT NULL UNIQUE, device TEXT NOT NULL, expires_at TEXT NOT NULL)`
 ];
 
-export const MIGRATIONS = [v1, v2, v3, v4];
+// Alerts (push.mjs). Neither table goes into a backup: one holds a private key, the other device addresses.
+const v5 = [
+  `CREATE TABLE push_keys (id INTEGER PRIMARY KEY CHECK (id = 1), public TEXT NOT NULL, private TEXT NOT NULL)`,
+  `CREATE TABLE push_devices (id TEXT PRIMARY KEY, endpoint TEXT NOT NULL UNIQUE, p256dh TEXT NOT NULL, auth TEXT NOT NULL, session_id TEXT NOT NULL, seen TEXT NOT NULL, seen_issue INTEGER, last_at TEXT, problem TEXT, created_at TEXT NOT NULL DEFAULT (${now}))`
+];
+
+export const MIGRATIONS = [v1, v2, v3, v4, v5];
 
 let ready = false;
 export function forgetMigrated() { ready = false; }

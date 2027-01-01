@@ -1,5 +1,6 @@
 // What the owner can do from HQ. Every one is checked here and again by the database rules.
 
+import { alertsOn, alertsOff, alertsTest } from './push.mjs';
 import { all, one, stmt, insert, audit, newId, nowIso, istDate, addDays, approvalFor, messageSnapshot, sha256, parse, periodStart } from './lib.mjs';
 import { UserError, saveRow, deleteRow, mergeCompanies, importLeads } from './crm.mjs';
 import { enqueue, startCycle, tick, taskId } from './engine.mjs';
@@ -407,6 +408,7 @@ const OWNER = {
   decide, edit_message, send_message, choose_opportunity, proposal_sent, proposal_answer, record_payment, reverse_payment, mark_delivered, cancel_subscription, pause_plan, renew_plan, void_invoice, create_proposal, take_page_down, retry_task, cancel_task, insight, new_key, pair_device, revoke_key, schedule, run_schedule,
   remove: async (c, { entity, id }) => { await deleteRow(c.db, c.s.actor, entity, id); return { id }; },
   merge: async (c, { keep, other }) => { await mergeCompanies(c.db, c.s.actor, keep, other); return { id: keep }; },
+  alerts_on: alertsOn, alerts_off: alertsOff, alerts_test: alertsTest,
   tick: (c) => tick(c.env, c.t)
 };
 

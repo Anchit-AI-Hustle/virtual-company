@@ -23,8 +23,15 @@ https://hq.anchit-tandon.com, so an HQ release reaches the apps without a new ap
 ## Limits
 
 - Android: without the four `ANDROID_*` secrets each build has its own key, so the old app must be removed
-  before a new one installs. `bash mobile/android-signing.sh`, run once by the owner, fixes that.
+  before a new one installs. `bash mobile/android-signing.sh`, run once by the owner, fixes that. Done: the key has been in use since 1 January 2027.
 - iPhone: the app file is unsigned. A free Apple ID signs it for 7 days. TestFlight or the App Store needs a
   paid Apple Developer account, which needs the owner's approval first.
 - "Print or save as PDF" on Offer does nothing inside the apps. Use a browser for it.
-- No push notifications yet.
+- Alerts for new approvals (`business/push.mjs`, `hq/public/alerts.js`, `hq/public/sw.js`): standard web push signed with HQ's own
+  key, made on first use and kept in the private database. No account or cost. At most one alert per device every 30 minutes, with
+  counts only, never a name. Signing out stops them.
+  - Android app: `native/Alerts.java` and `native/AlertService.java` receive them through UnifiedPush's library and Google Play
+    services, without a Firebase project. Phones without Google Play services get none.
+  - iPhone: needs iOS 16.4 and a home screen icon. Apple documents this for icons added with Share, Add to Home Screen, and says
+    nothing about icons from a profile, so the page checks the phone and gives the other route if it has to.
+  - The native iPhone app has none: Apple asks for a paid developer account.

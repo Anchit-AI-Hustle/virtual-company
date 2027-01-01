@@ -11,6 +11,7 @@
 // is pending right now (per the page's own data.json), the optional OWNER_PASSCODE is honoured,
 // and only signed WhatsApp deliveries from the owner's own number are stored.
 
+import { LIVE_DATA, pendingDecisions } from './business/push.mjs';
 import { handle, ownerMayDecide, tooManyForms } from './business/api.mjs';
 import { planPage } from './business/page.mjs';
 import { migrate } from './business/schema.mjs';
@@ -53,7 +54,6 @@ async function passcodeOk(given, expected) {
 // The decisions waiting on the owner. The page draws them from GitHub, so they are checked there
 // too: the copy deployed with this Worker only knows the decisions of its own deploy day, and
 // refusing newer ones lost the owner's answers in December 2026. It stays as the fallback.
-const LIVE_DATA = 'https://raw.githubusercontent.com/Anchit-AI-Hustle/virtual-company/main/hq/public/data.json';
 async function currentData(env, origin) {
   try {
     const live = await fetch(LIVE_DATA, { signal: AbortSignal.timeout(5000) });
@@ -66,10 +66,7 @@ async function currentData(env, origin) {
 
 export async function pendingIssues(env, origin) {
   const data = await currentData(env, origin);
-  return (data.approvals || [])
-    .filter((a) => a.status === 'pending' && a.issueUrl)
-    .map((a) => Number((a.issueUrl.match(/\/issues\/(\d+)/) || [])[1]))
-    .filter(Boolean);
+  return pendingDecisions(data);
 }
 
 async function decide(request, env, origin) {

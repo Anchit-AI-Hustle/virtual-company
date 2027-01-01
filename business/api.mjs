@@ -12,6 +12,7 @@ import { numbers } from './finance.mjs';
 import { comparisons, dump, MIN_SAMPLE } from './edge.mjs';
 import { all, one, stmt, insert, audit, newId, nowIso, istDate, addDays, parse, sha256 } from './lib.mjs';
 import { FIRST_KEY_HASH } from './bootstrap.mjs';
+import { alertsView } from './push.mjs';
 import { wakeClock, EVERY_MS } from './clock.mjs';
 import { SITES, urlOf } from '../sites/registry.mjs';
 
@@ -164,9 +165,10 @@ const views = {
   async settings({ db }) {
     return { access: await all(db, 'SELECT k.id, k.label, k.role, k.created_at, k.used_at, k.revoked_at, (SELECT COUNT(*) FROM sessions s WHERE s.key_id = k.id AND s.revoked_at IS NULL) sessions FROM access_keys k ORDER BY k.created_at DESC'), log: await all(db, 'SELECT * FROM audit_log ORDER BY seq DESC LIMIT 100') };
   },
+  async alerts({ db, t }) { return alertsView(db, t); },
   async duplicates({ db }) { return { pairs: await duplicates(db) }; }
 };
-const OWNER_VIEWS = new Set(['settings']);
+const OWNER_VIEWS = new Set(['settings', 'alerts']);
 
 // One statement takes a task, so two workers can never hold the same one.
 export const CLAIM_SQL = `UPDATE tasks SET status = 'running', attempts = attempts + 1, started_at = strftime('%Y-%m-%dT%H:%M:%fZ','now'), lease_until = strftime('%Y-%m-%dT%H:%M:%fZ','now','+3 hours'), error = NULL, escalated_at = NULL WHERE id = (SELECT id FROM tasks WHERE executor = 'claude' AND status = 'ready' AND (run_after IS NULL OR run_after <= strftime('%Y-%m-%dT%H:%M:%fZ','now')) ORDER BY created_at, rowid LIMIT 1) AND status = 'ready' RETURNING id, kind, agent, title, attempts, input`;
@@ -222,7 +224,7 @@ export async function handle(request, env, ctx, { t = Date.now(), firstHash = FI
     if (!s) throw new UserError('Sign in first', 401);
     if (request.method === 'POST') {
       if (path === 'signout') {
-        await stmt(env.DB, 'UPDATE sessions SET revoked_at = ? WHERE id = ?', nowIso(t), s.id).run();
+        await env.DB.batch([stmt(env.DB, 'UPDATE sessions SET revoked_at = ? WHERE id = ?', nowIso(t), s.id), stmt(env.DB, 'DELETE FROM push_devices WHERE session_id = ?', s.id)]);
         return json(200, { ok: true }, { 'set-cookie': `${COOKIE}=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0` });
       }
       if (await limited(env.DB, 'act:' + s.id.slice(0, 24), 120, 60, t)) throw new UserError('Slow down a little and try again', 429);

@@ -1,0 +1,9 @@
+# The app was closed when this alert came. Tapping it opens the list of things to approve.
+appId: com.anchittandon.venturehq
+---
+- swipe: { start: "50%,0%", end: "50%,80%" }
+- extendedWaitUntil: { visible: "1 thing to approve", timeout: 60000 }
+- takeScreenshot: alerts-2-closed-app
+- tapOn: "1 thing to approve"
+- extendedWaitUntil: { visible: "App test offer", timeout: 240000 }
+- takeScreenshot: alerts-3-tapped

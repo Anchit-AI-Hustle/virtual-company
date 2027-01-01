@@ -1,6 +1,8 @@
 // The owner's business screens. Everything shown comes from /api/biz; text is always set as text,
 // never as markup, because names and replies come from outside.
 
+import * as alerts from './alerts.js';
+
 const $ = (id) => document.getElementById(id);
 const main = $('main');
 let me = null;
@@ -99,11 +101,47 @@ const company = (id, name) => h('a', { href: '#company/' + id }, name || 'Open')
 // Views ---------------------------------------------------------------------------------------
 const V = {};
 
+// Alerts on this device --------------------------------------------------------------------------
+// The browser decides whether they are on. HQ is told again once per visit, because a phone may change
+// its address and a new sign-in replaces the old one.
+let told = false;
+async function alertState() {
+  const { key, devices } = await api('view/alerts');
+  let now;
+  try { now = await alerts.state(key); } catch (e) { now = { is: 'off', note: e.message }; }
+  if (now.sub && !told) { now.id = (await act('alerts_on', now.sub)).id; told = now.id; }
+  return { ...now, id: now.sub && told, key, devices };
+}
+const SENT = { sent: 'Alerts are on. One is on its way to this device', later: 'Alerts are on, but the first one did not go out. Press Send a test in a minute' };
+const alertsOn = (key) => doing('Turn on alerts', 'main', async () => {
+  const r = await act('alerts_on', await alerts.on(key));
+  if (r.first && !SENT[r.first]) { await alerts.off().catch(() => {}); throw new Error(alerts.WHY.failed); }
+  told = r.id; toast(SENT[r.first] || 'Alerts are on');
+});
+async function alertsCard() {
+  const a = await alertState(), here = a.devices.find((d) => d.id === a.id);
+  return h('section', { class: 'card ' + (a.is === 'on' ? 'good' : 'you'), id: 'alerts' }, h('h3', null, a.is === 'on' ? 'Alerts are on for this device' : 'Alerts are off for this device'),
+    para(a.is === 'on' ? 'It tells you when something new waits for your approval, at most every half hour. No names are shown.' : a.is === 'off' ? 'Get told when something new waits for your approval.' : alerts.WHY[a.is]),
+    a.note && h('p', { class: 'err' }, a.note), here && here.problem && h('p', { class: 'err' }, here.problem === 'refused' ? 'The last alert was refused. Turn alerts off and on again.' : 'The last alert could not be sent yet. Press Send a test to try again.'),
+    h('div', { class: 'row' }, a.is === 'on' ? [doing('Send a test', '', async () => { const r = await act('alerts_test', { endpoint: a.sub.endpoint }); if (r.first !== 'sent') throw new Error('The test did not go out. Turn alerts off and on again'); }, 'Sent. It arrives in a few seconds'),
+      doing('Turn off', '', async () => { await act('alerts_off', { endpoint: a.sub.endpoint }); await alerts.off(); told = false; }, 'Alerts are off')] : a.is === 'off' ? alertsOn(a.key) : ['install', 'update'].includes(a.is) && h('a', { class: 'btn', href: '/get/' }, 'How to install')),
+    a.devices.length > 0 && h('p', { class: 'small quiet' }, 'On for: ' + a.devices.map((d) => d.label).join(', ')));
+}
+// On Today the offer shows until it is taken or put away. Access always has it.
+const putAway = { get: () => { try { return localStorage.getItem('hq-alerts-later'); } catch { return null; } }, set: () => { try { localStorage.setItem('hq-alerts-later', '1'); } catch { /* private mode: it shows again next time */ } } };
+async function alertsOffer() {
+  if (!owner()) return null;
+  // Today never waits long for the phone's answer.
+  const a = await Promise.race([alertState().catch(() => null), new Promise((r) => setTimeout(r, 4000))]);
+  if (!a || a.is !== 'off' || putAway.get()) return null;
+  return h('section', { class: 'card row' }, h('p', null, 'Get an alert on this device when something new waits for your approval.'), alertsOn(a.key), doing('Not now', '', async () => putAway.set()));
+}
+
 V.today = async () => {
-  const d = await api('view/today');
+  const [d, offer] = await Promise.all([api('view/today'), alertsOffer()]);
   const m = d.reports.morning && d.reports.morning.body, f = d.reports.friday && d.reports.friday.body, p = d.reports.monday && d.reports.monday.body;
   const waiting = d.approvals.reduce((a, x) => a + x.n, 0);
-  return [head('Today, ' + day(d.day)),
+  return [head('Today, ' + day(d.day)), offer,
     h('div', { class: 'grid' },
       h('section', { class: 'card you' }, h('h3', null, waiting ? `${waiting} thing${waiting > 1 ? 's' : ''} to approve` : 'Nothing to approve'), d.approvals.map((a) => para(`${nice(a.kind)}: ${a.n}`)), waiting > 0 && h('a', { class: 'btn main', href: '#approvals' }, 'Review')),
       h('section', { class: 'card' }, h('h3', null, d.to_send ? `${d.to_send} approved to send` : 'Nothing to send'), para('Each one opens in your own Gmail or LinkedIn. Nothing leaves by itself.'), d.to_send > 0 && h('a', { class: 'btn main', href: '#outreach' }, 'Send now')),
@@ -342,8 +380,9 @@ V.agents = async () => {
 const outline = (s) => (s.type === 'object' ? Object.fromEntries(Object.entries(s.properties).map(([k, v]) => [k + (s.required.includes(k) ? '' : ' (optional)'), outline(v)])) : s.type === 'array' ? [`${s.minItems} to ${s.maxItems} of`, outline(s.items)] : s.enum ? s.enum.join(' | ') : s.format || (s.type === 'integer' ? `${s.minimum} to ${s.maximum}` : s.type === 'string' ? `text, up to ${s.maxLength}` : s.type));
 
 V.settings = async () => {
-  const d = await api('view/settings');
-  return [head('Access and log', doing('Sign out', '', async () => { await api('signout', {}); signedOut(); return false; }), h('a', { class: 'btn', href: '/api/biz/export/backup' }, 'Download everything')),
+  const [d, card] = await Promise.all([api('view/settings'), alertsCard()]);
+  return [head('Access and log', doing('Sign out', '', async () => { await alerts.off().catch(() => {}); await api('signout', {}); told = false; signedOut(); return false; }), h('a', { class: 'btn', href: '/api/biz/export/backup' }, 'Download everything')),
+    h('h2', null, 'Alerts'), card,
     h('h2', null, 'Who can get in'), h('div', { class: 'row' }, h('button', { class: 'btn main', type: 'button', onclick: connect }, 'Connect a phone'), asking('Add a device or person', '', 'New access', [{ name: 'label', label: 'Name', hint: 'for example: My laptop', required: true }, { name: 'role', type: 'pick', required: true, value: 'owner', options: [{ value: 'owner', label: 'Owner: everything' }, { value: 'operator', label: 'Helper: edit records, no approvals or money' }, { value: 'viewer', label: 'Viewer: read only' }, { value: 'agent', label: 'Agent: take and hand in tasks' }] }], async (v) => { const r = await act('new_key', v); setTimeout(() => showKey(r), 50); }, { button: 'Create' })),
     table([{ t: 'Name', f: (k) => k.label }, { t: 'Role', f: (k) => nice(k.role) }, { t: 'Used', f: (k) => (k.used_at ? when(k.used_at) : 'Not yet') }, { t: 'Status', f: (k) => tag(k.revoked_at ? 'cancelled' : 'active', k.revoked_at ? 'Removed' : 'Active') }, { t: '', f: (k) => !k.revoked_at && doing('Remove', 'no', () => act('revoke_key', { id: k.id }), 'Removed') }], d.access),
     h('h2', null, 'Log'), table([{ t: 'When', f: (l) => when(l.at) }, { t: 'Who', f: (l) => nice(l.actor) }, { t: 'Did', f: (l) => nice(l.action) }, { t: 'To', f: (l) => nice(l.entity) }, { t: 'Detail', f: (l) => h('span', { class: 'small' }, plain(l.detail)) }], d.log)];

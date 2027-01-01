@@ -1,6 +1,7 @@
 package com.anchittandon.venturehq;
 
 import android.content.ContentValues;
+import android.content.Intent;
 import android.graphics.Color;
 import android.net.Uri;
 import android.os.Bundle;
@@ -21,8 +22,11 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 public class MainActivity extends BridgeActivity {
+    private Alerts alerts;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        alerts = new Alerts(this); // asks Android for its permission slot, which must happen first
         super.onCreate(savedInstanceState);
         if (getBridge() == null) return; // the phone has no usable WebView; Capacitor shows its own notice
         WebView web = getBridge().getWebView();
@@ -45,6 +49,9 @@ public class MainActivity extends BridgeActivity {
             }
         });
 
+        alerts.attach(web, getBridge().getServerUrl());
+        if (savedInstanceState == null) openFrom(getIntent());
+
         // Exports are private, so the download carries the sign-in. Only HQ itself ever gets it.
         String home = Uri.parse(getBridge().getServerUrl()).getAuthority();
         web.setDownloadListener((url, agent, disposition, type, length) -> {
@@ -58,6 +65,19 @@ public class MainActivity extends BridgeActivity {
                 runOnUiThread(() -> Toast.makeText(this, result, Toast.LENGTH_LONG).show());
             }).start();
         });
+    }
+
+    // A tapped alert opens the list it is about.
+    private void openFrom(Intent intent) {
+        String page = intent == null ? null : Alerts.pageOf(intent);
+        if (page != null) getBridge().getWebView().loadUrl(Uri.parse(getBridge().getServerUrl()).buildUpon().path("").build() + page);
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        if (getBridge() != null) openFrom(intent);
     }
 
     private boolean save(String url, String name, String type, String cookie) {
