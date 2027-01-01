@@ -28,11 +28,31 @@ def android():
     app = root / "android/app"
     retry_link(app / "src/main/assets/public/index.html")
     res = app / "src/main/res"
-    shutil.copy(native / "MainActivity.java", app / "src/main/java/com/anchittandon/venturehq/MainActivity.java")
+    for name in ("MainActivity", "Alerts", "AlertService"):
+        shutil.copy(native / f"{name}.java", app / f"src/main/java/com/anchittandon/venturehq/{name}.java")
     # Android 10 and later, so an export can be saved to Downloads without asking for storage access.
     change(root / "android/variables.gradle", ("minSdkVersion = 24", "minSdkVersion = 29"))
     # The sign-in must not travel to another phone inside a Google backup.
-    change(app / "src/main/AndroidManifest.xml", ('android:allowBackup="true"', 'android:allowBackup="false"'))
+    change(app / "src/main/AndroidManifest.xml", ('android:allowBackup="true"', 'android:allowBackup="false"'),
+        ("    </application>", '''        <service android:name=".AlertService" android:exported="false">
+            <intent-filter><action android:name="org.unifiedpush.android.connector.PUSH_EVENT" /></intent-filter>
+        </service>
+    </application>'''),
+        ('<uses-permission android:name="android.permission.INTERNET" />', '<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />'))
+    # Alerts are standard web push. UnifiedPush's library receives them through Google Play services
+    # with HQ's own key, so there is no Firebase project or account. It needs the Android build of tink.
+    change(app / "build.gradle", ("    implementation project(':capacitor-android')\n", '''    implementation project(':capacitor-android')
+    implementation "androidx.webkit:webkit:$androidxWebkitVersion"
+    implementation "org.unifiedpush.android:connector:3.3.6"
+    implementation "org.unifiedpush.android:embedded-fcm-distributor:3.1.0"
+'''), ("dependencies {\n", '''configurations.configureEach {
+    resolutionStrategy.dependencySubstitution {
+        substitute module("com.google.crypto.tink:tink") using module("com.google.crypto.tink:tink-android:1.24.0")
+    }
+}
+
+dependencies {
+'''))
     # One fixed key (docs/MOBILE-APPS.md), so each version installs over the last. Without it Gradle
     # leaves the release unsigned.
     change(app / "build.gradle", ("versionCode 1\n", f"versionCode {int(build)}\n"), ("    buildTypes {\n        release {\n", """    signingConfigs {
@@ -52,6 +72,7 @@ def android():
     for old in res.glob("drawable*/splash.png"):
         old.unlink()
     shutil.copy(native / "ic_mark.xml", res / "drawable/ic_mark.xml")
+    shutil.copy(native / "ic_alert.xml", res / "drawable/ic_alert.xml")
     (res / "values/ic_launcher_background.xml").write_text('<resources><color name="ink">#14213D</color></resources>\n')
     icon = '<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"><background android:drawable="@color/ink"/><foreground android:drawable="@drawable/ic_mark"/><monochrome android:drawable="@drawable/ic_mark"/></adaptive-icon>\n'
     (res / "mipmap-anydpi-v26").mkdir(exist_ok=True)

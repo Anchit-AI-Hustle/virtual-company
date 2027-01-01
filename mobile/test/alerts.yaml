@@ -1,0 +1,23 @@
+# Alerts, on a private copy of HQ but through Google's real push service: turn them on and get the first one.
+appId: com.anchittandon.venturehq
+---
+# The test tool grants every permission unless told not to. The phone must ask, as it does for a person.
+- launchApp: { permissions: { notifications: unset } }
+- extendedWaitUntil: { visible: "Business", timeout: 240000 }
+- tapOn: "Business"
+- extendedWaitUntil: { visible: "Turn on alerts", timeout: 240000 }
+- tapOn: "Turn on alerts"
+- extendedWaitUntil: { visible: "Allow", timeout: 60000 }
+- takeScreenshot: alerts-0-question
+- tapOn: "Allow"
+- extendedWaitUntil: { notVisible: "Turn on alerts", timeout: 90000, optional: true }
+# A phone made a minute ago may not have met Google yet, so the first tries can fail.
+- repeat:
+    while: { visible: "Turn on alerts" }
+    times: 8
+    commands:
+      - tapOn: "Turn on alerts"
+      - extendedWaitUntil: { notVisible: "Turn on alerts", timeout: 90000, optional: true }
+- assertNotVisible: "Turn on alerts"
+- takeScreenshot: alerts-1-on
+- pressKey: Home

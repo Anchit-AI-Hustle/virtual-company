@@ -3,6 +3,7 @@
 // total and other projects use them all, so this Worker does not use one (found 23 Dec 2026).
 import { migrate } from './schema.mjs';
 import { tick } from './engine.mjs';
+import { sendAlerts } from './push.mjs';
 
 export const EVERY_MS = 5 * 60000;
 export const SOON_MS = 30000;
@@ -26,6 +27,7 @@ export class Clock {
       // Finished work usually unblocks the next step, so look again soon instead of in five minutes.
       if (out.ingested.length || out.ran.length) await this.storage.setAlarm(Date.now() + SOON_MS);
     } catch (e) { console.error('tick failed', e && e.stack || String(e)); }
+    try { await sendAlerts(this.env); } catch (e) { console.error('alerts failed', e && e.stack || String(e)); }
   }
 }
 
