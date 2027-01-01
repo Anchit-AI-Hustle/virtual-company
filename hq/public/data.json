@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T22:18:13.910Z",
+  "builtAt": "2027-01-01T22:18:54.983Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods 22:20 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, so Meera screens a fresh batch starting from buyer terms with 1,000 plus searches, per the last lesson",
-      "since": "2027-01-01T22:13:56.341Z",
+      "since": "2027-01-01T22:18:44.691Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 22:18 UTC: health ok, lights on, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue, no new owner comments on decided issues, no answered decision waiting, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open",
-      "since": "2027-01-01T22:13:27.780Z",
+      "state": "idle",
+      "task": "Close the day 22:35 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each, 0 of 20 toward survival by 6 Jan), Meera screened 8 niches 0 passed (closest on call schedule, vendors hold page one), business queue empty, Rs 0, agents idle",
+      "since": "2027-01-01T22:18:44.732Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T22:13:27.780Z",
-        "action": "Standup 22:18 UTC: health ok, lights on, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue, no new owner comments on decided issues, no answered decision waiting, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open"
+        "at": "2027-01-01T22:18:44.623Z",
+        "action": "Close the day 22:35 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each, 0 of 20 toward survival by 6 Jan), Meera screened 8 niches 0 passed (closest on call schedule, vendors hold page one), business queue empty, Rs 0, agents idle"
       },
-      "actions": 472
+      "actions": 473
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only cached terms measured, no DataForSEO spend; WebSearch standard page one 2 Jan 2027), 0 passed, no venture written. Dropped on volume under 1,000 buyer searches: security guard daily activity report (70, related terms 140 each, api.seodata.dev/v1/keyword?q=security%20guard%20daily%20activity%20report&country=us), door schedule for architects (720 mostly informational plus door hardware schedule 110), tool tracking software for contractors (390), menu engineering for restaurants (480 plus restaurant menu engineering 170 and 140; engineering menu 590 is unrelated intent), document transmittal (110; transmittal 2,900 is meaning lookups). Failed ap-company-7: self storage software (2,900 a month, api.seodata.dev/v1/keyword?q=storage%20unit%20software&country=us) page one is g2.com x5, capterra.com x2, sourceforge.net x5, softwareadvice.com x2, storagepug.com, storagecafe.com, insideselfstorage.com, 0 of 10 weak; on call schedule (880 plus template 260 and 210) page one is smartsuite.com, bamboohr.com, wheniwork.com, venngage.com, servicenow.com docs, betterstack.com, pagerduty.com, datadoghq.com, agendrix.com, template.net, about 1 of 10 weak. Failed freeGap: sign up sheet (12,100 a month plus template 8,100) where free end to end tools hold page one (signup.com/signup-sheet, signupgenius.com/sign-ups, jotform.com, fillout.com, limesurvey.org). Closest miss: on call schedule, real paid market (PagerDuty, OnPage) and about 1,490 combined searches, but vendor and HR software blogs hold page one. Lesson repeated: 1,000+ buyer terms are vendor or free tool held; terms with weak page one sit under 1,000.",
-      "since": "2027-01-01T22:17:58.667Z",
+      "since": "2027-01-01T22:18:44.773Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1766,7 +1766,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "Counts read 21:17 UTC (D1 site_counts, 23 Dec to 1 Jan): tech-pack 225 home views, 297 views in all, 0 enquiries; work-order 342 home views, 461 views in all, 5 signed, 0 enquiries; both include our own QA checks",
-      "since": "2027-01-01T21:19:40.519Z",
+      "since": "2027-01-01T22:18:44.816Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1785,7 +1785,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2026-12-27T02:19:59.200Z",
+      "since": "2027-01-01T22:18:44.860Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1804,7 +1804,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2026-12-27T02:19:59.251Z",
+      "since": "2027-01-01T22:18:44.902Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1823,7 +1823,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "since": "2026-12-27T02:19:59.300Z",
+      "since": "2027-01-01T22:18:44.944Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1842,7 +1842,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "since": "2026-12-27T02:19:59.340Z",
+      "since": "2027-01-01T22:18:44.983Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1861,7 +1861,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors",
-      "since": "2026-12-27T02:19:59.375Z",
+      "since": "2027-01-01T22:18:45.025Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no platform-alert issue",
-      "since": "2027-01-01T22:13:27.739Z",
+      "since": "2027-01-01T22:18:45.068Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 22:17 UTC: 0 real key or token matches in tracked files (only log text naming the patterns)",
-      "since": "2027-01-01T22:13:27.695Z",
+      "since": "2027-01-01T22:18:45.111Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1918,7 +1918,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2026-12-27T02:19:59.495Z",
+      "since": "2027-01-01T22:18:45.193Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1937,7 +1937,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2026-12-27T02:19:59.540Z",
+      "since": "2027-01-01T22:18:45.232Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1956,7 +1956,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer",
-      "since": "2027-01-01T21:19:40.866Z",
+      "since": "2027-01-01T22:18:45.271Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1975,7 +1975,7 @@
       "charter": "agents/finance.md",
       "state": "idle",
       "task": "Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com (27 Dec)",
-      "since": "2027-01-01T21:19:40.605Z",
+      "since": "2027-01-01T22:18:45.313Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1994,7 +1994,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "since": "2026-12-27T02:19:59.668Z",
+      "since": "2027-01-01T22:18:45.352Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2013,7 +2013,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2026-12-27T02:19:59.713Z",
+      "since": "2027-01-01T22:18:45.393Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change",
-      "since": "2027-01-01T22:15:48.898Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-01T22:18:45.434Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-01T22:15:48.898Z",
         "action": "qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change",
-      "since": "2027-01-01T22:15:24.646Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-01T22:18:45.475Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-01T22:15:24.646Z",
         "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change"
@@ -4531,6 +4531,13 @@
   },
   "log": [
     {
+      "at": "2027-01-01T22:18:44.623Z",
+      "agent": "ops",
+      "action": "Close the day 22:35 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each, 0 of 20 toward survival by 6 Jan), Meera screened 8 niches 0 passed (closest on call schedule, vendors hold page one), business queue empty, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-01T22:17:58.667Z",
       "agent": "research",
       "action": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only cached terms measured, no DataForSEO spend; WebSearch standard page one 2 Jan 2027), 0 passed, no venture written. Dropped on volume under 1,000 buyer searches: security guard daily activity report (70, related terms 140 each, api.seodata.dev/v1/keyword?q=security%20guard%20daily%20activity%20report&country=us), door schedule for architects (720 mostly informational plus door hardware schedule 110), tool tracking software for contractors (390), menu engineering for restaurants (480 plus restaurant menu engineering 170 and 140; engineering menu 590 is unrelated intent), document transmittal (110; transmittal 2,900 is meaning lookups). Failed ap-company-7: self storage software (2,900 a month, api.seodata.dev/v1/keyword?q=storage%20unit%20software&country=us) page one is g2.com x5, capterra.com x2, sourceforge.net x5, softwareadvice.com x2, storagepug.com, storagecafe.com, insideselfstorage.com, 0 of 10 weak; on call schedule (880 plus template 260 and 210) page one is smartsuite.com, bamboohr.com, wheniwork.com, venngage.com, servicenow.com docs, betterstack.com, pagerduty.com, datadoghq.com, agendrix.com, template.net, about 1 of 10 weak. Failed freeGap: sign up sheet (12,100 a month plus template 8,100) where free end to end tools hold page one (signup.com/signup-sheet, signupgenius.com/sign-ups, jotform.com, fillout.com, limesurvey.org). Closest miss: on call schedule, real paid market (PagerDuty, OnPage) and about 1,490 combined searches, but vendor and HR software blogs hold page one. Lesson repeated: 1,000+ buyer terms are vendor or free tool held; terms with weak page one sit under 1,000.",
@@ -5082,14 +5089,7 @@
       "action": "Growth pass: home, privacy and 7 helper pages 200, qa-check PASS at 390/820/1440 px with 0 product errors; D1 counts unchanged at 158 views 23 to 26 Dec, 0 saved PDFs, 0 enquiries; no code change",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:14:32.433Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 04:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all return 200; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors; no code change; newest real counts still the data agent D1 read of 26 Dec 22:15 UTC (182 home views, 220 views, 8 Google-referred, 5 signed, 0 enquiries), no newer read",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 2072
+  "logTotal": 2073
 }
