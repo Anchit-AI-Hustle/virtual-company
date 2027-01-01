@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T21:19:07.112Z",
+  "builtAt": "2027-01-01T21:19:50.533Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1712,16 +1712,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
-      "task": "Pods 21:20 UTC: no answered decision waiting (no carriedOut null), no owner reject comments on decided issues, no owner-chat issue open, no kill rule met (tech-pack and work-order demand tests end 6 Jan, 0 enquiries each); 0 open ideas, so Meera screens a fresh batch for the third slot",
-      "since": "2027-01-01T21:14:43.250Z",
+      "state": "idle",
+      "task": "Third pod slot stays empty 21:45 UTC: Meera screened 8 more niches, 0 passed (closest DOT driver qualification file, software term is all vendors and dotdriverfiles.com has a free plan); staffing a failing idea would break the screen",
+      "since": "2027-01-01T21:19:40.477Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T21:14:43.250Z",
-        "action": "Pods 21:20 UTC: no answered decision waiting (no carriedOut null), no owner reject comments on decided issues, no owner-chat issue open, no kill rule met (tech-pack and work-order demand tests end 6 Jan, 0 enquiries each); 0 open ideas, so Meera screens a fresh batch for the third slot"
+        "at": "2027-01-01T21:19:40.312Z",
+        "action": "Third pod slot stays empty 21:45 UTC: Meera screened 8 more niches, 0 passed (closest DOT driver qualification file, software term is all vendors and dotdriverfiles.com has a free plan); staffing a failing idea would break the screen"
       },
-      "actions": 265
+      "actions": 266
     },
     {
       "id": "ops",
@@ -1731,16 +1731,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 21:18 UTC: company idle 27 Dec to 1 Jan (missed sessions); lights on, scan clean, npm run check 160 pass, Rs 0, business queue has no task for this session, 55 service-lane approvals wait on HQ /business, pods: tech-pack (Mahi) and work-order (Riya) demand tests end 6 Jan with 0 enquiries, third slot open, 0 open ideas",
-      "since": "2027-01-01T21:14:20.595Z",
+      "state": "idle",
+      "task": "Close the day 21:47 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each), 8 niches screened 0 passed, Rs 0, agents idle",
+      "since": "2027-01-01T21:19:40.736Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T21:14:20.595Z",
-        "action": "Standup 21:18 UTC: company idle 27 Dec to 1 Jan (missed sessions); lights on, scan clean, npm run check 160 pass, Rs 0, business queue has no task for this session, 55 service-lane approvals wait on HQ /business, pods: tech-pack (Mahi) and work-order (Riya) demand tests end 6 Jan with 0 enquiries, third slot open, 0 open ideas"
+        "at": "2027-01-01T21:19:40.404Z",
+        "action": "Close the day 21:47 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each), 8 niches screened 0 passed, Rs 0, agents idle"
       },
-      "actions": 468
+      "actions": 470
     },
     {
       "id": "research",
@@ -1750,9 +1750,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one Firecrawl search job 01a2d31e-36c5-73fd-b67e-1886acfe1b24), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, DOT driver qualification file (US trucking, 49 CFR 391.51): driver qualification file checklist page one is about 7 of 10 static gov PDFs (dot.ny.gov, csa.fmcsa.dot.gov checklist PDF x2, wsp.wa.gov forms, pamms.dhs.ga.gov, site.utah.gov, csp.colorado.gov) beside jjkeller.com and foleyservices.com, but the software term driver qualification file software is vendors on both sources (WebSearch: capterra, gomotive, jjkeller, fadv, foleyservices, getapp, cdlsuite, about 1 of 10 weak; Firecrawl: straitdispatch, dotdriverfiles, cdlpowersuite, foley.io, dotracompliance, plenumapps, syncfleet, verticalidentity, dqid, digitalpermitbook, 0 of 10) and dotdriverfiles.com has a free 0 dollar plan, so it fails ap-company-7. Product mockup generator fails freeGap: free end to end generators hold page one (printify.com/mockup-generator/t-shirts, picsart.com/ai-mockup-generator/t-shirt, canva.com/create/t-shirt-mockups, fotor.com). Golf tee sheet software: vendors (lightspeedhq.com x3, tee-on.com, golfnowbusiness.com, getapp, g2, totaleintegrated.com), about 1 of 10 weak (gcma.org.uk PDF). Emergency lighting log book (UK): page one is PDFs and printed log books, but a free online fire safety log book covers it (safelincs.co.uk/blog/tag/free-logbook) and emergency lighting testing app is ABB, Signify, Acuity and app store listings, fails freeGap. Dog walking software: vendors (getjobber.com, timetopet.com, servgrow.com, roapp.io, fieldpie.com, getomnify.com), about 1 of 10 weak. Arborist report software: directories and vendors (capterra x many, softwareadvice x2, arbostar.com, slashdot, sourceforge, civica.com), about 1 of 10 weak (arboristsite.com thread). FSMA 204 food traceability: FSMA 204 traceability plan template is fda.gov pages and PDFs with free FDA templates (fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods), and the software term is vendors and directories (softwareconnect.com x7, nulogy.com, fooddocs.com, ibm.com), about 2 of 10 weak, plus compliance promise risk. Batch record and lot tracking for small soap and cosmetic makers fails freeGap: a free batch record web tool and free apps are on page one (alexeysamosadov.github.io/soaplog, apps.apple.com Saponora and Lot Tracker) and the cosmetic term is craftybase.com, batchmaster.com, softwareconnect.com. Lesson repeated: vertical software terms are vendor held, template terms have free templates; next batch should start from buyer terms with 1,000 plus volume first.",
-      "since": "2027-01-01T21:18:37.094Z",
+      "since": "2027-01-01T21:19:40.780Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1769,9 +1769,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts read 21:17 UTC (D1 site_counts, 23 Dec to 1 Jan): tech-pack 225 home views, 297 views in all, 0 enquiries; work-order 342 home views, 461 views in all, 5 signed, 0 enquiries; both include our own QA checks",
-      "since": "2027-01-01T21:14:20.467Z",
+      "since": "2027-01-01T21:19:40.519Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1883,9 +1883,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Lights on 21:15 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, apex); watchdog ran 21:06 UTC success; cycle-missed alert clears with this session's work",
-      "since": "2027-01-01T21:14:20.373Z",
+      "since": "2027-01-01T21:19:40.561Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1902,9 +1902,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 21:16 UTC: 0 real key or token matches (full-length ghp_, github_pat_, sk_live_, sk-ant, rzp_live_, AKIA, xox, AIza, private key blocks) in tracked files",
-      "since": "2027-01-01T21:14:20.420Z",
+      "since": "2027-01-01T21:19:40.823Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1959,9 +1959,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer",
-      "since": "2027-01-01T21:14:20.551Z",
+      "since": "2027-01-01T21:19:40.866Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1978,9 +1978,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com (27 Dec)",
-      "since": "2027-01-01T21:14:20.508Z",
+      "since": "2027-01-01T21:19:40.605Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2036,11 +2036,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 2 Jan: all 9 pages 200, qa-check PASS; 297 views, 0 saved PDFs, 0 enquiries 23 Dec to 1 Jan; no code change",
-      "since": "2027-01-01T21:16:05.871Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-01T21:19:40.645Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-01T21:16:05.871Z",
         "action": "Growth pass 2 Jan: all 9 pages 200, qa-check PASS; 297 views, 0 saved PDFs, 0 enquiries 23 Dec to 1 Jan; no code change"
@@ -2056,11 +2056,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 2 Jan: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 console errors, no code changed; 23 Dec to 1 Jan: 342 home views, 461 total, 5 signed, 0 enquiries",
-      "since": "2027-01-01T21:15:58.227Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-01T21:19:40.692Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-01T21:15:58.227Z",
         "action": "Growth pass 2 Jan: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 console errors, no code changed; 23 Dec to 1 Jan: 342 home views, 461 total, 5 signed, 0 enquiries"
@@ -4516,6 +4516,27 @@
   },
   "log": [
     {
+      "at": "2027-01-01T21:19:40.404Z",
+      "agent": "ops",
+      "action": "Close the day 21:47 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each), 8 niches screened 0 passed, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:19:40.358Z",
+      "agent": "ops",
+      "action": "Business queue 21:46 UTC: D1 claim returned no row for this session; 55 service-lane approvals wait for the owner on HQ /business; nothing sent",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-01T21:19:40.312Z",
+      "agent": "ceo",
+      "action": "Third pod slot stays empty 21:45 UTC: Meera screened 8 more niches, 0 passed (closest DOT driver qualification file, software term is all vendors and dotdriverfiles.com has a free plan); staffing a failing idea would break the screen",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-01T21:18:37.094Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one Firecrawl search job 01a2d31e-36c5-73fd-b67e-1886acfe1b24), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, DOT driver qualification file (US trucking, 49 CFR 391.51): driver qualification file checklist page one is about 7 of 10 static gov PDFs (dot.ny.gov, csa.fmcsa.dot.gov checklist PDF x2, wsp.wa.gov forms, pamms.dhs.ga.gov, site.utah.gov, csp.colorado.gov) beside jjkeller.com and foleyservices.com, but the software term driver qualification file software is vendors on both sources (WebSearch: capterra, gomotive, jjkeller, fadv, foleyservices, getapp, cdlsuite, about 1 of 10 weak; Firecrawl: straitdispatch, dotdriverfiles, cdlpowersuite, foley.io, dotracompliance, plenumapps, syncfleet, verticalidentity, dqid, digitalpermitbook, 0 of 10) and dotdriverfiles.com has a free 0 dollar plan, so it fails ap-company-7. Product mockup generator fails freeGap: free end to end generators hold page one (printify.com/mockup-generator/t-shirts, picsart.com/ai-mockup-generator/t-shirt, canva.com/create/t-shirt-mockups, fotor.com). Golf tee sheet software: vendors (lightspeedhq.com x3, tee-on.com, golfnowbusiness.com, getapp, g2, totaleintegrated.com), about 1 of 10 weak (gcma.org.uk PDF). Emergency lighting log book (UK): page one is PDFs and printed log books, but a free online fire safety log book covers it (safelincs.co.uk/blog/tag/free-logbook) and emergency lighting testing app is ABB, Signify, Acuity and app store listings, fails freeGap. Dog walking software: vendors (getjobber.com, timetopet.com, servgrow.com, roapp.io, fieldpie.com, getomnify.com), about 1 of 10 weak. Arborist report software: directories and vendors (capterra x many, softwareadvice x2, arbostar.com, slashdot, sourceforge, civica.com), about 1 of 10 weak (arboristsite.com thread). FSMA 204 food traceability: FSMA 204 traceability plan template is fda.gov pages and PDFs with free FDA templates (fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods), and the software term is vendors and directories (softwareconnect.com x7, nulogy.com, fooddocs.com, ibm.com), about 2 of 10 weak, plus compliance promise risk. Batch record and lot tracking for small soap and cosmetic makers fails freeGap: a free batch record web tool and free apps are on page one (alexeysamosadov.github.io/soaplog, apps.apple.com Saponora and Lot Tracker) and the cosmetic term is craftybase.com, batchmaster.com, softwareconnect.com. Lesson repeated: vertical software terms are vendor held, template terms have free templates; next batch should start from buyer terms with 1,000 plus volume first.",
@@ -5053,28 +5074,7 @@
       "action": "Started: Growth pass 03:15 UTC",
       "ventureId": "work-order",
       "kind": "start"
-    },
-    {
-      "at": "2026-12-27T03:13:11.078Z",
-      "agent": "ceo",
-      "action": "Pods: tech-pack (Mahi) and work-order (Riya) in 14 day demand tests to 6 Jan; third slot stays open until an idea passes the screen; Research screens fresh niches",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T03:13:11.033Z",
-      "agent": "finance",
-      "action": "Books 03:13 UTC: ledger empty, confirmed revenue Rs 0; Razorpay read failed with authentication error, nothing to record",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T03:13:10.990Z",
-      "agent": "security",
-      "action": "Secret scan 03:13 UTC: no real key patterns in tracked files",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2058
+  "logTotal": 2061
 }
