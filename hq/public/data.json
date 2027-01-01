@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T21:14:21.499Z",
+  "builtAt": "2027-01-01T21:14:43.886Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1712,16 +1712,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods 07:27 UTC: no answered decision waiting, no owner reject comments, no kill rule met (tech-pack and work-order demand tests end 6 Jan, both 0 enquiries so far); Meera screened 8 fresh niches, 0 passed (closest written hazard communication program, fails buyer search volume), so the third pod slot stays empty rather than staffing an idea that fails the screen",
-      "since": "2026-12-27T07:25:13.411Z",
+      "state": "done",
+      "task": "Pods 21:20 UTC: no answered decision waiting (no carriedOut null), no owner reject comments on decided issues, no owner-chat issue open, no kill rule met (tech-pack and work-order demand tests end 6 Jan, 0 enquiries each); 0 open ideas, so Meera screens a fresh batch for the third slot",
+      "since": "2027-01-01T21:14:43.250Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T07:25:13.214Z",
-        "action": "Pods 07:27 UTC: no answered decision waiting, no owner reject comments, no kill rule met (tech-pack and work-order demand tests end 6 Jan, both 0 enquiries so far); Meera screened 8 fresh niches, 0 passed (closest written hazard communication program, fails buyer search volume), so the third pod slot stays empty rather than staffing an idea that fails the screen"
+        "at": "2027-01-01T21:14:43.250Z",
+        "action": "Pods 21:20 UTC: no answered decision waiting (no carriedOut null), no owner reject comments on decided issues, no owner-chat issue open, no kill rule met (tech-pack and work-order demand tests end 6 Jan, 0 enquiries each); 0 open ideas, so Meera screens a fresh batch for the third slot"
       },
-      "actions": 264
+      "actions": 265
     },
     {
       "id": "ops",
@@ -1750,16 +1750,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch page one 27 Dec 2026, volume from seodata.dev for survivors, no DataForSEO call), 0 passed all three checks, no venture written, no candidate reached legal. Closest miss, written hazard communication program (US employers, OSHA 1910.1200): head term hazard communication program 1,900 a month US (api.seodata.dev/v1/keyword?q=hazard%20communication%20program&country=us) and page one is 10 of 10 static PDFs and institution pages (files.nc.gov, cmu.edu, ors.od.nih.gov, labor.hawaii.gov, osha.gov OSHA3695 PDF, smu.edu, scu.edu, otis.edu, k-state.edu, tdi.texas.gov); hazard communication program template is about 17 of 19 gov and university docx and PDFs (dir.ca.gov, mass.gov, labor.mo.gov, env.nm.gov, nj.gov) plus safetyculture.com; a paid tool writes the program at USD 24 a month per location, about Rs 2,231 at 92.95 INR per USD from open.er-api.com (capterra.com/p/10047227/SDSentry/). It fails as a buyer term: the 1,900 head term is informational (page one is institutions' own programs), while buyer intent is small (hazard communication program template 260, written hazard communication program 260, hazardous communication program template 320, hazcom plan 90), and free fill-in state templates plus the NIOSH and MSHA HazCom Writer (arlweb.msha.gov/HazCom/HazcomWriter/HazcomWriter.asp) cover much of the job; worth a CEO look only as a bundle of written OSHA programs. Failed free tool: silica exposure control plan (page one 18 of 18 static PDFs, but CPWR's free Create-A-Plan builds the plan end to end, silica-safe.org/plan/overview). Failed volume: heat illness prevention plan US 590 and template 170 (page one all gov PDFs, free Cal/OSHA model plan and eTool, dir.ca.gov/dosh/etools/08-006; paid HeatShield USD 39 a month is monitoring, not plans, capterra.com/p/10039035/HeatShield/); fire safety plan Canada 880 and template 140 (page one 19 of 19 municipal templates such as london.ca and kitchener.ca, consultants quote only, evolvefire.odoo.com/fire-safety-plan); asbestos management plan UK 720 and template 140 (page one HSE free blank plan hse.gov.uk/Asbestos/assets/docs/blank-management-plan.pdf and university PDFs). Failed ap-company-7: fire alarm inspection software (buildops.com, safetyculture.com, servicetitan.com, inspectpoint.com, about 2 of 10 weak, though the report form term is mostly city PDFs); mold inspection report software (listicles and vendors, and SafetyCulture is free for up to 10 users, safetyculture.com/app/mold-inspection-app, fails freeGap); water jar delivery software India (vendors milkmaster.co, rekart.io, saasworthy, capterra.in, about 2 of 10 weak). One page could not be read: shop.com/products/473636612/hazard-communication-program (permission not answered).",
-      "since": "2026-12-27T07:25:13.375Z",
+      "state": "working",
+      "task": "Screen 8 fresh niches cheapest check first for the third pod slot",
+      "since": "2027-01-01T21:14:43.295Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2026-12-27T07:24:39.263Z",
-        "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch page one 27 Dec 2026, volume from seodata.dev for survivors, no DataForSEO call), 0 passed all three checks, no venture written, no candidate reached legal. Closest miss, written hazard communication program (US employers, OSHA 1910.1200): head term hazard communication program 1,900 a month US (api.seodata.dev/v1/keyword?q=hazard%20communication%20program&country=us) and page one is 10 of 10 static PDFs and institution pages (files.nc.gov, cmu.edu, ors.od.nih.gov, labor.hawaii.gov, osha.gov OSHA3695 PDF, smu.edu, scu.edu, otis.edu, k-state.edu, tdi.texas.gov); hazard communication program template is about 17 of 19 gov and university docx and PDFs (dir.ca.gov, mass.gov, labor.mo.gov, env.nm.gov, nj.gov) plus safetyculture.com; a paid tool writes the program at USD 24 a month per location, about Rs 2,231 at 92.95 INR per USD from open.er-api.com (capterra.com/p/10047227/SDSentry/). It fails as a buyer term: the 1,900 head term is informational (page one is institutions' own programs), while buyer intent is small (hazard communication program template 260, written hazard communication program 260, hazardous communication program template 320, hazcom plan 90), and free fill-in state templates plus the NIOSH and MSHA HazCom Writer (arlweb.msha.gov/HazCom/HazcomWriter/HazcomWriter.asp) cover much of the job; worth a CEO look only as a bundle of written OSHA programs. Failed free tool: silica exposure control plan (page one 18 of 18 static PDFs, but CPWR's free Create-A-Plan builds the plan end to end, silica-safe.org/plan/overview). Failed volume: heat illness prevention plan US 590 and template 170 (page one all gov PDFs, free Cal/OSHA model plan and eTool, dir.ca.gov/dosh/etools/08-006; paid HeatShield USD 39 a month is monitoring, not plans, capterra.com/p/10039035/HeatShield/); fire safety plan Canada 880 and template 140 (page one 19 of 19 municipal templates such as london.ca and kitchener.ca, consultants quote only, evolvefire.odoo.com/fire-safety-plan); asbestos management plan UK 720 and template 140 (page one HSE free blank plan hse.gov.uk/Asbestos/assets/docs/blank-management-plan.pdf and university PDFs). Failed ap-company-7: fire alarm inspection software (buildops.com, safetyculture.com, servicetitan.com, inspectpoint.com, about 2 of 10 weak, though the report form term is mostly city PDFs); mold inspection report software (listicles and vendors, and SafetyCulture is free for up to 10 users, safetyculture.com/app/mold-inspection-app, fails freeGap); water jar delivery software India (vendors milkmaster.co, rekart.io, saasworthy, capterra.in, about 2 of 10 weak). One page could not be read: shop.com/products/473636612/hazard-communication-program (permission not answered)."
+        "at": "2027-01-01T21:14:43.295Z",
+        "action": "Started: Screen 8 fresh niches cheapest check first for the third pod slot"
       },
-      "actions": 338
+      "actions": 339
     },
     {
       "id": "data",
@@ -4496,6 +4496,20 @@
   },
   "log": [
     {
+      "at": "2027-01-01T21:14:43.295Z",
+      "agent": "research",
+      "action": "Started: Screen 8 fresh niches cheapest check first for the third pod slot",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2027-01-01T21:14:43.250Z",
+      "agent": "ceo",
+      "action": "Pods 21:20 UTC: no answered decision waiting (no carriedOut null), no owner reject comments on decided issues, no owner-chat issue open, no kill rule met (tech-pack and work-order demand tests end 6 Jan, 0 enquiries each); 0 open ideas, so Meera screens a fresh batch for the third slot",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-01T21:14:20.595Z",
       "agent": "ops",
       "action": "Standup 21:18 UTC: company idle 27 Dec to 1 Jan (missed sessions); lights on, scan clean, npm run check 160 pass, Rs 0, business queue has no task for this session, 55 service-lane approvals wait on HQ /business, pods: tech-pack (Mahi) and work-order (Riya) demand tests end 6 Jan with 0 enquiries, third slot open, 0 open ideas",
@@ -5040,21 +5054,7 @@
       "action": "Pods 02:25 UTC: no kill rule met (both demand tests end 6 Jan), no answered decision waiting, no owner reject comments; Meera screened 9 niches, 0 passed (closest volleyball rotation sheet, failed on free apps and no Rs 500 paid product), so the third pod slot stays empty rather than staffing an idea that fails the screen",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:19:53.228Z",
-      "agent": "ops",
-      "action": "Business queue 02:25 UTC: D1 virtual-company-business reached, claim returned no due task",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T02:18:49.021Z",
-      "agent": "research",
-      "action": "Screened 9 fresh niches cheapest check first (ap-company-8, ap-company-7; WebSearch page one 27 Dec 2026, one DataForSEO volume call via Firecrawl Alexandria provider request 18d9aca1-8b49-44e4-8fe3-d62b5b2b39da, US, 14 terms), 0 passed, no venture written, no candidate reached legal. Closest miss, volleyball rotation sheet (US coaches): volume clears (volleyball rotation sheet 1,300 a month, peaks 2,900 in August; volleyball rotation app 260) and page one is 10 of 10 weak (wordlayouts.com, tes.com PDFs x2, secondslide.io, parasite template pages on live.museum.manchester.ac.uk, msoid.icmbio.gov.br, lx.iriss.org.uk, lbas.lboro.ac.uk, my-test.valpo.edu, dochub), but free apps and tools already do the rotation end to end (Rotaboard apps.apple.com/app/id6830718951, Volleyball Rotations apps.apple.com/us/app/id1440107449, taskade.com/app/volleyball-rotation-c5ob58pqs4ztj2rd, github.com/mlamchamkee/volleylineup), no paid product at Rs 500 a month was found, and much of the audience is youth teams, fails freeGap and price. Stained glass pattern software: page one is mostly thin listicles (windowsreport.com, mspoweruser.com, fixthephoto.com, wifitalents.com, gitnux.org, zipdo.co) and Glass Eye 2000 is paid (delphiglass.com/books-patterns-dvds/dvds-software/glass-eye-2000-software), but free generators exist (magichour.ai/tools/ai-stained-glass-pattern-generator, aaglassstudio.com free pattern resizer) and volume fails (stained glass pattern maker 140, design software 110, pattern generator 110, glass eye 2000 210, pattern software 30). Fire risk assessment (UK): template page one is about 7 of 10 council PDFs and Word files (gloucestershire.gov.uk, london-fire.gov.uk docx, southampton.gov.uk, surreycc.gov.uk, cotswold.gov.uk, northantsfire.gov.uk) plus SafetyCulture x3, but SafetyCulture does it end to end free for teams up to 10 (safetyculture.com/app/fire-risk-assessment-software), fire risk assessment software page one is vendors (FlowForma, Capterra FireCheckr, PlanRadar, G-Cloud listings), and it is a life safety document, fails freeGap and page one. Nanny payroll (US): page one is ADP, Gusto, Care.com HomePay, SurePayroll, GTM, FreshBooks and FitSmallBusiness lists, 0 to 1 weak, volume nanny payroll service 210, nanny tax calculator 480, fails. Making Tax Digital for landlords (UK): QuickBooks, Sage, gov.uk x3, ANNA, Landlord Studio, NRLA, and gov.uk lists free compatible software (gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-income-tax), fails page one and freeGap. Party wall notice (UK): Rocket Lawyer makes the notice free (rocketlawyer.com/gb/en/documents/party-wall-notice), gov.uk publishes example letters, plus legal document risk, fails. Model release form app: page one is mature App Store apps (Easy Release apps.apple.com/us/app/id360835268, SnapSign, Snap & Release) and Jotform free model release app template (jotform.com/app-templates/model-release-app), volume model release app 30, form app 10, fails. Theatre light plot software: Vectorworks, Wikipedia and university pages hold page one, light plot software 70, fails. Artwork inventory for artists: skipped, already logged at art inventory software 140 a month.",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2050
+  "logTotal": 2052
 }
