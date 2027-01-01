@@ -54,6 +54,7 @@ if [ "$platform" = android ]; then
   ! adb shell pidof $app || { echo "The app is still running"; exit 1; }
   sql "INSERT INTO approvals (id, kind, ref_table, ref_id, title, snapshot) VALUES ('ap-apptest', 'integration', 'tests', 'x', 'App test offer', 'Only for the app test')"
   arrived "1 thing to approve"
+  (sleep 15; adb shell cmd statusbar expand-notifications) &
   flow alert-tap
   sql "UPDATE approvals SET status = 'withdrawn' WHERE id = 'ap-apptest'"
 fi
