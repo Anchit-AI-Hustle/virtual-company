@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T10:19:22.941Z",
+  "builtAt": "2027-01-02T11:12:51.920Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "since": "2027-01-02T10:17:54.351Z",
+      "state": "done",
+      "task": "Standup 11:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 11:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0",
+      "since": "2027-01-02T11:12:51.128Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T10:17:54.310Z",
-        "action": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
+        "at": "2027-01-02T11:12:51.128Z",
+        "action": "Standup 11:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 11:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0"
       },
-      "actions": 500
+      "actions": 502
     },
     {
       "id": "research",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URL check 06:17 UTC: tech-pack, work-order, HQ and HQ business page all 200",
-      "since": "2027-01-02T07:18:24.994Z",
+      "state": "done",
+      "task": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
+      "since": "2027-01-02T11:12:51.170Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T06:13:06.786Z",
-        "action": "Live URL check 06:17 UTC: tech-pack, work-order, HQ and HQ business page all 200"
+        "at": "2027-01-02T11:12:51.170Z",
+        "action": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200"
       },
-      "actions": 173
+      "actions": 174
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 10:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, rzp_live) in tracked files; matches are earlier scan reports quoting pattern names",
-      "since": "2027-01-02T10:19:22.390Z",
+      "state": "done",
+      "task": "Secret scan 11:15 UTC: no keys or private keys in tracked files",
+      "since": "2027-01-02T11:12:51.206Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T10:13:19.560Z",
-        "action": "Secret scan 10:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, rzp_live) in tracked files; matches are earlier scan reports quoting pattern names"
+        "at": "2027-01-02T11:12:51.206Z",
+        "action": "Secret scan 11:15 UTC: no keys or private keys in tracked files"
       },
-      "actions": 210
+      "actions": 211
     },
     {
       "id": "growth",
@@ -4691,6 +4691,34 @@
   },
   "log": [
     {
+      "at": "2027-01-02T11:12:51.206Z",
+      "agent": "security",
+      "action": "Secret scan 11:15 UTC: no keys or private keys in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T11:12:51.170Z",
+      "agent": "devops",
+      "action": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T11:12:51.128Z",
+      "agent": "ops",
+      "action": "Standup 11:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 11:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T11:12:17.715Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 11:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T10:17:54.310Z",
       "agent": "ops",
       "action": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
@@ -5221,35 +5249,7 @@
       "action": "Support 04:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:13:25.639Z",
-      "agent": "finance",
-      "action": "Revenue check 04:16 UTC: no payment recorded in the ledger, Rs 0 confirmed",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:13:25.603Z",
-      "agent": "data",
-      "action": "Counts 04:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 0 enquiries (5 signed rows on 23 Dec only); wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 03:12 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:13:25.565Z",
-      "agent": "security",
-      "action": "Secret scan 04:16 UTC: no keys, tokens or private keys found in tracked files",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:13:25.527Z",
-      "agent": "devops",
-      "action": "Lights on 04:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 04:07 UTC; health.json ok, no platform-alert issue",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2181
+  "logTotal": 2185
 }
