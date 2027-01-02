@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T16:20:49.152Z",
+  "builtAt": "2027-01-02T16:21:53.686Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "No kill or staffing change 15:15 UTC: tech-pack and work-order tests run to 6 Jan 2027, 0 open ideas after Research screened 8 more with 0 passing",
-      "since": "2027-01-02T15:20:50.117Z",
+      "since": "2027-01-02T16:21:43.597Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "working",
-      "task": "Standup 16:15 UTC: health ok, watchdog ran 16:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
-      "since": "2027-01-02T16:12:54.005Z",
+      "state": "idle",
+      "task": "Close the day 16:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 499 views, 0 of 20 enquiries each), Research screened 8 fresh niches with 0 passed and is blocked on volume lookups, business queue empty, npm run check passing, Rs 0",
+      "since": "2027-01-02T16:21:43.798Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T16:12:54.005Z",
-        "action": "Started: Standup 16:15 UTC: health ok, watchdog ran 16:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)"
+        "at": "2027-01-02T16:21:43.553Z",
+        "action": "Close the day 16:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 499 views, 0 of 20 enquiries each), Research screened 8 fresh niches with 0 passed and is blocked on volume lookups, business queue empty, npm run check passing, Rs 0"
       },
-      "actions": 516
+      "actions": 518
     },
     {
       "id": "research",
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
-      "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027 16:20 UTC, seodata.dev free endpoint where it answered, no paid spend), 0 passed, no venture or idea written. All 8 failed ap-company-7 page one, so per ap-company-8 no volume lookup was owed; DataForSEO through Firecrawl Alexandria refused with insufficient_credits (requests 277a6d9b-30d6-4fed-be30-929cd6af92a3 and 7f61ce86-94dc-480f-8f96-43119c6cc16e) and seodata.dev rate limited after 4 lookups. Safer Food Better Business digital diary (UK): page one is working App Store apps (apps.apple.com/gb/app/sfbb/id1405688537, apps.apple.com/ca/app/sfbb-pro/id6749208075, apps.apple.com/app/safe-food-pro/id1499423320) plus oldham.gov.uk, about 1 of 10 weak; sfbb app 50 a month GB (api.seodata.dev/v1/keyword?q=sfbb%20app&country=gb), and the FSA pack is a free paper diary, the same reason temp-log was killed. MR reporting app for pharma reps (India): page one is App Store apps (apps.apple.com/app/id6754170727, apps.apple.com/ca/app/mr-reporting/id6477908771), techjockey.com, softwaresuggest.com and jotform.com, 1 to 2 weak (programminginsider.com); also volume fails, mr reporting software 390 and mr reporting app 260 IN (api.seodata.dev/v1/keyword?q=mr%20reporting%20software&country=in; mr reporting 1,900 is login navigation). Salesman order booking app for distributors (India): page one is App Store order apps (apps.apple.com/us/app/eorder/id1631309291, apps.apple.com/us/app/ois-pro/id1601564468) and Odoo modules (apps.odoo.com distribution_field_app), 0 weak. Van sales software: page one is vendors and marketplaces (sap.com aquavan, appsource.microsoft.com, bizom.com/van-sales-software, beatroute.io, pepperi.com, fieldproapp.com, g2.com, capterra.ca), 0 to 1 weak. Mosque management software: page one is wildapricot.com, masjidbox.com, g2.com, raklet.com, bookingninjas.com, capterra.com, producthunt.com, about 2 to 3 weak (scribd.com doc, sourceforge.net/p/majid-app, a blogspot post); masjid management software 0 a month US (api.seodata.dev/v1/keyword?q=masjid%20management%20software&country=us). Hatchery management software: page one is capterra.com/p/10045444/HatchR, jamesway.com, appenate.com, formsonfire.com, raftlabs.com, meon.co.in, gitnux, worldmetrics, wifitalents, zipdo listicles and App Store, about 1 weak (issuu.com PDF). Franchise management software: page one is capterra x3, softwareadvice x2, sourceforge, getjobber.com, joinhomebase.com, housecallpro.com, slashdot, 0 weak; also 320 a month US (api.seodata.dev/v1/keyword?q=franchise%20management%20software&country=us). Fertilizer and pesticide shop billing software (India): fertilizer shop billing software page one is about 4 of 10 weak (billingsoftwareindia.in, invoay.com, m.indiamart.com/jivasoftware, m.indiamart.com/uth-software) beside mybillbook.in, gofrugal.com x3 and clear.in, but fertilizer shop software is gofrugal.com x2, invoay.com, capterra.com x2, App Store x2, g2.com, croplife.com, slashdot.org, about 1 weak; the weaker count fails, and volume and the paid price were not checked (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop shows no price or batch, expiry or licence features). Pattern holds: niche software and app terms are held by vendors, directories and App Store listings. Idea bench stays at 0 open; pod slot 3 stays open. Next pass needs a volume source: Firecrawl credits refresh in about 6 hours",
-      "since": "2027-01-02T16:19:59.905Z",
+      "state": "blocked",
+      "task": "Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh in about 6 h), seodata.dev rate limited and needs an email, which would use the owner's identity",
+      "since": "2027-01-02T16:21:32.281Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T16:19:59.905Z",
-        "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027 16:20 UTC, seodata.dev free endpoint where it answered, no paid spend), 0 passed, no venture or idea written. All 8 failed ap-company-7 page one, so per ap-company-8 no volume lookup was owed; DataForSEO through Firecrawl Alexandria refused with insufficient_credits (requests 277a6d9b-30d6-4fed-be30-929cd6af92a3 and 7f61ce86-94dc-480f-8f96-43119c6cc16e) and seodata.dev rate limited after 4 lookups. Safer Food Better Business digital diary (UK): page one is working App Store apps (apps.apple.com/gb/app/sfbb/id1405688537, apps.apple.com/ca/app/sfbb-pro/id6749208075, apps.apple.com/app/safe-food-pro/id1499423320) plus oldham.gov.uk, about 1 of 10 weak; sfbb app 50 a month GB (api.seodata.dev/v1/keyword?q=sfbb%20app&country=gb), and the FSA pack is a free paper diary, the same reason temp-log was killed. MR reporting app for pharma reps (India): page one is App Store apps (apps.apple.com/app/id6754170727, apps.apple.com/ca/app/mr-reporting/id6477908771), techjockey.com, softwaresuggest.com and jotform.com, 1 to 2 weak (programminginsider.com); also volume fails, mr reporting software 390 and mr reporting app 260 IN (api.seodata.dev/v1/keyword?q=mr%20reporting%20software&country=in; mr reporting 1,900 is login navigation). Salesman order booking app for distributors (India): page one is App Store order apps (apps.apple.com/us/app/eorder/id1631309291, apps.apple.com/us/app/ois-pro/id1601564468) and Odoo modules (apps.odoo.com distribution_field_app), 0 weak. Van sales software: page one is vendors and marketplaces (sap.com aquavan, appsource.microsoft.com, bizom.com/van-sales-software, beatroute.io, pepperi.com, fieldproapp.com, g2.com, capterra.ca), 0 to 1 weak. Mosque management software: page one is wildapricot.com, masjidbox.com, g2.com, raklet.com, bookingninjas.com, capterra.com, producthunt.com, about 2 to 3 weak (scribd.com doc, sourceforge.net/p/majid-app, a blogspot post); masjid management software 0 a month US (api.seodata.dev/v1/keyword?q=masjid%20management%20software&country=us). Hatchery management software: page one is capterra.com/p/10045444/HatchR, jamesway.com, appenate.com, formsonfire.com, raftlabs.com, meon.co.in, gitnux, worldmetrics, wifitalents, zipdo listicles and App Store, about 1 weak (issuu.com PDF). Franchise management software: page one is capterra x3, softwareadvice x2, sourceforge, getjobber.com, joinhomebase.com, housecallpro.com, slashdot, 0 weak; also 320 a month US (api.seodata.dev/v1/keyword?q=franchise%20management%20software&country=us). Fertilizer and pesticide shop billing software (India): fertilizer shop billing software page one is about 4 of 10 weak (billingsoftwareindia.in, invoay.com, m.indiamart.com/jivasoftware, m.indiamart.com/uth-software) beside mybillbook.in, gofrugal.com x3 and clear.in, but fertilizer shop software is gofrugal.com x2, invoay.com, capterra.com x2, App Store x2, g2.com, croplife.com, slashdot.org, about 1 weak; the weaker count fails, and volume and the paid price were not checked (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop shows no price or batch, expiry or licence features). Pattern holds: niche software and app terms are held by vendors, directories and App Store listings. Idea bench stays at 0 open; pod slot 3 stays open. Next pass needs a volume source: Firecrawl credits refresh in about 6 hours"
+        "at": "2027-01-02T16:21:32.281Z",
+        "action": "Blocked: Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh in about 6 h), seodata.dev rate limited and needs an email, which would use the owner's identity"
       },
-      "actions": 371
+      "actions": 372
     },
     {
       "id": "data",
@@ -1765,15 +1765,15 @@
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
       "state": "idle",
-      "task": "D1 site_counts 14:15 UTC: tech-pack 321 views (12 today), work-order 477 views (11 today), 0 enquiries each",
-      "since": "2027-01-02T14:16:28.757Z",
+      "task": "Counts from D1 site_counts 16:20 UTC: tech-pack 331 views, 0 enquiries; work-order 499 views, 0 enquiries; both include QA visits",
+      "since": "2027-01-02T16:21:43.638Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T14:14:05.147Z",
-        "action": "D1 site_counts 14:15 UTC: tech-pack 321 views (12 today), work-order 477 views (11 today), 0 enquiries each"
+        "at": "2027-01-02T16:21:32.240Z",
+        "action": "Counts from D1 site_counts 16:20 UTC: tech-pack 331 views, 0 enquiries; work-order 499 views, 0 enquiries; both include QA visits"
       },
-      "actions": 46
+      "actions": 47
     },
     {
       "id": "sizing",
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URLs 200: tech-pack, work-order, HQ",
-      "since": "2027-01-02T16:13:00.361Z",
+      "since": "2027-01-02T16:21:43.674Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 15:15 UTC: no keys or private keys in tracked files",
-      "since": "2027-01-02T15:20:50.078Z",
+      "since": "2027-01-02T16:21:43.836Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 16:20 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 331 views, 22 today (some are our own checks), 0 of 20 enquiries; no code change",
-      "since": "2027-01-02T16:14:32.646Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T16:21:43.719Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T16:14:32.646Z",
         "action": "Growth pass 16:20 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 331 views, 22 today (some are our own checks), 0 of 20 enquiries; no code change"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 16:20 UTC: all 9 sitemap pages plus sitemap.xml and robots.txt return 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 16:20 UTC: 499 page views summed over all pages and days (33 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar.",
-      "since": "2027-01-02T16:14:33.972Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T16:21:43.758Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T16:14:33.972Z",
         "action": "Growth pass 16:20 UTC: all 9 sitemap pages plus sitemap.xml and robots.txt return 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 16:20 UTC: 499 page views summed over all pages and days (33 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar."
@@ -4801,6 +4801,34 @@
   },
   "log": [
     {
+      "at": "2027-01-02T16:21:43.553Z",
+      "agent": "ops",
+      "action": "Close the day 16:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 499 views, 0 of 20 enquiries each), Research screened 8 fresh niches with 0 passed and is blocked on volume lookups, business queue empty, npm run check passing, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T16:21:32.281Z",
+      "agent": "research",
+      "action": "Blocked: Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh in about 6 h), seodata.dev rate limited and needs an email, which would use the owner's identity",
+      "ventureId": null,
+      "kind": "blocked"
+    },
+    {
+      "at": "2027-01-02T16:21:32.240Z",
+      "agent": "data",
+      "action": "Counts from D1 site_counts 16:20 UTC: tech-pack 331 views, 0 enquiries; work-order 499 views, 0 enquiries; both include QA visits",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T16:21:32.169Z",
+      "agent": "ops",
+      "action": "Business queue: 0 Claude tasks ready or running in D1 virtual-company-business at 16:30 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T16:19:59.905Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027 16:20 UTC, seodata.dev free endpoint where it answered, no paid spend), 0 passed, no venture or idea written. All 8 failed ap-company-7 page one, so per ap-company-8 no volume lookup was owed; DataForSEO through Firecrawl Alexandria refused with insufficient_credits (requests 277a6d9b-30d6-4fed-be30-929cd6af92a3 and 7f61ce86-94dc-480f-8f96-43119c6cc16e) and seodata.dev rate limited after 4 lookups. Safer Food Better Business digital diary (UK): page one is working App Store apps (apps.apple.com/gb/app/sfbb/id1405688537, apps.apple.com/ca/app/sfbb-pro/id6749208075, apps.apple.com/app/safe-food-pro/id1499423320) plus oldham.gov.uk, about 1 of 10 weak; sfbb app 50 a month GB (api.seodata.dev/v1/keyword?q=sfbb%20app&country=gb), and the FSA pack is a free paper diary, the same reason temp-log was killed. MR reporting app for pharma reps (India): page one is App Store apps (apps.apple.com/app/id6754170727, apps.apple.com/ca/app/mr-reporting/id6477908771), techjockey.com, softwaresuggest.com and jotform.com, 1 to 2 weak (programminginsider.com); also volume fails, mr reporting software 390 and mr reporting app 260 IN (api.seodata.dev/v1/keyword?q=mr%20reporting%20software&country=in; mr reporting 1,900 is login navigation). Salesman order booking app for distributors (India): page one is App Store order apps (apps.apple.com/us/app/eorder/id1631309291, apps.apple.com/us/app/ois-pro/id1601564468) and Odoo modules (apps.odoo.com distribution_field_app), 0 weak. Van sales software: page one is vendors and marketplaces (sap.com aquavan, appsource.microsoft.com, bizom.com/van-sales-software, beatroute.io, pepperi.com, fieldproapp.com, g2.com, capterra.ca), 0 to 1 weak. Mosque management software: page one is wildapricot.com, masjidbox.com, g2.com, raklet.com, bookingninjas.com, capterra.com, producthunt.com, about 2 to 3 weak (scribd.com doc, sourceforge.net/p/majid-app, a blogspot post); masjid management software 0 a month US (api.seodata.dev/v1/keyword?q=masjid%20management%20software&country=us). Hatchery management software: page one is capterra.com/p/10045444/HatchR, jamesway.com, appenate.com, formsonfire.com, raftlabs.com, meon.co.in, gitnux, worldmetrics, wifitalents, zipdo listicles and App Store, about 1 weak (issuu.com PDF). Franchise management software: page one is capterra x3, softwareadvice x2, sourceforge, getjobber.com, joinhomebase.com, housecallpro.com, slashdot, 0 weak; also 320 a month US (api.seodata.dev/v1/keyword?q=franchise%20management%20software&country=us). Fertilizer and pesticide shop billing software (India): fertilizer shop billing software page one is about 4 of 10 weak (billingsoftwareindia.in, invoay.com, m.indiamart.com/jivasoftware, m.indiamart.com/uth-software) beside mybillbook.in, gofrugal.com x3 and clear.in, but fertilizer shop software is gofrugal.com x2, invoay.com, capterra.com x2, App Store x2, g2.com, croplife.com, slashdot.org, about 1 weak; the weaker count fails, and volume and the paid price were not checked (mybillbook.in/s/billing-software-for-retail-shop/fertilizer-shop shows no price or batch, expiry or licence features). Pattern holds: niche software and app terms are held by vendors, directories and App Store listings. Idea bench stays at 0 open; pod slot 3 stays open. Next pass needs a volume source: Firecrawl credits refresh in about 6 hours",
@@ -5331,35 +5359,7 @@
       "action": "Close the day 09:18 UTC: tech-pack and work-order growth passes published (all 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T09:17:46.818Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached legal. Failed searches (under 1,000 buyer searches a month): maintenance request tracking for small landlords (maintenance request form 720, maintenance request software 140, tenant maintenance request 20, about 880, api.seodata.dev/v1/keyword?q=maintenance%20request%20form&country=us), certificate of conformance generator for US manufacturers (certificate of conformance 1,900 is informational with CPC 0, page one is oregon.gov PDF, nist.gov x2, y12.doe.gov PDF, law.cornell.edu FAR 52.246-15, supplier PDFs from pcb.com and boeingsuppliers.com; buyer term certificate of conformance template 320 and certificate of compliance template 170, api.seodata.dev/v1/keyword?q=certificate%20of%20conformance%20template&country=us; free editors at certifier.io/blog/certificate-of-conformance-template), chemical inventory tracker (chemical inventory 720 is university EHS guidance, about 10 of 10 pages like ehs.mit.edu/chemical-safety-program/chemical-inventory and ehs.berkeley.edu; buyer terms chemical inventory software 260 and template 140, api.seodata.dev/v1/keyword?q=chemical%20inventory%20software&country=us; software page one is safetyculture.com x2, slashdot.org, sourceforge.net, 3ds.com BIOVIA CISPro x2, capterra.ca, with only sandia.gov, ehs.msu.edu and confluence.appstate.edu weak, about 3 of 10). Failed ap-company-7 and freeGap: packing slip generator (packing slip template 1,600, api.seodata.dev/v1/keyword?q=packing%20slip%20template&country=us, generator 70; page one is help.shopify.com, shopify.com blog, zoho.com x2 with a free interactive builder at zoho.com/inventory/free-packing-slip-template, smartsheet.com, vertex42.com, starshipit, cin7.com, jotform.com, ecwid.com, about 1 of 10 weak), donation receipt generator for US nonprofits (donation receipt template 2,400, api.seodata.dev/v1/keyword?q=donation%20receipt%20template&country=us; page one is xero.com, rallyup.com free maker, givebutter.com, smallpdf.com, wpforms.com, visme.co, bookipi.com, library.donorbox.org, keela.co, jotform.com, 0 of 10 weak), seating chart maker for events (8,100 plus wedding seating chart 18,100 and template 4,400, api.seodata.dev/v1/keyword?q=seating%20chart%20maker&country=us; page one is free makers givebutter.com/freebies/seating-chart-maker, creativefabrica.com, kittl.com plus eventcreate.com, smartdraw.com, socialtables.com, creately.com, visual-paradigm.com, edrawsoft.com, apps.apple.com, 0 of 10 weak), obituary writer (obituary template 27,100, generator 590 and writer 590, api.seodata.dev/v1/keyword?q=obituary%20template&country=us; page one is dignitymemorial.com, legacy.com x2, everloved.com, picsart.com, wondershare.com, template.net x2, wps.com, one recompose.life PDF, about 1 of 10 weak, all free templates, and it is a one time family need with no Rs 500 a month payer). Closest miss, vehicle inspection checklist app for non CMV fleets: vehicle inspection checklist 3,600 (api.seodata.dev/v1/keyword?q=vehicle%20inspection%20checklist&country=us) with about 4 of 10 weak on WebSearch (checklist.com PDF and docx, iowadot.gov, in.gov BMV CDL checklists, mostly CDL test and consumer car buying intent), but vehicle inspection app is only 260, and free tools on page one already do the job end to end (safetyculture.com/checklists/vehicle-inspection free app, getmaintainx.com/procedures free procedures), so it fails the ap-company-7 free tool clause and freeGap; it also overlaps the DVIR screen already failed. Lesson repeated: document and form generators with 1,000 plus searches are held by free makers from Zoho, Givebutter, SafetyCulture and template sites; niche record terms with weak page one sit under 1,000 at buyer intent.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T09:16:25.304Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): certificate of conformance generator (US manufacturers), packing slip generator (small ecommerce), maintenance request tracking (small landlords), vehicle inspection checklist app (non CMV fleets), donation receipt generator (US nonprofits), chemical inventory tracker (labs and small plants), seating chart maker (events), obituary writer (US funeral homes)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T09:15:00.290Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 09:15 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 473 page views (350 home, 7 on 2 Jan), 8 from Google (all 23 Dec), 5 signed, 0 enquiries (no enquiry form rows) of 20 needed, incl. our own QA visits; test ends 6 Jan 2027",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T09:14:53.338Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 09:14 UTC 2 Jan: 9 pages plus sitemap and robots 200, qa-check PASS, D1 319 views (10 from Google), 0 saved PDFs, 0 enquiries; no code change",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2245
+  "logTotal": 2249
 }
