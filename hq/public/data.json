@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T06:13:14.137Z",
+  "builtAt": "2027-01-02T06:14:59.725Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -559,10 +559,10 @@
       "stage": "testing",
       "score": 15,
       "url": "https://tech-pack.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. 27 Dec funnel read (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries, so first use is the weakest step; the home intro now has a one-tap T-shirt example button (4ed2900). Watch whether saved_pdf rises. Growth pass 27 Dec 02:20 UTC: home and all 7 helper pages 200, qa-check.js PASS; D1 site_counts 23 to 26 Dec unchanged at 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet. Growth pass 27 Dec 04:15 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts still 158 views 23 to 26 Dec (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet; no code change. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form. Growth pass 2 Jan 2027: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts 23 Dec to 1 Jan, read by the main session: 297 views in all (225 home, what-goes-in-a-tech-pack 14, privacy 12, tech-pack-example 11, jeans 9, hoodie 8, the other helper pages 6 each), 0 saved PDFs, 0 enquiries, counts include our own QA checks; first use already has the one-tap example and starter picker, so no code change; with 0 of 20 enquiries 4 days before 6 Jan, the test is on course to fail its survival number. Growth pass 2 Jan 22:20 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts 23 Dec to 1 Jan read directly: 301 views, 0 saved PDFs, 0 enquiry rows (the form bumps an enquiry count, none recorded), counts include our own QA checks, no 2 Jan rows yet; no code change. Growth pass 2 Jan 03:13 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts all days, read by the main session at 03:12 UTC: 313 views (home 227, tech-pack-example 15, what-goes-in-a-tech-pack 14, privacy 13, jeans 12, blank template 9, hoodie 8, bill-of-materials 8, size-grading 7), 0 saved PDFs, 0 enquiries, counts include our own QA checks; no code change.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed: what-goes-in-a-tech-pack/, size-grading/, bill-of-materials/, tech-pack-example/ (T-shirt), hoodie-tech-pack/, jeans-tech-pack/ and blank-tech-pack-template/. jeans-tech-pack/ passed engineer, qa (live, 390, 820, 1440 px, 0 console errors), design, security and legal on 26 Dec after table fix b9d5b12. Growth pass 26 Dec found no uncovered term of 200 or more with weak page one: t-shirt tech pack (260) is served by tech-pack-example/, how to make a tech pack (260) by what-goes-in-a-tech-pack/; clothing tech pack (1,000) and fashion tech pack (480) are synonyms of the head term tech pack that the whole site already serves (seodata.dev lists tech pack as their closest match), so a separate page would duplicate existing ones; tech pack design 70, garment spec sheet 70, dress tech pack 30, tech pack template excel 0 (seodata.dev, read 26 Dec). Stop adding pages and watch enquiries. 27 Dec funnel read (D1 site_counts): 157 views, 0 saved PDFs, 0 enquiries, so first use is the weakest step; the home intro now has a one-tap T-shirt example button (4ed2900). Watch whether saved_pdf rises. Growth pass 27 Dec 02:20 UTC: home and all 7 helper pages 200, qa-check.js PASS; D1 site_counts 23 to 26 Dec unchanged at 158 views (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet. Growth pass 27 Dec 04:15 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts still 158 views 23 to 26 Dec (137 home, 10 from Google), 0 saved PDFs, 0 enquiries, no 27 Dec rows yet; no code change. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form. Growth pass 2 Jan 2027: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts 23 Dec to 1 Jan, read by the main session: 297 views in all (225 home, what-goes-in-a-tech-pack 14, privacy 12, tech-pack-example 11, jeans 9, hoodie 8, the other helper pages 6 each), 0 saved PDFs, 0 enquiries, counts include our own QA checks; first use already has the one-tap example and starter picker, so no code change; with 0 of 20 enquiries 4 days before 6 Jan, the test is on course to fail its survival number. Growth pass 2 Jan 22:20 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts 23 Dec to 1 Jan read directly: 301 views, 0 saved PDFs, 0 enquiry rows (the form bumps an enquiry count, none recorded), counts include our own QA checks, no 2 Jan rows yet; no code change. Growth pass 2 Jan 03:13 UTC: home, privacy and all 7 helper pages 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts all days, read by the main session at 03:12 UTC: 313 views (home 227, tech-pack-example 15, what-goes-in-a-tech-pack 14, privacy 13, jeans 12, blank template 9, hoodie 8, bill-of-materials 8, size-grading 7), 0 saved PDFs, 0 enquiries, counts include our own QA checks; no code change. Growth pass 2 Jan (later run): home, privacy, all 7 helper pages, sitemap.xml and robots.txt 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 site_counts all days read directly: 314 views (5 on 2 Jan, 10 from Google), no saved_pdf or enquiry rows at all, counts include our own QA checks; 0 of 20 enquiries 4 days before 6 Jan; no code change.",
       "metrics": {},
       "killReason": null,
-      "updatedAt": "2027-01-01T22:15:48.877Z",
+      "updatedAt": "2027-01-02T06:14:48.316Z",
       "evidenceCount": 7,
       "specPath": null,
       "lead": {
@@ -2032,15 +2032,15 @@
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
       "state": "done",
-      "task": "Growth pass 05:20 UTC: all 9 sitemap pages plus robots.txt and sitemap.xml return 200; each page has a title, meta description and canonical; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. Nothing broken and no clear search gain, so no code change. Demand test runs to 6 Jan 2027.",
-      "since": "2027-01-02T05:15:44.398Z",
+      "task": "Growth pass 2 Jan: 9 pages 200, qa-check PASS, D1 314 views, 0 saved PDFs, 0 enquiries; no code change",
+      "since": "2027-01-02T06:14:48.333Z",
       "ventureId": "tech-pack",
       "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2027-01-02T05:15:44.398Z",
-        "action": "Growth pass 05:20 UTC: all 9 sitemap pages plus robots.txt and sitemap.xml return 200; each page has a title, meta description and canonical; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. Nothing broken and no clear search gain, so no code change. Demand test runs to 6 Jan 2027."
+        "at": "2027-01-02T06:14:48.333Z",
+        "action": "Growth pass 2 Jan: 9 pages 200, qa-check PASS, D1 314 views, 0 saved PDFs, 0 enquiries; no code change"
       },
-      "actions": 75
+      "actions": 77
     },
     {
       "id": "lead-work-order",
@@ -3058,6 +3058,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2027-01-02T06:14:48.333Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass 2 Jan: 9 pages 200, qa-check PASS, D1 314 views, 0 saved PDFs, 0 enquiries; no code change"
+      },
+      {
+        "at": "2027-01-02T06:14:03.368Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass 2 Jan: live page checks, qa-check, funnel counts"
+      },
       {
         "at": "2027-01-02T05:15:44.398Z",
         "agent": "lead-tech-pack",
@@ -4611,6 +4621,20 @@
   },
   "log": [
     {
+      "at": "2027-01-02T06:14:48.333Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass 2 Jan: 9 pages 200, qa-check PASS, D1 314 views, 0 saved PDFs, 0 enquiries; no code change",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T06:14:03.368Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass 2 Jan: live page checks, qa-check, funnel counts",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T06:13:06.845Z",
       "agent": "ceo",
       "action": "Pods 06:18 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms",
@@ -5155,21 +5179,7 @@
       "action": "Third pod slot stays empty 21:45 UTC: Meera screened 8 more niches, 0 passed (closest DOT driver qualification file, software term is all vendors and dotdriverfiles.com has a free plan); staffing a failing idea would break the screen",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-01T21:18:37.094Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one Firecrawl search job 01a2d31e-36c5-73fd-b67e-1886acfe1b24), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Closest miss, DOT driver qualification file (US trucking, 49 CFR 391.51): driver qualification file checklist page one is about 7 of 10 static gov PDFs (dot.ny.gov, csa.fmcsa.dot.gov checklist PDF x2, wsp.wa.gov forms, pamms.dhs.ga.gov, site.utah.gov, csp.colorado.gov) beside jjkeller.com and foleyservices.com, but the software term driver qualification file software is vendors on both sources (WebSearch: capterra, gomotive, jjkeller, fadv, foleyservices, getapp, cdlsuite, about 1 of 10 weak; Firecrawl: straitdispatch, dotdriverfiles, cdlpowersuite, foley.io, dotracompliance, plenumapps, syncfleet, verticalidentity, dqid, digitalpermitbook, 0 of 10) and dotdriverfiles.com has a free 0 dollar plan, so it fails ap-company-7. Product mockup generator fails freeGap: free end to end generators hold page one (printify.com/mockup-generator/t-shirts, picsart.com/ai-mockup-generator/t-shirt, canva.com/create/t-shirt-mockups, fotor.com). Golf tee sheet software: vendors (lightspeedhq.com x3, tee-on.com, golfnowbusiness.com, getapp, g2, totaleintegrated.com), about 1 of 10 weak (gcma.org.uk PDF). Emergency lighting log book (UK): page one is PDFs and printed log books, but a free online fire safety log book covers it (safelincs.co.uk/blog/tag/free-logbook) and emergency lighting testing app is ABB, Signify, Acuity and app store listings, fails freeGap. Dog walking software: vendors (getjobber.com, timetopet.com, servgrow.com, roapp.io, fieldpie.com, getomnify.com), about 1 of 10 weak. Arborist report software: directories and vendors (capterra x many, softwareadvice x2, arbostar.com, slashdot, sourceforge, civica.com), about 1 of 10 weak (arboristsite.com thread). FSMA 204 food traceability: FSMA 204 traceability plan template is fda.gov pages and PDFs with free FDA templates (fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods), and the software term is vendors and directories (softwareconnect.com x7, nulogy.com, fooddocs.com, ibm.com), about 2 of 10 weak, plus compliance promise risk. Batch record and lot tracking for small soap and cosmetic makers fails freeGap: a free batch record web tool and free apps are on page one (alexeysamosadov.github.io/soaplog, apps.apple.com Saponora and Lot Tracker) and the cosmetic term is craftybase.com, batchmaster.com, softwareconnect.com. Lesson repeated: vertical software terms are vendor held, template terms have free templates; next batch should start from buyer terms with 1,000 plus volume first.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-01T21:17:49.396Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): product mockup generator (print on demand sellers), golf tee sheet software, DOT driver qualification file (US trucking), emergency lighting test log (UK), dog walking business software, arborist tree inventory and report software, FSMA 204 food traceability records (US), batch record and lot tracking for small cosmetic and soap makers",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2136
+  "logTotal": 2138
 }
