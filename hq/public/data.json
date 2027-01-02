@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T20:15:35.708Z",
+  "builtAt": "2027-01-02T20:16:12.553Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods 20:20 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, Meera screens a fresh batch avoiding form and checklist jobs",
-      "since": "2027-01-02T20:14:57.009Z",
+      "since": "2027-01-02T20:16:00.421Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Business queue: 0 Claude tasks ready in D1 virtual-company-business at 20:20 UTC",
-      "since": "2027-01-02T20:14:56.951Z",
+      "state": "idle",
+      "task": "Close the day 20:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 517 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "since": "2027-01-02T20:16:01.644Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T20:14:56.951Z",
-        "action": "Business queue: 0 Claude tasks ready in D1 virtual-company-business at 20:20 UTC"
+        "at": "2027-01-02T20:16:00.345Z",
+        "action": "Close the day 20:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 517 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
       },
-      "actions": 528
+      "actions": 529
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 20:25 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed at page one, so per ap-company-8 no volume lookup was owed. Music teacher studio software: page one is owned by established paid products and directories (mymusicstaff.com, studio.makemusic.com, capterra.com/music-school-software, getapp.com) that our new pages cannot outrank (ap-company-7). Tattoo shop booking software: page one has free booking tools that do the job end to end, Fresha (fresha.com/for-business/tattoo-and-piercing), Picktime (picktime.com/scheduling-software/tattoo-studio) and Setmore (setmore.com/industries/tattoo-studios), plus Wix, Vagaro and Bookedin. Drone pilot flight log software: page one is Pilot Institute's free drone flight log (pilotinstitute.com/drone-flight-log), printed logbooks and the RotorLog app, and DJI apps already log flights, so buyers do not pay Rs 500 a month. Sheet music library software: page one is MusicLib (apps.apple.com/app/id6759264661), Chorilo (chorilo.com/sheet-music-management), a free SourceForge project (sourceforge.net/projects/choralmusiclib) and MuseScore, a free tool already does the job. Lesson: vertical booking and studio software is owned by free schedulers (Fresha, Setmore, Picktime); next screens should look for jobs with a calculation or document output that incumbents do not give away.",
-      "since": "2027-01-02T20:15:34.881Z",
+      "since": "2027-01-02T20:16:01.809Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts from D1 site_counts 20:20 UTC: tech-pack 331 views, 0 enquiries; work-order 517 views, 5 signed, 0 enquiries; unchanged since 19:15, both include QA visits",
-      "since": "2027-01-02T20:14:56.799Z",
+      "since": "2027-01-02T20:16:00.490Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URLs 200 at 20:20 UTC: HQ, HQ business, tech-pack, work-order; watchdog ran 20:09 UTC success; health ok, no platform-alert issue",
-      "since": "2027-01-02T20:14:56.693Z",
+      "since": "2027-01-02T20:16:00.593Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 20:20 UTC: 0 matches for key patterns (ghp_, sk_live, AKIA, private key) in tracked files outside logs",
-      "since": "2027-01-02T20:14:56.745Z",
+      "since": "2027-01-02T20:16:01.910Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Support 20:20 UTC: no new enquiries on tech-pack or work-order, nothing to answer",
-      "since": "2027-01-02T20:14:56.897Z",
+      "since": "2027-01-02T20:16:02.012Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue check 20:20 UTC: Rs 0 confirmed, no payments in the books",
-      "since": "2027-01-02T20:14:56.845Z",
+      "since": "2027-01-02T20:16:00.712Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change",
-      "since": "2027-01-02T20:13:42.692Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T20:16:01.440Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T20:13:42.692Z",
         "action": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 20:15 UTC: home, privacy, all 7 helper pages (9 sitemap URLs) plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. No fresh D1 count this pass (views and enquiries null); last recorded count 18:20 UTC: 510 views, 0 enquiries of 20 needed. Test ends 6 Jan 2027, on course to miss the survive bar.",
-      "since": "2027-01-02T20:13:45.055Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T20:16:01.535Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T20:13:45.055Z",
         "action": "Growth pass 20:15 UTC: home, privacy, all 7 helper pages (9 sitemap URLs) plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. No fresh D1 count this pass (views and enquiries null); last recorded count 18:20 UTC: 510 views, 0 enquiries of 20 needed. Test ends 6 Jan 2027, on course to miss the survive bar."
@@ -4881,6 +4881,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T20:16:00.345Z",
+      "agent": "ops",
+      "action": "Close the day 20:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 517 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T20:15:34.881Z",
       "agent": "research",
       "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 20:25 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed at page one, so per ap-company-8 no volume lookup was owed. Music teacher studio software: page one is owned by established paid products and directories (mymusicstaff.com, studio.makemusic.com, capterra.com/music-school-software, getapp.com) that our new pages cannot outrank (ap-company-7). Tattoo shop booking software: page one has free booking tools that do the job end to end, Fresha (fresha.com/for-business/tattoo-and-piercing), Picktime (picktime.com/scheduling-software/tattoo-studio) and Setmore (setmore.com/industries/tattoo-studios), plus Wix, Vagaro and Bookedin. Drone pilot flight log software: page one is Pilot Institute's free drone flight log (pilotinstitute.com/drone-flight-log), printed logbooks and the RotorLog app, and DJI apps already log flights, so buyers do not pay Rs 500 a month. Sheet music library software: page one is MusicLib (apps.apple.com/app/id6759264661), Chorilo (chorilo.com/sheet-music-management), a free SourceForge project (sourceforge.net/projects/choralmusiclib) and MuseScore, a free tool already does the job. Lesson: vertical booking and studio software is owned by free schedulers (Fresha, Setmore, Picktime); next screens should look for jobs with a calculation or document output that incumbents do not give away.",
@@ -5432,14 +5439,7 @@
       "action": "Started: Morning standup 15:15 UTC",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T14:16:29.013Z",
-      "agent": "ops",
-      "action": "Close the day 14:25 UTC: tech-pack and work-order growth passes (home 200, QA pass at 390, 820, 1440, 0 of 20 enquiries each, D1 321 and 477 views), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2305
+  "logTotal": 2306
 }
