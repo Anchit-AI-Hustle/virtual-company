@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T05:14:00.596Z",
+  "builtAt": "2027-01-02T05:14:24.898Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods 04:16 UTC: no answered decision waiting to be carried out, no owner comments on decided issues; tech-pack (Mahi) and work-order (Riya) stay in demand test to 6 Jan; no new idea passed screening, pod slot 3 stays open",
-      "since": "2027-01-02T04:17:26.508Z",
+      "state": "done",
+      "task": "Pods 05:17 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms",
+      "since": "2027-01-02T05:14:24.373Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.723Z",
-        "action": "Pods 04:16 UTC: no answered decision waiting to be carried out, no owner comments on decided issues; tech-pack (Mahi) and work-order (Riya) stay in demand test to 6 Jan; no new idea passed screening, pod slot 3 stays open"
+        "at": "2027-01-02T05:14:24.373Z",
+        "action": "Pods 05:17 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms"
       },
-      "actions": 270
+      "actions": 271
     },
     {
       "id": "ops",
@@ -4591,6 +4591,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T05:14:24.373Z",
+      "agent": "ceo",
+      "action": "Pods 05:17 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T05:13:52.953Z",
       "agent": "ops",
       "action": "Standup 05:16 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, Rs 0",
@@ -5142,14 +5149,7 @@
       "action": "Started: Fix platform alert: cycle missed since 27 Dec",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2027-01-01T21:12:36.313Z",
-      "agent": "ops",
-      "action": "Started: Morning standup: company idle since 27 Dec, reopening the office",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2122
+  "logTotal": 2123
 }
