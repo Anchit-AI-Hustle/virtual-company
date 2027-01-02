@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T10:17:38.010Z",
+  "builtAt": "2027-01-02T10:18:02.143Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 10:16 UTC: health ok, npm run check passing (169 tests), watchdog ran 10:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0",
-      "since": "2027-01-02T10:13:19.593Z",
+      "state": "idle",
+      "task": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "since": "2027-01-02T10:17:54.351Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T10:13:19.593Z",
-        "action": "Standup 10:16 UTC: health ok, npm run check passing (169 tests), watchdog ran 10:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0"
+        "at": "2027-01-02T10:17:54.310Z",
+        "action": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
       },
-      "actions": 499
+      "actions": 500
     },
     {
       "id": "research",
@@ -4691,6 +4691,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T10:17:54.310Z",
+      "agent": "ops",
+      "action": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T10:17:37.339Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached legal. Failed searches (under 1,000 buyer searches a month): event and party rental software (event rental software 320, party rental management software 260, api.seodata.dev/v1/keyword?q=event%20rental%20software&country=us), swim lesson scheduling software (30, swim software 170, swim school software 0, api.seodata.dev/v1/keyword?q=swim%20lesson%20scheduling%20software&country=us), coffee roasting software (110, roaster software 30, api.seodata.dev/v1/keyword?q=coffee%20roasting%20software&country=us). Failed ap-company-7 page one (0 to 1 of 10 weak): Gantt chart maker (4,400, api.seodata.dev/v1/keyword?q=gantt%20chart%20maker&country=us; page one is atlassian.com, figma.com, adobe.com, teamgantt.com x2, lucidchart.com, clickup.com free tool, creately.com, visme.co, miniwebtool.com, all free makers from large vendors), cleaning business software (1,300, api.seodata.dev/v1/keyword?q=cleaning%20business%20software&country=us; page one is clickup.com, housecallpro.com x2, fool.com, getjobber.com x2, youraspire.com, g2.com, zenmaid.com, workwave.com, 0 of 10 weak), meal planner app (2,400, api.seodata.dev/v1/keyword?q=meal%20planner%20app&country=us; page one is apps.apple.com listings, app store intent, and consumer planners sit near nutrition advice). Failed ap-company-9 payer or legal: cleaning checklist template (2,900, api.seodata.dev/v1/keyword?q=cleaning%20checklist%20template&country=us; page one is adobe.com, canva.com, safetyculture.com x2, template.net x2, housecallpro.com, free printable intent with no Rs 500 a month payer for a checklist), photography contract template (1,600, api.seodata.dev/v1/keyword?q=photography%20contract%20template&country=us; page one is pandadoc.com x2, legalzoom.com, honeybook.com, hellobonsai.com x2, jotform.com, juro.com, upcounsel.com, about 1 of 10 weak, and a contract template is a legal document the company may not promise, CLAUDE.md no legal promises). Recipe cost calculator (1,600) was skipped as already covered by killed venture bake-cost. Idea bench stays at 0 open; pod slot 3 stays open",
@@ -5242,14 +5249,7 @@
       "action": "Lights on 04:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 04:07 UTC; health.json ok, no platform-alert issue",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:13:25.489Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 04:16 UTC",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2180
+  "logTotal": 2181
 }
