@@ -3673,5 +3673,12 @@
     "action": "Started: Standup 20:15 UTC: health ok, watchdog ran 20:09 UTC success, 0 platform alerts, check passing, no owner comments on decided issues, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
     "ventureId": null,
     "kind": "start"
+  },
+  {
+    "at": "2027-01-02T20:14:56.951Z",
+    "agent": "ops",
+    "action": "Business queue: 0 Claude tasks ready in D1 virtual-company-business at 20:20 UTC",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
