@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T00:07:47.627Z",
+  "builtAt": "2027-01-02T02:12:39.203Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1731,16 +1731,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 22:35 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each, 0 of 20 toward survival by 6 Jan), Meera screened 8 niches 0 passed (closest on call schedule, vendors hold page one), business queue empty, Rs 0, agents idle",
-      "since": "2027-01-01T22:18:44.732Z",
+      "state": "done",
+      "task": "Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no answered decision waiting, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan",
+      "since": "2027-01-02T02:12:38.540Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T22:18:44.623Z",
-        "action": "Close the day 22:35 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each, 0 of 20 toward survival by 6 Jan), Meera screened 8 niches 0 passed (closest on call schedule, vendors hold page one), business queue empty, Rs 0, agents idle"
+        "at": "2027-01-02T02:12:38.540Z",
+        "action": "Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no answered decision waiting, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan"
       },
-      "actions": 473
+      "actions": 475
     },
     {
       "id": "research",
@@ -1883,16 +1883,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no platform-alert issue",
-      "since": "2027-01-01T22:18:45.068Z",
+      "state": "done",
+      "task": "Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success; platform-alert #57 is cycle-missed (no session 22:18 to 02:11 UTC), cleared by this session's work",
+      "since": "2027-01-02T02:12:38.473Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T22:13:27.739Z",
-        "action": "Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no platform-alert issue"
+        "at": "2027-01-02T02:12:38.473Z",
+        "action": "Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success; platform-alert #57 is cycle-missed (no session 22:18 to 02:11 UTC), cleared by this session's work"
       },
-      "actions": 168
+      "actions": 169
     },
     {
       "id": "security",
@@ -1902,16 +1902,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 22:17 UTC: 0 real key or token matches in tracked files (only log text naming the patterns)",
-      "since": "2027-01-01T22:18:45.111Z",
+      "state": "done",
+      "task": "Secret scan 02:16 UTC: 0 real key or token matches in tracked files",
+      "since": "2027-01-02T02:12:38.506Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-01T22:13:27.695Z",
-        "action": "Secret scan 22:17 UTC: 0 real key or token matches in tracked files (only log text naming the patterns)"
+        "at": "2027-01-02T02:12:38.506Z",
+        "action": "Secret scan 02:16 UTC: 0 real key or token matches in tracked files"
       },
-      "actions": 204
+      "actions": 205
     },
     {
       "id": "growth",
@@ -4536,6 +4536,34 @@
   },
   "log": [
     {
+      "at": "2027-01-02T02:12:38.540Z",
+      "agent": "ops",
+      "action": "Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no answered decision waiting, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T02:12:38.506Z",
+      "agent": "security",
+      "action": "Secret scan 02:16 UTC: 0 real key or token matches in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T02:12:38.473Z",
+      "agent": "devops",
+      "action": "Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success; platform-alert #57 is cycle-missed (no session 22:18 to 02:11 UTC), cleared by this session's work",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T02:12:14.922Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 02:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-01T22:18:44.623Z",
       "agent": "ops",
       "action": "Close the day 22:35 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each, 0 of 20 toward survival by 6 Jan), Meera screened 8 niches 0 passed (closest on call schedule, vendors hold page one), business queue empty, Rs 0, agents idle",
@@ -5066,35 +5094,7 @@
       "action": "Close the day 04:25 UTC: growth passes clean, 8 niches screened 0 passed, Rs 0, agents idle",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:18:11.235Z",
-      "agent": "ops",
-      "action": "Pods 04:15 UTC: tech-pack and work-order growth passes clean (all pages 200, qa-check PASS); research screened 8 fresh niches, 0 passed; parallel worktrees shared main and reverted each other, restored by 453eaf5; RUNBOOK step 3 now tells pods to work detached, never on main",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:15:32.383Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch page one 27 Dec 2026), 0 passed page one or the free tool check, so no paid price or volume lookups were spent, no venture was written and no candidate reached legal. Hotel rooming list template (event and group travel planners): page one is hotel PMS help pages (docs.oracle.com x4, mews.com x3, myfrontdesk.cloudbeds.com, help.rguest.com) and free templates (roommaster.com/template/rooming-list-template, smartorder.ai), about 2 of 10 weak, fails ap-company-7 and freeGap. Wire harness drawing software: vendors siemens.com x5, altium.com x4, zuken.com, te.com, rapidharness.com, about 2 of 10 weak (guideflow.com blog, hpacademy.com, a parasite page lx.iriss.org.uk), fails. Etsy SEO keyword tool: sourceforge.net x4, Chrome extensions, influencermarketinghub.com and printify.com lists, and eRank has a free plan that does keyword research end to end (help.erank.com/blog/etsy-marketplace-insights-tool/), fails freeGap. Vehicle wrap pricing calculator: page one is free end to end calculators (paperform.co template, raccoon.co.uk/resources/vehicle-wrap-pricing-calculator, calculators.sg, totalcalchub.com, vehicle-wrap-calculator.pages.dev) and mostly consumer cost intent (kbb.com), fails freeGap. Janitorial bidding calculator: free calculators connecteam.com/free-tools/janitorial-bidding-calculator, janitorialmanager.com commercial cleaning calculator, sweptworks.com cleaning job costing calculator beside Jobber, Housecall Pro, Service Autopilot, fails freeGap and ap-company-7. Engineering change order template: clickup.com x2, typeform.com x2, docs.oracle.com x5, learn.microsoft.com, surveysparrow.com, 0 to 1 of 10 weak, fails. Schedule of values template (construction): clickup.com, projectmanager.com, procore.com, docs.oracle.com x3, servicetitan.com and levelset.com free templates beside template.net x2 thin pages, about 2 of 10 weak, fails ap-company-7 and freeGap. BOM software for small manufacturers: mrpeasy.com x2, capterra.com, getapp.com x5, sourceforge.net x2, slashdot.org x2, craftybase.com, 0 of 10 weak, fails. Lesson: niches with a weak page one keep turning out to have a free calculator or template that already does the job; the open pod stays empty rather than lower the bars.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T04:15:03.486Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): hotel rooming list and room block tracking, wire harness drawing software, Etsy SEO keyword tool, vehicle wrap quoting, janitorial bidding calculator, engineering change order, schedule of values (construction), BOM software for small manufacturers",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T04:14:46.335Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass: home, privacy and 7 helper pages 200, qa-check PASS at 390/820/1440 px with 0 product errors; D1 counts unchanged at 158 views 23 to 26 Dec, 0 saved PDFs, 0 enquiries; no code change",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 2073
+  "logTotal": 2077
 }
