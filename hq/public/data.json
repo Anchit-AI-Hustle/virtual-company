@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T15:14:27.005Z",
+  "builtAt": "2027-01-02T15:14:52.994Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Growth pass 14:15 UTC: home 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 321 views, 12 today, 0 of 20 enquiries; no code change",
-      "since": "2027-01-02T14:16:28.932Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 15:15 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 330 views, 21 today (some are this pass's own checks), 0 of 20 enquiries; no code change",
+      "since": "2027-01-02T15:14:37.284Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2027-01-02T14:14:25.360Z",
-        "action": "Growth pass 14:15 UTC: home 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 321 views, 12 today, 0 of 20 enquiries; no code change"
+        "at": "2027-01-02T15:14:37.284Z",
+        "action": "Growth pass 15:15 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 330 views, 21 today (some are this pass's own checks), 0 of 20 enquiries; no code change"
       },
-      "actions": 92
+      "actions": 94
     },
     {
       "id": "lead-work-order",
@@ -3058,6 +3058,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2027-01-02T15:14:37.284Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass 15:15 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 330 views, 21 today (some are this pass's own checks), 0 of 20 enquiries; no code change"
+      },
+      {
+        "at": "2027-01-02T15:13:34.449Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass 15:15 UTC"
+      },
       {
         "at": "2027-01-02T14:14:25.360Z",
         "agent": "lead-tech-pack",
@@ -4771,11 +4781,25 @@
   },
   "log": [
     {
+      "at": "2027-01-02T15:14:37.284Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass 15:15 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 330 views, 21 today (some are this pass's own checks), 0 of 20 enquiries; no code change",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T15:14:16.224Z",
       "agent": "lead-work-order",
       "action": "Growth pass 15:15 UTC: all 9 sitemap pages plus sitemap.xml and robots.txt return 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 15:15 UTC: 491 page views summed over all pages (355 home, 136 guide and privacy pages), 25 today, 5 signed, 0 enquiries of 20 needed (no enquiry counter rows); test ends 6 Jan 2027, on course to miss the survive bar.",
       "ventureId": "work-order",
       "kind": "done"
+    },
+    {
+      "at": "2027-01-02T15:13:34.449Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass 15:15 UTC",
+      "ventureId": "tech-pack",
+      "kind": "start"
     },
     {
       "at": "2027-01-02T15:13:34.162Z",
@@ -5315,21 +5339,7 @@
       "action": "Started: Morning standup 08:13 UTC",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T07:18:26.172Z",
-      "agent": "ops",
-      "action": "Close the day 07:25 UTC: 2 growth passes done (tech-pack 315 views, work-order 471 views, 0 enquiries each, source D1 site_counts), Research screened 8 niches, 0 passed, business queue empty, agents idle, Rs 0",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T07:17:40.297Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached legal. Failed searches (under 1,000 buyer searches a month): pesticide application records US (pesticide application record 40, record sheet 70, record keeping template 50, api.seodata.dev/v1/keyword?q=pesticide%20application%20record&country=us), security deposit deduction letter US (70, refund letter template 70, api.seodata.dev/v1/keyword?q=security%20deposit%20deduction%20letter&country=us; itemization letter 0), employee training tracker (390, training record template 210, api.seodata.dev/v1/keyword?q=employee%20training%20tracker&country=us), tour operator booking software (tour booking software 480 plus tour operator software 210, about 690, api.seodata.dev/v1/keyword?q=tour%20booking%20software&country=us). Failed ap-company-7 and freeGap: RACI chart maker (raci matrix template 5,400 a month, api.seodata.dev/v1/keyword?q=raci%20matrix%20template&country=us; head term raci chart 22,200 is mostly definitions) where page one is free template editors from big vendors (atlassian.com/software/confluence/templates/raci-chart, lucidchart.com/pages/templates/raci-chart, asana.com/templates/raci-matrix, clickup.com, airtable.com, smartsheet.com/content/raci-templates, miro.com/templates/raci-matrix), about 0 to 1 of 10 weak; performance review template (6,600, api.seodata.dev/v1/keyword?q=performance%20review%20template&country=us) where page one is HR vendor content (indeed.com, sage.com, atlassian.com, personio.com, asana.com, qualtrics.com, g2.com, employmenthero.com, aihr.com, betterup.com), 0 of 10 weak. Failed ap-company-7: campground and RV park reservation software (campground management software 880 plus reservation software 590, api.seodata.dev/v1/keyword?q=campground%20reservation%20software&country=us) where page one is directories and vendors (sourceforge.net, capterra.com x2, slashdot.org x2, reservationkey.com x2, newbook.cloud, software.campspot.com, software.camplife.com), 0 of 10 weak. Closest miss, rent increase and lease violation notices for US landlords: rent increase notice 3,600 plus rent increase letter 1,900 and notice of lease violation 720 to 880 (api.seodata.dev/v1/keyword?q=rent%20increase%20notice&country=us, q=lease%20violation%20notice); page one top 10 holds 4 static gov files (montgomerycountymd.gov PDF and docx, mountainview.gov, dhcd.dc.gov PDF) beside rocketlawyer.com, redfin.com and zillow.com, so it meets the 4 of 10 count on WebSearch, but it fails freeGap: free end to end notice makers already rank (zillow.com/rental-manager/resources/rent-increase-notice free template, tenantcloud.com/notice-of-rent-increase, template.net/edit-online/313034/rent-increase-notice, omnicalculator.com/rent-increase-notice), the job is a once a year letter rather than a monthly paid need, and state notice periods and rent control rules put it near the legal promise line (rocketlawyer.com/legal-guide/how-to-notify-tenants-of-a-rent-increase). Lesson: landlord document terms have volume and weak page one, but free makers and legal risk close them; project management and HR template terms are vendor held.",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2228
+  "logTotal": 2230
 }
