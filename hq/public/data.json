@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T02:14:25.227Z",
+  "builtAt": "2027-01-02T02:15:27.971Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -2036,16 +2036,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change",
-      "since": "2027-01-01T22:18:45.434Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change",
+      "since": "2027-01-02T02:15:14.225Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2027-01-01T22:15:48.898Z",
-        "action": "qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change"
+        "at": "2027-01-02T02:15:14.225Z",
+        "action": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change"
       },
-      "actions": 67
+      "actions": 69
     },
     {
       "id": "lead-work-order",
@@ -3063,6 +3063,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2027-01-02T02:15:14.225Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change"
+      },
+      {
+        "at": "2027-01-02T02:13:37.903Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass 02:13 UTC"
+      },
       {
         "at": "2027-01-01T22:15:48.898Z",
         "agent": "lead-tech-pack",
@@ -4546,11 +4556,25 @@
   },
   "log": [
     {
+      "at": "2027-01-02T02:15:14.225Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T02:14:20.355Z",
       "agent": "lead-work-order",
       "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change",
       "ventureId": "work-order",
       "kind": "done"
+    },
+    {
+      "at": "2027-01-02T02:13:37.903Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass 02:13 UTC",
+      "ventureId": "tech-pack",
+      "kind": "start"
     },
     {
       "at": "2027-01-02T02:13:34.064Z",
@@ -5090,21 +5114,7 @@
       "action": "Standup 05:15 UTC: lights on (5 URLs 200), secret scan clean, business queue empty (D1 claim returned no row), Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open; Razorpay connector auth failed",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T05:13:16.141Z",
-      "agent": "finance",
-      "action": "Books 05:15 UTC: ledger confirmed revenue Rs 0; Razorpay read only check failed with authentication error, so no payment data read this cycle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T05:13:16.108Z",
-      "agent": "security",
-      "action": "Secret scan 05:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, AIza, rzp_live) in tracked files; matches are earlier scan reports quoting pattern names",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2080
+  "logTotal": 2082
 }
