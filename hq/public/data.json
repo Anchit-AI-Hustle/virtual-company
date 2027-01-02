@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T20:14:57.594Z",
+  "builtAt": "2027-01-02T20:15:35.708Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 19:20 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed ap-company-7 page one (a free tool already does the job end to end), so per ap-company-8 no volume lookup was owed. Commercial cleaning inspection app: page one is Jotform's free Cleaning Inspection Checklist App (jotform.com/app-templates/cleaning-inspection-checklist-app), GoCanvas forms, OrangeQC, GoAudits (goaudits.com/app/cleaning), Aspire's listicle and App Store listings. Construction daily log app: page one is Jotform's free Construction Daily Log App (jotform.com/app-templates/construction-daily-log-app) plus many App Store and Play apps already ranking for the exact term. Delivery note generator: page one is free generators from Billdu (my.billdu.com/delivery-note-generator), Shiftflow (shiftflow.app/free-tools/delivery-note-generator) and Golocad, plus WooCommerce and template.net. Lockout tagout procedure template: page one is free government and university templates (dsps.wi.gov, ehs.osu.edu, cdc.gov NIOSH guide) and SafetyCulture's library, and it is safety compliance where our template would carry legal risk. Lesson: narrow field checklist and form terms are owned by Jotform's free app templates; next screens should avoid simple form and checklist jobs.",
-      "since": "2027-01-02T19:16:46.290Z",
+      "state": "done",
+      "task": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 20:25 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed at page one, so per ap-company-8 no volume lookup was owed. Music teacher studio software: page one is owned by established paid products and directories (mymusicstaff.com, studio.makemusic.com, capterra.com/music-school-software, getapp.com) that our new pages cannot outrank (ap-company-7). Tattoo shop booking software: page one has free booking tools that do the job end to end, Fresha (fresha.com/for-business/tattoo-and-piercing), Picktime (picktime.com/scheduling-software/tattoo-studio) and Setmore (setmore.com/industries/tattoo-studios), plus Wix, Vagaro and Bookedin. Drone pilot flight log software: page one is Pilot Institute's free drone flight log (pilotinstitute.com/drone-flight-log), printed logbooks and the RotorLog app, and DJI apps already log flights, so buyers do not pay Rs 500 a month. Sheet music library software: page one is MusicLib (apps.apple.com/app/id6759264661), Chorilo (chorilo.com/sheet-music-management), a free SourceForge project (sourceforge.net/projects/choralmusiclib) and MuseScore, a free tool already does the job. Lesson: vertical booking and studio software is owned by free schedulers (Fresha, Setmore, Picktime); next screens should look for jobs with a calculation or document output that incumbents do not give away.",
+      "since": "2027-01-02T20:15:34.881Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T19:16:22.186Z",
-        "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 19:20 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed ap-company-7 page one (a free tool already does the job end to end), so per ap-company-8 no volume lookup was owed. Commercial cleaning inspection app: page one is Jotform's free Cleaning Inspection Checklist App (jotform.com/app-templates/cleaning-inspection-checklist-app), GoCanvas forms, OrangeQC, GoAudits (goaudits.com/app/cleaning), Aspire's listicle and App Store listings. Construction daily log app: page one is Jotform's free Construction Daily Log App (jotform.com/app-templates/construction-daily-log-app) plus many App Store and Play apps already ranking for the exact term. Delivery note generator: page one is free generators from Billdu (my.billdu.com/delivery-note-generator), Shiftflow (shiftflow.app/free-tools/delivery-note-generator) and Golocad, plus WooCommerce and template.net. Lockout tagout procedure template: page one is free government and university templates (dsps.wi.gov, ehs.osu.edu, cdc.gov NIOSH guide) and SafetyCulture's library, and it is safety compliance where our template would carry legal risk. Lesson: narrow field checklist and form terms are owned by Jotform's free app templates; next screens should avoid simple form and checklist jobs."
+        "at": "2027-01-02T20:15:34.881Z",
+        "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 20:25 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed at page one, so per ap-company-8 no volume lookup was owed. Music teacher studio software: page one is owned by established paid products and directories (mymusicstaff.com, studio.makemusic.com, capterra.com/music-school-software, getapp.com) that our new pages cannot outrank (ap-company-7). Tattoo shop booking software: page one has free booking tools that do the job end to end, Fresha (fresha.com/for-business/tattoo-and-piercing), Picktime (picktime.com/scheduling-software/tattoo-studio) and Setmore (setmore.com/industries/tattoo-studios), plus Wix, Vagaro and Bookedin. Drone pilot flight log software: page one is Pilot Institute's free drone flight log (pilotinstitute.com/drone-flight-log), printed logbooks and the RotorLog app, and DJI apps already log flights, so buyers do not pay Rs 500 a month. Sheet music library software: page one is MusicLib (apps.apple.com/app/id6759264661), Chorilo (chorilo.com/sheet-music-management), a free SourceForge project (sourceforge.net/projects/choralmusiclib) and MuseScore, a free tool already does the job. Lesson: vertical booking and studio software is owned by free schedulers (Fresha, Setmore, Picktime); next screens should look for jobs with a calculation or document output that incumbents do not give away."
       },
-      "actions": 379
+      "actions": 381
     },
     {
       "id": "data",
@@ -4881,6 +4881,20 @@
   },
   "log": [
     {
+      "at": "2027-01-02T20:15:34.881Z",
+      "agent": "research",
+      "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 20:25 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed at page one, so per ap-company-8 no volume lookup was owed. Music teacher studio software: page one is owned by established paid products and directories (mymusicstaff.com, studio.makemusic.com, capterra.com/music-school-software, getapp.com) that our new pages cannot outrank (ap-company-7). Tattoo shop booking software: page one has free booking tools that do the job end to end, Fresha (fresha.com/for-business/tattoo-and-piercing), Picktime (picktime.com/scheduling-software/tattoo-studio) and Setmore (setmore.com/industries/tattoo-studios), plus Wix, Vagaro and Bookedin. Drone pilot flight log software: page one is Pilot Institute's free drone flight log (pilotinstitute.com/drone-flight-log), printed logbooks and the RotorLog app, and DJI apps already log flights, so buyers do not pay Rs 500 a month. Sheet music library software: page one is MusicLib (apps.apple.com/app/id6759264661), Chorilo (chorilo.com/sheet-music-management), a free SourceForge project (sourceforge.net/projects/choralmusiclib) and MuseScore, a free tool already does the job. Lesson: vertical booking and studio software is owned by free schedulers (Fresha, Setmore, Picktime); next screens should look for jobs with a calculation or document output that incumbents do not give away.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T20:15:23.784Z",
+      "agent": "research",
+      "action": "Started: Screen 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): music teacher studio software (US), tattoo shop booking software (US), drone pilot flight log software (US Part 107), sheet music library software (choirs and bands)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T20:14:57.009Z",
       "agent": "ceo",
       "action": "Pods 20:20 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, Meera screens a fresh batch avoiding form and checklist jobs",
@@ -5425,21 +5439,7 @@
       "action": "Close the day 14:25 UTC: tech-pack and work-order growth passes (home 200, QA pass at 390, 820, 1440, 0 of 20 enquiries each, D1 321 and 477 views), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T14:16:08.537Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written. Failed searches (under 1,000 buyer searches a month): painting estimating software (320, painting estimate software 210, paint estimate software 210, estimating software for painting contractors 90, about 830, api.seodata.dev/v1/keyword?q=painting%20estimating%20software&country=us), trampoline park software (20, api.seodata.dev/v1/keyword?q=trampoline%20park%20software&country=us), shuttle booking software (40, shuttle service software 30, transportation booking software 50, api.seodata.dev/v1/keyword?q=shuttle%20booking%20software&country=us), axe throwing booking software (30, axe throwing software 140, api.seodata.dev/v1/keyword?q=axe%20throwing%20booking%20software&country=us). Failed ap-company-7 page one (0 weak on WebSearch): florist software (320, floral software 390, software for flower shop 390, flower shop software 320, about 1,420; page one is capterra.com x2, g2.com x2, honeybook.com x2, slashdot.org x2, sourceforge.net x2, softwareadvice.com, getapp.com, all directories and vendors), barber shop software (480, software barber shop 480, barbershop scheduling software 110, about 1,140; page one is booker.com, mindbodyonline.com x2, capterra.com x2, zenoti.com x2, fresha.com, daysmart.com x2, vagaro.com x2, booksy.com, glossgenius.com x2, joinblvd.com, square, all booking vendors), equipment rental software (1,600, rental equipment software 1,300; page one is softwareadvice.com x2, g2.com x2, wikipedia, jotform.com x2, sourceforge.net, capterra.com x2, trustradius.com, ezo.io, slashdot.org, booqable.com, rentman.io, all directories and vendors). Not checked: paintball field software, seodata.dev rate limited twice; left for a later cycle. Idea bench stays at 0 open; pod slot 3 stays open",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T14:15:00.193Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): florist software, barber shop software, painting estimating software, trampoline park software, paintball field software, shuttle booking software, equipment rental software, axe throwing booking software",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2303
+  "logTotal": 2305
 }
