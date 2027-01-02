@@ -3386,5 +3386,19 @@
     "action": "Correction: the close entry labelled 05:27 UTC was written at 05:20 UTC; CI green on 5f5643d and HQ data built 05:19:57 UTC",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2027-01-02T06:12:41.778Z",
+    "agent": "ops",
+    "action": "Started: Morning standup 06:15 UTC",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2027-01-02T06:13:06.754Z",
+    "agent": "ops",
+    "action": "Standup 06:17 UTC: health ok, npm run check passing (169 tests), watchdog ran 06:07 UTC, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, Rs 0",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
