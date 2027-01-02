@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T21:13:28.855Z",
+  "builtAt": "2027-01-02T21:14:42.246Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change",
-      "since": "2027-01-02T20:16:01.440Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive.",
+      "since": "2027-01-02T21:14:41.688Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2027-01-02T20:13:42.692Z",
-        "action": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change"
+        "at": "2027-01-02T21:14:41.688Z",
+        "action": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive."
       },
-      "actions": 104
+      "actions": 106
     },
     {
       "id": "lead-work-order",
@@ -3058,6 +3058,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2027-01-02T21:14:41.688Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive."
+      },
+      {
+        "at": "2027-01-02T21:14:18.415Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass 21:20 UTC"
+      },
       {
         "at": "2027-01-02T20:13:42.692Z",
         "agent": "lead-tech-pack",
@@ -4881,6 +4891,20 @@
   },
   "log": [
     {
+      "at": "2027-01-02T21:14:41.688Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive.",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T21:14:18.415Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass 21:20 UTC",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T21:13:28.029Z",
       "agent": "ceo",
       "action": "Pods 21:15 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, Meera screens a fresh batch of niches on page one",
@@ -5425,21 +5449,7 @@
       "action": "Started: Standup 16:15 UTC: health ok, watchdog ran 16:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T15:21:01.220Z",
-      "agent": "ops",
-      "action": "Close the day 15:25 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 330 and 491 views, 0 of 20 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T15:20:50.117Z",
-      "agent": "ceo",
-      "action": "No kill or staffing change 15:15 UTC: tech-pack and work-order tests run to 6 Jan 2027, 0 open ideas after Research screened 8 more with 0 passing",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2315
+  "logTotal": 2317
 }

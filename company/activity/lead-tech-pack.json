@@ -1,6 +1,6 @@
 {
-  "state": "idle",
-  "task": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change",
-  "ventureId": null,
-  "since": "2027-01-02T20:16:01.440Z"
+  "state": "done",
+  "task": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive.",
+  "ventureId": "tech-pack",
+  "since": "2027-01-02T21:14:41.688Z"
 }
