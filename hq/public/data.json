@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T18:13:42.644Z",
+  "builtAt": "2027-01-02T18:14:03.198Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 17:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200, qa-check PASS at 390/820/1440 with 0 product console errors, no code change. Data D1 site_counts 17:15 UTC: 504 page views, 8 from Google, 5 signed, 0 enquiries against the survive bar of 20, test ends 6 Jan 2027",
-      "since": "2027-01-02T17:16:55.859Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 18:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 18:20 UTC: 510 page views summed over all pages and days (44 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar.",
+      "since": "2027-01-02T18:13:46.602Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2027-01-02T17:15:13.081Z",
-        "action": "Growth pass 17:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200, qa-check PASS at 390/820/1440 with 0 product console errors, no code change. Data D1 site_counts 17:15 UTC: 504 page views, 8 from Google, 5 signed, 0 enquiries against the survive bar of 20, test ends 6 Jan 2027"
+        "at": "2027-01-02T18:13:46.602Z",
+        "action": "Growth pass 18:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 18:20 UTC: 510 page views summed over all pages and days (44 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar."
       },
-      "actions": 105
+      "actions": 107
     }
   ],
   "ventureTrail": {
@@ -3968,6 +3968,16 @@
     ],
     "work-order": [
       {
+        "at": "2027-01-02T18:13:46.602Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 18:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 18:20 UTC: 510 page views summed over all pages and days (44 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar."
+      },
+      {
+        "at": "2027-01-02T18:13:15.436Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass 18:20 UTC"
+      },
+      {
         "at": "2027-01-02T17:15:13.081Z",
         "agent": "lead-work-order",
         "action": "Growth pass 17:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200, qa-check PASS at 390/820/1440 with 0 product console errors, no code change. Data D1 site_counts 17:15 UTC: 504 page views, 8 from Google, 5 signed, 0 enquiries against the survive bar of 20, test ends 6 Jan 2027"
@@ -4831,11 +4841,25 @@
   },
   "log": [
     {
+      "at": "2027-01-02T18:13:46.602Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 18:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 18:20 UTC: 510 page views summed over all pages and days (44 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T18:13:42.019Z",
       "agent": "lead-tech-pack",
       "action": "Growth pass 18:20 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; D1 site_counts at 18:20 UTC: 331 page views, 22 today, 10 from Google, 0 enquiries against a survive bar of 20, test ends 6 Jan 2027; no code change",
       "ventureId": "tech-pack",
       "kind": "done"
+    },
+    {
+      "at": "2027-01-02T18:13:15.436Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass 18:20 UTC",
+      "ventureId": "work-order",
+      "kind": "start"
     },
     {
       "at": "2027-01-02T18:13:10.779Z",
@@ -5375,21 +5399,7 @@
       "action": "Growth pass 11:13 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 11:15 UTC: 474 views (8 from Google, all 23 Dec; lower than the 484 logged at 06:20 UTC, which could not be reproduced), 5 signed, 0 enquiries of 20 needed; test ends 6 Jan 2027",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T11:14:35.229Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 11:13 UTC 2 Jan: 9 pages plus sitemap and robots 200, qa-check PASS, D1 site_counts 321 views (12 on 2 Jan, 10 from Google), 0 saved PDFs, 0 enquiries; no code change",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T11:13:55.790Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 11:xx UTC",
-      "ventureId": "work-order",
-      "kind": "start"
     }
   ],
-  "logTotal": 2266
+  "logTotal": 2268
 }
