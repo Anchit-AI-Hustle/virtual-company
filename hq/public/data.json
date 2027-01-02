@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T09:14:53.871Z",
+  "builtAt": "2027-01-02T09:15:13.585Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 08:20 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 472 page views (349 home, 6 on 2 Jan), 8 from Google (all 23 Dec), 5 signed, 0 enquiries of 20 needed, incl. our own QA visits; test ends 6 Jan 2027",
-      "since": "2027-01-02T08:18:36.700Z",
+      "state": "done",
+      "task": "Growth pass 09:15 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 473 page views (350 home, 7 on 2 Jan), 8 from Google (all 23 Dec), 5 signed, 0 enquiries (no enquiry form rows) of 20 needed, incl. our own QA visits; test ends 6 Jan 2027",
+      "since": "2027-01-02T09:15:00.290Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T08:14:32.245Z",
-        "action": "Growth pass 08:20 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 472 page views (349 home, 6 on 2 Jan), 8 from Google (all 23 Dec), 5 signed, 0 enquiries of 20 needed, incl. our own QA visits; test ends 6 Jan 2027"
+        "at": "2027-01-02T09:15:00.290Z",
+        "action": "Growth pass 09:15 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 473 page views (350 home, 7 on 2 Jan), 8 from Google (all 23 Dec), 5 signed, 0 enquiries (no enquiry form rows) of 20 needed, incl. our own QA visits; test ends 6 Jan 2027"
       },
-      "actions": 88
+      "actions": 90
     }
   ],
   "ventureTrail": {
@@ -4671,11 +4671,25 @@
   },
   "log": [
     {
+      "at": "2027-01-02T09:15:00.290Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 09:15 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 473 page views (350 home, 7 on 2 Jan), 8 from Google (all 23 Dec), 5 signed, 0 enquiries (no enquiry form rows) of 20 needed, incl. our own QA visits; test ends 6 Jan 2027",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T09:14:53.338Z",
       "agent": "lead-tech-pack",
       "action": "Growth pass 09:14 UTC 2 Jan: 9 pages plus sitemap and robots 200, qa-check PASS, D1 319 views (10 from Google), 0 saved PDFs, 0 enquiries; no code change",
       "ventureId": null,
       "kind": "done"
+    },
+    {
+      "at": "2027-01-02T09:14:18.965Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass 09:xx UTC: check live pages, QA and counts on the free test",
+      "ventureId": null,
+      "kind": "start"
     },
     {
       "at": "2027-01-02T09:14:15.015Z",
@@ -5215,21 +5229,7 @@
       "action": "Secret scan 03:12 UTC: 0 real key or token matches in tracked files",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T03:12:57.485Z",
-      "agent": "devops",
-      "action": "Lights on 03:12 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 03:07 UTC; health.json ok, no platform-alert issue",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T03:12:57.446Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 03:12 UTC",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2165
+  "logTotal": 2167
 }
