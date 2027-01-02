@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T02:12:54.906Z",
+  "builtAt": "2027-01-02T02:14:25.227Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1385,10 +1385,10 @@
       "stage": "testing",
       "score": 12,
       "url": "https://work-order.anchit-tandon.com",
-      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 06:15 UTC: home, all 7 helper pages, privacy, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Latest real counts are still from the data agent log (D1 site_counts, 23 to 26 Dec at 22:15 UTC): 182 home views, 220 views in all, 8 Google-referred, 5 signed, 0 enquiries, including our own QA checks. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form. Growth pass 2 Jan 2027: home, all 7 helper pages, privacy, sitemap.xml and robots.txt return 200 and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors, no code changed, and D1 site_counts for 23 Dec to 1 Jan read by the main session show 342 home views, 461 views in all (helper pages 12 to 20 each, privacy 17), 5 signed (all on 23 Dec) and 0 enquiries, including our own QA checks.",
+      "nextAction": "Free test running until 2027-01-06. Helper pages live and reviewed (engineer, qa, design, security and legal all pass): work order template guide, how to write a work order, work order vs invoice vs purchase order, maintenance, auto repair and construction work order templates, and /work-order-examples/. Growth pass 27 Dec 2026 06:15 UTC: home, all 7 helper pages, privacy, sitemap.xml and robots.txt return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors. No code changed. Latest real counts are still from the data agent log (D1 site_counts, 23 to 26 Dec at 22:15 UTC): 182 home views, 220 views in all, 8 Google-referred, 5 signed, 0 enquiries, including our own QA checks. On the end date read the enquiries and counts against: at least 20 different people leave their details through the form. Growth pass 2 Jan 2027 (latest): home, privacy, examples, sitemap.xml and robots.txt return 200 and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors, no code changed. D1 site_counts for 23 Dec to 2 Jan, read directly by the lead: 346 home views, 469 views in all, 8 Google-referred, 5 signed (all on 23 Dec), no enquiry rows, so 0 enquiries, including our own QA checks. 4 days left, 20 needed: the test is on course to fail its survive bar.",
       "metrics": null,
       "killReason": null,
-      "updatedAt": "2027-01-01T21:15:58.201Z",
+      "updatedAt": "2027-01-02T02:14:20.333Z",
       "evidenceCount": 8,
       "specPath": null,
       "lead": {
@@ -2056,16 +2056,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change",
-      "since": "2027-01-01T22:18:45.475Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change",
+      "since": "2027-01-02T02:14:20.355Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2027-01-01T22:15:24.646Z",
-        "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change"
+        "at": "2027-01-02T02:14:20.355Z",
+        "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change"
       },
-      "actions": 74
+      "actions": 76
     }
   ],
   "ventureTrail": {
@@ -3818,6 +3818,16 @@
     ],
     "work-order": [
       {
+        "at": "2027-01-02T02:14:20.355Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change"
+      },
+      {
+        "at": "2027-01-02T02:13:34.064Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass: qa-check on live URL and read real counts"
+      },
+      {
         "at": "2027-01-01T22:15:24.646Z",
         "agent": "lead-work-order",
         "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change"
@@ -4536,6 +4546,20 @@
   },
   "log": [
     {
+      "at": "2027-01-02T02:14:20.355Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T02:13:34.064Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass: qa-check on live URL and read real counts",
+      "ventureId": "work-order",
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T02:12:54.489Z",
       "agent": "ceo",
       "action": "Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, third slot open, so Meera screens a fresh batch of buyer terms with 1,000 plus monthly searches",
@@ -5080,21 +5104,7 @@
       "action": "Secret scan 05:15 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, AIza, rzp_live) in tracked files; matches are earlier scan reports quoting pattern names",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T05:13:16.076Z",
-      "agent": "devops",
-      "action": "Live check 05:15 UTC: HQ, HQ business, tech-pack, work-order and anchit-tandon.com all 200; health.json ok, no platform-alert issues, watchdog ran 05:04 UTC",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T05:12:45.086Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 05:14 UTC",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2078
+  "logTotal": 2080
 }

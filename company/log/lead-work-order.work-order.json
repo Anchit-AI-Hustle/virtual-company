@@ -516,5 +516,19 @@
     "action": "Growth pass 22:20 UTC: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 1 Jan unchanged at 342 home views, 461 total, 5 signed, 0 enquiries, incl. our QA; no code change",
     "ventureId": "work-order",
     "kind": "done"
+  },
+  {
+    "at": "2027-01-02T02:13:34.064Z",
+    "agent": "lead-work-order",
+    "action": "Started: Growth pass: qa-check on live URL and read real counts",
+    "ventureId": "work-order",
+    "kind": "start"
+  },
+  {
+    "at": "2027-01-02T02:14:20.355Z",
+    "agent": "lead-work-order",
+    "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change",
+    "ventureId": "work-order",
+    "kind": "done"
   }
 ]
