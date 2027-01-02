@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T11:17:44.308Z",
+  "builtAt": "2027-01-02T12:13:12.156Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 11:22 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "since": "2027-01-02T11:17:34.052Z",
+      "state": "done",
+      "task": "Standup 12:15 UTC: health ok, npm run check passing, watchdog ran 12:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, D1 site_counts tech-pack 321 views and work-order 474 views unchanged since 11:15 UTC, 0 enquiries each, Rs 0",
+      "since": "2027-01-02T12:13:11.454Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T11:17:32.959Z",
-        "action": "Close the day 11:22 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
+        "at": "2027-01-02T12:13:11.454Z",
+        "action": "Standup 12:15 UTC: health ok, npm run check passing, watchdog ran 12:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, D1 site_counts tech-pack 321 views and work-order 474 views unchanged since 11:15 UTC, 0 enquiries each, Rs 0"
       },
-      "actions": 503
+      "actions": 505
     },
     {
       "id": "research",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
-      "since": "2027-01-02T11:17:33.104Z",
+      "state": "done",
+      "task": "Live URL check 12:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
+      "since": "2027-01-02T12:13:11.334Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T11:12:51.170Z",
-        "action": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200"
+        "at": "2027-01-02T12:13:11.334Z",
+        "action": "Live URL check 12:15 UTC: HQ, HQ business, tech-pack, work-order all 200"
       },
-      "actions": 174
+      "actions": 175
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 11:15 UTC: no keys or private keys in tracked files",
-      "since": "2027-01-02T11:17:34.319Z",
+      "state": "done",
+      "task": "Secret scan 12:15 UTC: no keys or private keys in tracked files",
+      "since": "2027-01-02T12:13:11.392Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T11:12:51.206Z",
-        "action": "Secret scan 11:15 UTC: no keys or private keys in tracked files"
+        "at": "2027-01-02T12:13:11.392Z",
+        "action": "Secret scan 12:15 UTC: no keys or private keys in tracked files"
       },
-      "actions": 211
+      "actions": 212
     },
     {
       "id": "growth",
@@ -4711,6 +4711,34 @@
   },
   "log": [
     {
+      "at": "2027-01-02T12:13:11.454Z",
+      "agent": "ops",
+      "action": "Standup 12:15 UTC: health ok, npm run check passing, watchdog ran 12:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, D1 site_counts tech-pack 321 views and work-order 474 views unchanged since 11:15 UTC, 0 enquiries each, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T12:13:11.392Z",
+      "agent": "security",
+      "action": "Secret scan 12:15 UTC: no keys or private keys in tracked files",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T12:13:11.334Z",
+      "agent": "devops",
+      "action": "Live URL check 12:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T12:12:34.387Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 12:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T11:17:32.959Z",
       "agent": "ops",
       "action": "Close the day 11:22 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
@@ -5241,35 +5269,7 @@
       "action": "Lights on 05:16 UTC: HQ, tech-pack and work-order return 200; watchdog last ran 2027-01-02T05:07:37Z with success; health.json ok, no platform-alert issue",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T05:12:38.118Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 05:15 UTC",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T04:17:26.859Z",
-      "agent": "ops",
-      "action": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:16:42.474Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, seodata.dev US free endpoint for context only, no paid spend), 0 passed, no venture written, no candidate reached legal. Failed freeGap (a free tool already does the job end to end): homeschool record keeping (US; homeschool planner 5,400 a month, api.seodata.dev/v1/keyword?q=homeschool%20planner&country=us, but homeschool record keeping only 320, api.seodata.dev/v1/keyword?q=homeschool%20record%20keeping&country=us; page one is App Store apps and jotform.com/app-templates/homeschool-record-keeping-app, and Homeschool Skedtrack is a free online planner with attendance, grades and course reports, thehomeschoolmom.com/homeschool-curriculum-reviews/homeschoolskedtrack-com, plus the free Homeschool Planner Plus at thehomeschoolmom.com/free-homeschool-planner/homeschool-planner-plus/), co-parenting expense tracking (US; co parenting app 12,100, api.seodata.dev/v1/keyword?q=co%20parenting%20app&country=us, but page one is about 15 App Store apps plus ourfamilywizard.com/product-features/expense-log, and AppClose is a free app with shared expenses, apps.apple.com/us/app/id1019290876; the buyer intent is for a phone app, and it sits in family law and child data). Failed ap-company-7 (vendors and directories hold page one, about 0 to 2 of 10 weak): wine club management (vinsuite.com/wine-club, winedirect.com/products/wine-club/, commerce7.com, zoho.com/ca/subscriptions/wine-club, vinoshipper.com/clubs, getapp.com, capterra.com), animal rescue and foster management (capterra.com/animal-shelter-software/, sourceforge.net PetPoint and Shelter Boss, capterra.com/p/10047124/Fosterling/, g2.com pawplacer), massage SOAP notes (pro.massagebook.com/soap-notes/ x5, vagaro.com/learn/soap-notes-massage-therapists, nookal.com, getapp.com; also health records, near the licence line), lost and found software for hotels (faundit.com x2, ilost.co/business/hotel, capterra.co.uk Lostit, sourceforge.net/software/lost-and-found, us.fitgap.com, mews.com marketplace), keg tracking (Kegshoe on g2.com, capterra.com and apps.apple.com, KegID and KEGTracker apps, waspbarcode.com/asset-tracking/keg-tracking, BrewTraq on capterra.com), W-9 collection (avalara.com/us/en/products/1099/how-to-collect-w-9s.html, bill.com, ramp.com, tipalti.com x2, stampli.com, zoho.com, taxbandits.com/w9-forms/ which also requests W-9s at no charge). Lesson: recurring record jobs with a named paid tool already have either a vertical vendor owning page one or a free tracker; next batch should look for recurring records that buyers still keep in paper or Excel and search for as a template, where page one is templates and no free web tracker exists.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T04:15:59.061Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9), jobs with recurring records and no free builder: homeschool record keeping (US), wine club management (US wineries), animal rescue foster management, massage SOAP notes (US), co-parenting expense tracking (US), lost and found software (hotels and venues), keg tracking (breweries), W-9 collection (US small business)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2192
+  "logTotal": 2196
 }
