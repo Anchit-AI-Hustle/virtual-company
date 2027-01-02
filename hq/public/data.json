@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T12:18:40.519Z",
+  "builtAt": "2027-01-02T13:13:19.069Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 12:25 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "since": "2027-01-02T12:18:30.713Z",
+      "state": "done",
+      "task": "Standup 13:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 13:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, tech-pack 321 and work-order 474 views, 0 enquiries each, Rs 0",
+      "since": "2027-01-02T13:13:18.584Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T12:18:30.439Z",
-        "action": "Close the day 12:25 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
+        "at": "2027-01-02T13:13:18.584Z",
+        "action": "Standup 13:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 13:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, tech-pack 321 and work-order 474 views, 0 enquiries each, Rs 0"
       },
-      "actions": 506
+      "actions": 508
     },
     {
       "id": "research",
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Counts 05:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 5 signed rows on 23 Dec only; wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 04:16 UTC",
-      "since": "2027-01-02T07:18:24.910Z",
+      "state": "done",
+      "task": "D1 site_counts 13:15 UTC: tech-pack 321 views, work-order 474 views, 0 enquiries each, unchanged since 12:15 UTC",
+      "since": "2027-01-02T13:13:18.552Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T05:13:52.844Z",
-        "action": "Counts 05:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 5 signed rows on 23 Dec only; wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 04:16 UTC"
+        "at": "2027-01-02T13:13:18.552Z",
+        "action": "D1 site_counts 13:15 UTC: tech-pack 321 views, work-order 474 views, 0 enquiries each, unchanged since 12:15 UTC"
       },
-      "actions": 44
+      "actions": 45
     },
     {
       "id": "sizing",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Live URL check 12:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
-      "since": "2027-01-02T12:18:30.488Z",
+      "state": "done",
+      "task": "Live URL check 13:15 UTC: HQ, HQ business, tech-pack, work-order all 200; watchdog ran 13:08 UTC with success; health ok, no platform-alert issue",
+      "since": "2027-01-02T13:13:18.479Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T12:13:11.334Z",
-        "action": "Live URL check 12:15 UTC: HQ, HQ business, tech-pack, work-order all 200"
+        "at": "2027-01-02T13:13:18.479Z",
+        "action": "Live URL check 13:15 UTC: HQ, HQ business, tech-pack, work-order all 200; watchdog ran 13:08 UTC with success; health ok, no platform-alert issue"
       },
-      "actions": 175
+      "actions": 177
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 12:15 UTC: no keys or private keys in tracked files",
-      "since": "2027-01-02T12:18:30.662Z",
+      "state": "done",
+      "task": "Secret scan 13:15 UTC: no keys or tokens in the repo",
+      "since": "2027-01-02T13:13:18.514Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T12:13:11.392Z",
-        "action": "Secret scan 12:15 UTC: no keys or private keys in tracked files"
+        "at": "2027-01-02T13:13:18.514Z",
+        "action": "Secret scan 13:15 UTC: no keys or tokens in the repo"
       },
-      "actions": 212
+      "actions": 213
     },
     {
       "id": "growth",
@@ -4731,6 +4731,48 @@
   },
   "log": [
     {
+      "at": "2027-01-02T13:13:18.584Z",
+      "agent": "ops",
+      "action": "Standup 13:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 13:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, tech-pack 321 and work-order 474 views, 0 enquiries each, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T13:13:18.552Z",
+      "agent": "data",
+      "action": "D1 site_counts 13:15 UTC: tech-pack 321 views, work-order 474 views, 0 enquiries each, unchanged since 12:15 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T13:13:18.514Z",
+      "agent": "security",
+      "action": "Secret scan 13:15 UTC: no keys or tokens in the repo",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T13:13:18.479Z",
+      "agent": "devops",
+      "action": "Live URL check 13:15 UTC: HQ, HQ business, tech-pack, work-order all 200; watchdog ran 13:08 UTC with success; health ok, no platform-alert issue",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T13:12:51.647Z",
+      "agent": "devops",
+      "action": "Started: Live URL check 13:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
+      "at": "2027-01-02T13:12:51.610Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 13:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T12:18:30.439Z",
       "agent": "ops",
       "action": "Close the day 12:25 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
@@ -5247,49 +5289,7 @@
       "action": "Close the day 05:27 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, all pages 200, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T05:19:02.036Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached legal. Failed searches (under 1,000 buyer searches a month): payment claim builder for AU construction (payment claim template 30, payment claim 170, progress claim template 70, progress claim 210, api.seodata.dev/v1/keyword?q=payment%20claim%20template&country=au and q=progress%20claim%20template&country=au), cash up sheet for UK pubs (cash up sheet 260, cashing up sheet 210, api.seodata.dev/v1/keyword?q=cash%20up%20sheet&country=gb), time and material tickets for US contractors (time and material ticket 90, tickets 110, api.seodata.dev/v1/keyword?q=time%20and%20material%20ticket&country=us). Failed freeGap: A3 problem solving template (a3 template 1,300 plus problem solving a3 template 590, api.seodata.dev/v1/keyword?q=a3%20template&country=us; page one is mostly PDFs from sc.edu, utoronto.ca and smartsheet.com, but free editors do the job end to end: lucid.co/templates/a3-problem-solving, creately.com/diagram/example/WFN4u9t4Gns/a3-problem-solving-template, safetyculture.com/library/professional-services/a3-report-template-a5x9ysfthu5qvyor; no standalone paid A3 product found at Rs 500 a month), tronc calculator for UK hospitality (tronc 2,900 is mostly meaning lookups, api.seodata.dev/v1/keyword?q=tronc&country=gb; free calculators hold page one: buzzacott.co.uk/tronc-calculator, salarytax.uk/tronc-tips-calculator, ukcalculator.com/tronc-scheme-calculator.html, bizimply.com/tronc-calculator/; also overlaps the tip pool calculator already failed). Failed ap-company-7 (vendors and directories hold page one): supplier scorecard (1,300 plus scorecard supplier 1,000, api.seodata.dev/v1/keyword?q=supplier%20scorecard&country=us; page one is docs.frappe.io ERPNext free supplier scorecard, gartner.com x2, docs.oracle.com x2, smartsheet.com, tipalti.com x2, ramp.com, ivalua.com, about 2 of 10 weak), gemba walk checklist (590, gemba walk 12,100 is informational, api.seodata.dev/v1/keyword?q=gemba%20walk%20checklist&country=us; page one is business.adobe.com, safetyculture.com x2 with a free checklist app, creately.com, tulip.co, lean.org, ease.io x2, kainexus.com, azumuta.com, 0 to 1 of 10 weak), document control software (1,000, api.seodata.dev/v1/keyword?q=document%20control%20software&country=us; page one is capterra.com x2, thedigitalprojectmanager.com, safetyculture.com, sourceforge.net, wolterskluwer.com, intelex.com, getapp.com, 0 of 10 weak). Lesson: lean and quality terms with volume have either vendor content (SafetyCulture, Creately, Lucid) or free templates on page one; AU, UK and US contractor record terms are under 1,000 a month. Volume ran before page one this pass because the seodata.dev endpoint is free, so it cost no credits.",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T05:18:38.859Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): A3 problem solving template (lean), supplier scorecard (manufacturing SMB), gemba walk checklist, tronc calculator (UK hospitality), document control software (small manufacturers), payment claim builder (AU construction), cash up sheet (UK pubs and restaurants), time and material tickets (US contractors)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T05:15:44.398Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 05:20 UTC: all 9 sitemap pages plus robots.txt and sitemap.xml return 200; each page has a title, meta description and canonical; qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. Nothing broken and no clear search gain, so no code change. Demand test runs to 6 Jan 2027.",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T05:15:31.886Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 05:20 UTC: all 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px with 0 product console errors. Nothing broken and no clear small search fix, so no code change. Demand test ends 6 Jan 2027; survive bar 20 enquiries, last recorded count 0 (04:16 UTC).",
-      "ventureId": "work-order",
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T05:15:17.974Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: Growth pass 05:20 UTC",
-      "ventureId": "tech-pack",
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T05:15:09.533Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 05:20 UTC",
-      "ventureId": "work-order",
-      "kind": "start"
     }
   ],
-  "logTotal": 2203
+  "logTotal": 2209
 }
