@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T19:15:46.371Z",
+  "builtAt": "2027-01-02T19:16:22.762Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1745,16 +1745,16 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "idle",
-      "task": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one, 2 Jan 2027 18:25 UTC, no paid spend), 0 passed, no idea written. All failed ap-company-7: free tools already finish the job on page one. Rubric maker: youware.com/features/rubric-maker, knowt.com/free-ai-tools-for-teachers/ai-rubric-maker, template.net/ai-rubric-generator, wayground.com/generators/rubric-generator. Crossword puzzle maker: adobe.com/express/create/puzzle/crossword, canva.com/crossword-maker, puzzel.org, armoredpenguin.com/crossword2. Watermark photos: watermarkly.com, fotor.com/features/watermark-photos, cloudinary.com/tools/add-watermark-to-photo, watermark.ws. Lesson plan generator: canva.com/features/ai-lesson-plan-generator, quillbot.com/ai-writing-tools/ai-lesson-plan-generator, briskteaching.com, flintk12.com. No volume lookup owed per ap-company-8",
-      "since": "2027-01-02T18:15:12.973Z",
+      "state": "done",
+      "task": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 19:20 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed ap-company-7 page one (a free tool already does the job end to end), so per ap-company-8 no volume lookup was owed. Commercial cleaning inspection app: page one is Jotform's free Cleaning Inspection Checklist App (jotform.com/app-templates/cleaning-inspection-checklist-app), GoCanvas forms, OrangeQC, GoAudits (goaudits.com/app/cleaning), Aspire's listicle and App Store listings. Construction daily log app: page one is Jotform's free Construction Daily Log App (jotform.com/app-templates/construction-daily-log-app) plus many App Store and Play apps already ranking for the exact term. Delivery note generator: page one is free generators from Billdu (my.billdu.com/delivery-note-generator), Shiftflow (shiftflow.app/free-tools/delivery-note-generator) and Golocad, plus WooCommerce and template.net. Lockout tagout procedure template: page one is free government and university templates (dsps.wi.gov, ehs.osu.edu, cdc.gov NIOSH guide) and SafetyCulture's library, and it is safety compliance where our template would carry legal risk. Lesson: narrow field checklist and form terms are owned by Jotform's free app templates; next screens should avoid simple form and checklist jobs.",
+      "since": "2027-01-02T19:16:22.186Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T18:15:12.672Z",
-        "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one, 2 Jan 2027 18:25 UTC, no paid spend), 0 passed, no idea written. All failed ap-company-7: free tools already finish the job on page one. Rubric maker: youware.com/features/rubric-maker, knowt.com/free-ai-tools-for-teachers/ai-rubric-maker, template.net/ai-rubric-generator, wayground.com/generators/rubric-generator. Crossword puzzle maker: adobe.com/express/create/puzzle/crossword, canva.com/crossword-maker, puzzel.org, armoredpenguin.com/crossword2. Watermark photos: watermarkly.com, fotor.com/features/watermark-photos, cloudinary.com/tools/add-watermark-to-photo, watermark.ws. Lesson plan generator: canva.com/features/ai-lesson-plan-generator, quillbot.com/ai-writing-tools/ai-lesson-plan-generator, briskteaching.com, flintk12.com. No volume lookup owed per ap-company-8"
+        "at": "2027-01-02T19:16:22.186Z",
+        "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 19:20 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed ap-company-7 page one (a free tool already does the job end to end), so per ap-company-8 no volume lookup was owed. Commercial cleaning inspection app: page one is Jotform's free Cleaning Inspection Checklist App (jotform.com/app-templates/cleaning-inspection-checklist-app), GoCanvas forms, OrangeQC, GoAudits (goaudits.com/app/cleaning), Aspire's listicle and App Store listings. Construction daily log app: page one is Jotform's free Construction Daily Log App (jotform.com/app-templates/construction-daily-log-app) plus many App Store and Play apps already ranking for the exact term. Delivery note generator: page one is free generators from Billdu (my.billdu.com/delivery-note-generator), Shiftflow (shiftflow.app/free-tools/delivery-note-generator) and Golocad, plus WooCommerce and template.net. Lockout tagout procedure template: page one is free government and university templates (dsps.wi.gov, ehs.osu.edu, cdc.gov NIOSH guide) and SafetyCulture's library, and it is safety compliance where our template would carry legal risk. Lesson: narrow field checklist and form terms are owned by Jotform's free app templates; next screens should avoid simple form and checklist jobs."
       },
-      "actions": 377
+      "actions": 379
     },
     {
       "id": "data",
@@ -4861,6 +4861,20 @@
   },
   "log": [
     {
+      "at": "2027-01-02T19:16:22.186Z",
+      "agent": "research",
+      "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 19:20 UTC, no paid spend), 0 passed, no venture or idea written. All 4 failed ap-company-7 page one (a free tool already does the job end to end), so per ap-company-8 no volume lookup was owed. Commercial cleaning inspection app: page one is Jotform's free Cleaning Inspection Checklist App (jotform.com/app-templates/cleaning-inspection-checklist-app), GoCanvas forms, OrangeQC, GoAudits (goaudits.com/app/cleaning), Aspire's listicle and App Store listings. Construction daily log app: page one is Jotform's free Construction Daily Log App (jotform.com/app-templates/construction-daily-log-app) plus many App Store and Play apps already ranking for the exact term. Delivery note generator: page one is free generators from Billdu (my.billdu.com/delivery-note-generator), Shiftflow (shiftflow.app/free-tools/delivery-note-generator) and Golocad, plus WooCommerce and template.net. Lockout tagout procedure template: page one is free government and university templates (dsps.wi.gov, ehs.osu.edu, cdc.gov NIOSH guide) and SafetyCulture's library, and it is safety compliance where our template would carry legal risk. Lesson: narrow field checklist and form terms are owned by Jotform's free app templates; next screens should avoid simple form and checklist jobs.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T19:16:22.132Z",
+      "agent": "research",
+      "action": "Started: Screen 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): commercial cleaning inspection app, construction daily log app, delivery note generator, lockout tagout procedure template",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T19:15:45.885Z",
       "agent": "ceo",
       "action": "Pods 19:15 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, Meera screens a fresh batch of narrow job terms on page one",
@@ -5405,21 +5419,7 @@
       "action": "Started: Growth pass 13:15 UTC",
       "ventureId": "tech-pack",
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T13:13:58.059Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 13:15 UTC",
-      "ventureId": "work-order",
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T13:13:18.584Z",
-      "agent": "ops",
-      "action": "Standup 13:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 13:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, tech-pack 321 and work-order 474 views, 0 enquiries each, Rs 0",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2288
+  "logTotal": 2290
 }
