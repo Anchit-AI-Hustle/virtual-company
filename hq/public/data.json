@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T08:18:46.087Z",
+  "builtAt": "2027-01-02T09:13:23.183Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,16 +1707,16 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "idle",
-      "task": "Pods 08:14 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms",
-      "since": "2027-01-02T08:18:36.620Z",
+      "state": "done",
+      "task": "Pods 09:16 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms",
+      "since": "2027-01-02T09:13:22.403Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T08:12:57.978Z",
-        "action": "Pods 08:14 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms"
+        "at": "2027-01-02T09:13:22.403Z",
+        "action": "Pods 09:16 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms"
       },
-      "actions": 274
+      "actions": 275
     },
     {
       "id": "ops",
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 08:27 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "since": "2027-01-02T08:18:36.780Z",
+      "state": "done",
+      "task": "Standup 09:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 09:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, tech-pack, work-order 200, secret scan clean, Rs 0",
+      "since": "2027-01-02T09:13:22.368Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T08:18:36.571Z",
-        "action": "Close the day 08:27 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
+        "at": "2027-01-02T09:13:22.368Z",
+        "action": "Standup 09:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 09:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, tech-pack, work-order 200, secret scan clean, Rs 0"
       },
-      "actions": 494
+      "actions": 496
     },
     {
       "id": "research",
@@ -4671,6 +4671,27 @@
   },
   "log": [
     {
+      "at": "2027-01-02T09:13:22.403Z",
+      "agent": "ceo",
+      "action": "Pods 09:16 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, so Meera screens a fresh batch of buyer terms",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T09:13:22.368Z",
+      "agent": "ops",
+      "action": "Standup 09:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 09:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, tech-pack, work-order 200, secret scan clean, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T09:12:51.395Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 09:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T08:18:36.571Z",
       "agent": "ops",
       "action": "Close the day 08:27 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
@@ -5208,28 +5229,7 @@
       "action": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO spend; WebSearch standard page one 2 Jan 2027, one Firecrawl scrape 01a2d42f-0a7f-72e8-b9e1-95baf5f6c730), 0 passed, no venture written, no candidate reached legal. Dropped on volume under 1,000 buyer searches: respiratory protection program (590, template 110, api.seodata.dev/v1/keyword?q=respiratory%20protection%20program&country=us), corrective action report (390) and CAPA software (260, api.seodata.dev/v1/keyword?q=capa%20software&country=us), refrigerant leak rate calculator (20) and refrigerant tracking software (30, api.seodata.dev/v1/keyword?q=refrigerant%20tracking%20software&country=us). Failed freeGap: CPD log (UK, 1,300 a month plus cpd record 480, api.seodata.dev/v1/keyword?q=cpd%20log&country=gb; page one is weak, about 7 of 10 templates, PDFs and help pages such as certifier.io templates, iacp.ie PDF, tes.com, appraisal.nes.scot.nhs.uk), but free loggers already do the job end to end: myCPD Portal is a free online record tool (cpduk.co.uk/mycpd-portal), plus the free CII CPD app (apps.apple.com/gb/app/cii-cpd/id815079105) and ICAEW's member tool (icaew.com/membership/cpd/cpd-is-changing/new-digital-tool-for-icaew-members-to-record-cpd), the same reason the US CE tracker failed. Failed as buyer terms (head term informational, buyer terms under 1,000, no public monthly price): SWPPP (swppp 9,900 and swppp plan 1,000 informational, page one about 10 of 10 gov and PDF pages such as epa.gov/npdes/developing-stormwater-pollution-prevention-plan-swppp, stormwater.pca.state.mn.us, azdeq.gov; buyer terms swppp inspection 590, swppp template 390, swppp software 0, stormwater inspection software 20; ComplianceGO shows no price, compliancego.com/pricing redirects to a get started page); SPCC plan (2,900 informational, page one gov and university pages plus safetyculture.com; spcc plan template 260, spcc plan software 0, a free EPA Tier I template exists, and Tier II plans need a PE certification, near the licence line); exposure control plan (1,900 informational, bloodborne pathogens exposure control plan 880, templates 110 to 140; page one is about 10 of 10 gov and university plans, with the free Cal/OSHA model plan dir.ca.gov/dosh/dosh_publications/expplan2.pdf ranking first, same as the hazcom kill); confined space permit (1,000, but permit template 170 and form 40; page one is state and university confined space programs, and entry permits for life threatening spaces carry real risk to users). Lesson repeated: compliance program terms with weak page one are informational at the head and under 1,000 at buyer intent; professional record keeping is covered by free body run tools.",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T02:16:32.961Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9): CPD log (UK), SWPPP (US construction stormwater), SPCC plan (US oil storage), bloodborne pathogens exposure control plan (US), confined space entry permit (US), respiratory protection program (US), corrective action report and CAPA software, refrigerant leak rate tracking (US HVAC)",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T02:15:14.225Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change",
-      "ventureId": "tech-pack",
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T02:14:20.355Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 2160
+  "logTotal": 2163
 }
