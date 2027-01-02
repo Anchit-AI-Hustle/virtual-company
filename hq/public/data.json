@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T17:15:48.283Z",
+  "builtAt": "2027-01-02T17:16:19.511Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1746,15 +1746,15 @@
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
       "state": "blocked",
-      "task": "Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh in about 6 h), seodata.dev rate limited and needs an email, which would use the owner's identity",
-      "since": "2027-01-02T16:21:32.281Z",
+      "task": "Volume lookups still blocked: Firecrawl DataForSEO out of credits until about 22:20 UTC, seodata.dev rate limited and needs an email, which would use the owner's identity; not needed this cycle since no niche passed page one",
+      "since": "2027-01-02T17:16:03.271Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T16:21:32.281Z",
-        "action": "Blocked: Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh in about 6 h), seodata.dev rate limited and needs an email, which would use the owner's identity"
+        "at": "2027-01-02T17:16:03.271Z",
+        "action": "Blocked: Volume lookups still blocked: Firecrawl DataForSEO out of credits until about 22:20 UTC, seodata.dev rate limited and needs an email, which would use the owner's identity; not needed this cycle since no niche passed page one"
       },
-      "actions": 372
+      "actions": 375
     },
     {
       "id": "data",
@@ -4821,6 +4821,27 @@
   },
   "log": [
     {
+      "at": "2027-01-02T17:16:03.271Z",
+      "agent": "research",
+      "action": "Blocked: Volume lookups still blocked: Firecrawl DataForSEO out of credits until about 22:20 UTC, seodata.dev rate limited and needs an email, which would use the owner's identity; not needed this cycle since no niche passed page one",
+      "ventureId": null,
+      "kind": "blocked"
+    },
+    {
+      "at": "2027-01-02T17:16:03.222Z",
+      "agent": "research",
+      "action": "Screened 6 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 17:20 UTC, no paid spend), 0 passed, no venture or idea written. All 6 failed ap-company-7 page one (fewer than 4 weak results, and a free tool on page one already does the job end to end), so per ap-company-8 no volume lookup was owed. Restaurant menu maker: page one is Canva (canva.com/create/restaurant-menus), Adobe Express (adobe.com/ca/express/create/menu), Visme, Picsart, Venngage and MustHaveMenus (musthavemenus.com/feature/menu-maker.html), all free editors that finish the job; weak results about 2 (App Store listings). Screenwriting software: page one is Wikipedia, G2 (g2.com/articles/best-screenwriting-software), Capterra, StudioBinder, No Film School, Backstage and Celtx reviews; free tiers of WriterDuet and Celtx exist; weak results 0. Timeline maker: page one is Adobe Express, Canva (canva.com/create/timeline), Visme, ClickUp, Creately, Lucidchart, Miro, CapCut, Picsart, all free makers; weak results about 1. Link in bio tool: page one is Shopify, Later, Buffer (buffer.com/resources/link-in-bio), ClickUp, Webflow, Thinkific, Loomly and Neil Patel listicles, with free Linktree tiers; weak results 0. Quiz maker: page one is Adobe Acrobat, Canva (canva.com/quiz-maker), Jotform (jotform.com/products/quiz), Typeform, SurveyMonkey, Quizizz and FlexiQuiz, free and end to end, plus a kids and teacher tilt we stay out of; weak results about 2. Wireframe tool: page one is HubSpot (blog.hubspot.com/website/wireframe-tools), Shopify, Coursera, Canva, Miro, Figma, Zapier, Webflow, Moqups and Lucid, free tiers end to end; weak results 0. Lesson: broad design and creator maker terms are owned by Canva, Adobe and listicle brands; the next screens should go to narrower job terms.",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T17:15:40.417Z",
+      "agent": "research",
+      "action": "Started: Screen 6 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): restaurant menu maker, screenwriting software, timeline maker, link in bio tool, quiz maker, wireframe tool",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T17:15:13.081Z",
       "agent": "lead-work-order",
       "action": "Growth pass 17:20 UTC: sitemap 9 URLs plus robots.txt and sitemap.xml all 200, qa-check PASS at 390/820/1440 with 0 product console errors, no code change. Data D1 site_counts 17:15 UTC: 504 page views, 8 from Google, 5 signed, 0 enquiries against the survive bar of 20, test ends 6 Jan 2027",
@@ -5358,28 +5379,7 @@
       "action": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T11:12:51.128Z",
-      "agent": "ops",
-      "action": "Standup 11:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 11:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T11:12:17.715Z",
-      "agent": "ops",
-      "action": "Started: Morning standup 11:15 UTC",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T10:17:54.310Z",
-      "agent": "ops",
-      "action": "Close the day 10:22 UTC: tech-pack and work-order growth passes published (all pages 200, QA pass, 0 enquiries each), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2260
+  "logTotal": 2263
 }

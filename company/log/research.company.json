@@ -2329,5 +2329,26 @@
     "action": "Blocked: Volume lookups blocked: Firecrawl DataForSEO out of credits (refresh in about 6 h), seodata.dev rate limited and needs an email, which would use the owner's identity",
     "ventureId": null,
     "kind": "blocked"
+  },
+  {
+    "at": "2027-01-02T17:15:40.417Z",
+    "agent": "research",
+    "action": "Started: Screen 6 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): restaurant menu maker, screenwriting software, timeline maker, link in bio tool, quiz maker, wireframe tool",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2027-01-02T17:16:03.222Z",
+    "agent": "research",
+    "action": "Screened 6 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 2 Jan 2027 17:20 UTC, no paid spend), 0 passed, no venture or idea written. All 6 failed ap-company-7 page one (fewer than 4 weak results, and a free tool on page one already does the job end to end), so per ap-company-8 no volume lookup was owed. Restaurant menu maker: page one is Canva (canva.com/create/restaurant-menus), Adobe Express (adobe.com/ca/express/create/menu), Visme, Picsart, Venngage and MustHaveMenus (musthavemenus.com/feature/menu-maker.html), all free editors that finish the job; weak results about 2 (App Store listings). Screenwriting software: page one is Wikipedia, G2 (g2.com/articles/best-screenwriting-software), Capterra, StudioBinder, No Film School, Backstage and Celtx reviews; free tiers of WriterDuet and Celtx exist; weak results 0. Timeline maker: page one is Adobe Express, Canva (canva.com/create/timeline), Visme, ClickUp, Creately, Lucidchart, Miro, CapCut, Picsart, all free makers; weak results about 1. Link in bio tool: page one is Shopify, Later, Buffer (buffer.com/resources/link-in-bio), ClickUp, Webflow, Thinkific, Loomly and Neil Patel listicles, with free Linktree tiers; weak results 0. Quiz maker: page one is Adobe Acrobat, Canva (canva.com/quiz-maker), Jotform (jotform.com/products/quiz), Typeform, SurveyMonkey, Quizizz and FlexiQuiz, free and end to end, plus a kids and teacher tilt we stay out of; weak results about 2. Wireframe tool: page one is HubSpot (blog.hubspot.com/website/wireframe-tools), Shopify, Coursera, Canva, Miro, Figma, Zapier, Webflow, Moqups and Lucid, free tiers end to end; weak results 0. Lesson: broad design and creator maker terms are owned by Canva, Adobe and listicle brands; the next screens should go to narrower job terms.",
+    "ventureId": null,
+    "kind": "done"
+  },
+  {
+    "at": "2027-01-02T17:16:03.271Z",
+    "agent": "research",
+    "action": "Blocked: Volume lookups still blocked: Firecrawl DataForSEO out of credits until about 22:20 UTC, seodata.dev rate limited and needs an email, which would use the owner's identity; not needed this cycle since no niche passed page one",
+    "ventureId": null,
+    "kind": "blocked"
   }
 ]
