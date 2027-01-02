@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T02:16:59.333Z",
+  "builtAt": "2027-01-02T02:17:41.130Z",
   "report": {
     "date": "2027-01-01",
     "text": "# Morning report, 2027-01-01\n\nBuilt from the company's books at 07:50 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: no work logged.\n- Strategy and Data: no work logged.\n- Product and Design: no work logged.\n- Engineering: no work logged.\n- Growth, Sales and Support: no work logged.\n- Finance, Legal and People: no work logged.\n- Venture leads: no work logged.\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- Being fixed: No agent has worked since 2026-12-27T08:13 UTC. A scheduled work session was missed, often because the plan's usage limit was reached.\n\n"
@@ -1712,9 +1712,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, third slot open, so Meera screens a fresh batch of buyer terms with 1,000 plus monthly searches",
-      "since": "2027-01-02T02:12:54.489Z",
+      "since": "2027-01-02T02:17:29.640Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1732,15 +1732,15 @@
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
       "state": "done",
-      "task": "Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no answered decision waiting, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan",
-      "since": "2027-01-02T02:12:38.540Z",
+      "task": "Close the day 02:30 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20 toward survival by 6 Jan, both very likely to fail), Meera screened 8 fresh niches 0 passed (buyer terms under 1,000 or free tools already do the job), business queue empty, Rs 0, agents idle",
+      "since": "2027-01-02T02:17:32.176Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T02:12:38.540Z",
-        "action": "Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no answered decision waiting, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan"
+        "at": "2027-01-02T02:17:32.176Z",
+        "action": "Close the day 02:30 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20 toward survival by 6 Jan, both very likely to fail), Meera screened 8 fresh niches 0 passed (buyer terms under 1,000 or free tools already do the job), business queue empty, Rs 0, agents idle"
       },
-      "actions": 475
+      "actions": 476
     },
     {
       "id": "research",
@@ -1750,9 +1750,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO spend; WebSearch standard page one 2 Jan 2027, one Firecrawl scrape 01a2d42f-0a7f-72e8-b9e1-95baf5f6c730), 0 passed, no venture written, no candidate reached legal. Dropped on volume under 1,000 buyer searches: respiratory protection program (590, template 110, api.seodata.dev/v1/keyword?q=respiratory%20protection%20program&country=us), corrective action report (390) and CAPA software (260, api.seodata.dev/v1/keyword?q=capa%20software&country=us), refrigerant leak rate calculator (20) and refrigerant tracking software (30, api.seodata.dev/v1/keyword?q=refrigerant%20tracking%20software&country=us). Failed freeGap: CPD log (UK, 1,300 a month plus cpd record 480, api.seodata.dev/v1/keyword?q=cpd%20log&country=gb; page one is weak, about 7 of 10 templates, PDFs and help pages such as certifier.io templates, iacp.ie PDF, tes.com, appraisal.nes.scot.nhs.uk), but free loggers already do the job end to end: myCPD Portal is a free online record tool (cpduk.co.uk/mycpd-portal), plus the free CII CPD app (apps.apple.com/gb/app/cii-cpd/id815079105) and ICAEW's member tool (icaew.com/membership/cpd/cpd-is-changing/new-digital-tool-for-icaew-members-to-record-cpd), the same reason the US CE tracker failed. Failed as buyer terms (head term informational, buyer terms under 1,000, no public monthly price): SWPPP (swppp 9,900 and swppp plan 1,000 informational, page one about 10 of 10 gov and PDF pages such as epa.gov/npdes/developing-stormwater-pollution-prevention-plan-swppp, stormwater.pca.state.mn.us, azdeq.gov; buyer terms swppp inspection 590, swppp template 390, swppp software 0, stormwater inspection software 20; ComplianceGO shows no price, compliancego.com/pricing redirects to a get started page); SPCC plan (2,900 informational, page one gov and university pages plus safetyculture.com; spcc plan template 260, spcc plan software 0, a free EPA Tier I template exists, and Tier II plans need a PE certification, near the licence line); exposure control plan (1,900 informational, bloodborne pathogens exposure control plan 880, templates 110 to 140; page one is about 10 of 10 gov and university plans, with the free Cal/OSHA model plan dir.ca.gov/dosh/dosh_publications/expplan2.pdf ranking first, same as the hazcom kill); confined space permit (1,000, but permit template 170 and form 40; page one is state and university confined space programs, and entry permits for life threatening spaces carry real risk to users). Lesson repeated: compliance program terms with weak page one are informational at the head and under 1,000 at buyer intent; professional record keeping is covered by free body run tools.",
-      "since": "2027-01-02T02:16:44.916Z",
+      "since": "2027-01-02T02:17:31.895Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1771,7 +1771,7 @@
       "charter": "agents/data.md",
       "state": "idle",
       "task": "Counts read 21:17 UTC (D1 site_counts, 23 Dec to 1 Jan): tech-pack 225 home views, 297 views in all, 0 enquiries; work-order 342 home views, 461 views in all, 5 signed, 0 enquiries; both include our own QA checks",
-      "since": "2027-01-01T22:18:44.816Z",
+      "since": "2027-01-02T02:17:29.703Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1790,7 +1790,7 @@
       "charter": "agents/sizing.md",
       "state": "idle",
       "task": "Sizing: 100 paying users, expected Rs 46,190 a year, 10% likely (likely Rs 4,61,900); below config.sizing bar",
-      "since": "2027-01-01T22:18:44.860Z",
+      "since": "2027-01-02T02:17:32.074Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1809,7 +1809,7 @@
       "charter": "agents/product.md",
       "state": "idle",
       "task": "Failed the product review: Checked all 9 template sections, scope, tests and evidence: flow is small and end to end, but section 4 has no demand test that records intent (Pro page and stats.json capture nothing, so willingness to pay cannot be learned), and tests miss error states for invalid table inputs, guests exceeding seats and groups larger than a table. Also: viewport and zero console error test covers Home only, print needs an event name no screen collects, and the never leaves this device promise has no test for zero network requests.",
-      "since": "2027-01-01T22:18:44.902Z",
+      "since": "2027-01-02T02:17:31.752Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1828,7 +1828,7 @@
       "charter": "agents/design.md",
       "state": "idle",
       "task": "Design pass on tech-pack print wrapping fix (5f590e7): screen unchanged, PDF tables wrap between words",
-      "since": "2027-01-01T22:18:44.944Z",
+      "since": "2027-01-02T02:17:29.765Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1847,7 +1847,7 @@
       "charter": "agents/engineer.md",
       "state": "idle",
       "task": "Engineer review of 5f590e7 tech-pack print fix: pass",
-      "since": "2027-01-01T22:18:44.983Z",
+      "since": "2027-01-02T02:17:29.884Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1866,7 +1866,7 @@
       "charter": "agents/qa.md",
       "state": "idle",
       "task": "Live re-test 22:33 UTC after both growth changes went out: work-order home and tech-pack size-grading PASS at 390, 820, 1440 px, 0 product console errors",
-      "since": "2027-01-01T22:18:45.025Z",
+      "since": "2027-01-02T02:17:31.823Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1883,9 +1883,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success; platform-alert #57 is cycle-missed (no session 22:18 to 02:11 UTC), cleared by this session's work",
-      "since": "2027-01-02T02:12:38.473Z",
+      "since": "2027-01-02T02:17:29.819Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1902,9 +1902,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 02:16 UTC: 0 real key or token matches in tracked files",
-      "since": "2027-01-02T02:12:38.506Z",
+      "since": "2027-01-02T02:17:32.013Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1923,7 +1923,7 @@
       "charter": "agents/growth.md",
       "state": "idle",
       "task": "Added tech pack checklist guide at /what-goes-in-a-tech-pack/ (8 sections, 3 sources, sitemap, linked from home FAQ); 0 console errors, no overflow at 390/820/1440",
-      "since": "2027-01-01T22:18:45.193Z",
+      "since": "2027-01-02T02:17:30.008Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1942,7 +1942,7 @@
       "charter": "agents/sales.md",
       "state": "idle",
       "task": "Agency: rebuilt agency/state.json from this cycle's research after the test overwrite fix (523c584): 10 scored niches with opened sources, wp-care-plan selected, draft WordPress Care Plan at Rs 3,999 a month pending owner approval (purchasable false), 15 real researched prospects. Earlier push block cleared",
-      "since": "2027-01-01T22:18:45.232Z",
+      "since": "2027-01-02T02:17:31.957Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1961,7 +1961,7 @@
       "charter": "agents/support.md",
       "state": "idle",
       "task": "Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer",
-      "since": "2027-01-01T22:18:45.271Z",
+      "since": "2027-01-02T02:17:32.136Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1980,7 +1980,7 @@
       "charter": "agents/finance.md",
       "state": "idle",
       "task": "Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com (27 Dec)",
-      "since": "2027-01-01T22:18:45.313Z",
+      "since": "2027-01-02T02:17:29.945Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1999,7 +1999,7 @@
       "charter": "agents/legal.md",
       "state": "idle",
       "task": "Legal pass on tech-pack 5f590e7: print CSS only, demand test rules still met on live",
-      "since": "2027-01-01T22:18:45.352Z",
+      "since": "2027-01-02T02:17:31.547Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2018,7 +2018,7 @@
       "charter": "agents/people.md",
       "state": "idle",
       "task": "Findings: 0 of about 50 ideas passed the screen and 9 of 9 cases failed (distribution 2 or competitionGap 2). Research ran paid volume lookups before the free page one check, so 18 blocked cycles waited on credits for ideas page one would have killed. Leads blocked 4 times on reviewers (ap-company-3 covers it). Filed ap-company-8",
-      "since": "2027-01-01T22:18:45.393Z",
+      "since": "2027-01-02T02:17:31.685Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2036,11 +2036,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change",
-      "since": "2027-01-02T02:15:14.225Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T02:17:31.359Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T02:15:14.225Z",
         "action": "Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so far), 0 saved PDFs, 0 enquiries against 20 needed by 6 Jan; no code change"
@@ -2056,11 +2056,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change",
-      "since": "2027-01-02T02:14:20.355Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T02:17:31.484Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T02:14:20.355Z",
         "action": "Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total, 8 Google, 5 signed, 0 enquiries, incl. our QA; no code change"
@@ -4556,6 +4556,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T02:17:32.176Z",
+      "agent": "ops",
+      "action": "Close the day 02:30 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20 toward survival by 6 Jan, both very likely to fail), Meera screened 8 fresh niches 0 passed (buyer terms under 1,000 or free tools already do the job), business queue empty, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T02:16:44.916Z",
       "agent": "research",
       "action": "Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO spend; WebSearch standard page one 2 Jan 2027, one Firecrawl scrape 01a2d42f-0a7f-72e8-b9e1-95baf5f6c730), 0 passed, no venture written, no candidate reached legal. Dropped on volume under 1,000 buyer searches: respiratory protection program (590, template 110, api.seodata.dev/v1/keyword?q=respiratory%20protection%20program&country=us), corrective action report (390) and CAPA software (260, api.seodata.dev/v1/keyword?q=capa%20software&country=us), refrigerant leak rate calculator (20) and refrigerant tracking software (30, api.seodata.dev/v1/keyword?q=refrigerant%20tracking%20software&country=us). Failed freeGap: CPD log (UK, 1,300 a month plus cpd record 480, api.seodata.dev/v1/keyword?q=cpd%20log&country=gb; page one is weak, about 7 of 10 templates, PDFs and help pages such as certifier.io templates, iacp.ie PDF, tes.com, appraisal.nes.scot.nhs.uk), but free loggers already do the job end to end: myCPD Portal is a free online record tool (cpduk.co.uk/mycpd-portal), plus the free CII CPD app (apps.apple.com/gb/app/cii-cpd/id815079105) and ICAEW's member tool (icaew.com/membership/cpd/cpd-is-changing/new-digital-tool-for-icaew-members-to-record-cpd), the same reason the US CE tracker failed. Failed as buyer terms (head term informational, buyer terms under 1,000, no public monthly price): SWPPP (swppp 9,900 and swppp plan 1,000 informational, page one about 10 of 10 gov and PDF pages such as epa.gov/npdes/developing-stormwater-pollution-prevention-plan-swppp, stormwater.pca.state.mn.us, azdeq.gov; buyer terms swppp inspection 590, swppp template 390, swppp software 0, stormwater inspection software 20; ComplianceGO shows no price, compliancego.com/pricing redirects to a get started page); SPCC plan (2,900 informational, page one gov and university pages plus safetyculture.com; spcc plan template 260, spcc plan software 0, a free EPA Tier I template exists, and Tier II plans need a PE certification, near the licence line); exposure control plan (1,900 informational, bloodborne pathogens exposure control plan 880, templates 110 to 140; page one is about 10 of 10 gov and university plans, with the free Cal/OSHA model plan dir.ca.gov/dosh/dosh_publications/expplan2.pdf ranking first, same as the hazcom kill); confined space permit (1,000, but permit template 170 and form 40; page one is state and university confined space programs, and entry permits for life threatening spaces carry real risk to users). Lesson repeated: compliance program terms with weak page one are informational at the head and under 1,000 at buyer intent; professional record keeping is covered by free body run tools.",
@@ -5107,14 +5114,7 @@
       "action": "Short growth pass 05:20 UTC: home and all 8 helper pages (template, how-to, vs-invoice, maintenance, auto-repair, construction, examples, privacy) plus robots.txt and sitemap.xml return 200; qa-check PASS at 390/820/1440 px with 0 product console errors. Nothing broken, no new pages added. Rs 0 spend, no outreach.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T05:14:11.904Z",
-      "agent": "lead-tech-pack",
-      "action": "Started: Growth pass 05:20 UTC",
-      "ventureId": "tech-pack",
-      "kind": "start"
     }
   ],
-  "logTotal": 2084
+  "logTotal": 2085
 }
