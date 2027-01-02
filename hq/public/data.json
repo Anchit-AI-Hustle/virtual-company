@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T11:16:53.838Z",
+  "builtAt": "2027-01-02T11:17:44.308Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 11:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 11:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0",
-      "since": "2027-01-02T11:12:51.128Z",
+      "state": "idle",
+      "task": "Close the day 11:22 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "since": "2027-01-02T11:17:34.052Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T11:12:51.128Z",
-        "action": "Standup 11:15 UTC: health ok, npm run check passing (169 tests), watchdog ran 11:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, HQ business, tech-pack, work-order 200, secret scan clean, Rs 0"
+        "at": "2027-01-02T11:17:32.959Z",
+        "action": "Close the day 11:22 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
       },
-      "actions": 502
+      "actions": 503
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached the payer or legal check. Failed searches (under 1,000 buyer searches a month): contract renewal tracker for small business (contract renewal tracker 0, contract management software for small business 260, api.seodata.dev/v1/keyword?q=contract%20management%20software%20for%20small%20business&country=us; the head term contract management software 5,400 is held by salesforce.com x2, wikipedia.org x2, capterra.com x2, softwareadvice.com, g2.com x2, sourceforge.net, 0 of 10 weak), shift handover log (shift handover 90, shift handover template 140, shift turnover 70, shift log software 0, api.seodata.dev/v1/keyword?q=shift%20handover%20template&country=us), proof of delivery app for small couriers (proof of delivery app 110, software 70, electronic proof of delivery 90, about 270, api.seodata.dev/v1/keyword?q=proof%20of%20delivery%20app&country=us), policy acknowledgement software (0; policy management software 880 alone, api.seodata.dev/v1/keyword?q=policy%20management%20software&country=us). Failed ap-company-7 page one (0 of 10 weak on WebSearch): asset tracking software for small business (1,600, api.seodata.dev/v1/keyword?q=asset%20tracking%20software&country=us; page one is learn.g2.com, sage.com, g2.com, capterra.com x2, waspbarcode.com x2, safetyculture.com, softwareadvice.com, sourceforge.net, all vendors and review directories), desk booking software for hybrid offices (desk booking software 590, desk booking system 590, desk reservation software 170, desk booking tool 90, about 1,440, api.seodata.dev/v1/keyword?q=desk%20booking%20software&country=us and q=desk%20booking%20system; page one is softwareadvice.com, learn.g2.com, g2.com, computerworld.com, capterra.com, officespacesoftware.com x2, officernd.com with a free tier, appspace.com, accruent.com, skedda.com, yarooms.com), employee onboarding checklist for small business HR (onboarding checklist template 1,000, employee onboarding checklist 720, employee onboarding software 1,600, api.seodata.dev/v1/keyword?q=onboarding%20checklist%20template&country=us; page one is chase.com, bamboohr.com x2, workable.com x2, clickup.com x2, paylocity.com, personio.com, zapier.com, asana.com, rippling.com, deel.com, all big HR vendors giving the template free), software license tracking for small IT teams (software license management 1,000 plus tracking 170, api.seodata.dev/v1/keyword?q=software%20license%20management&country=us; page one is smartsheet.com, wikipedia.org x2, manageengine.com x2, thalesgroup.com x2, freshworks.com, revenera.com, softwareadvice.com, g2.com, solarwinds.com). seodata.dev rate limited several uncached lookups this hour (asset tag, fixed asset register template, onboarding checklist); those were not needed because each niche already failed on a logged term. Pattern: horizontal B2B software terms are owned by vendors and review directories, so future screens should stay on vertical, form or calculator jobs with PDF or forum page one results. Idea bench stays at 0 open; pod slot 3 stays open",
-      "since": "2027-01-02T11:16:48.335Z",
+      "since": "2027-01-02T11:17:34.216Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URL check 11:15 UTC: HQ, HQ business, tech-pack, work-order all 200",
-      "since": "2027-01-02T11:12:51.170Z",
+      "since": "2027-01-02T11:17:33.104Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 11:15 UTC: no keys or private keys in tracked files",
-      "since": "2027-01-02T11:12:51.206Z",
+      "since": "2027-01-02T11:17:34.319Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 11:13 UTC 2 Jan: 9 pages plus sitemap and robots 200, qa-check PASS, D1 site_counts 321 views (12 on 2 Jan, 10 from Google), 0 saved PDFs, 0 enquiries; no code change",
-      "since": "2027-01-02T11:14:35.229Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T11:17:33.856Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T11:14:35.229Z",
         "action": "Growth pass 11:13 UTC 2 Jan: 9 pages plus sitemap and robots 200, qa-check PASS, D1 site_counts 321 views (12 on 2 Jan, 10 from Google), 0 saved PDFs, 0 enquiries; no code change"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 11:13 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 11:15 UTC: 474 views (8 from Google, all 23 Dec; lower than the 484 logged at 06:20 UTC, which could not be reproduced), 5 signed, 0 enquiries of 20 needed; test ends 6 Jan 2027",
-      "since": "2027-01-02T11:14:42.020Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T11:17:33.953Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T11:14:42.020Z",
         "action": "Growth pass 11:13 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 11:15 UTC: 474 views (8 from Google, all 23 Dec; lower than the 484 logged at 06:20 UTC, which could not be reproduced), 5 signed, 0 enquiries of 20 needed; test ends 6 Jan 2027"
@@ -4711,6 +4711,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T11:17:32.959Z",
+      "agent": "ops",
+      "action": "Close the day 11:22 UTC: tech-pack and work-order growth passes published (11 of 11 pages 200 each, QA pass, 0 enquiries each of 20 needed, D1 site_counts), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T11:16:48.335Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached the payer or legal check. Failed searches (under 1,000 buyer searches a month): contract renewal tracker for small business (contract renewal tracker 0, contract management software for small business 260, api.seodata.dev/v1/keyword?q=contract%20management%20software%20for%20small%20business&country=us; the head term contract management software 5,400 is held by salesforce.com x2, wikipedia.org x2, capterra.com x2, softwareadvice.com, g2.com x2, sourceforge.net, 0 of 10 weak), shift handover log (shift handover 90, shift handover template 140, shift turnover 70, shift log software 0, api.seodata.dev/v1/keyword?q=shift%20handover%20template&country=us), proof of delivery app for small couriers (proof of delivery app 110, software 70, electronic proof of delivery 90, about 270, api.seodata.dev/v1/keyword?q=proof%20of%20delivery%20app&country=us), policy acknowledgement software (0; policy management software 880 alone, api.seodata.dev/v1/keyword?q=policy%20management%20software&country=us). Failed ap-company-7 page one (0 of 10 weak on WebSearch): asset tracking software for small business (1,600, api.seodata.dev/v1/keyword?q=asset%20tracking%20software&country=us; page one is learn.g2.com, sage.com, g2.com, capterra.com x2, waspbarcode.com x2, safetyculture.com, softwareadvice.com, sourceforge.net, all vendors and review directories), desk booking software for hybrid offices (desk booking software 590, desk booking system 590, desk reservation software 170, desk booking tool 90, about 1,440, api.seodata.dev/v1/keyword?q=desk%20booking%20software&country=us and q=desk%20booking%20system; page one is softwareadvice.com, learn.g2.com, g2.com, computerworld.com, capterra.com, officespacesoftware.com x2, officernd.com with a free tier, appspace.com, accruent.com, skedda.com, yarooms.com), employee onboarding checklist for small business HR (onboarding checklist template 1,000, employee onboarding checklist 720, employee onboarding software 1,600, api.seodata.dev/v1/keyword?q=onboarding%20checklist%20template&country=us; page one is chase.com, bamboohr.com x2, workable.com x2, clickup.com x2, paylocity.com, personio.com, zapier.com, asana.com, rippling.com, deel.com, all big HR vendors giving the template free), software license tracking for small IT teams (software license management 1,000 plus tracking 170, api.seodata.dev/v1/keyword?q=software%20license%20management&country=us; page one is smartsheet.com, wikipedia.org x2, manageengine.com x2, thalesgroup.com x2, freshworks.com, revenera.com, softwareadvice.com, g2.com, solarwinds.com). seodata.dev rate limited several uncached lookups this hour (asset tag, fixed asset register template, onboarding checklist); those were not needed because each niche already failed on a logged term. Pattern: horizontal B2B software terms are owned by vendors and review directories, so future screens should stay on vertical, form or calculator jobs with PDF or forum page one results. Idea bench stays at 0 open; pod slot 3 stays open",
@@ -5262,14 +5269,7 @@
       "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9), jobs with recurring records and no free builder: homeschool record keeping (US), wine club management (US wineries), animal rescue foster management, massage SOAP notes (US), co-parenting expense tracking (US), lost and found software (hotels and venues), keg tracking (breweries), W-9 collection (US small business)",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T04:14:41.951Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass: home, privacy, 7 helper pages, sitemap and robots 200; qa-check PASS 390/820/1440, 0 console errors; no code change; 469 views, 0 enquiries of 20 needed",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 2191
+  "logTotal": 2192
 }
