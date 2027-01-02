@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T14:16:09.165Z",
+  "builtAt": "2027-01-02T14:16:38.674Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 14:15 UTC: health ok, npm run check passing, watchdog ran 14:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, tech-pack 321 and work-order 477 views, 0 enquiries each, Rs 0",
-      "since": "2027-01-02T14:14:05.203Z",
+      "state": "idle",
+      "task": "Close the day 14:25 UTC: tech-pack and work-order growth passes (home 200, QA pass at 390, 820, 1440, 0 of 20 enquiries each, D1 321 and 477 views), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "since": "2027-01-02T14:16:29.054Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T14:14:05.203Z",
-        "action": "Standup 14:15 UTC: health ok, npm run check passing, watchdog ran 14:08 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs 200, secret scan clean, tech-pack 321 and work-order 477 views, 0 enquiries each, Rs 0"
+        "at": "2027-01-02T14:16:29.013Z",
+        "action": "Close the day 14:25 UTC: tech-pack and work-order growth passes (home 200, QA pass at 390, 820, 1440, 0 of 20 enquiries each, D1 321 and 477 views), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
       },
-      "actions": 511
+      "actions": 512
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written. Failed searches (under 1,000 buyer searches a month): painting estimating software (320, painting estimate software 210, paint estimate software 210, estimating software for painting contractors 90, about 830, api.seodata.dev/v1/keyword?q=painting%20estimating%20software&country=us), trampoline park software (20, api.seodata.dev/v1/keyword?q=trampoline%20park%20software&country=us), shuttle booking software (40, shuttle service software 30, transportation booking software 50, api.seodata.dev/v1/keyword?q=shuttle%20booking%20software&country=us), axe throwing booking software (30, axe throwing software 140, api.seodata.dev/v1/keyword?q=axe%20throwing%20booking%20software&country=us). Failed ap-company-7 page one (0 weak on WebSearch): florist software (320, floral software 390, software for flower shop 390, flower shop software 320, about 1,420; page one is capterra.com x2, g2.com x2, honeybook.com x2, slashdot.org x2, sourceforge.net x2, softwareadvice.com, getapp.com, all directories and vendors), barber shop software (480, software barber shop 480, barbershop scheduling software 110, about 1,140; page one is booker.com, mindbodyonline.com x2, capterra.com x2, zenoti.com x2, fresha.com, daysmart.com x2, vagaro.com x2, booksy.com, glossgenius.com x2, joinblvd.com, square, all booking vendors), equipment rental software (1,600, rental equipment software 1,300; page one is softwareadvice.com x2, g2.com x2, wikipedia, jotform.com x2, sourceforge.net, capterra.com x2, trustradius.com, ezo.io, slashdot.org, booqable.com, rentman.io, all directories and vendors). Not checked: paintball field software, seodata.dev rate limited twice; left for a later cycle. Idea bench stays at 0 open; pod slot 3 stays open",
-      "since": "2027-01-02T14:16:08.537Z",
+      "since": "2027-01-02T14:16:28.892Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "D1 site_counts 14:15 UTC: tech-pack 321 views (12 today), work-order 477 views (11 today), 0 enquiries each",
-      "since": "2027-01-02T14:14:05.147Z",
+      "since": "2027-01-02T14:16:28.757Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URL check 14:15 UTC: HQ, HQ business, tech-pack, work-order all 200; watchdog ran 14:08 UTC with success; health ok, no platform-alert issue",
-      "since": "2027-01-02T14:14:05.060Z",
+      "since": "2027-01-02T14:16:28.806Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 14:15 UTC: no keys or tokens in the repo",
-      "since": "2027-01-02T14:14:05.102Z",
+      "since": "2027-01-02T14:16:28.852Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 14:15 UTC: home 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 321 views, 12 today, 0 of 20 enquiries; no code change",
-      "since": "2027-01-02T14:14:25.360Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T14:16:28.932Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T14:14:25.360Z",
         "action": "Growth pass 14:15 UTC: home 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 321 views, 12 today, 0 of 20 enquiries; no code change"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 14:15 UTC: home 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 477 views, 11 today, 0 of 20 enquiries; no code change",
-      "since": "2027-01-02T14:14:25.403Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T14:16:28.973Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T14:14:25.403Z",
         "action": "Growth pass 14:15 UTC: home 200, qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 477 views, 11 today, 0 of 20 enquiries; no code change"
@@ -4761,6 +4761,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T14:16:29.013Z",
+      "agent": "ops",
+      "action": "Close the day 14:25 UTC: tech-pack and work-order growth passes (home 200, QA pass at 390, 820, 1440, 0 of 20 enquiries each, D1 321 and 477 views), Research screened 8 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T14:16:08.537Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written. Failed searches (under 1,000 buyer searches a month): painting estimating software (320, painting estimate software 210, paint estimate software 210, estimating software for painting contractors 90, about 830, api.seodata.dev/v1/keyword?q=painting%20estimating%20software&country=us), trampoline park software (20, api.seodata.dev/v1/keyword?q=trampoline%20park%20software&country=us), shuttle booking software (40, shuttle service software 30, transportation booking software 50, api.seodata.dev/v1/keyword?q=shuttle%20booking%20software&country=us), axe throwing booking software (30, axe throwing software 140, api.seodata.dev/v1/keyword?q=axe%20throwing%20booking%20software&country=us). Failed ap-company-7 page one (0 weak on WebSearch): florist software (320, floral software 390, software for flower shop 390, flower shop software 320, about 1,420; page one is capterra.com x2, g2.com x2, honeybook.com x2, slashdot.org x2, sourceforge.net x2, softwareadvice.com, getapp.com, all directories and vendors), barber shop software (480, software barber shop 480, barbershop scheduling software 110, about 1,140; page one is booker.com, mindbodyonline.com x2, capterra.com x2, zenoti.com x2, fresha.com, daysmart.com x2, vagaro.com x2, booksy.com, glossgenius.com x2, joinblvd.com, square, all booking vendors), equipment rental software (1,600, rental equipment software 1,300; page one is softwareadvice.com x2, g2.com x2, wikipedia, jotform.com x2, sourceforge.net, capterra.com x2, trustradius.com, ezo.io, slashdot.org, booqable.com, rentman.io, all directories and vendors). Not checked: paintball field software, seodata.dev rate limited twice; left for a later cycle. Idea bench stays at 0 open; pod slot 3 stays open",
@@ -5312,14 +5319,7 @@
       "action": "Growth pass 07:15 UTC: 9 sitemap pages plus sitemap.xml and robots.txt return 200 (11 of 11); qa-check.js PASS at 390, 820 and 1440 px, 0 product console errors; no code change. D1 site_counts 23 Dec to 2 Jan: 471 page views (348 home), 8 from Google (all 23 Dec), 5 signed, 0 enquiries of 20 needed, incl. our own QA visits; test ends 6 Jan 2027",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T07:14:55.025Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 07:15 UTC 2 Jan: 9 pages plus sitemap and robots 200, qa-check PASS, D1 315 views (10 from Google), 0 saved PDFs, 0 enquiries; no code change",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 2225
+  "logTotal": 2226
 }
