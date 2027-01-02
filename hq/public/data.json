@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T03:16:44.579Z",
+  "builtAt": "2027-01-02T03:17:27.042Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods 03:12 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, third slot open, so Meera screens a fresh batch",
-      "since": "2027-01-02T03:12:57.717Z",
+      "since": "2027-01-02T03:17:18.031Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 03:12 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan, 0 of 20 enquiries each",
-      "since": "2027-01-02T03:12:57.679Z",
+      "state": "idle",
+      "task": "Close the day 03:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 of 20 enquiries each with 4 days left, both on course to fail), Meera screened 8 fresh niches 0 passed (free tools already do the job, vendors hold page one, or under 1,000 buyer searches), business queue empty, Rs 0, agents idle",
+      "since": "2027-01-02T03:17:18.253Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T03:12:57.679Z",
-        "action": "Standup 03:12 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, Rs 0, pods tech-pack Mahi and work-order Riya in demand test to 6 Jan, 0 of 20 enquiries each"
+        "at": "2027-01-02T03:17:17.989Z",
+        "action": "Close the day 03:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 of 20 enquiries each with 4 days left, both on course to fail), Meera screened 8 fresh niches 0 passed (free tools already do the job, vendors hold page one, or under 1,000 buyer searches), business queue empty, Rs 0, agents idle"
       },
-      "actions": 478
+      "actions": 479
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, seodata.dev US free endpoint, no paid spend), 0 passed, no venture written, no candidate reached legal. Failed freeGap (free tool on page one already does the job end to end): pour cost calculator (390 a month, api.seodata.dev/v1/keyword?q=pour%20cost%20calculator&country=us; free calculators at getbackbar.com/free-pour-cost-calculator, tools.setupmyhotel.com/pour-cost-percentage-calculator, liquorlicensecost.com/pour-cost-calculator), cottage food label maker (free state by state generators at cakerybakeries.com/labelmaker and food-label-maker.netlify.app, plus state fillable PDFs), event name badge maker (free Avery Design and Print at avery.com/software/design-and-print/name-badge-maker, Whova self serve badges), UGC portfolio (1,000 a month plus examples 880, api.seodata.dev/v1/keyword?q=ugc%20portfolio&country=us, but page one is content from big vendors wix.com, clickup.com, metricool.com, collabstr.com, about 2 of 10 weak, and free builders such as craft.do/templates/ugc-portfolio and blog.copyfol.io). Failed ap-company-7 (vendors hold page one): event vendor application management (marketspread.com x8, eventeny.com x2, getapp.com, slashdot.org, capterra.ca, about 0 of 10 weak), COD remittance reconciliation India (clickpost.ai, shipway.com, base.com, ithinklogistics.com, enkash.com, easysellapp.com, about 0 of 10 weak). Failed on volume: band tour advance sheet (tour advance sheet 0, advance sheet 70 mostly court advance sheets, tour management software 320 plus tour manager software 390, about 710, api.seodata.dev/v1/keyword?q=tour%20management%20software&country=us) even though its page one is weak (musicnsw.com, a Google Doc, template.net, openoffice templates). Dropped as physical product: restaurant day dot and prep labels, where buyers buy printed labels and label printers (ecolab.com Prep-n-Print, wasserstrom.com, restaurantsupply.com). Lesson: hospitality and event admin calculators and makers are already free; next batch should try jobs with recurring records and no free builder.",
-      "since": "2027-01-02T03:16:25.338Z",
+      "since": "2027-01-02T03:17:18.290Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts 03:12 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 saved PDFs, 0 enquiries; work-order 469 views, 0 enquiries (5 signed rows on 23 Dec only); wp-care 314 views, 1 enquiry on 23 Dec",
-      "since": "2027-01-02T03:12:57.563Z",
+      "since": "2027-01-02T03:17:18.068Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Lights on 03:12 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 03:07 UTC; health.json ok, no platform-alert issue",
-      "since": "2027-01-02T03:12:57.485Z",
+      "since": "2027-01-02T03:17:18.106Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 03:12 UTC: 0 real key or token matches in tracked files",
-      "since": "2027-01-02T03:12:57.524Z",
+      "since": "2027-01-02T03:17:18.327Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Support 03:12 UTC: no new messages for live demand tests",
-      "since": "2027-01-02T03:12:57.640Z",
+      "since": "2027-01-02T03:17:18.362Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue check 03:12 UTC: no payment recorded in the ledger, Rs 0 confirmed",
-      "since": "2027-01-02T03:12:57.602Z",
+      "since": "2027-01-02T03:17:18.146Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 03:13 UTC: all 9 pages 200, qa-check PASS, 313 views, 0 saved PDFs, 0 of 20 enquiries, no code change",
-      "since": "2027-01-02T03:14:06.643Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T03:17:18.183Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T03:14:06.643Z",
         "action": "Growth pass 03:13 UTC: all 9 pages 200, qa-check PASS, 313 views, 0 saved PDFs, 0 of 20 enquiries, no code change"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 03:13 UTC: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 product errors, no code changed; 469 views, 5 signed, 0 enquiries of 20 needed, 4 days left",
-      "since": "2027-01-02T03:14:08.292Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T03:17:18.218Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T03:14:08.292Z",
         "action": "Growth pass 03:13 UTC: all 11 URLs 200, qa-check PASS at 390/820/1440 with 0 product errors, no code changed; 469 views, 5 signed, 0 enquiries of 20 needed, 4 days left"
@@ -4571,6 +4571,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T03:17:17.989Z",
+      "agent": "ops",
+      "action": "Close the day 03:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 of 20 enquiries each with 4 days left, both on course to fail), Meera screened 8 fresh niches 0 passed (free tools already do the job, vendors hold page one, or under 1,000 buyer searches), business queue empty, Rs 0, agents idle",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T03:16:25.338Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, seodata.dev US free endpoint, no paid spend), 0 passed, no venture written, no candidate reached legal. Failed freeGap (free tool on page one already does the job end to end): pour cost calculator (390 a month, api.seodata.dev/v1/keyword?q=pour%20cost%20calculator&country=us; free calculators at getbackbar.com/free-pour-cost-calculator, tools.setupmyhotel.com/pour-cost-percentage-calculator, liquorlicensecost.com/pour-cost-calculator), cottage food label maker (free state by state generators at cakerybakeries.com/labelmaker and food-label-maker.netlify.app, plus state fillable PDFs), event name badge maker (free Avery Design and Print at avery.com/software/design-and-print/name-badge-maker, Whova self serve badges), UGC portfolio (1,000 a month plus examples 880, api.seodata.dev/v1/keyword?q=ugc%20portfolio&country=us, but page one is content from big vendors wix.com, clickup.com, metricool.com, collabstr.com, about 2 of 10 weak, and free builders such as craft.do/templates/ugc-portfolio and blog.copyfol.io). Failed ap-company-7 (vendors hold page one): event vendor application management (marketspread.com x8, eventeny.com x2, getapp.com, slashdot.org, capterra.ca, about 0 of 10 weak), COD remittance reconciliation India (clickpost.ai, shipway.com, base.com, ithinklogistics.com, enkash.com, easysellapp.com, about 0 of 10 weak). Failed on volume: band tour advance sheet (tour advance sheet 0, advance sheet 70 mostly court advance sheets, tour management software 320 plus tour manager software 390, about 710, api.seodata.dev/v1/keyword?q=tour%20management%20software&country=us) even though its page one is weak (musicnsw.com, a Google Doc, template.net, openoffice templates). Dropped as physical product: restaurant day dot and prep labels, where buyers buy printed labels and label printers (ecolab.com Prep-n-Print, wasserstrom.com, restaurantsupply.com). Lesson: hospitality and event admin calculators and makers are already free; next batch should try jobs with recurring records and no free builder.",
@@ -5122,14 +5129,7 @@
       "action": "Growth pass 27 Dec 06:15 UTC: home, privacy and all 7 helper pages HTTP 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px). D1 site_counts read now: 159 views 23 to 27 Dec (158 to 26 Dec, 137 home, 10 from Google; 27 Dec so far 1 view, from work-order), 0 saved PDFs, 0 enquiries recorded as events. Funnel unchanged since 02:20 UTC; first use stays the weak step. No code change.",
       "ventureId": "tech-pack",
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T06:14:55.403Z",
-      "agent": "lead-work-order",
-      "action": "Growth pass 06:15 UTC: home, 7 helper pages, privacy, sitemap.xml and robots.txt all 200; qa-check.js PASS at 390, 820, 1440 px with 0 product console errors; no code change. Counts unchanged from the latest real read (data agent, D1 site_counts 23 to 26 Dec 22:15 UTC): 182 home, 220 views, 8 Google-referred, 5 signed, 0 enquiries, incl. our QA; no newer count readable from this session (null)",
-      "ventureId": "work-order",
-      "kind": "done"
     }
   ],
-  "logTotal": 2099
+  "logTotal": 2100
 }
