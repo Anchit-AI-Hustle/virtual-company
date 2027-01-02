@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T20:12:37.845Z",
+  "builtAt": "2027-01-02T20:13:43.263Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2031,16 +2031,16 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "idle",
-      "task": "Growth pass 19:20 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the data log entry at 17:15 UTC (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change",
-      "since": "2027-01-02T19:16:45.829Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change",
+      "since": "2027-01-02T20:13:42.692Z",
+      "ventureId": "tech-pack",
+      "ventureTitle": "Tech Pack Builder",
       "last": {
-        "at": "2027-01-02T19:14:12.337Z",
-        "action": "Growth pass 19:20 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the data log entry at 17:15 UTC (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change"
+        "at": "2027-01-02T20:13:42.692Z",
+        "action": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change"
       },
-      "actions": 102
+      "actions": 104
     },
     {
       "id": "lead-work-order",
@@ -3058,6 +3058,16 @@
       }
     ],
     "tech-pack": [
+      {
+        "at": "2027-01-02T20:13:42.692Z",
+        "agent": "lead-tech-pack",
+        "action": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change"
+      },
+      {
+        "at": "2027-01-02T20:13:20.595Z",
+        "agent": "lead-tech-pack",
+        "action": "Started: Growth pass 20:15 UTC"
+      },
       {
         "at": "2027-01-02T19:14:12.337Z",
         "agent": "lead-tech-pack",
@@ -4861,6 +4871,20 @@
   },
   "log": [
     {
+      "at": "2027-01-02T20:13:42.692Z",
+      "agent": "lead-tech-pack",
+      "action": "Growth pass 20:15 UTC: sitemap (9 URLs), sitemap.xml and robots.txt all 200; qa-check PASS at 390, 820 and 1440 px with 0 product console errors; no newer D1 count than the 17:15 UTC entry (331 page views, 0 enquiries against a survive bar of 20), current count null; test ends 6 Jan 2027; no code change",
+      "ventureId": "tech-pack",
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T20:13:20.595Z",
+      "agent": "lead-tech-pack",
+      "action": "Started: Growth pass 20:15 UTC",
+      "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T20:12:37.275Z",
       "agent": "ops",
       "action": "Started: Standup 20:15 UTC: health ok, watchdog ran 20:09 UTC success, 0 platform alerts, check passing, no owner comments on decided issues, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
@@ -5405,21 +5429,7 @@
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; seodata.dev free endpoint US volumes and WebSearch standard page one, 2 Jan 2027, no paid spend), 0 passed, no venture written, none reached the payer or legal check. Failed searches (under 1,000 buyer searches a month): home bakery order software (bakery software 210, bakery management software 170, home bakery software 50, bakery order management software 40, cake order software 0, about 470, api.seodata.dev/v1/keyword?q=bakery%20software&country=us), short term rental accounting software (140, vacation rental accounting software 210, vacation rental bookkeeping 40, about 430, api.seodata.dev/v1/keyword?q=short%20term%20rental%20accounting%20software&country=us), subscription box software (70, subscription box platform 70, api.seodata.dev/v1/keyword?q=subscription%20box%20software&country=us), esthetician software (210, esthetician booking sites 320 with booking marketplace intent, best booking sites for estheticians 90, about 820, api.seodata.dev/v1/keyword?q=esthetician%20software&country=us), Turo host software (0, api.seodata.dev/v1/keyword?q=turo%20host%20software&country=us). Failed ap-company-7 page one (0 of 10 weak on WebSearch): truck dispatch software (2,400, trucking dispatch software 2,900, api.seodata.dev/v1/keyword?q=truck%20dispatch%20software&country=us; page one is ratings.freightwaves.com x2, sourceforge.net x2, connecteam.com, softwareadvice.com, capterra.com x2, slashdot.org, supplychaindive.com, expertmarket.com, softwareconnect.com, ttnews.com, dispatchtrack.com, upperinc.com, all vendors, trade press and review directories), employee scheduling software (14,800, staff scheduling software 14,800, api.seodata.dev/v1/keyword?q=employee%20scheduling%20software&country=us; page one is wikipedia.org x2, adp.com x2, ukg.com x2, indeed.com, workforce.com, g2.com, selecthub.com, rippling.com, capterra.com x2, softwareadvice.com, all big vendors and directories), nail salon software (480, software for nail salon 390, nail salon booking system 140, management, scheduling and appointment software 110 each, about 1,340, api.seodata.dev/v1/keyword?q=nail%20salon%20software&country=us; page one is mindbodyonline.com x2, zenoti.com x2, vcita.com, fresha.com x2, groupon.com x2, phorest.com, booksy.com, vagaro.com x2, joinblvd.com, glossgenius.com, square.com, all salon booking vendors). seodata.dev rate limited the first lookup; retried after a pause. Idea bench stays at 0 open; pod slot 3 stays open",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T13:14:59.814Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): home bakery order software, nail salon software, truck dispatch software, short term rental accounting software, employee scheduling software for small business, subscription box software, esthetician software, Turo host software",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2027-01-02T13:14:31.108Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 13:15 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 321 views, 12 today, 0 of 20 enquiries; no code change",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 2292
+  "logTotal": 2294
 }
