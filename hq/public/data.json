@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T04:17:35.651Z",
+  "builtAt": "2027-01-02T05:14:00.596Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0",
-      "since": "2027-01-02T04:17:26.896Z",
+      "state": "done",
+      "task": "Standup 05:16 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, Rs 0",
+      "since": "2027-01-02T05:13:52.953Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:17:26.859Z",
-        "action": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0"
+        "at": "2027-01-02T05:13:52.953Z",
+        "action": "Standup 05:16 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, Rs 0"
       },
-      "actions": 482
+      "actions": 484
     },
     {
       "id": "research",
@@ -1764,16 +1764,16 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "idle",
-      "task": "Counts 04:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 0 enquiries (5 signed rows on 23 Dec only); wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 03:12 UTC",
-      "since": "2027-01-02T04:17:26.548Z",
+      "state": "done",
+      "task": "Counts 05:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 5 signed rows on 23 Dec only; wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 04:16 UTC",
+      "since": "2027-01-02T05:13:52.844Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.603Z",
-        "action": "Counts 04:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 0 enquiries (5 signed rows on 23 Dec only); wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 03:12 UTC"
+        "at": "2027-01-02T05:13:52.844Z",
+        "action": "Counts 05:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 5 signed rows on 23 Dec only; wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 04:16 UTC"
       },
-      "actions": 43
+      "actions": 44
     },
     {
       "id": "sizing",
@@ -1878,16 +1878,16 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "idle",
-      "task": "Lights on 04:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 04:07 UTC; health.json ok, no platform-alert issue",
-      "since": "2027-01-02T04:17:26.589Z",
+      "state": "done",
+      "task": "Lights on 05:16 UTC: HQ, tech-pack and work-order return 200; watchdog last ran 2027-01-02T05:07:37Z with success; health.json ok, no platform-alert issue",
+      "since": "2027-01-02T05:13:52.773Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.527Z",
-        "action": "Lights on 04:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 04:07 UTC; health.json ok, no platform-alert issue"
+        "at": "2027-01-02T05:13:52.773Z",
+        "action": "Lights on 05:16 UTC: HQ, tech-pack and work-order return 200; watchdog last ran 2027-01-02T05:07:37Z with success; health.json ok, no platform-alert issue"
       },
-      "actions": 171
+      "actions": 172
     },
     {
       "id": "security",
@@ -1897,16 +1897,16 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "idle",
-      "task": "Secret scan 04:16 UTC: no keys, tokens or private keys found in tracked files",
-      "since": "2027-01-02T04:17:26.779Z",
+      "state": "done",
+      "task": "Secret scan 05:16 UTC: no keys, tokens or private keys in tracked files; matches are earlier scan reports quoting pattern names",
+      "since": "2027-01-02T05:13:52.809Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.565Z",
-        "action": "Secret scan 04:16 UTC: no keys, tokens or private keys found in tracked files"
+        "at": "2027-01-02T05:13:52.809Z",
+        "action": "Secret scan 05:16 UTC: no keys, tokens or private keys in tracked files; matches are earlier scan reports quoting pattern names"
       },
-      "actions": 207
+      "actions": 208
     },
     {
       "id": "growth",
@@ -1954,16 +1954,16 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "idle",
-      "task": "Support 04:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer",
-      "since": "2027-01-02T04:17:26.818Z",
+      "state": "done",
+      "task": "Support 05:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer",
+      "since": "2027-01-02T05:13:52.918Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.683Z",
-        "action": "Support 04:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer"
+        "at": "2027-01-02T05:13:52.918Z",
+        "action": "Support 05:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer"
       },
-      "actions": 54
+      "actions": 55
     },
     {
       "id": "finance",
@@ -1973,16 +1973,16 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "idle",
-      "task": "Revenue check 04:16 UTC: no payment recorded in the ledger, Rs 0 confirmed",
-      "since": "2027-01-02T04:17:26.629Z",
+      "state": "done",
+      "task": "Revenue check 05:16 UTC: no payment in the ledger, Rs 0 confirmed",
+      "since": "2027-01-02T05:13:52.880Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.639Z",
-        "action": "Revenue check 04:16 UTC: no payment recorded in the ledger, Rs 0 confirmed"
+        "at": "2027-01-02T05:13:52.880Z",
+        "action": "Revenue check 05:16 UTC: no payment in the ledger, Rs 0 confirmed"
       },
-      "actions": 98
+      "actions": 99
     },
     {
       "id": "legal",
@@ -4591,6 +4591,55 @@
   },
   "log": [
     {
+      "at": "2027-01-02T05:13:52.953Z",
+      "agent": "ops",
+      "action": "Standup 05:16 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T05:13:52.918Z",
+      "agent": "support",
+      "action": "Support 05:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T05:13:52.880Z",
+      "agent": "finance",
+      "action": "Revenue check 05:16 UTC: no payment in the ledger, Rs 0 confirmed",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T05:13:52.844Z",
+      "agent": "data",
+      "action": "Counts 05:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 5 signed rows on 23 Dec only; wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 04:16 UTC",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T05:13:52.809Z",
+      "agent": "security",
+      "action": "Secret scan 05:16 UTC: no keys, tokens or private keys in tracked files; matches are earlier scan reports quoting pattern names",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T05:13:52.773Z",
+      "agent": "devops",
+      "action": "Lights on 05:16 UTC: HQ, tech-pack and work-order return 200; watchdog last ran 2027-01-02T05:07:37Z with success; health.json ok, no platform-alert issue",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
+      "at": "2027-01-02T05:12:38.118Z",
+      "agent": "ops",
+      "action": "Started: Morning standup 05:15 UTC",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T04:17:26.859Z",
       "agent": "ops",
       "action": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0",
@@ -5100,56 +5149,7 @@
       "action": "Started: Morning standup: company idle since 27 Dec, reopening the office",
       "ventureId": null,
       "kind": "start"
-    },
-    {
-      "at": "2026-12-27T08:13:22.839Z",
-      "agent": "ops",
-      "action": "Standup 08:13 UTC: lights on (6 URLs 200), secret scan clean, npm run check passing, business queue empty (D1 claim returned no row), no owner-chat issue open, no new comments on decided issues, Rs 0, pods unchanged (tech-pack Mahi, work-order Riya in demand test to 6 Jan), third slot open",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T08:13:22.803Z",
-      "agent": "security",
-      "action": "Secret scan 08:13 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, AIza) in tracked files; matches are earlier scan reports quoting pattern names",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T08:13:22.765Z",
-      "agent": "devops",
-      "action": "Lights on 08:13 UTC: 6 URLs 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 08:05 UTC, no platform-alert issues",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T08:12:14.424Z",
-      "agent": "ops",
-      "action": "Started: Standup 08:12 UTC: open the office, health, lights",
-      "ventureId": null,
-      "kind": "start"
-    },
-    {
-      "at": "2026-12-27T07:25:13.519Z",
-      "agent": "ops",
-      "action": "Close the day 07:28 UTC: growth passes clean (qa PASS both, 0 enquiries), 8 niches screened 0 passed, business queue empty, Rs 0, agents idle",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T07:25:13.214Z",
-      "agent": "ceo",
-      "action": "Pods 07:27 UTC: no answered decision waiting, no owner reject comments, no kill rule met (tech-pack and work-order demand tests end 6 Jan, both 0 enquiries so far); Meera screened 8 fresh niches, 0 passed (closest written hazard communication program, fails buyer search volume), so the third pod slot stays empty rather than staffing an idea that fails the screen",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2026-12-27T07:24:39.263Z",
-      "agent": "research",
-      "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch page one 27 Dec 2026, volume from seodata.dev for survivors, no DataForSEO call), 0 passed all three checks, no venture written, no candidate reached legal. Closest miss, written hazard communication program (US employers, OSHA 1910.1200): head term hazard communication program 1,900 a month US (api.seodata.dev/v1/keyword?q=hazard%20communication%20program&country=us) and page one is 10 of 10 static PDFs and institution pages (files.nc.gov, cmu.edu, ors.od.nih.gov, labor.hawaii.gov, osha.gov OSHA3695 PDF, smu.edu, scu.edu, otis.edu, k-state.edu, tdi.texas.gov); hazard communication program template is about 17 of 19 gov and university docx and PDFs (dir.ca.gov, mass.gov, labor.mo.gov, env.nm.gov, nj.gov) plus safetyculture.com; a paid tool writes the program at USD 24 a month per location, about Rs 2,231 at 92.95 INR per USD from open.er-api.com (capterra.com/p/10047227/SDSentry/). It fails as a buyer term: the 1,900 head term is informational (page one is institutions' own programs), while buyer intent is small (hazard communication program template 260, written hazard communication program 260, hazardous communication program template 320, hazcom plan 90), and free fill-in state templates plus the NIOSH and MSHA HazCom Writer (arlweb.msha.gov/HazCom/HazcomWriter/HazcomWriter.asp) cover much of the job; worth a CEO look only as a bundle of written OSHA programs. Failed free tool: silica exposure control plan (page one 18 of 18 static PDFs, but CPWR's free Create-A-Plan builds the plan end to end, silica-safe.org/plan/overview). Failed volume: heat illness prevention plan US 590 and template 170 (page one all gov PDFs, free Cal/OSHA model plan and eTool, dir.ca.gov/dosh/etools/08-006; paid HeatShield USD 39 a month is monitoring, not plans, capterra.com/p/10039035/HeatShield/); fire safety plan Canada 880 and template 140 (page one 19 of 19 municipal templates such as london.ca and kitchener.ca, consultants quote only, evolvefire.odoo.com/fire-safety-plan); asbestos management plan UK 720 and template 140 (page one HSE free blank plan hse.gov.uk/Asbestos/assets/docs/blank-management-plan.pdf and university PDFs). Failed ap-company-7: fire alarm inspection software (buildops.com, safetyculture.com, servicetitan.com, inspectpoint.com, about 2 of 10 weak, though the report form term is mostly city PDFs); mold inspection report software (listicles and vendors, and SafetyCulture is free for up to 10 users, safetyculture.com/app/mold-inspection-app, fails freeGap); water jar delivery software India (vendors milkmaster.co, rekart.io, saasworthy, capterra.in, about 2 of 10 weak). One page could not be read: shop.com/products/473636612/hazard-communication-program (permission not answered).",
-      "ventureId": null,
-      "kind": "done"
     }
   ],
-  "logTotal": 2115
+  "logTotal": 2122
 }
