@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T21:15:34.190Z",
+  "builtAt": "2027-01-02T21:16:24.730Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods 21:15 UTC: no answered decision waiting to be carried out, no owner comments on decided issues, no kill rule met (tech-pack and work-order demand tests end 6 Jan); 0 open ideas, pod slot 3 open, Meera screens a fresh batch of niches on page one",
-      "since": "2027-01-02T21:13:28.029Z",
+      "since": "2027-01-02T21:16:11.403Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Business queue: 0 Claude tasks ready in D1 virtual-company-business at 21:15 UTC",
-      "since": "2027-01-02T21:13:13.391Z",
+      "state": "idle",
+      "task": "Close the day 21:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 333 and 520 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed (seodata.dev free lookups rate limited), business queue empty, npm run check passing, Rs 0",
+      "since": "2027-01-02T21:16:12.637Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T21:13:13.391Z",
-        "action": "Business queue: 0 Claude tasks ready in D1 virtual-company-business at 21:15 UTC"
+        "at": "2027-01-02T21:16:05.964Z",
+        "action": "Close the day 21:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 333 and 520 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed (seodata.dev free lookups rate limited), business queue empty, npm run check passing, Rs 0"
       },
-      "actions": 532
+      "actions": 533
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 3 Jan 2027 21:25 UTC, no paid spend), 0 passed, no venture or idea written. Sheet metal flat pattern software (US fabricators): page one is all Autodesk Inventor help pages (help.autodesk.com Inventor-Help flat pattern pages, autodesk.com/ca-en/solutions/sheet-metal-software) and Siemens Solid Edge (solidedge.siemens.com/en/?p=269), 0 of 10 weak, and flat patterns come built into the CAD buyers already own, fails ap-company-7. Drapery workroom software (US): page one is vendors Quipa (quipa.com/estimates-for-drapery-workrooms), QuoteRite (quoterite.com/drapery-software) and The Workroom Pro (saasbrowser.com/saas/659576/the-workroom-pro), wifitalents listicles, and about 3 of 10 weak (two issuu.com magazine pages, one Google Docs PDF), so under the 4 of 10 bar; the one volume lookup run anyway shows drapery software at 0 searches a month US (api.seodata.dev/v1/keyword?q=drapery%20software&country=us), far under 1,000; further seodata.dev lookups were rate limited and registering needs an email, so drapery workroom software and drapery calculator volume stay null. Powder coating pricing software (US): page one is directories and vendors, g2.com (Powder Coating Logix), getapp.com and capterra.com (PowderShopOps), capterra.co.uk (PowderFlow), sourceforge.net/software/powder-coating, myquoteiq.com listicle, plus pfonline.com articles including a free Liquid-to-Powder Coating Cost Estimator (pfonline.com/articles/liquid-to-powder-coating-cost-estimator), about 0 to 1 of 10 weak, fails ap-company-7. Tile estimating software (US tile contractors): page one is vendors Houzz Pro (pro.houzz.com/for-pros/software-tile-contractor-estimating), MeasureSquare (measuresquare.com/product/stone-tile), Joist, StackCT, PlanSwift, On Center, BuildVision and myquoteiq and wifitalents listicles, plus free DIY tile calculator apps (apps.apple.com/us/app/id1523739614), about 0 of 10 weak, fails ap-company-7. Lesson: trade estimating and CAD adjacent jobs are held by vendors and Capterra style directories; drapery style micro niches that do reach 4 weak results have near zero search volume.",
-      "since": "2027-01-02T21:15:28.905Z",
+      "since": "2027-01-02T21:16:12.819Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts from D1 site_counts 21:15 UTC: tech-pack 333 views (10 from Google), 0 enquiries; work-order 520 views (8 from Google), 5 signed, 0 enquiries; both include QA visits",
-      "since": "2027-01-02T21:13:13.264Z",
+      "since": "2027-01-02T21:16:11.481Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Live URLs 200 at 21:15 UTC: HQ, HQ business, tech-pack, work-order; watchdog ran 21:09 UTC success; health ok, no platform-alert issue",
-      "since": "2027-01-02T21:13:13.178Z",
+      "since": "2027-01-02T21:16:11.587Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 21:15 UTC: 0 matches for key patterns (ghp_, sk_live, AKIA, private key) in tracked files outside logs",
-      "since": "2027-01-02T21:13:13.221Z",
+      "since": "2027-01-02T21:16:12.944Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Support 21:15 UTC: no new enquiries on tech-pack or work-order, nothing to answer",
-      "since": "2027-01-02T21:13:13.350Z",
+      "since": "2027-01-02T21:16:13.063Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue check 21:15 UTC: Rs 0 confirmed, no payments in the books",
-      "since": "2027-01-02T21:13:13.310Z",
+      "since": "2027-01-02T21:16:11.698Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive.",
-      "since": "2027-01-02T21:14:41.688Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T21:16:12.429Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T21:14:41.688Z",
         "action": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive."
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass 21:20 UTC: all 9 URLs in the live sitemap.xml (home, 7 helper pages, privacy) plus robots.txt and sitemap.xml return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors; no code changed. D1 counts measured by Data at 21:15 UTC 3 Jan (all days, including our own QA checks): 520 views in all, 8 from Google, 5 signed, 0 enquiries. Survive bar: at least 20 different people leave their details through the form; 0 of 20 with 3 days left before the test ends on 6 Jan 2027, so it is on course to fail and the venture will be killed with that reason on or after 6 Jan.",
-      "since": "2027-01-02T21:14:43.108Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T21:16:12.530Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T21:14:43.108Z",
         "action": "Growth pass 21:20 UTC: all 9 URLs in the live sitemap.xml (home, 7 helper pages, privacy) plus robots.txt and sitemap.xml return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors; no code changed. D1 counts measured by Data at 21:15 UTC 3 Jan (all days, including our own QA checks): 520 views in all, 8 from Google, 5 signed, 0 enquiries. Survive bar: at least 20 different people leave their details through the form; 0 of 20 with 3 days left before the test ends on 6 Jan 2027, so it is on course to fail and the venture will be killed with that reason on or after 6 Jan."
@@ -4901,6 +4901,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T21:16:05.964Z",
+      "agent": "ops",
+      "action": "Close the day 21:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 333 and 520 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed (seodata.dev free lookups rate limited), business queue empty, npm run check passing, Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T21:15:28.905Z",
       "agent": "research",
       "action": "Screened 4 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one for the main buyer term, 3 Jan 2027 21:25 UTC, no paid spend), 0 passed, no venture or idea written. Sheet metal flat pattern software (US fabricators): page one is all Autodesk Inventor help pages (help.autodesk.com Inventor-Help flat pattern pages, autodesk.com/ca-en/solutions/sheet-metal-software) and Siemens Solid Edge (solidedge.siemens.com/en/?p=269), 0 of 10 weak, and flat patterns come built into the CAD buyers already own, fails ap-company-7. Drapery workroom software (US): page one is vendors Quipa (quipa.com/estimates-for-drapery-workrooms), QuoteRite (quoterite.com/drapery-software) and The Workroom Pro (saasbrowser.com/saas/659576/the-workroom-pro), wifitalents listicles, and about 3 of 10 weak (two issuu.com magazine pages, one Google Docs PDF), so under the 4 of 10 bar; the one volume lookup run anyway shows drapery software at 0 searches a month US (api.seodata.dev/v1/keyword?q=drapery%20software&country=us), far under 1,000; further seodata.dev lookups were rate limited and registering needs an email, so drapery workroom software and drapery calculator volume stay null. Powder coating pricing software (US): page one is directories and vendors, g2.com (Powder Coating Logix), getapp.com and capterra.com (PowderShopOps), capterra.co.uk (PowderFlow), sourceforge.net/software/powder-coating, myquoteiq.com listicle, plus pfonline.com articles including a free Liquid-to-Powder Coating Cost Estimator (pfonline.com/articles/liquid-to-powder-coating-cost-estimator), about 0 to 1 of 10 weak, fails ap-company-7. Tile estimating software (US tile contractors): page one is vendors Houzz Pro (pro.houzz.com/for-pros/software-tile-contractor-estimating), MeasureSquare (measuresquare.com/product/stone-tile), Joist, StackCT, PlanSwift, On Center, BuildVision and myquoteiq and wifitalents listicles, plus free DIY tile calculator apps (apps.apple.com/us/app/id1523739614), about 0 of 10 weak, fails ap-company-7. Lesson: trade estimating and CAD adjacent jobs are held by vendors and Capterra style directories; drapery style micro niches that do reach 4 weak results have near zero search volume.",
@@ -5452,14 +5459,7 @@
       "action": "Growth pass 16:20 UTC: all 9 sitemap pages plus sitemap.xml and robots.txt return 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. D1 site_counts 16:20 UTC: 499 page views summed over all pages and days (33 on 2 Jan, incl. our own QA visits), 8 from Google, 5 signed, 0 enquiries of 20 needed (no enquiry rows); test ends 6 Jan 2027, on course to miss the survive bar.",
       "ventureId": "work-order",
       "kind": "done"
-    },
-    {
-      "at": "2027-01-02T16:14:32.646Z",
-      "agent": "lead-tech-pack",
-      "action": "Growth pass 16:20 UTC: all 9 sitemap pages, sitemap.xml and robots.txt 200; qa-check.js PASS (0 product console errors at 390, 820, 1440 px); D1 331 views, 22 today (some are our own checks), 0 of 20 enquiries; no code change",
-      "ventureId": "tech-pack",
-      "kind": "done"
     }
   ],
-  "logTotal": 2321
+  "logTotal": 2322
 }
