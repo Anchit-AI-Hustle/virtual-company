@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T21:14:42.246Z",
+  "builtAt": "2027-01-02T21:15:00.604Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -2051,16 +2051,16 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "idle",
-      "task": "Growth pass 20:15 UTC: home, privacy, all 7 helper pages (9 sitemap URLs) plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. No fresh D1 count this pass (views and enquiries null); last recorded count 18:20 UTC: 510 views, 0 enquiries of 20 needed. Test ends 6 Jan 2027, on course to miss the survive bar.",
-      "since": "2027-01-02T20:16:01.535Z",
-      "ventureId": null,
-      "ventureTitle": null,
+      "state": "done",
+      "task": "Growth pass 21:20 UTC: all 9 URLs in the live sitemap.xml (home, 7 helper pages, privacy) plus robots.txt and sitemap.xml return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors; no code changed. D1 counts measured by Data at 21:15 UTC 3 Jan (all days, including our own QA checks): 520 views in all, 8 from Google, 5 signed, 0 enquiries. Survive bar: at least 20 different people leave their details through the form; 0 of 20 with 3 days left before the test ends on 6 Jan 2027, so it is on course to fail and the venture will be killed with that reason on or after 6 Jan.",
+      "since": "2027-01-02T21:14:43.108Z",
+      "ventureId": "work-order",
+      "ventureTitle": "Work Order Maker",
       "last": {
-        "at": "2027-01-02T20:13:45.055Z",
-        "action": "Growth pass 20:15 UTC: home, privacy, all 7 helper pages (9 sitemap URLs) plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. No fresh D1 count this pass (views and enquiries null); last recorded count 18:20 UTC: 510 views, 0 enquiries of 20 needed. Test ends 6 Jan 2027, on course to miss the survive bar."
+        "at": "2027-01-02T21:14:43.108Z",
+        "action": "Growth pass 21:20 UTC: all 9 URLs in the live sitemap.xml (home, 7 helper pages, privacy) plus robots.txt and sitemap.xml return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors; no code changed. D1 counts measured by Data at 21:15 UTC 3 Jan (all days, including our own QA checks): 520 views in all, 8 from Google, 5 signed, 0 enquiries. Survive bar: at least 20 different people leave their details through the form; 0 of 20 with 3 days left before the test ends on 6 Jan 2027, so it is on course to fail and the venture will be killed with that reason on or after 6 Jan."
       },
-      "actions": 111
+      "actions": 113
     }
   ],
   "ventureTrail": {
@@ -3998,6 +3998,16 @@
     ],
     "work-order": [
       {
+        "at": "2027-01-02T21:14:43.108Z",
+        "agent": "lead-work-order",
+        "action": "Growth pass 21:20 UTC: all 9 URLs in the live sitemap.xml (home, 7 helper pages, privacy) plus robots.txt and sitemap.xml return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors; no code changed. D1 counts measured by Data at 21:15 UTC 3 Jan (all days, including our own QA checks): 520 views in all, 8 from Google, 5 signed, 0 enquiries. Survive bar: at least 20 different people leave their details through the form; 0 of 20 with 3 days left before the test ends on 6 Jan 2027, so it is on course to fail and the venture will be killed with that reason on or after 6 Jan."
+      },
+      {
+        "at": "2027-01-02T21:14:15.165Z",
+        "agent": "lead-work-order",
+        "action": "Started: Growth pass 21:20 UTC"
+      },
+      {
         "at": "2027-01-02T20:13:45.055Z",
         "agent": "lead-work-order",
         "action": "Growth pass 20:15 UTC: home, privacy, all 7 helper pages (9 sitemap URLs) plus robots.txt and sitemap.xml all 200; qa-check.js PASS at 390/820/1440 px, 0 product console errors; no code change. No fresh D1 count this pass (views and enquiries null); last recorded count 18:20 UTC: 510 views, 0 enquiries of 20 needed. Test ends 6 Jan 2027, on course to miss the survive bar."
@@ -4891,6 +4901,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T21:14:43.108Z",
+      "agent": "lead-work-order",
+      "action": "Growth pass 21:20 UTC: all 9 URLs in the live sitemap.xml (home, 7 helper pages, privacy) plus robots.txt and sitemap.xml return 200, and qa-check.js passes at 390, 820 and 1440 px with 0 product console errors; no code changed. D1 counts measured by Data at 21:15 UTC 3 Jan (all days, including our own QA checks): 520 views in all, 8 from Google, 5 signed, 0 enquiries. Survive bar: at least 20 different people leave their details through the form; 0 of 20 with 3 days left before the test ends on 6 Jan 2027, so it is on course to fail and the venture will be killed with that reason on or after 6 Jan.",
+      "ventureId": "work-order",
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T21:14:41.688Z",
       "agent": "lead-tech-pack",
       "action": "Growth pass 21:20 UTC: robots.txt, sitemap.xml and all 9 sitemap URLs return 200; qa-check.js on the live URL passes at 390, 820 and 1440 px with 0 product console errors. No code change. D1 counts measured by Data at 21:15 UTC: 333 views total (10 from Google), 0 enquiries. Survive bar: at least 20 different people leave their details through the form by 6 Jan 2027 17:40 UTC; at 0 of 20 the test is on course to fail unless enquiries arrive.",
@@ -4902,6 +4919,13 @@
       "agent": "lead-tech-pack",
       "action": "Started: Growth pass 21:20 UTC",
       "ventureId": "tech-pack",
+      "kind": "start"
+    },
+    {
+      "at": "2027-01-02T21:14:15.165Z",
+      "agent": "lead-work-order",
+      "action": "Started: Growth pass 21:20 UTC",
+      "ventureId": "work-order",
       "kind": "start"
     },
     {
@@ -5435,21 +5459,7 @@
       "action": "Started: Growth pass 16:20 UTC",
       "ventureId": "tech-pack",
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T16:13:00.361Z",
-      "agent": "devops",
-      "action": "Live URLs 200: tech-pack, work-order, HQ",
-      "ventureId": null,
-      "kind": "done"
-    },
-    {
-      "at": "2027-01-02T16:12:54.005Z",
-      "agent": "ops",
-      "action": "Started: Standup 16:15 UTC: health ok, watchdog ran 16:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2317
+  "logTotal": 2319
 }
