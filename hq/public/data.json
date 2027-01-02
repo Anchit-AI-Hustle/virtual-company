@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T04:16:54.615Z",
+  "builtAt": "2027-01-02T04:17:35.651Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1707,9 +1707,9 @@
       "color": "#14213D",
       "trait": "Decisive. Kills weak ideas fast and backs the one with proof.",
       "charter": "agents/ceo.md",
-      "state": "done",
+      "state": "idle",
       "task": "Pods 04:16 UTC: no answered decision waiting to be carried out, no owner comments on decided issues; tech-pack (Mahi) and work-order (Riya) stay in demand test to 6 Jan; no new idea passed screening, pod slot 3 stays open",
-      "since": "2027-01-02T04:13:25.723Z",
+      "since": "2027-01-02T04:17:26.508Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "done",
-      "task": "Standup 04:16 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, Rs 0",
-      "since": "2027-01-02T04:13:25.764Z",
+      "state": "idle",
+      "task": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0",
+      "since": "2027-01-02T04:17:26.896Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T04:13:25.764Z",
-        "action": "Standup 04:16 UTC: health ok, npm run check passing (169 tests), business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, Rs 0"
+        "at": "2027-01-02T04:17:26.859Z",
+        "action": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0"
       },
-      "actions": 481
+      "actions": 482
     },
     {
       "id": "research",
@@ -1745,9 +1745,9 @@
       "color": "#6B4E9B",
       "trait": "No link, no claim. Hunts for people already paying.",
       "charter": "agents/research.md",
-      "state": "done",
+      "state": "idle",
       "task": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, seodata.dev US free endpoint for context only, no paid spend), 0 passed, no venture written, no candidate reached legal. Failed freeGap (a free tool already does the job end to end): homeschool record keeping (US; homeschool planner 5,400 a month, api.seodata.dev/v1/keyword?q=homeschool%20planner&country=us, but homeschool record keeping only 320, api.seodata.dev/v1/keyword?q=homeschool%20record%20keeping&country=us; page one is App Store apps and jotform.com/app-templates/homeschool-record-keeping-app, and Homeschool Skedtrack is a free online planner with attendance, grades and course reports, thehomeschoolmom.com/homeschool-curriculum-reviews/homeschoolskedtrack-com, plus the free Homeschool Planner Plus at thehomeschoolmom.com/free-homeschool-planner/homeschool-planner-plus/), co-parenting expense tracking (US; co parenting app 12,100, api.seodata.dev/v1/keyword?q=co%20parenting%20app&country=us, but page one is about 15 App Store apps plus ourfamilywizard.com/product-features/expense-log, and AppClose is a free app with shared expenses, apps.apple.com/us/app/id1019290876; the buyer intent is for a phone app, and it sits in family law and child data). Failed ap-company-7 (vendors and directories hold page one, about 0 to 2 of 10 weak): wine club management (vinsuite.com/wine-club, winedirect.com/products/wine-club/, commerce7.com, zoho.com/ca/subscriptions/wine-club, vinoshipper.com/clubs, getapp.com, capterra.com), animal rescue and foster management (capterra.com/animal-shelter-software/, sourceforge.net PetPoint and Shelter Boss, capterra.com/p/10047124/Fosterling/, g2.com pawplacer), massage SOAP notes (pro.massagebook.com/soap-notes/ x5, vagaro.com/learn/soap-notes-massage-therapists, nookal.com, getapp.com; also health records, near the licence line), lost and found software for hotels (faundit.com x2, ilost.co/business/hotel, capterra.co.uk Lostit, sourceforge.net/software/lost-and-found, us.fitgap.com, mews.com marketplace), keg tracking (Kegshoe on g2.com, capterra.com and apps.apple.com, KegID and KEGTracker apps, waspbarcode.com/asset-tracking/keg-tracking, BrewTraq on capterra.com), W-9 collection (avalara.com/us/en/products/1099/how-to-collect-w-9s.html, bill.com, ramp.com, tipalti.com x2, stampli.com, zoho.com, taxbandits.com/w9-forms/ which also requests W-9s at no charge). Lesson: recurring record jobs with a named paid tool already have either a vertical vendor owning page one or a free tracker; next batch should look for recurring records that buyers still keep in paper or Excel and search for as a template, where page one is templates and no free web tracker exists.",
-      "since": "2027-01-02T04:16:42.474Z",
+      "since": "2027-01-02T04:17:26.741Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1764,9 +1764,9 @@
       "color": "#8A6BC2",
       "trait": "Defines what gets counted, and counts it honestly.",
       "charter": "agents/data.md",
-      "state": "done",
+      "state": "idle",
       "task": "Counts 04:16 UTC from D1 site_counts (all days, includes our own QA checks): tech-pack 313 views, 0 enquiries; work-order 469 views, 0 enquiries (5 signed rows on 23 Dec only); wp-care 314 views, 1 enquiry on 23 Dec; unchanged since 03:12 UTC",
-      "since": "2027-01-02T04:13:25.603Z",
+      "since": "2027-01-02T04:17:26.548Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1878,9 +1878,9 @@
       "color": "#4FB394",
       "trait": "Nothing is shipped until the live URL works.",
       "charter": "agents/devops.md",
-      "state": "done",
+      "state": "idle",
       "task": "Lights on 04:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 04:07 UTC; health.json ok, no platform-alert issue",
-      "since": "2027-01-02T04:13:25.527Z",
+      "since": "2027-01-02T04:17:26.589Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1897,9 +1897,9 @@
       "color": "#167A6A",
       "trait": "No secrets in code, no personal data in public.",
       "charter": "agents/security.md",
-      "state": "done",
+      "state": "idle",
       "task": "Secret scan 04:16 UTC: no keys, tokens or private keys found in tracked files",
-      "since": "2027-01-02T04:13:25.565Z",
+      "since": "2027-01-02T04:17:26.779Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1954,9 +1954,9 @@
       "color": "#B36B00",
       "trait": "Nobody waits. Every complaint becomes a fix.",
       "charter": "agents/support.md",
-      "state": "done",
+      "state": "idle",
       "task": "Support 04:16 UTC: no new enquiries on tech-pack, work-order or wp-care, nothing to answer",
-      "since": "2027-01-02T04:13:25.683Z",
+      "since": "2027-01-02T04:17:26.818Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -1973,9 +1973,9 @@
       "color": "#8C3B4F",
       "trait": "If it has no source, it is not in the books.",
       "charter": "agents/finance.md",
-      "state": "done",
+      "state": "idle",
       "task": "Revenue check 04:16 UTC: no payment recorded in the ledger, Rs 0 confirmed",
-      "since": "2027-01-02T04:13:25.639Z",
+      "since": "2027-01-02T04:17:26.629Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
@@ -2031,11 +2031,11 @@
       "trait": "Prices with proof from the market.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "tech-pack",
-      "state": "done",
+      "state": "idle",
       "task": "growth pass 2 Jan: home and 7 helper pages plus sitemap and robots return 200; qa-check PASS at 390, 820, 1440 with 0 product console errors; no code change. D1 as of 04:16 UTC: 313 views all days, 0 enquiries, 0 saved PDFs; test ends 6 Jan",
-      "since": "2027-01-02T04:14:26.595Z",
-      "ventureId": "tech-pack",
-      "ventureTitle": "Tech Pack Builder",
+      "since": "2027-01-02T04:17:26.666Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T04:14:26.595Z",
         "action": "growth pass 2 Jan: home and 7 helper pages plus sitemap and robots return 200; qa-check PASS at 390, 820, 1440 with 0 product console errors; no code change. D1 as of 04:16 UTC: 313 views all days, 0 enquiries, 0 saved PDFs; test ends 6 Jan"
@@ -2051,11 +2051,11 @@
       "trait": "Reads every support message twice.",
       "charter": "agents/venture-lead.md",
       "ventureOwned": "work-order",
-      "state": "done",
+      "state": "idle",
       "task": "Growth pass: home, privacy, 7 helper pages, sitemap and robots 200; qa-check PASS 390/820/1440, 0 console errors; no code change; 469 views, 0 enquiries of 20 needed",
-      "since": "2027-01-02T04:14:41.951Z",
-      "ventureId": "work-order",
-      "ventureTitle": "Work Order Maker",
+      "since": "2027-01-02T04:17:26.701Z",
+      "ventureId": null,
+      "ventureTitle": null,
       "last": {
         "at": "2027-01-02T04:14:41.951Z",
         "action": "Growth pass: home, privacy, 7 helper pages, sitemap and robots 200; qa-check PASS 390/820/1440, 0 console errors; no code change; 469 views, 0 enquiries of 20 needed"
@@ -4591,6 +4591,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T04:17:26.859Z",
+      "agent": "ops",
+      "action": "Close the day 04:22 UTC: pods tech-pack (Mahi) and work-order (Riya) live in demand test, QA pass at 390, 820 and 1440 px, 0 enquiries; research screened 8 niches, 0 passed; business queue empty; Rs 0",
+      "ventureId": null,
+      "kind": "done"
+    },
+    {
       "at": "2027-01-02T04:16:42.474Z",
       "agent": "research",
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, seodata.dev US free endpoint for context only, no paid spend), 0 passed, no venture written, no candidate reached legal. Failed freeGap (a free tool already does the job end to end): homeschool record keeping (US; homeschool planner 5,400 a month, api.seodata.dev/v1/keyword?q=homeschool%20planner&country=us, but homeschool record keeping only 320, api.seodata.dev/v1/keyword?q=homeschool%20record%20keeping&country=us; page one is App Store apps and jotform.com/app-templates/homeschool-record-keeping-app, and Homeschool Skedtrack is a free online planner with attendance, grades and course reports, thehomeschoolmom.com/homeschool-curriculum-reviews/homeschoolskedtrack-com, plus the free Homeschool Planner Plus at thehomeschoolmom.com/free-homeschool-planner/homeschool-planner-plus/), co-parenting expense tracking (US; co parenting app 12,100, api.seodata.dev/v1/keyword?q=co%20parenting%20app&country=us, but page one is about 15 App Store apps plus ourfamilywizard.com/product-features/expense-log, and AppClose is a free app with shared expenses, apps.apple.com/us/app/id1019290876; the buyer intent is for a phone app, and it sits in family law and child data). Failed ap-company-7 (vendors and directories hold page one, about 0 to 2 of 10 weak): wine club management (vinsuite.com/wine-club, winedirect.com/products/wine-club/, commerce7.com, zoho.com/ca/subscriptions/wine-club, vinoshipper.com/clubs, getapp.com, capterra.com), animal rescue and foster management (capterra.com/animal-shelter-software/, sourceforge.net PetPoint and Shelter Boss, capterra.com/p/10047124/Fosterling/, g2.com pawplacer), massage SOAP notes (pro.massagebook.com/soap-notes/ x5, vagaro.com/learn/soap-notes-massage-therapists, nookal.com, getapp.com; also health records, near the licence line), lost and found software for hotels (faundit.com x2, ilost.co/business/hotel, capterra.co.uk Lostit, sourceforge.net/software/lost-and-found, us.fitgap.com, mews.com marketplace), keg tracking (Kegshoe on g2.com, capterra.com and apps.apple.com, KegID and KEGTracker apps, waspbarcode.com/asset-tracking/keg-tracking, BrewTraq on capterra.com), W-9 collection (avalara.com/us/en/products/1099/how-to-collect-w-9s.html, bill.com, ramp.com, tipalti.com x2, stampli.com, zoho.com, taxbandits.com/w9-forms/ which also requests W-9s at no charge). Lesson: recurring record jobs with a named paid tool already have either a vertical vendor owning page one or a free tracker; next batch should look for recurring records that buyers still keep in paper or Excel and search for as a template, where page one is templates and no free web tracker exists.",
@@ -5142,14 +5149,7 @@
       "action": "Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch page one 27 Dec 2026, volume from seodata.dev for survivors, no DataForSEO call), 0 passed all three checks, no venture written, no candidate reached legal. Closest miss, written hazard communication program (US employers, OSHA 1910.1200): head term hazard communication program 1,900 a month US (api.seodata.dev/v1/keyword?q=hazard%20communication%20program&country=us) and page one is 10 of 10 static PDFs and institution pages (files.nc.gov, cmu.edu, ors.od.nih.gov, labor.hawaii.gov, osha.gov OSHA3695 PDF, smu.edu, scu.edu, otis.edu, k-state.edu, tdi.texas.gov); hazard communication program template is about 17 of 19 gov and university docx and PDFs (dir.ca.gov, mass.gov, labor.mo.gov, env.nm.gov, nj.gov) plus safetyculture.com; a paid tool writes the program at USD 24 a month per location, about Rs 2,231 at 92.95 INR per USD from open.er-api.com (capterra.com/p/10047227/SDSentry/). It fails as a buyer term: the 1,900 head term is informational (page one is institutions' own programs), while buyer intent is small (hazard communication program template 260, written hazard communication program 260, hazardous communication program template 320, hazcom plan 90), and free fill-in state templates plus the NIOSH and MSHA HazCom Writer (arlweb.msha.gov/HazCom/HazcomWriter/HazcomWriter.asp) cover much of the job; worth a CEO look only as a bundle of written OSHA programs. Failed free tool: silica exposure control plan (page one 18 of 18 static PDFs, but CPWR's free Create-A-Plan builds the plan end to end, silica-safe.org/plan/overview). Failed volume: heat illness prevention plan US 590 and template 170 (page one all gov PDFs, free Cal/OSHA model plan and eTool, dir.ca.gov/dosh/etools/08-006; paid HeatShield USD 39 a month is monitoring, not plans, capterra.com/p/10039035/HeatShield/); fire safety plan Canada 880 and template 140 (page one 19 of 19 municipal templates such as london.ca and kitchener.ca, consultants quote only, evolvefire.odoo.com/fire-safety-plan); asbestos management plan UK 720 and template 140 (page one HSE free blank plan hse.gov.uk/Asbestos/assets/docs/blank-management-plan.pdf and university PDFs). Failed ap-company-7: fire alarm inspection software (buildops.com, safetyculture.com, servicetitan.com, inspectpoint.com, about 2 of 10 weak, though the report form term is mostly city PDFs); mold inspection report software (listicles and vendors, and SafetyCulture is free for up to 10 users, safetyculture.com/app/mold-inspection-app, fails freeGap); water jar delivery software India (vendors milkmaster.co, rekart.io, saasworthy, capterra.in, about 2 of 10 weak). One page could not be read: shop.com/products/473636612/hazard-communication-program (permission not answered).",
       "ventureId": null,
       "kind": "done"
-    },
-    {
-      "at": "2026-12-27T07:17:33.007Z",
-      "agent": "research",
-      "action": "Started: Screen 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9): heat illness prevention plan (US), fire safety plan (Canada), hazard communication program (US), silica exposure control plan (US construction), fire alarm inspection report (US), mold inspection report (US), water jar delivery software (India), asbestos management plan (UK)",
-      "ventureId": null,
-      "kind": "start"
     }
   ],
-  "logTotal": 2114
+  "logTotal": 2115
 }
