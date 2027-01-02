@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T18:15:24.054Z",
+  "builtAt": "2027-01-02T19:13:00.354Z",
   "report": {
     "date": "2027-01-02",
     "text": "# Morning report, 2027-01-02\n\nBuilt from the company's books at 07:52 India time, covering the last 24 hours.\n\n## What each team did\n- Leadership: Kabir: Close the day 02:17 UTC: growth passes clean (qa-check PASS on tech-pack and work-order, 0 enquiries each in D1 site_counts, 0 of 20...; Arya: Pods 02:18 UTC: no answered decision waiting, no owner reject comments on decided issues, no kill rule met (tech-pack and work-order...; Kabir: Standup 02:16 UTC: health problem was cycle-missed only (sessions paused 22:18 to 02:11 UTC), npm run check passing (169 tests), business...\n- Strategy and Data: Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev cached volumes, no DataForSEO...; Meera: Screened 8 fresh niches buyer term volume first (ap-company-8, ap-company-7, ap-company-9; seodata.dev US, partly rate limited so only...; Meera: Screened 8 fresh niches cheapest check first (ap-company-8, ap-company-7, ap-company-9; WebSearch standard page one 2 Jan 2027, one...\n- Product and Design: no work logged.\n- Engineering: Tara: Secret scan 02:16 UTC: 0 real key or token matches in tracked files; Neel: Lights on 02:16 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 02:07 UTC success;...; Neel: Lights on 22:17 UTC: 6 URLs return 200 (HQ, /business, /ideas, tech-pack, work-order, wp-care); watchdog last ran 22:11 UTC success; no...\n- Growth, Sales and Support: Priya: Inbox 21:17 UTC: 0 enquiries on tech-pack and work-order (D1 site_counts enquiry count 0), nothing to answer\n- Finance, Legal and People: Nikhil: Books 21:17 UTC: confirmed revenue Rs 0 (D1 payments table: 0 rows), costs Rs 0; fx unchanged at 92.95 INR per USD from open.er-api.com...\n- Venture leads: Mahi on tech-pack: Growth pass 2 Jan 02:20 UTC: qa-check PASS at 390/820/1440 px, all 9 pages 200; D1 site_counts 23 Dec to 2 Jan 311 views (2 on 2 Jan so...; Riya on work-order: Growth pass 2 Jan: qa-check PASS at 390/820/1440 with 0 product console errors; D1 site_counts 23 Dec to 2 Jan: 346 home views, 469 total,...; Mahi on tech-pack: qa-check PASS, all 9 pages 200; D1 23 Dec to 1 Jan 301 views, 0 saved PDFs, 0 enquiries; no code change\n\n## Money\n- Revenue to date Rs 0, in the last 24 hours Rs 0. Costs to date Rs 0. Net Rs 0.\n\n## Ideas\n- 2 testing, 30 killed.\n- Live products: none yet.\n- Moved in the last 24 hours: Tech Pack Builder: testing, Work Order Maker: testing.\n\n## Decisions the agents made\n- None in the last 24 hours.\n\n## Needs you\n- Nothing.\n\n## Platform\n- All checks passing.\n\n"
@@ -1726,16 +1726,16 @@
       "color": "#3D4F7C",
       "trait": "Runs the day: standup, handoffs, books, digest.",
       "charter": "agents/ops.md",
-      "state": "idle",
-      "task": "Close the day 18:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 510 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
-      "since": "2027-01-02T18:15:12.771Z",
+      "state": "working",
+      "task": "Standup 19:15 UTC: health ok, watchdog ran 19:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
+      "since": "2027-01-02T19:12:59.515Z",
       "ventureId": null,
       "ventureTitle": null,
       "last": {
-        "at": "2027-01-02T18:15:12.722Z",
-        "action": "Close the day 18:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 510 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0"
+        "at": "2027-01-02T19:12:59.515Z",
+        "action": "Started: Standup 19:15 UTC: health ok, watchdog ran 19:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)"
       },
-      "actions": 523
+      "actions": 524
     },
     {
       "id": "research",
@@ -4841,6 +4841,13 @@
   },
   "log": [
     {
+      "at": "2027-01-02T19:12:59.515Z",
+      "agent": "ops",
+      "action": "Started: Standup 19:15 UTC: health ok, watchdog ran 19:08 UTC success, 0 platform alerts, check 169 of 169 pass, no owner comments, 2 demand tests running (tech-pack, work-order, end 6 Jan)",
+      "ventureId": null,
+      "kind": "start"
+    },
+    {
       "at": "2027-01-02T18:15:12.722Z",
       "agent": "ops",
       "action": "Close the day 18:30 UTC: tech-pack and work-order growth passes (all pages 200, QA pass at 390, 820, 1440, D1 331 and 510 views, 0 of 20 enquiries each), Research screened 4 fresh niches with 0 passed, business queue empty, npm run check passing, Rs 0",
@@ -5392,14 +5399,7 @@
       "action": "Started: Growth pass 12:15 UTC",
       "ventureId": "tech-pack",
       "kind": "start"
-    },
-    {
-      "at": "2027-01-02T12:13:50.006Z",
-      "agent": "lead-work-order",
-      "action": "Started: Growth pass 12:15 UTC",
-      "ventureId": "work-order",
-      "kind": "start"
     }
   ],
-  "logTotal": 2276
+  "logTotal": 2277
 }
