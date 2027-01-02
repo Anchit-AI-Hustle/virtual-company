@@ -3421,5 +3421,19 @@
     "action": "Close the day 07:25 UTC: 2 growth passes done (tech-pack 315 views, work-order 471 views, 0 enquiries each, source D1 site_counts), Research screened 8 niches, 0 passed, business queue empty, agents idle, Rs 0",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2027-01-02T08:12:35.317Z",
+    "agent": "ops",
+    "action": "Started: Morning standup 08:13 UTC",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2027-01-02T08:12:57.933Z",
+    "agent": "ops",
+    "action": "Standup 08:13 UTC: health ok, npm run check passing (169 tests), watchdog ran 08:07 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, tech-pack, work-order 200, secret scan clean, Rs 0",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
