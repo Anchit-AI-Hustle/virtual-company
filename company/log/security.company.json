@@ -1321,5 +1321,12 @@
     "action": "Secret scan 06:17 UTC at d75a1f3: 0 real key or token matches in tracked files (only URL text in logs and cases)",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2027-01-02T10:13:19.560Z",
+    "agent": "security",
+    "action": "Secret scan 10:16 UTC: no real key patterns (ghp_, sk_live, AKIA, xox, private key, rzp_live) in tracked files; matches are earlier scan reports quoting pattern names",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
