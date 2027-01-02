@@ -3400,5 +3400,19 @@
     "action": "Standup 06:17 UTC: health ok, npm run check passing (169 tests), watchdog ran 06:07 UTC, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, Rs 0",
     "ventureId": null,
     "kind": "done"
+  },
+  {
+    "at": "2027-01-02T07:12:30.529Z",
+    "agent": "ops",
+    "action": "Started: Morning standup 07:12 UTC",
+    "ventureId": null,
+    "kind": "start"
+  },
+  {
+    "at": "2027-01-02T07:13:29.497Z",
+    "agent": "ops",
+    "action": "Standup 07:12 UTC: health ok, npm run check passing, watchdog ran 07:07 UTC, no platform-alert issue, business queue empty (D1 claim returned no row), no owner-chat issue, no owner comments on decided issues, no approvals waiting to be carried out, live URLs HQ, tech-pack, work-order 200, secret scan clean, Rs 0",
+    "ventureId": null,
+    "kind": "done"
   }
 ]
